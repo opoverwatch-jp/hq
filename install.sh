@@ -2,7 +2,7 @@
 set -e
 mkdir -p ~/hq-exporter
 if [ ! -f ~/hq-exporter/.env ]; then
-  read -p "GitHub token: " TOKEN
+  read -p "GitHub token: " TOKEN < /dev/tty
   echo "GITHUB_TOKEN=$TOKEN" > ~/hq-exporter/.env
 fi
 curl -sL https://raw.githubusercontent.com/opoverwatch-jp/hq/main/exporter.py -o ~/hq-exporter/exporter.py
