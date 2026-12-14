@@ -188,9 +188,9 @@ def norm_key(title):
 
 
 TAIWAN_NUM_RE = re.compile(
-    r"track(?:s|ed)?\s+(\d+)\s+Chinese\s+naval\s+(?:ships|vessels)(?:\s+and\s+|\s*,\s*)(\d+)\s+military\s+aircraft", re.I)
+    r"(\d+)\s+Chinese\s+(?:naval\s+)?(?:ships|vessels)\b.*?(\d+)\s+(?:military\s+|PLA\s+)?aircraft", re.I)
 TAIWAN_NUM_RE2 = re.compile(
-    r"(\d+)\s+Chinese\s+military\s+aircraft.*?(\d+)\s+(?:naval\s+)?(?:ships|vessels)", re.I)
+    r"(\d+)\s+(?:Chinese\s+)?(?:military\s+|PLA\s+)?aircraft\b.*?(\d+)\s+(?:naval\s+)?(?:ships|vessels)", re.I)
 
 
 def extract_taiwan_numbers(title):

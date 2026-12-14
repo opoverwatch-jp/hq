@@ -13,6 +13,7 @@ import os
 import sys
 import urllib.request
 from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 
 JST = timezone(timedelta(hours=9))
 HOME = os.path.expanduser("~")
@@ -44,6 +45,23 @@ def load_env():
     return env
 
 
+def parse_date(v):
+    """Parse RSS pubDate / ISO date to JST isoformat, or ''."""
+    if not v:
+        return ""
+    v = str(v).strip()
+    try:
+        d = datetime.fromisoformat(v.replace("Z", "+00:00"))
+    except ValueError:
+        try:
+            d = parsedate_to_datetime(v)
+        except (TypeError, ValueError):
+            return ""
+    if d.tzinfo is None:
+        d = d.replace(tzinfo=JST)
+    return d.astimezone(JST).isoformat()
+
+
 def read_items(bot_dir, days=2):
     now = datetime.now(JST)
     items = []
@@ -63,11 +81,17 @@ def read_items(bot_dir, days=2):
             title = it.get("title_ja") or it.get("title") or ""
             if not title:
                 continue
+            dt = it.get("dt") or parse_date(it.get("date", "")) or it.get("found_at") or ""
+            # drop stale items whose real publication date is old
+            # (e.g. company press-release feeds re-surfacing old releases)
+            pub = parse_date(it.get("date", ""))
+            if pub and pub < (now - timedelta(days=30)).isoformat():
+                continue
             items.append({
                 "title": title,
                 "link": it.get("link", ""),
                 "source": it.get("source", ""),
-                "dt": it.get("dt") or it.get("found_at") or "",
+                "dt": dt,
                 "cat": it.get("cat") or it.get("category") or "",
             })
     # newest first, dedupe by title
@@ -104,6 +128,8 @@ def build():
     streams = {}
     for key, label, bot_dir in STREAMS:
         items = read_items(bot_dir)
+        if len(items) < 5:
+            items = read_items(bot_dir, days=7)
         streams[key] = {
             "label": label,
             "updated_at": items[0]["dt"] if items else None,
