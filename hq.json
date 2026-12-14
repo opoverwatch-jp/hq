@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-15T00:20:01.881206+09:00",
+ "generated_at": "2026-12-15T00:30:02.895458+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-14T23:10:16.873346+09:00",
+   "updated_at": "2026-12-15T00:20:35.442458+09:00",
    "items": [
+    {
+     "title": "M 5.2 - 103 km SE of Vilyuchinsk, Russia",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u64g",
+     "source": "USGS",
+     "dt": "2026-12-15T00:20:35.442458+09:00",
+     "cat": "quake"
+    },
     {
      "title": "Global arms makers notch record sales | Defense Dollars",
      "link": "https://www.defensenews.com/video/2026/12/14/global-arms-makers-notch-record-sales-defense-dollars/",
@@ -206,13 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61z",
      "source": "USGS",
      "dt": "2026-12-14T07:30:21.152246+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 5.4 - 72 km ENE of Dingxi, China",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t",
-     "source": "USGS",
-     "dt": "2026-12-14T06:30:23.258708+09:00",
      "cat": "quake"
     }
    ]
