@@ -1,1 +1,1217 @@
-{"generated_at": null, "streams": {}, "taiwan": []}
+{
+ "generated_at": "2026-12-14T23:51:08.993823+09:00",
+ "streams": {
+  "kaigai": {
+   "label": "海外有事",
+   "updated_at": "2026-12-14T23:10:16.873346+09:00",
+   "items": [
+    {
+     "title": "Global arms makers notch record sales | Defense Dollars",
+     "link": "https://www.defensenews.com/video/2026/12/14/global-arms-makers-notch-record-sales-defense-dollars/",
+     "source": "Defense News",
+     "dt": "2026-12-14T23:10:16.873346+09:00",
+     "cat": "defense"
+    },
+    {
+     "title": "More critical supplies, faster: A conversation with the Army Material Command",
+     "link": "https://www.defensenews.com/video/2026/12/14/more-critical-supplies-faster-a-conversation-with-the-army-material-command/",
+     "source": "Defense News",
+     "dt": "2026-12-14T23:10:16.068488+09:00",
+     "cat": "defense"
+    },
+    {
+     "title": "Pay increases coming for troops? | Defense News Weekly Full Episode 12.15.26",
+     "link": "https://www.defensenews.com/video/2026/12/14/pay-increases-coming-for-troops-defense-news-weekly-full-episode-12-15-26/",
+     "source": "Defense News",
+     "dt": "2026-12-14T23:10:15.263163+09:00",
+     "cat": "defense"
+    },
+    {
+     "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+     "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-14T23:00:26.242811+09:00",
+     "cat": "cyber"
+    },
+    {
+     "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+     "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-14T23:00:25.409646+09:00",
+     "cat": "cyber"
+    },
+    {
+     "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
+     "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "dt": "2026-12-14T21:50:46.924413+09:00",
+     "cat": "incident"
+    },
+    {
+     "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+     "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-14T20:40:19.864932+09:00",
+     "cat": "cyber"
+    },
+    {
+     "title": "China shows stealth jets, copters, drones at in-your-face air show for the world",
+     "link": "https://www.defensenews.com/global/asia-pacific/2026/12/14/china-shows-stealth-jets-copters-drones-at-in-your-face-air-show-for-the-world/",
+     "source": "Defense News",
+     "dt": "2026-12-14T20:40:09.728900+09:00",
+     "cat": "defense"
+    },
+    {
+     "title": "M 4.6 - 31 km NNW of Bima, Indonesia",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u642",
+     "source": "USGS",
+     "dt": "2026-12-14T20:30:19.657948+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "M 5.7 - 46 km ENE of Ossora, Russia",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63y",
+     "source": "USGS",
+     "dt": "2026-12-14T19:30:13.347404+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+     "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-14T19:20:16.997143+09:00",
+     "cat": "cyber"
+    },
+    {
+     "title": "M 4.6 - 45 km W of San Agustín de Valle Fértil, Argentina",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63p",
+     "source": "USGS",
+     "dt": "2026-12-14T19:10:17.664333+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+     "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "dt": "2026-12-14T19:10:14.864142+09:00",
+     "cat": "incident"
+    },
+    {
+     "title": "M 4.8 - 211 km SSE of Tateyama, Japan",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63r",
+     "source": "USGS",
+     "dt": "2026-12-14T18:50:19.098558+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "M 4.8 - Carlsberg Ridge",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63t",
+     "source": "USGS",
+     "dt": "2026-12-14T18:30:18.264758+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+     "link": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "dt": "2026-12-14T18:30:15.209081+09:00",
+     "cat": "incident"
+    },
+    {
+     "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+     "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "dt": "2026-12-14T18:30:14.373238+09:00",
+     "cat": "incident"
+    },
+    {
+     "title": "Race to find survivors as dozens feared trapped in India coal mine",
+     "link": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "dt": "2026-12-14T18:30:13.525428+09:00",
+     "cat": "incident"
+    },
+    {
+     "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+     "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-14T17:40:17.006960+09:00",
+     "cat": "cyber"
+    },
+    {
+     "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+     "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-14T17:40:16.156966+09:00",
+     "cat": "cyber"
+    },
+    {
+     "title": "M 4.5 - 98 km NW of Amagi, Japan",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63h",
+     "source": "USGS",
+     "dt": "2026-12-14T17:30:15.329116+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "M 4.9 - 236 km E of Inhambane, Mozambique",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63f",
+     "source": "USGS",
+     "dt": "2026-12-14T16:30:20.095202+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "M 5.1 - 108 km WNW of Gizo, Solomon Islands",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u639",
+     "source": "USGS",
+     "dt": "2026-12-14T14:20:14.044513+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "M 4.9 - South Sandwich Islands region",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62v",
+     "source": "USGS",
+     "dt": "2026-12-14T12:30:21.278850+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "Watch: Bondi surf lifesavers reflect on first anniversary of shooting",
+     "link": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "dt": "2026-12-14T12:10:15.922142+09:00",
+     "cat": "incident"
+    },
+    {
+     "title": "M 5.2 - 77 km ENE of Hihifo, Tonga",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62m",
+     "source": "USGS",
+     "dt": "2026-12-14T11:30:20.516504+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "M 4.6 - 96 km ENE of Barcelona, Philippines",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5y4",
+     "source": "USGS",
+     "dt": "2026-12-14T10:40:18.362746+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "M 4.6 - 21 km ENE of Bagacay, Philippines",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61x",
+     "source": "USGS",
+     "dt": "2026-12-14T08:40:18.423747+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "M 5.2 - 2 km WSW of San Cristóbal Amatlán, Mexico",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61z",
+     "source": "USGS",
+     "dt": "2026-12-14T07:30:21.152246+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "M 5.4 - 72 km ENE of Dingxi, China",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t",
+     "source": "USGS",
+     "dt": "2026-12-14T06:30:23.258708+09:00",
+     "cat": "quake"
+    }
+   ]
+  },
+  "jp-defense": {
+   "label": "国内防衛産業",
+   "updated_at": "2026-12-14T23:30:17.410471+09:00",
+   "items": [
+    {
+     "title": "ばら積運搬船「IPSEA COLOSSUS」が進水",
+     "link": "https://www.khi.co.jp/pressrelease/detail/20101022_1.html",
+     "source": "川崎重工",
+     "dt": "2026-12-14T23:30:17.410471+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "ニッケル水素電池を用いた多機能電力貯蔵装置の開発について",
+     "link": "https://www.khi.co.jp/pressrelease/detail/20101026_1.html",
+     "source": "川崎重工",
+     "dt": "2026-12-14T23:30:17.410468+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "茨城県向け「川崎式ＢＫ１１７Ｃ－２型 防災ヘリコプター」を納入",
+     "link": "https://www.khi.co.jp/pressrelease/detail/20101027_1.html",
+     "source": "川崎重工",
+     "dt": "2026-12-14T23:30:17.410466+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "メガワット級超電導モータで国内最高出力達成 －高効率の電気推進船の実現に向けて－",
+     "link": "https://www.khi.co.jp/pressrelease/detail/20101101_1.html",
+     "source": "川崎重工",
+     "dt": "2026-12-14T23:30:17.410464+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "Ｈ－ⅡＢロケット２号機用フェアリングを出荷",
+     "link": "https://www.khi.co.jp/pressrelease/detail/20101104_1.html",
+     "source": "川崎重工",
+     "dt": "2026-12-14T23:30:17.410462+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "韓国で建設機械用油圧ポンプの生産工場を拡張",
+     "link": "https://www.khi.co.jp/pressrelease/detail/20101108_1.html",
+     "source": "川崎重工",
+     "dt": "2026-12-14T23:30:17.410459+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "６，２００台積み自動車運搬船「ＣＨＥＳＡＰＥＡＫＥ ＨＩＧＨＷＡＹ」の引き渡し",
+     "link": "https://www.khi.co.jp/pressrelease/detail/20101109_1.html",
+     "source": "川崎重工",
+     "dt": "2026-12-14T23:30:17.410456+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "双日と川崎重工、2012年APECサミット開催会場および海洋センター向けにガスタービン発電設備を追加受注",
+     "link": "https://www.khi.co.jp/pressrelease/detail/20101110_2.html",
+     "source": "川崎重工",
+     "dt": "2026-12-14T23:30:17.410454+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "潜水艦「けんりゅう」が進水",
+     "link": "https://www.khi.co.jp/pressrelease/detail/20101115_1.html",
+     "source": "川崎重工",
+     "dt": "2026-12-14T23:30:17.410451+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "大深度石油掘削船（ドリルシップ）用「レックスペラ」６基を納入",
+     "link": "https://www.khi.co.jp/pressrelease/detail/20101124_1.html",
+     "source": "川崎重工",
+     "dt": "2026-12-14T23:30:17.410449+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "ドリルシップ、シャトルタンカー用に「レックスペラ」を連続受注",
+     "link": "https://www.khi.co.jp/pressrelease/detail/20101129_1.html",
+     "source": "川崎重工",
+     "dt": "2026-12-14T23:30:17.410446+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "航空機用一定周波数発電装置｢Ｔ－ＩＤＧ｣を次期固定翼哨戒機(Ｐ－１)量産機向けに初納入",
+     "link": "https://www.khi.co.jp/pressrelease/detail/20101130_1.html",
+     "source": "川崎重工",
+     "dt": "2026-12-14T23:30:17.410443+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "ばら積運搬船「ＫＴ ＡＬＢＡＴＲＯＳＳ」の引き渡し",
+     "link": "https://www.khi.co.jp/pressrelease/detail/20101201_1.html",
+     "source": "川崎重工",
+     "dt": "2026-12-14T23:30:17.410441+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "新型ホイールローダ「ＡＵＴＨＥＮＴ ５０ZV-２」を新発売",
+     "link": "https://www.khi.co.jp/pressrelease/detail/20101202_1.html",
+     "source": "川崎重工",
+     "dt": "2026-12-14T23:30:17.410438+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "インド洋上天然ガス圧送設備（ガスコンプレッションモジュール）用ガスタービン駆動天然ガス圧縮機トレインを出荷",
+     "link": "https://www.khi.co.jp/pressrelease/detail/20101206_1.html",
+     "source": "川崎重工",
+     "dt": "2026-12-14T23:30:17.410435+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "２９８，０００重量トン型鉱石専用運搬船「ＢＡＯＧＡＮＧ ＳＰＩＲＩＴ」の引き渡し",
+     "link": "https://www.khi.co.jp/pressrelease/detail/20101208_1.html",
+     "source": "川崎重工",
+     "dt": "2026-12-14T23:30:17.410432+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "ヴィンテージモーターサイクルが持つライディングフィールと美しさを追求したスポーツモデル「Ｗ８００」を新発売",
+     "link": "https://www.khi.co.jp/pressrelease/detail/20101224_1.html",
+     "source": "川崎重工",
+     "dt": "2026-12-14T23:30:17.410430+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "組織改正、業務執行体制の改正および人事異動（アーステクニカ）",
+     "link": "https://www.khi.co.jp/pressrelease/detail/20101224_2.html",
+     "source": "川崎重工",
+     "dt": "2026-12-14T23:30:17.410427+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "２０１０年（平成２２年）船舶進水および竣工実績",
+     "link": "https://www.khi.co.jp/pressrelease/detail/20110105_1.html",
+     "source": "川崎重工",
+     "dt": "2026-12-14T23:30:17.410424+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "ばら積運搬船「ＣＡＭＢＲＩＡ ＣＯＬＯＳＳＵＳ」が進水",
+     "link": "https://www.khi.co.jp/pressrelease/detail/20110107_1.html",
+     "source": "川崎重工",
+     "dt": "2026-12-14T23:30:17.410422+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "１８０，０００重量トン型ばら積運搬船「ＦＲＯＮＴＩＥＲ ＣＯＲＯＮＥＴ」の引き渡し",
+     "link": "https://www.khi.co.jp/pressrelease/detail/20110111_1.html",
+     "source": "川崎重工",
+     "dt": "2026-12-14T23:30:17.410419+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "４００ｋＷ級「川崎ＭＡＧターボ」の販売を開始",
+     "link": "https://www.khi.co.jp/pressrelease/detail/20110112_1.html",
+     "source": "川崎重工",
+     "dt": "2026-12-14T23:30:17.410417+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "米国で鉄道車両工場を拡張",
+     "link": "https://www.khi.co.jp/pressrelease/detail/20110113_1.html",
+     "source": "川崎重工",
+     "dt": "2026-12-14T23:30:17.410414+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "６，２００台積み自動車運搬船「ＣＡＰＥ ＴＯＷＮ ＨＩＧＨＷＡＹ」の引き渡し",
+     "link": "https://www.khi.co.jp/pressrelease/detail/20110117_1.html",
+     "source": "川崎重工",
+     "dt": "2026-12-14T23:30:17.410412+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "世界初、ＤＣ１５００Ｖき電線に直結する鉄道システム用地上蓄電設備の実証試験に成功",
+     "link": "https://www.khi.co.jp/pressrelease/detail/20110118_1.html",
+     "source": "川崎重工",
+     "dt": "2026-12-14T23:30:17.410410+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "双日と川崎重工、パキスタン最大規模の尿素製造設備を完工",
+     "link": "https://www.khi.co.jp/pressrelease/detail/20110120_1.html",
+     "source": "川崎重工",
+     "dt": "2026-12-14T23:30:17.410407+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "韓国石油公社向け天然ガス圧縮機を出荷",
+     "link": "https://www.khi.co.jp/pressrelease/detail/20110125_1.html",
+     "source": "川崎重工",
+     "dt": "2026-12-14T23:30:17.410404+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "「川崎式ＢＫ１１７Ｃ－２型 ドクターヘリ」を朝日航洋へ納入",
+     "link": "https://www.khi.co.jp/pressrelease/detail/20110201_1.html",
+     "source": "川崎重工",
+     "dt": "2026-12-14T23:30:17.410402+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "ベトナム向けセメント製造プラントを引き渡し",
+     "link": "https://www.khi.co.jp/pressrelease/detail/20110208_1.html",
+     "source": "川崎重工",
+     "dt": "2026-12-14T23:30:17.410399+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "「ジェットスキー」シリーズの最上級機種 「ジェットスキー ＵＬＴＲＡ ３００Ｘ」を新発売",
+     "link": "https://www.khi.co.jp/pressrelease/detail/20110209_1.html",
+     "source": "川崎重工",
+     "dt": "2026-12-14T23:30:17.410396+09:00",
+     "cat": "corp"
+    }
+   ]
+  },
+  "cyber": {
+   "label": "サイバー監視",
+   "updated_at": null,
+   "items": []
+  },
+  "military": {
+   "label": "ミリタリー",
+   "updated_at": "2026-12-14T22:30:13.389324+09:00",
+   "items": [
+    {
+     "title": "イランがクウェートの米軍施設を無人機攻撃 - NHKニュース",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYalpkUTVzb055bDdFcF9kZ0FDSTNuV2p4RVpQZU85MndvMUI3MWl1Y2xNQjBZakk0RjZJWmV0WWlpNzVrems4T1dFM3dad2x1Q1ZxdHJDNklaclVTZHZz?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-14T22:30:13.389324+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "イラン革命防衛隊、クウェートの米ドローン通信施設攻撃と表明｜Infoseekニュース - Infoseek",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1venFJWk1GQVE0SXVVWm9sN0RNMzdUZ2tuWlZsNG53bk03MTBvX25sdzRrWm1pUzdiNXBhei1BaVh4MjZvcDJLTEI3Z0NsRkg2bzBYX2l5YVRRRW9pa1d1TFpHdnFNbTdYODFtMDN3?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-14T21:30:06.136982+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "RTX5060搭載のASUSゲーミングノート“TUF GAMING A16”を実機レビュー。『アークナイツ：エンドフィールド』はWQHD設定で平均198fps。米軍MIL規格対応の堅牢ボディも魅力 - ファミ通",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqM3d3NWNLVTZZdHRoX0tnbEVGYkQzRnBFYlJINWk4VTJyQTJvZGJtckM3alZjUE5GY2RNd1A5LVV2RXk1a3dmSjBHVGNzZ1dCbllLeUU4dw?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-14T20:30:06.095920+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "沖縄 米軍嘉手納基地所属の軍属が酒気帯び運転の疑いで逮捕 - NHKニュース",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kazBueWRKS09ZX181OUVKRUFBQjVZNnIyM1FpYTFWWUZYSllZWVVvck5uTzRxMkRHd1pnbWRBMFVyVmp0ek5VMFNjWWMxcFRjVUxrcFFRWUI1ZW85RjU4?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-14T20:30:06.095884+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "D-Fend Solutions Wins $200M JIATF 401 Counter-Drone IDIQ Contract - GovCon Wire",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNalVtaUtWaHJ5T2FRV3NfbFh4d0JRalZmM3VRcXBPMnVPSm40a28ycVBrVW4tWl9rVWpRNmo2a3R4bl9oeEJCbFhaelAwNmVybk5aZFRYNjNiZGR6ak5hclpvZk9MMFRLQ0FyN25oZHh5VWtnMGJDeHNFcVhJeW9DMjUzYkZsZjZjVDV6dDFYNXI3RzZR?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-14T20:30:05.476863+09:00",
+     "cat": "contracts"
+    },
+    {
+     "title": "米連邦地裁、米軍基地乱射犯の死刑執行を一時差し止め　処刑の配信が中止された死刑囚 - BBC",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CUWVSVGJ4djIyT1BrVEZTMERjNVF5TnJDV21lUTNaY25fTlhJNGFMMG9WZERKQnEtWmMtcGZSemJZMnZfU2lLNVpTU1A2cE11NDNPMlVYeW5GM05tT2xUWNIBZkFVX3lxTFA4YnhLQkRpaEVaRVlwYzF0R2J5UHYxUmJ2UkMxQ0NpT3lWRmUwdGVhTm96aFJnMWl1U3kyekZIRnh6NHdwWWhXendiVGxzbUdFSmY4Y1NvNERvSEs0VGFiVVJ2M19WQQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-14T20:00:07.757220+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "基地外の飲酒禁止、1時間前倒し 勤務時間外の規制強化 在日米軍（時事通信） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZemptV1UyT1pZU1M5eVdraG40Z1pmczZoN085bTRRQndKWjVFUkVoUUZQUEt4RVNfMU9iQWVXRklORDV1ZDFLMF84dGRrX2pyZkY5ZVF2djJqYldKSHBLMGRYZWtpNHlZZ1dEcUtoM3BMMmZqNFZZUEx0dm05cjA?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-14T20:00:07.757199+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "Army awards Anduril counter-drone task order as first in new $20B ‘contract vehicle’ - Breaking Defense",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLU5ITjY5a0RGQ1o0S1hnOWwzWVVDcTU3cVM0SVdpRFFwZF95ZUh5RHVQcEpfWWtnYkRGT2lGb0FpVzJkWVBEcFFYUW1aZVpNUzRjZEdCYS00czRhNlpmaXc4bmFQUHBOWkRma1B3MEFlNWktOEhlUkR4V2drN1N2ZThrNEVKdER6R2tYM2hJNnZUWGJXdHd2RzdNYzNQbGRZLWptNlpOeDNZWTF2bnZJU0lMNHdGX1kzNlE?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-14T20:00:07.089380+09:00",
+     "cat": "contracts"
+    },
+    {
+     "title": "オスプレイ墜落から10年…安全性の懸念残る 古謝知事「配備撤回は現実的ではない」 - au Webポータル",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZdWZzSGJMZGs2QzhmRndUWmFOMk9vaWx4MjFtcFZrTEFVZzNnX2N2c0VkQnJXUnZBOGtrbE5JaWZnZXhVeFl3dEx1QTZESFhmN0xIX3pLOU5aVjFCUUpZbm5IYkVJUTZLbnVaZUV3?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-14T19:30:05.951429+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "イランが米軍施設攻撃＝「空爆への報復」―クウェート - 時事通信ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VSXJ1a2dDMGxYUlY5cW5qX1lJZllwR3d2Z0Q5Yk8xcEcyczU3SWljMk55al9DVHlYajdKU1NMN2V6eE9lQXRKeWo3b1ItQWRxc0ZCUQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-14T18:30:06.503748+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "US Navy Orders $164M in Launchers, Fire Control for Columbia, Dreadnought Subs - The Defense Post",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU2JkTFJCQ2xqazhfMnBrMmNldURqSmVhclhtQ1RWWmVSUjFhV0Y5RWtkWkFJSzZKYXk2d3pyLXJrVXc5VmVXOFVXN0NzNDA1NTJWVnVRSkJrdWdOS1dJUjZaV2dna29rS0hxeUtCMkRua1Q1dVE4SXZwOFVrQU56UkZTemx1YVJwalFmYjFsRmJPQjRUVDg3b04tamZHY1FUYXZLOE5IOEpBZjBmbDBrQjk5SFY?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-14T18:30:05.983484+09:00",
+     "cat": "contracts"
+    },
+    {
+     "title": "米国香る街、村上龍さんの足跡 ７６年芥川賞の舞台、米軍横田基地ある東京・福生 - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mWlQ0aDBOMkNxanhLNjRsLUxma3dDN2JoeGxOREVSV1dkdzk1aWJ1V3pmSGZUd1kyN2ktcnlDZzVWeE5VbkVNZ29RYU1PSGFOTVlMYnhhUGZnREh0?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-14T17:00:06.497742+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍の本当の恐ろしさ見せつけたベネズエラ奇襲、圧倒的な電子戦優位で反撃の隙与えず - JBpress",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkZW1VRkxvcHJIZnMtbGNCV0ZnUG1zQm5BV0VmWm16eEU5WnZ5RGV0azRiWEpDRjJhemNRQk1LR1hHbU5RcGYwZGxJN3FSZ2FOUUpHblhxLWpvYWhSdlNj?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-14T16:30:07.984343+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍の海外撤退示唆と日本への防衛費増額要求、日米の報道の温度差が映し出す同盟のもう一つの非対称性 日本の安全保障を左右する米国の国内政治と軍事資源の配分、対日政策だけでは見えない同盟の構造(3/7) - JBpress",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hdmJYVnJWbXNuVGgtbl83eS1hT0R5V3c2OVhkWnBHMkg1bzVhb25iWkNfNkJNNThsZWF1V0F4WG1XejFtWDRpWUFTZjdCYVI0Tkx3RFNtd2lLWTRwbE9N?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-14T16:00:06.931465+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "BAE Systems awarded USAF contract for APKWS production - Janes Defence Intelligence",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbXhTancwQTczd29KZXAybWFEam5uQ0U1elZWU1VtS3ZNbFFldUFIOEhNejFuczA3SmxpVVl6bFNleEJXOXljVkw5b0hiRWREX1ZSYnpNbWZwSkthdkE3RE5laVN2S242Vm55c2dPRUpRbnFLc29PMkhWalBGcXo2NmdLeFN4WDJ6eGRFMF81VmZ6MklPdFFaRzZyRGNWbjVjSGFtdHdxTTJVSDY3bUtUdkRBLXl3a09yMC1CYTVzbF9JZXVaM2JN?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-14T16:00:06.282626+09:00",
+     "cat": "contracts"
+    },
+    {
+     "title": "イラン革命防衛隊は、クウェートにある米軍施設を攻撃するためにミサイルとドローンを発射したと主張している。 - Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQkNGY3J6Nmh0THZJc25CUWhKc05iT2I0Z0IyNUVqSXQtRXhmVkQzY3E4MkpxdTVqS0FvanVSbXVkbjhMZnJwekVWTTNRdlF6WGZ2clNMRzc4ODFrM3VjVVlrSGhaZ2hUZ2lNUGQzRV83UndDaVFuOXZxU0dlM2Z6dUQ5SHlZeTJUWndfNmh5allkakE?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-14T14:30:08.245812+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "2027年(令和9年)6月陸海空自衛隊･米軍･防災イベント情報 - 陸自調査団",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1fVTBHbkpURGQzQ1o1X2JnVjBvckJWbEZIVTVFZ3dQU1dLSVk3eXZYaVZoVjl5eW1JR0hnUUNhNjJpOTJXdkdsbGxEWk1leEUxMFhKQXd4c3prVWNvOWJISy16d0ZpV2xMM2wydEJpMG02OTU1?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-14T12:30:06.869751+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "ホルムズ海峡の機雷論争が再燃：イランは「5隻のタンカーが触雷」と主張、米軍は「航路に機雷はない」と否定 - BigGo ファイナンス",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1a09hN0xSdG1ZTGdoSUVVVUh1VkxfYXFtcFVhZC1GSWRGbjZsSmx4bGlSbVNQd3pQZV92eXBUZkZPRl9UUVRCX3VqeDE3aWRvVG01RHN0aHVqZnhwZS1MU0FPZXZZdy1zbm1yendoYXRySXp4?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-14T12:30:06.869710+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "駐留米軍の撤収示唆を正当化 国務長官、トランプ氏投稿で - 日本海新聞",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBBUE1jWTd4YmtoNU1PY2tpbnN0QW1IUzF0aG50cGJrSTZhLWhqWXRodXZqRU45Tjh5M3lfczl0c0ZxNVVGWmI1RkNXVWVIYmNE?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-14T11:30:06.892185+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "連邦最高裁 米軍による銃殺刑の執行認める判断 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9odmMtRG1YNDZqZkRyRzEzYVJHTkgtUlYzTE5zU3c1VTdnUVBxcklsMW5FSGY2WmxRVXNob0hrRWRwZ3RzS2hNYXF6dHk0eGtyYVVSazVBbEpka3QwSGdfYjhwbm1qMnh6bnc0cWcyc0RuZmRl?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-14T09:30:05.244710+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍主力MQ9また撃墜主張か イラン革命防衛隊が59機目と発表し緊張高まる - Infoseek",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ISDhvNlhVSkJlT284eHBnNE1GLUtOUDlOdEhmMWl2RnBTQ21aOGc0UlBKYWtPRDctSWVMUzNtd2FWTVh2VFNsWmQ5dFZDdV9qcnRQdVA2b0RTSFFEdjZhbHdxV0xNc3Fi0gFuQVVfeXFMTTdDdG9wbDBlek9JTmN2YjNzUUhCOGtxUmtldGdYS21MUzJOM0xXQ2YyV2toZ2pONDd6RE5laFItWmZMLVNvMjF0enlKendVWmVWZWxVcllKTkVTb09lX0VweU53NXBXZEY4U25UNkE?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-14T09:30:05.244677+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "2027年(令和9年)5月陸海空自衛隊･米軍･防災イベント情報 - 陸自調査団",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwQUhUNUdHSWMxQnN4eTVVcUhfS2w0alRmQmpPVXFOUFFOWGpFamZXSnQ4YkdCNXF3bjVmVUlMcDdRSG9ZSWw5U2R4ZW5lZ2dBNnBkYmNuOGZabVcwOWswVm51X19LdnlyT3QwVDZlQVVESDlS?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-14T08:30:06.894629+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍岩国基地周辺の騒音状況を示す最新の騒音コンター説明～交付金対象から外れる和木町は「極めて重く受け止めている」 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVQ0prLTk4MUFYZVJ1RG16N0dldWVRN0p3ZVhiZWdPamZ5YWNRQ0pFM0RrNUJqNDNyMmw5T3AzSjdDdk9rbjZSTm1paWtBSDVIM25OREd3NWJWZnJYNnlyM0VpOG84bk45MmdvVGdlOWl6V0ltdGpsLXJUWUZlUjQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-14T08:30:06.894608+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "Carnegie Robotics Wins $605M Deal to Automate US Army Convoys - Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb3Zqajc2TFpaM0ZYS0RWbnRDNDVxSk9Pdzc2eXp0WkxyRzBxWnNoOHd3SkYxQjBoNkJnUHBYY3dsc3dOTnhib1E5by1pN3VBUHhtWHI4NU8yaDJNOUJrSlpEODRxSWZ0anlpZjlTZndkQ2tuS3YtVmhQQWUxSDVJckxhRkVEeVFN?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-14T08:30:06.500942+09:00",
+     "cat": "contracts"
+    },
+    {
+     "title": "米軍男性がバックカントリー中に遭難 「友人がコース外に出て戻ってこない」北海道・黒岳 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LYnJsYmpGZ3p1MEZZSl9HVDY3aUFwSjZtbWJuRTZRZEhrdUFIcHdCTzQ1QXEyeEdwWm9abVJlb0VVWW9PVHNOYVJCTnpkRjNQUEFYb3NkcTZvRHBaUHJVQWJfRzlxbFhXY2ZiMXp0Nl9Da09tamdJa0hPM1dNaEU?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-14T08:00:05.645700+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "Trump order targeting defense contractor pay, stock buybacks is ‘full of ambiguity’ - Federal News Network",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMmpDWHBPX3FGX0tVOWE5dHFQSVhkakdJdlhlVUtxNGNqdktMcTgxQ2xVNm1KaW9ZNk1nSmhwY2tJVEI0OTNsZFhhNFBibWpocjVWWlpqTnpnYnZ3V3Z4TEFFRjlEX3NJWDFYRmZIQm55bWlDa01CSnlpdEc0UXFWN1BpbHRRaXViVXBDdmZZbTY3Zl9DQy16YWtEbUZLSC14WE5lVXVxQTRKM1lPR0dlYncxejYxNkR4NUpLaWFNYktJaE50b1hScnlSLU4?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-14T07:30:06.261672+09:00",
+     "cat": "contracts"
+    },
+    {
+     "title": "Army buys Red Dragon long-range attack drones - DefenseScoop",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZDM0eVJfYUJNUktmcVdQTjRaWDhSMXlXZklBOXp1VTM5RldfZnNHZEhELVYwYmg1UTB5ajhUVUNURXJSaEtiSXlBRW4wQzBzWTJTNGZmM1FSWUd3YW5LODFrU2lKQ0ducjZ2aFNuYl8tVUY2akRNamJ0a0l0cGwycFNUVk4?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-14T07:30:06.261648+09:00",
+     "cat": "contracts"
+    },
+    {
+     "title": "中国が国連で沖縄を「先住民族」の問題として扱う狙いは何か 米軍・自衛隊の基地撤退につながるナラティブと認知戦・法律戦 - 合同会社ロケットボーイズ",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV0VLYWFIVnY2LWtVUDVnMlFscU1QQ3BnbkxKdWVSSTVadjJ5R0F2VEF4Yi00R1VsbllFSEtrdE5vd1Y3Vk9tS2ZOUXBzNFMtNkNMNFBRQlNjZ0lHYkZyd3E2RnQyekVWVEcyRlJZdExBazhkV1RmaXQwa3NBQ0dSU29qcW84TXo4eGdiTEFxa0pzV21Mcm5rWjJGVjk2bmlzUm82VFZVZmp0bS1COG9vZXVJY2c?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-14T05:30:06.951761+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "US Space Force awards SpaceX $2.29 billion contract for military space data network - Reuters",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUm45MXJPMVJHb2ZOU2o1Z2dDZmwxNk5RSU00RkVuVHIxU3kybXYzQlNuLUE1c25UWmZaV01qcVZlT0NwMlFTdnRQSGZlNlB4RmRmQUQ5X2JpaVU2dWI1VE4ycGRIcDg4VERHUFUwbi10UU1YRmprelB4d1RxYVY4ZXRyd2pKcmVZY2Q1aEhzNUViRXFxUkVaaFZGSjhTZmxhaTJqcm1heDZiZHpROGMwTXlFaEZJakFxZEVYUXZB?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-14T05:30:06.558110+09:00",
+     "cat": "contracts"
+    },
+    {
+     "title": "Area defense contractors awarded positions on $349 million Navy unmanned maritime program - 256 Today",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM2R6UGVKRUxFaTA4QXVHcjdYN0tPUkVLQ3BJeTRhOXlMdDZhNHpXNFdaMGM2RWZ6bzRjYTlGZk5qVUtLbzRSV2VFTUJWb29wX2djek1zcWJYdW5xYW4yWTVRTVhnRVluanBNWnBsRXVoUGlGdFY4ZmxqUG03Q0VLYXRSNUprcUsxX1BXOEg1N1g3Z1ViVkdLeGpGUHdSNm83XzNSdjZEcEZJWTg1OW0w?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-14T05:30:06.558106+09:00",
+     "cat": "contracts"
+    }
+   ]
+  },
+  "jp-disaster": {
+   "label": "日本防災",
+   "updated_at": "2026-12-14T23:04:12.856535+09:00",
+   "items": [
+    {
+     "title": "降灰予報（定時）",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261214140046_0_VFVO53_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-14T23:04:12.856535+09:00",
+     "cat": "jma"
+    },
+    {
+     "title": "震源・震度に関する情報",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261214100125_0_VXSE53_270000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-14T19:04:02.121616+09:00",
+     "cat": "jma"
+    },
+    {
+     "title": "火山の状況に関する解説情報",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261214070030_0_VFVO51_400000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-14T16:02:02.084726+09:00",
+     "cat": "jma"
+    },
+    {
+     "title": "震度速報",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261213165530_0_VXSE51_270000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-14T01:58:02.862318+09:00",
+     "cat": "jma"
+    },
+    {
+     "title": "震源に関する情報",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261213165617_0_VXSE52_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-14T01:58:02.862313+09:00",
+     "cat": "jma"
+    },
+    {
+     "title": "岩手県沖 M4.4 最大震度3 深さ50km",
+     "link": "https://www.jma.go.jp/bosai/map.html#contents=earthquake_map",
+     "source": "P2P地震情報",
+     "dt": "2026-12-14T01:58:02.457068+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "最大震度3の地震（震源情報なし）",
+     "link": "https://www.jma.go.jp/bosai/map.html#contents=earthquake_map",
+     "source": "P2P地震情報",
+     "dt": "2026-12-14T01:56:01.484557+09:00",
+     "cat": "quake"
+    }
+   ]
+  },
+  "periphery": {
+   "label": "周辺事態",
+   "updated_at": "2026-12-14T13:03:44+09:00",
+   "items": [
+    {
+     "title": "北朝鮮・金正恩総書記、訪中後初の公開活動は民生重視…国営メディアは2日連続のミサイル発射報じず - AFPBB News",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE12SFY0amRTNGFWVE04bll1T0pLMWkwdjJ0cmdBcUR6MExaZnVuNXA2SmptdW5Md0h4em9DOHA2MF95cmNKSVcxcmVwbnNSREdTR0hoNnhPZUJwaGtZaFBBWTg1a0pRaFZPYnVIdnRSVm5LZ9IBVEFVX3lxTE9fX2doZUcxWk5zQ0stb3JYbkY3dUZONnFsT3FseTNSelVZbG0zWjk0LUpDZE9fTHltN2lnSThSTTBrdHB1U2pON0VWdG8zNUdjdDB4Sg?oc=5",
+     "source": "AFPBB News",
+     "dt": "2026-12-14T13:03:44+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮・金正恩総書記、訪中後初の公開活動は民生重視…国営メディアは2日連続のミサイル発射報じず（KOREA WAVE） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RZDVQcnljNmM3VFZpS091ZVBkT3cxOTVUcm9YTXJNdi1sMS12bnFOM3A0WDV0UFV3bVFYOGxEZDFzMWlNNlJkeWhNek1Pc2FFQnZhd2RmWkxZOWl2TWV4cDJHMV9lS3pZRFhibFNLX3d5Vkc3Rm9ybW5ldzJjeVE?oc=5",
+     "source": "Yahoo!ニュース",
+     "dt": "2026-12-14T12:42:15+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "Taiwan tracks 7 Chinese ships, 3 military aircraft - Taiwan News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB5VDJmZVozZFctMkJpOHlOX2p6bWd5eGR0QTJVVUtGdmxiSE81Y2ZYWmI3TVlKWk53bzU4c0tCQXM2WnlueWtiUlB4UWpZRWJjTUlhU2dVVTA?oc=5",
+     "source": "Taiwan News",
+     "dt": "2026-12-14T10:59:25+09:00",
+     "cat": "taiwan"
+    },
+    {
+     "title": "日本、北海道にミサイル配備…北朝鮮「重要な標的にする」と威嚇（中央日報日本語版） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmTV9lZFpFUmJKdWJrM3loWnNMa3pjRThkeV9IOVFmWTl0alNXWDF0akdZazl6MHBhelpndkVNSWI3cFVPRWNmUldxUGpSOTJvckNVeWliUmY4M2VvUThzclFONWpuOXVCU3VqVm5uaU54ZFl4SUxGdXg0Mi1nSlU?oc=5",
+     "source": "Yahoo!ニュース",
+     "dt": "2026-12-14T07:00:04+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮 長射程ミサイルの北海道配備に反発＝「重要な標的に」 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hOEs2ckFlWmpJcDJ6TjF2SXN0OXVPR1ZhOGxKaElVYW04Wm5oWS1qNUI3Rk04ZFpXVVR2enBETi12ZGZDVzY3M19seEI2ZWZiNFF2ZWF4OTdCN292RjhwOWJmaTJDTm9SYm1WNHNfZ1YzWl9aZktiOFN2c210clE?oc=5",
+     "source": "Yahoo!ニュース",
+     "dt": "2026-12-13T10:42:27+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮 長射程ミサイルの北海道配備に反発＝「重要な標的に」 - 聯合ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZUWpaZm9ybGxQRzktNXZhOG9NMEpkOXRyMUZxZkEyVHdLZ21HV0tvVkR4TGdZUG4yVHZ0QmZqNFRBZm5ic1JTZU81cGI2VGpNT040aHJ0U0Fqdw?oc=5",
+     "source": "聯合ニュース",
+     "dt": "2026-12-13T10:42:27+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮、日本の長射程兵器配備先を主要な軍事目標に指定へ - AFPBB News",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6bG5DWlpmQWVibndwdDV6M2hKTkdySFBCc3RGTzBWRnNpejROMUF3X1gyZVk4NTdObWhrdlZaX0luUDBBMzJGSXJzd2lTZ3dqSlHSAVRBVV95cUxQdFlCRklBRUU5dFMzV3lNR2VILWFVOG8zaDV4MjBvSnYtejVnQlNQelVvNVViMk4xQU15V0YydmdKTXo0Y3Z0MS1RaHlJRlZBNFFKMFk?oc=5",
+     "source": "AFPBB News",
+     "dt": "2026-12-13T09:37:43+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮「日本重要標的に」 長射程ミサイル「25式高速滑空弾」の北海道配備で警告 - 産経ニュース",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPMW5rZjEtTmRuMmtlM1ZNOGk5QUFiQnNkVHFpeEJsTk1pSUpkZXhLbXVBeVlaQTlYTE5KczJRcGpIVkdHQ3cwcVJjblNKdGhHeDhxMVRGM0tmR2V3Y1dSdVVZX1liSnNXWHhaLVc4Z21ZaWRPQnc?oc=5",
+     "source": "産経ニュース",
+     "dt": "2026-12-13T06:59:13+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮、日本の長射程ミサイル配備を強く非難…“攻撃目標に指定される”と警告（日テレNEWS NNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Gd2lkamprX0JoTjJQVXRWMjFQajA1U3RrS29pb2ZuM2c0QV9mQmg2ZGNxMl9oeUpuSGhIZ1JxRXBZT0RiUW1yZDdmUGVfMUV3djN0ZkZ5TXVqRXlYdEpvZGEyc0RKTGlQclo4Yl9SMDZhZDdObXFMOEJENnloLTg?oc=5",
+     "source": "Yahoo!ニュース",
+     "dt": "2026-12-13T06:01:30+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮「重要な標的」と警告 北海道のミサイル配備に反発 - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5sUnQ5SWpsbzduTU9rTzl6cXRyakN2WlE0TmtPNjBFQWl1WXo5SFlRRmpfU0xlT0d5eXJWRUx4M3lFTzFzZmk5c3BNaEJ6eTFsZzllX3JacmRuZkRscnJ2SEd6ZlB2cUZPSVlpa08zRG1xSl96bDNtWEJ3?oc=5",
+     "source": "テレ朝NEWS",
+     "dt": "2026-12-13T00:59:25+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮、北海道へのミサイル配備に反発 「重要標的に指定」と警告 - 日本経済新聞",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TbDdqNlNzNUw3N0M2Q0RHQkJLOXA2emJvbUdEVzIzRTJ1UW5CRFludW12S21MRnhpM2ZMX0FWSlZwUVd6bTdOV0ppZlBmQXp2VkFqeF9tSWFaNFhaX19weGw4eng1U2JzQ2EzQQ?oc=5",
+     "source": "日本経済新聞",
+     "dt": "2026-12-12T23:59:43+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮「日本を重要標的」 長射程ミサイル配備に反発 - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5QZkJ3czc5VWpieUxlMDBqZFNWbzRSWTRvdG1ZR0VKb19oVzQtZ091LURQSU1rYk4tVVNvZlFmV1dxblhfQmxXOFFFZw?oc=5",
+     "source": "47NEWS",
+     "dt": "2026-12-12T23:46:00+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮メディア 連日の弾道ミサイル発射報じず＝米の対話提案踏まえ調整か - ｄメニューニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KaXo2R1RZRDNoUF9tUWtFNHhUaE9MR3U3MnRybEdDYWlBREZreTdsVG9kZVBSNnhEeElLSXEtb0trTE53ZGRmLWw3X1VyTTNiYldZanlyQXJiVHQ4US1NWEpLYzgxMjhxTl9LX1dST1hLMjJ6dWw5aHdjNkMtRTTSAYQBQVVfeXFMT2NUUm42eE9zQ3lIaldvRGpnS0JXXzEzSVR2QklMdnFRQmUyX3BoSWYyRTFWWWRwMXhnVTFvd0FRVFhnQjMwWGlVakJ1d2NlNUxBcnNYcTdIclRZT2FNcFh5cEkwZ1BvYmh4WkxNdHRoYzVYdm5TZmtkSkgzelZ3NFl4cjBy?oc=5",
+     "source": "ｄメニューニュース",
+     "dt": "2026-12-11T09:58:00+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮が2日連続で弾道ミサイル発射 日本のEEZ外に落下か 変速軌道で飛翔の可能性 防衛省「日米韓で分析中」 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EVnFjZnhGTjJ5UDYyUXFHRl9ZemZZSkhmLUlaVll6VUdad0pKTTV5LWp1MWlVaVJsX2NxSjF2b1J0MDlTbXZiWGJFN3dfWU1SOGlfMzdVOG5QTUtrWjNyMkxXRXc5NEFYc0J2Y21waXpYYURXTEhNVk40SW1xVlU?oc=5",
+     "source": "Yahoo!ニュース",
+     "dt": "2026-12-10T21:54:24+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮が弾道ミサイル発射 - 大分合同新聞",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBtX19mcWxSMFAxQ2VpQkdYSTkzM2lqaVdJVlNuV0NvN1gyMGZpczU3RnY1WmtRSUhBeDdMNG9JaVN5MklTX2l1Q3ctVkRuSUpZTTFRNkZXbFM0ZWZBRUFCaWJsTE9rUGhpY3IxazlUN3d3YTROZnJsNtIBhAFBVV95cUxNWTZHbFl5STZwZVY5Sk90V0Vpb1RRdVk1eWNlVnEtTW9ZR3o4YjZnV2o4UWwzNTA3cUV2OS16eEpLT2xuUmIxTjdBc212ek03eDhFc2FTblpSU3NJYl9MN1hhaVBGdHVlRXlRUUpyVWRZVHJPV0RfeDZGcE41MjVjYUNHeU8?oc=5",
+     "source": "大分合同新聞",
+     "dt": "2026-12-10T19:30:00+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮が弾道ミサイル発射 日本海に数発、２日連続 - 東京新聞",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5ZFFlWWNtRHdnZndtS2JHLXpnNHMteXdqaXE2dERkSHEwaURwOWtTbnVzd2dBMDNCcmNMZnB6R2RsZDhyQXpESHRBeV8tdVFlSjc4?oc=5",
+     "source": "東京新聞",
+     "dt": "2026-12-10T18:57:00+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮、2日連続で弾道ミサイル発射 米韓「非核化目標」に反発か - ｄメニューニュース",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NVEZfM1Vid1RwelVsWHE4R2k0eDlZVlVWNWVwTml6NGo5RTV3Y2lIbk1ub2Ftb0o0MkVyNllWZVNWQzJsNDNaWVpSXzdoNFdBVGRlRWpTa0RhVC1lOTNtTDF0TDZETDdZcEZxSk12ZllpUHPSAXhBVV95cUxQS2l2NGxCTDJJWjVWNWg0Z0RHYmpGMDlUSUhsNEJ3eTlud0t3SE5BTHhGSVhIaG1fdDhURWFaT2VNclRXdFJkZ0FtZEFzWVp1SHdJVEJSdC1SUG1aT2FsWmFvSUFKRHZDOTdfQ0d6WEdVRmRRQjRyMTg?oc=5",
+     "source": "ｄメニューニュース",
+     "dt": "2026-12-10T18:52:00+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "“2日連続”北朝鮮が弾道ミサイル数発発射 900キロ以上飛行…日本のEEZへの飛来は確認されず（2026年12月10日掲載） - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRWgwQUhmZWZqVmQ4Y05qYlhJYk1lXzJOR29uVjhZTkFUTnp2S0tvQWFHTmNSMUMybWlWNVpaaW4yNUR3eG0xZXpkMUhObUQwLTVidkRzZ2ktNVotOXhrbnd2T0lUUlZESHZGb1FSY19wNk5uT0gyaHktZElJR05yejczb2s?oc=5",
+     "source": "日テレNEWS NNN",
+     "dt": "2026-12-10T18:34:00+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "首相、北朝鮮ミサイル発射で情報収集指示 - 下野新聞社",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yLUk4b2VBVy1HMEFCSkNJRUROaWlyWmtTM1pPV3dpbXk0cG1xU3F3VFFtb05GY0s2QjdGX2tjdHlNYUxmRkg0ZmRZWTRBT0NWMVNxMWVsdHZtTUE?oc=5",
+     "source": "下野新聞社",
+     "dt": "2026-12-10T16:41:42+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮が“弾道ミサイル”発射～防衛省（日テレNEWS NNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nUUUwY2pjWDBUbmVBcS0xNEFNeWZsYXlwZDNlOXpQWjQ0LVZ2Sk1zN3RtRmw2TFZJbVBuTmdPSDE1T1p5b21ZX29UaFBFR0lIcXU4MjhWbWxMdFY2TWd3ckR0UUgwbFhza3hxMGhsNllfaWRJYzBhMGNSYjQ5WXM?oc=5",
+     "source": "Yahoo!ニュース",
+     "dt": "2026-12-10T16:12:00+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮が相次ぎ弾道ミサイルを発射 「変速軌道飛翔型」の可能性も（FNNプライムオンライン（フジテレビ系）） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1WU5PX3ZSUHpLTlo0WnpoQjRUNzJFWGJjZzlKc0VqYXNHMUJLQ0VQeW5hc2QwanJEN0hqX0hhZmItSW12eU00ekw1cDdkNWVqQ0ZKc3FhUmdwdWlMbHQ4TVpoUnlxUGxHbGRHX3FLNTNoNkVRS2FiT2djM2RjaUU?oc=5",
+     "source": "Yahoo!ニュース",
+     "dt": "2026-12-10T12:46:00+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮 9日の弾道ミサイル発射報じず - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Cam1GT2hPOF95aWNkT2Q0dmV4RGUtZkFabU1WYWhEYnpaUld6OWN6UXFiWTFITlZqNlpTN0xCTTdYU1VQRTlMa3ZRNXItdm90d2dFd0hmNTl1SkRITVlCRHhES2xhWmk1WXdsbHlwSFY3X3RjMG9IZEk3ZE5JLTQ?oc=5",
+     "source": "Yahoo!ニュース",
+     "dt": "2026-12-10T08:36:50+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮が少なくとも2発の弾道ミサイル発射…既に落下とみられる 政府、厳重に抗議し強く非難（2026年12月9日掲載） - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BTVFzV3BJeTNZQVN6MlVtdnNydFhiYnhNNkdiVHFsY1EtQU9kYU80QW0wd2pJTEV4UkpHWUs3UWdaWUNSbXFvSE1ZVnRpWGZoZnV0OHVlTHNIZUlxaVVZQ3VMU1NucFlsNnJHWDM4ekx1bkQ5QzE4M3VzcmlYZw?oc=5",
+     "source": "日テレNEWS NNN",
+     "dt": "2026-12-09T20:14:00+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮 弾道ミサイル2発発射 いずれも日本のEEZ外に落下か 被害確認されず 防衛省 - KAB 熊本朝日放送",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpZ080YU5leU5QM2FmRXY5azBtUUEyUlFfdjFpdzhyQUdManRtZFhOZmpUQVgxaU5GenZWS2Jjam5tcmtZSm1EeW9EU3VLbG9WME5uakNR?oc=5",
+     "source": "KAB 熊本朝日放送",
+     "dt": "2026-12-09T19:04:14+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "Taiwan tracks 6 Chinese naval ships, 2 military aircraft - Taiwan News",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MYktzeG1xQ083bEdSNC0yMnl0Sm5FTmY2R1RvWVFxWDRCTlZkdFFRRGpIV1B3YnR3SE1ObUlBdmhFUEF6Y09XdlphNE1NRWxjOHFEYQ?oc=5",
+     "source": "Taiwan News",
+     "dt": "2026-11-26T17:00:00+09:00",
+     "cat": "taiwan"
+    },
+    {
+     "title": "中国海軍ミサイル駆逐艦「西寧」とフリゲート「塩城」、宮古海峡を通航し太平洋へ進出 海自P-3Cが警戒監視 - フネコ - Funeco",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9YaUVOS0wyMWhTSnZOTUttYWZfUXhockFVMng4U1NWcTZ2czV0Rm9oblc4bzM1TXBENXhBaGhmcmZ2dXU3MFNUNlRB?oc=5",
+     "source": "フネコ - Funeco",
+     "dt": "2026-10-28T16:00:00+09:00",
+     "cat": "china"
+    },
+    {
+     "title": "中国海軍空母「遼寧」など4艦、宮古海峡を南東進し太平洋へ 石垣島南方で艦載機の発着艦も 護衛艦ゆうぎり等が警戒監視 - フネコ - Funeco",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBSWXlqX0libWFpV0pucGJFamVzOV9MNW1YeTJjWmlpaDZ6djIyUDkzblN3NUN4OXd3YTB5Qi1oUzFqaS1feXJpMFNR?oc=5",
+     "source": "フネコ - Funeco",
+     "dt": "2026-10-15T16:00:00+09:00",
+     "cat": "china"
+    },
+    {
+     "title": "急速に増大する軍事的包囲網 ――国会答弁への反発を利用した「新たな常態化」 - 笹川平和財団",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kR1JoQndBS1FjLU42WFVqNXI2T2ZCeEJ3Vm5uSkV1cWpadk1uTGJ2Y1h6SGJhU0ExSXZaYS1ub0YzOTZwNUZQVVAwZ0N6clBGWkQ0TXNEUzBtQUxObFJj?oc=5",
+     "source": "笹川平和財団",
+     "dt": "2026-09-16T16:00:00+09:00",
+     "cat": "china"
+    },
+    {
+     "title": "中国海軍艦艇2隻が与那国島～西表島間を北東進後、東シナ海へ航行（4月22日、ルーヤンⅢ級、ジャンカイⅡ級） - J ディフェンス ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfMThFeWpMMHlXOHJtOGstdlFSNVJmN1BKb1NaYnMybUt1SXNodTVTY1ZpYi1abWUwaVZjaFZXU1N6cWpDWEpjYmNDTzlNcGw4Sm96UFhfVXYzcGEt?oc=5",
+     "source": "J ディフェンス ニュース",
+     "dt": "2026-04-24T16:00:00+09:00",
+     "cat": "china"
+    },
+    {
+     "title": "舞台裏》中国軍なぜ今、台湾包囲演習なのか？米軍「ハイマース」を意識した標的訓練 台湾当局が分析する「4つの真の狙い」 - 風傳媒",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NY3FMVHcxVG5ucXcyRW92ektEX0pFNUNhWUgwcllWZmxlZXdUR195Ykd3bE9tSFJ1amxveXJueWp1cjQ5MUNCaXNXZVo5cW1o?oc=5",
+     "source": "風傳媒",
+     "dt": "2025-12-30T17:00:00+09:00",
+     "cat": "taiwan"
+    }
+   ]
+  },
+  "kokunai": {
+   "label": "国内重大事件",
+   "updated_at": "2026-12-14T22:00:35+09:00",
+   "items": [
+    {
+     "title": "「警備員に見つかると逃走」…大田の高校に侵入した外部の人物 - 매일경제",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqT0k3WXFuU0duSmZwWXJZQkZTZDBQLXJqTWNiMjFkWFRGc2ZQVFZxWDVVYVFiRXd3VTBnUzhFaW5nMEJBb0RyMFJ5amtCV0dYTmc?oc=5",
+     "source": "매일경제",
+     "dt": "2026-12-14T22:00:35+09:00",
+     "cat": "school"
+    },
+    {
+     "title": "乗客同士が連携…地下鉄で“刃物男”が乗客に襲い掛かろうとした想定で対応訓練 警察の到着までをしのぐ手順を確認 - locipo.jp",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55U1hSNG9TWXJuXzFwcl9LMy1ZOHJ4UktLNHhibG9kY0ZHYy1fQTFFWmtNU1NrZU03Nm9WRTRTSFBmbWxVbmt3bm82d3hUVlhJQ3g1aV9RUjJUR2JDeVhoZ29hZjRaNFpNcUozM1Uzdw?oc=5",
+     "source": "locipo.jp",
+     "dt": "2026-12-14T18:03:01+09:00",
+     "cat": "station"
+    },
+    {
+     "title": "乗客同士が連携…地下鉄で“刃物男”が乗客に襲い掛かろうとした想定で対応訓練 警察の到着までをしのぐ手順を確認 - au Webポータル",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14dldoQmxJUUhiZXFxQ09CRE9ueXVsRmRESXhKZjd6V1FNVURMSUJvV0drN0tNWE5xclVPRmRJZ3F2dXBobXJta2dFTGlPaHJmQ2pyOEdCR1RZZHI2OTUtbzhqS1NEbDZPQTRRREpB?oc=5",
+     "source": "au Webポータル",
+     "dt": "2026-12-14T17:26:19+09:00",
+     "cat": "station"
+    },
+    {
+     "title": "乗客同士が連携…地下鉄で“刃物男”が乗客に襲い掛かろうとした想定で対応訓練 警察の到着までをしのぐ手順を確認 - Infoseek",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QV0FFaWNyR3ZDYjZhMU56ZE1SUjBxSUhJV2ZaaHFxaUc4TGtNMS1XNHl6T05iUFRzY0VLUE9YN2c0Zko2NlNldU5aM3haaHJyS0dGVGlGUFBIeUhpQzV3?oc=5",
+     "source": "Infoseek",
+     "dt": "2026-12-14T17:16:01+09:00",
+     "cat": "station"
+    },
+    {
+     "title": "雑居ビル放火、安全対策を作成 日本建築学会、「竪穴区画」推奨 - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9vLXJkM3VLdmN3M1pWanpsb3lSVzlpcHhFNUFSeTVIRkZaWlJSMllzNEdzWWVlVmk3Y2xLUlZSUGJtVTRSUUdUTUZNOA?oc=5",
+     "source": "47NEWS",
+     "dt": "2026-12-14T16:25:00+09:00",
+     "cat": "arson"
+    },
+    {
+     "title": "雑居ビル放火、安全対策を作成 - 京都新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PMUVJUUlfMlEycEVwVFM1Yk9oSWpUZ3g4MlNRQUc5QUhfQ2dyRlVxaEdac0RRSGVsMjdwbG8ybExoNUhHNmxRT3RDXzRRQ1VHTUpxQ3RLU1o?oc=5",
+     "source": "京都新聞デジタル",
+     "dt": "2026-12-14T15:48:03+09:00",
+     "cat": "arson"
+    },
+    {
+     "title": "JR京都駅近くのイオンモールで不審物騒ぎ 爆発物処理班が確認した「黒い箱」の中身は（京都新聞） - Howl.Link",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5jYlRxVDlIbW44YUl3aC1Ea3VRN1U2OFVkNDE1c3pwX3EzZFcwMGZrMmFGdnlYS1dvblNZ?oc=5",
+     "source": "Howl.Link",
+     "dt": "2026-12-14T12:54:58+09:00",
+     "cat": "suspicious"
+    },
+    {
+     "title": "JR京都駅近くのイオンモールで不審物騒ぎ 爆発物処理班が出動 - TVer",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1sRlhVSXdsQWpCclFWMTlrd0c1dEFMYlBaM19TazAzMUJRZGtCZEktOE1uYXhsQkgxenhVWFFqMVFOOVB1Si1Ic2ZSaw?oc=5",
+     "source": "TVer",
+     "dt": "2026-12-14T12:40:34+09:00",
+     "cat": "suspicious"
+    },
+    {
+     "title": "京都のイオンモールで不審物、爆発物処理班が出動し一時騒然…工具類の忘れ物か（読売新聞オンライン） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ld3A3WE5GRlp2TzZrVERZSF9ZcnQwWVdPMTBwSUxLbTNPNDhRekN1UWxaRmVIUXlHUUREVUdnYXFmbGNJY0J1QmdqSXN6aTVFeFUzWnRFbFpmdkd2M1RyVmI5S1FCREg3Q1VXY09HcG43Z21CSFpQN284YkVlS3c?oc=5",
+     "source": "Yahoo!ニュース",
+     "dt": "2026-12-13T21:38:40+09:00",
+     "cat": "suspicious"
+    },
+    {
+     "title": "京都のイオンモールで不審物、爆発物処理班が出動し一時騒然…工具類の忘れ物か - ｄメニューニュース",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVEZrTWdpQ1BNVVE4dTFiN0lvNlR0dnpQdExwZEwxbWMyalM4ZmVCcGtJLVdqbTZUWFdPMlFFNENIaXhGWkpHMjdUOHZZS0NnRHgyTXBOR1h6c3JLWDl1aVFHUzkzTVdRbWhmTFYxOHRMWi01U2x6YUNfZjNkUFhNeUdEdzBKSDJfWFZ4Xzg3QdIBjwFBVV95cUxOVEZrTWdpQ1BNVVE4dTFiN0lvNlR0dnpQdExwZEwxbWMyalM4ZmVCcGtJLVdqbTZUWFdPMlFFNENIaXhGWkpHMjdUOHZZS0NnRHgyTXBOR1h6c3JLWDl1aVFHUzkzTVdRbWhmTFYxOHRMWi01U2x6YUNfZjNkUFhNeUdEdzBKSDJfWFZ4Xzg3QQ?oc=5",
+     "source": "ｄメニューニュース",
+     "dt": "2026-12-13T21:38:00+09:00",
+     "cat": "suspicious"
+    },
+    {
+     "title": "京都のイオンモールで不審物、爆発物処理班が出動し一時騒然…工具類の忘れ物か - 読売新聞",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hQ0ItclNkalpYQWpNLXp2NHpwbklUOWNCZklNMnZYdVkwYk5qQUc1MEM4SU9KTUp4Z3ZJWWlXcGNGaGdFYW9GeWJycmxoaHkzM1JiMF9pTlRXbU1uVGw3SlFTdUhqWjVxcmhlLUpNbUJGQQ?oc=5",
+     "source": "読売新聞",
+     "dt": "2026-12-13T21:38:00+09:00",
+     "cat": "suspicious"
+    },
+    {
+     "title": "京都のイオンモールで不審物、爆発物処理班が出動し一時騒然…工具類の忘れ物か - Infoseek",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9scmhTUjlBMFBqM3ZvamxvcHpueXZIZGJzQ1V4Z3ZIUy0zY0pfcG9OYW1jMjlrTFA4MkV4dUxEdmk0UE1TQU84eHRCRHZtTmxqZHMtc1FNWHA4aUdIQ0l1bmZ3NXB0TUFJQjNYV1ZtTUM?oc=5",
+     "source": "Infoseek",
+     "dt": "2026-12-13T21:38:00+09:00",
+     "cat": "suspicious"
+    },
+    {
+     "title": "JR京都駅近くのイオンモールで不審物騒ぎ 爆発物処理班が確認した「黒い箱」の中身は（京都新聞） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tS0JWLXYyTURucXdiRzdUVjhNT2c2NVZlTzQ3eVNwUFJGM3hQYy1hU0RJblA3ZWZyYTFCVFptcXJjbDVCelRFTml2TEtlR0FCWmhKcmo1Y2FxVkZENkpuV0JvNFN3Y0szU0lzUndxc0JRLVhiVlM5NWNzc040dEE?oc=5",
+     "source": "Yahoo!ニュース",
+     "dt": "2026-12-13T20:09:15+09:00",
+     "cat": "suspicious"
+    },
+    {
+     "title": "JR京都駅近くのイオンモールで不審物騒ぎ 爆発物処理班が確認した「黒い箱」の中身は - 京都新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MTkpOM2hHTm1UUDd0Y2k0ZXZwbFRZVTNmWG5ZbUhleHR1WXNuYTNnOWtFMzRLTjR6NmZIbFZqdUxzTUdwNC1PTEVFc0hsamtvM192SE90UTA?oc=5",
+     "source": "京都新聞デジタル",
+     "dt": "2026-12-13T20:03:00+09:00",
+     "cat": "suspicious"
+    },
+    {
+     "title": "JR京都駅近くのイオンモールで不審物騒ぎ 爆発物処理班が確認した「黒い箱」の中身は - UQライフ",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQlpNR3dPVmR4SXpidi10NktWRmxCaG1TMXNLZV9DdzRuamgtaG8tVmNibFZIclQ5Z25CUkw4bE4tOUFCU3k3blc2VEl2YmloSTdxa0k1UUpraUZKREZ0bkh5RkR0ZkFWQW5OLWxkUVp6WWI0SHdLSHRpX0trTFdxMA?oc=5",
+     "source": "UQライフ",
+     "dt": "2026-12-13T20:03:00+09:00",
+     "cat": "suspicious"
+    },
+    {
+     "title": "JR京都駅近くのイオンモールで不審物騒ぎ 爆発物処理班も - Excite エキサイト",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1eVVhWG80M2VNLU9RbTN3YkNmNkR0SUc5U0Q1MHFrLVJwVVhFLWR0X2M3amoxZU1xVDZsNEtBYTFzeTBDNk50d2dvOEZ4U2pCRXN2ellYdFZmWjNoNmVYNlNxTlhIcmg2dUVoVUJn?oc=5",
+     "source": "Excite エキサイト",
+     "dt": "2026-12-13T19:31:00+09:00",
+     "cat": "suspicious"
+    },
+    {
+     "title": "JR京都駅近くのイオンモールで不審物騒ぎ 爆発物処理班が出動（2026年12月13日掲載）｜YTV NEWS NNN - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQUJfMFdvdHFYUktjOG1oazhFYjdpOURCV1JQTHRYN3pZbG43dnoyNzg3Z2RIdnlLOEQ2Smx1eFlJVHNvejVwbVZnNlRPekJWWW1fcm1DWTY0OXdLdE1ISmNOQkRxMGowcnhfUHd2UHlSRzdpWnU0RTBpTTlhQVNjbC1tMU5tREE?oc=5",
+     "source": "日テレNEWS NNN",
+     "dt": "2026-12-13T19:30:00+09:00",
+     "cat": "suspicious"
+    },
+    {
+     "title": "JR京都駅近くのイオンモールで不審物騒ぎ 爆発物処理班も（読売テレビ） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHTGUtYVZJSjltcDFxQ3F6S1FidDFYaXkwOHJOclFaQ3ZkWU9lenNsVWJOeXcxSTgzYWlwWC1OM1MwQzZ5LTIydFBvTFFVQjgwajl4MWI3aWQ5YkNkck05QnBXVHlnVUkzNWQ0eWcwelhZd1hma1NPTWE5TlZkUWc?oc=5",
+     "source": "Yahoo!ニュース",
+     "dt": "2026-12-13T19:30:00+09:00",
+     "cat": "suspicious"
+    },
+    {
+     "title": "JR京都駅近くのイオンモールで不審物騒ぎ 爆発物処理班も（2026年12月13日掲載）｜YTV NEWS NNN - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQUJfMFdvdHFYUktjOG1oazhFYjdpOURCV1JQTHRYN3pZbG43dnoyNzg3Z2RIdnlLOEQ2Smx1eFlJVHNvejVwbVZnNlRPekJWWW1fcm1DWTY0OXdLdE1ISmNOQkRxMGowcnhfUHd2UHlSRzdpWnU0RTBpTTlhQVNjbC1tMU5tREE?oc=5",
+     "source": "日テレNEWS NNN",
+     "dt": "2026-12-13T19:30:00+09:00",
+     "cat": "suspicious"
+    },
+    {
+     "title": "JR京都駅近くのイオンモールで不審物騒ぎ 爆発物処理班も - Infoseek",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xWkdxVkMzaWdhRTI0UGZJbGE1RXNyLUZZWE1uSkxvQ0xkdDlZUmowNXZpX3VVcEJMN21TNVVlelp0M0pKY0dWX0plVmFfeWREdDRxQmxlSS11YkZKOFUxd2txQkJuU183TGRqYll30gFuQVVfeXFMTnFaR3FWQzNpZ2FFMjRQZklsYTVFc3ItRllYTW5KTG9DTGR0OVlSajA1dmlfdVVwQkw3bVM1VWV6WnQzSkpjR1ZfSmVWYV95ZER0NHFCbGVJLXViRko4VTF3a3FCQm5TXzdMZGpiWXc?oc=5",
+     "source": "Infoseek",
+     "dt": "2026-12-13T19:30:00+09:00",
+     "cat": "suspicious"
+    },
+    {
+     "title": "北新地放火事件遺族が２６人追悼 - 京都新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BMm9fUC1IazZjTExxNWRCZHZJRVd2dEJmU2lkcklmZ0t1Xy1TWnRQaVhaWnd0R3ZldXlzUHZzREllTjlQRFhEa2h2UU5QZHd2aE5HNTdaNnQ?oc=5",
+     "source": "京都新聞デジタル",
+     "dt": "2026-12-13T17:40:37+09:00",
+     "cat": "arson"
+    },
+    {
+     "title": "イオンモールKYOTOで「不審物」の通報、一時規制 京都駅近く [京都府] - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xVVREcTVQc0VUdUxsSGZhYVNQTUhlbXVhclVtMGFhZ0ROSUxDR0tCNXJXT1MwUlBMcmhyZjlvMzRMZk5uMWdYd0c2RUdBRUVSTEloeU5NVklaT2ZpRmx0RHJXdHBOV28?oc=5",
+     "source": "朝日新聞",
+     "dt": "2026-12-13T17:01:00+09:00",
+     "cat": "suspicious"
+    },
+    {
+     "title": "【速報】京都駅近くのイオンモールKYOTOで「不審物」騒ぎ 警察官も出動し対応に追われる（京都新聞） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13TlRxdldUbVZqQWJVMHc3aUFzbHg1YU1yOXlac0ExNG9la2xpQ1RobmUyd3JRcWgwUTRxdnlOZ1RMYkZZVGNPaTV2aFJ2enN2c080dzdFZkh1SF82VjNfT29kMENIRm8wMjl2dUJaWlN6ODlWcFdYQll3LWNIVW8?oc=5",
+     "source": "Yahoo!ニュース",
+     "dt": "2026-12-13T16:09:15+09:00",
+     "cat": "suspicious"
+    },
+    {
+     "title": "【速報】京都駅近くのイオンモールKYOTOで一時「不審物」騒ぎ 館内放送「封鎖中の区画がある」（京都新聞） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13TlRxdldUbVZqQWJVMHc3aUFzbHg1YU1yOXlac0ExNG9la2xpQ1RobmUyd3JRcWgwUTRxdnlOZ1RMYkZZVGNPaTV2aFJ2enN2c080dzdFZkh1SF82VjNfT29kMENIRm8wMjl2dUJaWlN6ODlWcFdYQll3LWNIVW8?oc=5",
+     "source": "Yahoo!ニュース",
+     "dt": "2026-12-13T16:09:15+09:00",
+     "cat": "suspicious"
+    },
+    {
+     "title": "【動画あり】京都駅近くのイオンモールKYOTOで一時「不審物」騒ぎ 館内放送「封鎖中の区画がある」（京都新聞） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13TlRxdldUbVZqQWJVMHc3aUFzbHg1YU1yOXlac0ExNG9la2xpQ1RobmUyd3JRcWgwUTRxdnlOZ1RMYkZZVGNPaTV2aFJ2enN2c080dzdFZkh1SF82VjNfT29kMENIRm8wMjl2dUJaWlN6ODlWcFdYQll3LWNIVW8?oc=5",
+     "source": "Yahoo!ニュース",
+     "dt": "2026-12-13T16:09:15+09:00",
+     "cat": "suspicious"
+    },
+    {
+     "title": "【速報】京都駅近くのイオンモールKYOTOで「不審物」騒ぎ 警察官も出動し対応に追われる - ｄメニューニュース",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONnJpVmhXamxFclFvbWh2eGthZThGU2tRczBnUHo1M0Jsd0JkVWsxeU5USkxZZUY5bWE3U3QycFR5RTdyZC1BbTNWMnYzQnBvMXZ0Rzk0Q01NUGZ6di1BbFllSHpiTmdCbS0wS1Axam51MGxSLVFZUTdzRk9Wak95a0ZLYnc5d9IBiwFBVV95cUxPZTVSZ3lWcXpwT0FPVk5JS3dLWFBOLUEtYXg1enprSUYySXB1YndBME1UejZ0MFNXbDVGbkVsam1vaDFURGNWaTkxLWlMUk5sN1hsYUd3b2F5MkNLRng1dEFkN1RWWEE3SmZ3Z09kdXN0aGYzS1JRYmdpdHlpcF9HS2pfYkVIMVBEZzlz?oc=5",
+     "source": "ｄメニューニュース",
+     "dt": "2026-12-13T16:04:00+09:00",
+     "cat": "suspicious"
+    },
+    {
+     "title": "【続報】イオンモールＫＹＯＴＯで不審物騒動 客が一時避難 午後４時ごろ通常営業を再開 京都・南区 - Infoseek",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vTDA5M2dLYmFac0s3bHNGSUk3ZHlEMVYtOTN4YW16NnRTTi1BWXZBZ0k3blg1YUNiZHdEMlhSQnk1UGRYa3Ewcl9BbWQtWUF6LUt6YXNxaGhEM1BIMWRV0gFkQVVfeXFMTnFpUjRpdElsX2FDUGdSTXJ0RlFXQU1mNnZrb1FibnFybWY5b1ExWHJnRkZrQnUwdzRVeW16SGphV0xMd1AxcWlWdUVPWWFWaktoR0tCcjZuQ3NLaUhfRmY2VVpTTw?oc=5",
+     "source": "Infoseek",
+     "dt": "2026-12-13T16:00:23+09:00",
+     "cat": "suspicious"
+    },
+    {
+     "title": "50歳で大学卒業した店主の夢のカフェ、「通り魔的暴行」で閉店 - 조선일보",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVzhZbzdGTDFoNWc5a1V1NTJacXNjQ29rUWF5azVHSkVMdGJkNmpFXzlZTXVWSU5EZnN5MW1NY20weWVlQm8wcjdOMmtzZFAxMUZVWENqZGozN2FNRkhDOExpUlZoeVB5VWEySkhheWo4OWdjLUM4S2YxblBLTzM0Q2hzSkdfUGZVU3B0ZFlR?oc=5",
+     "source": "조선일보",
+     "dt": "2026-12-12T14:15:00+09:00",
+     "cat": "attack"
+    },
+    {
+     "title": "取引中のトレカ奪い逃走 被害額は数百万円相当か – Quebee キュエビー - QAB 琉球朝日放送",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83UjRNMHpKMXZ6QXJfeG9kTDVSX3ZfSG9kd2padmFncllWTzQwTWdQaDZtb2g1NWZtYTFHSlR1eTBUZ00zeF9MNjZGUGVTTE9GYTE0U1h4N1g?oc=5",
+     "source": "QAB 琉球朝日放送",
+     "dt": "2026-12-12T06:25:03+09:00",
+     "cat": "fleeing"
+    },
+    {
+     "title": "取引中のトレカ奪い逃走 被害額は数百万円相当か - HOME広島ホームテレビ",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SUkVxQjV1RGZkRUppcFRwNlV6SWZFYTM3R21PXzg1R2U3WE9vR3I4eWxZVEI4MEdVWkRSNkFRelZSRVc0VFhJclJNUFA0MjNKck8wWTRpcnlTMlRVajZORVJNUmhrLTht?oc=5",
+     "source": "HOME広島ホームテレビ",
+     "dt": "2026-12-12T06:25:00+09:00",
+     "cat": "fleeing"
+    }
+   ]
+  }
+ },
+ "taiwan": [
+  {
+   "date": "2026-11-07",
+   "aircraft": 11,
+   "vessels": 13
+  },
+  {
+   "date": "2026-11-08",
+   "aircraft": 4,
+   "vessels": 8
+  },
+  {
+   "date": "2026-11-13",
+   "aircraft": 30,
+   "vessels": 11
+  },
+  {
+   "date": "2026-11-14",
+   "aircraft": 10,
+   "vessels": 11
+  },
+  {
+   "date": "2026-11-18",
+   "aircraft": 9,
+   "vessels": 8
+  },
+  {
+   "date": "2026-11-21",
+   "aircraft": 2,
+   "vessels": 7
+  },
+  {
+   "date": "2026-11-23",
+   "vessels": 12,
+   "aircraft": 6
+  },
+  {
+   "date": "2026-11-25",
+   "vessels": 9,
+   "aircraft": 3
+  },
+  {
+   "date": "2026-11-26",
+   "vessels": 6,
+   "aircraft": 2
+  },
+  {
+   "date": "2026-11-28",
+   "aircraft": 33,
+   "vessels": 12
+  },
+  {
+   "date": "2026-12-03",
+   "aircraft": 7,
+   "vessels": 8
+  },
+  {
+   "date": "2026-12-04",
+   "aircraft": 11,
+   "vessels": 8
+  },
+  {
+   "date": "2026-12-05",
+   "aircraft": 23,
+   "vessels": 10
+  },
+  {
+   "date": "2026-12-06",
+   "aircraft": 2,
+   "vessels": 8
+  }
+ ]
+}
