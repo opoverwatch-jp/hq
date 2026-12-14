@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-15T05:40:02.732146+09:00",
+ "generated_at": "2026-12-15T05:50:02.508635+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-15T03:40:12.077936+09:00",
+   "updated_at": "2026-12-15T05:40:16.401749+09:00",
    "items": [
+    {
+     "title": "Satellite images reveal scale of Serbia blast damage",
+     "link": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "dt": "2026-12-15T05:40:16.401749+09:00",
+     "cat": "incident"
+    },
     {
      "title": "Stealth jets, robots and combat drones headline splashy Chinese air show",
      "link": "https://www.defensenews.com/video/2026/12/14/stealth-jets-robots-and-combat-drones-headline-splashy-chinese-air-show/",
@@ -206,13 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63f",
      "source": "USGS",
      "dt": "2026-12-14T16:30:20.095202+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 5.1 - 108 km WNW of Gizo, Solomon Islands",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u639",
-     "source": "USGS",
-     "dt": "2026-12-14T14:20:14.044513+09:00",
      "cat": "quake"
     }
    ]
