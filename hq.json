@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T03:20:03.144087+09:00",
+ "generated_at": "2026-12-15T03:40:02.471648+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,216 +219,216 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-15T03:00:16.168360+09:00",
+   "updated_at": "2026-12-15T03:30:20.238777+09:00",
    "items": [
     {
      "title": "ばら積運搬船「IPSEA COLOSSUS」が進水",
      "link": "https://www.khi.co.jp/pressrelease/detail/20101022_1.html",
      "source": "川崎重工",
-     "dt": "2026-12-15T03:00:16.168360+09:00",
+     "dt": "2026-12-15T03:30:20.238777+09:00",
      "cat": "corp"
     },
     {
      "title": "ニッケル水素電池を用いた多機能電力貯蔵装置の開発について",
      "link": "https://www.khi.co.jp/pressrelease/detail/20101026_1.html",
      "source": "川崎重工",
-     "dt": "2026-12-15T03:00:16.168356+09:00",
+     "dt": "2026-12-15T03:30:20.238775+09:00",
      "cat": "corp"
     },
     {
      "title": "茨城県向け「川崎式ＢＫ１１７Ｃ－２型 防災ヘリコプター」を納入",
      "link": "https://www.khi.co.jp/pressrelease/detail/20101027_1.html",
      "source": "川崎重工",
-     "dt": "2026-12-15T03:00:16.168354+09:00",
+     "dt": "2026-12-15T03:30:20.238773+09:00",
      "cat": "corp"
     },
     {
      "title": "メガワット級超電導モータで国内最高出力達成 －高効率の電気推進船の実現に向けて－",
      "link": "https://www.khi.co.jp/pressrelease/detail/20101101_1.html",
      "source": "川崎重工",
-     "dt": "2026-12-15T03:00:16.168351+09:00",
+     "dt": "2026-12-15T03:30:20.238771+09:00",
      "cat": "corp"
     },
     {
      "title": "Ｈ－ⅡＢロケット２号機用フェアリングを出荷",
      "link": "https://www.khi.co.jp/pressrelease/detail/20101104_1.html",
      "source": "川崎重工",
-     "dt": "2026-12-15T03:00:16.168349+09:00",
+     "dt": "2026-12-15T03:30:20.238769+09:00",
      "cat": "corp"
     },
     {
      "title": "韓国で建設機械用油圧ポンプの生産工場を拡張",
      "link": "https://www.khi.co.jp/pressrelease/detail/20101108_1.html",
      "source": "川崎重工",
-     "dt": "2026-12-15T03:00:16.168347+09:00",
+     "dt": "2026-12-15T03:30:20.238768+09:00",
      "cat": "corp"
     },
     {
      "title": "６，２００台積み自動車運搬船「ＣＨＥＳＡＰＥＡＫＥ ＨＩＧＨＷＡＹ」の引き渡し",
      "link": "https://www.khi.co.jp/pressrelease/detail/20101109_1.html",
      "source": "川崎重工",
-     "dt": "2026-12-15T03:00:16.168345+09:00",
+     "dt": "2026-12-15T03:30:20.238766+09:00",
      "cat": "corp"
     },
     {
      "title": "双日と川崎重工、2012年APECサミット開催会場および海洋センター向けにガスタービン発電設備を追加受注",
      "link": "https://www.khi.co.jp/pressrelease/detail/20101110_2.html",
      "source": "川崎重工",
-     "dt": "2026-12-15T03:00:16.168323+09:00",
+     "dt": "2026-12-15T03:30:20.238765+09:00",
      "cat": "corp"
     },
     {
      "title": "潜水艦「けんりゅう」が進水",
      "link": "https://www.khi.co.jp/pressrelease/detail/20101115_1.html",
      "source": "川崎重工",
-     "dt": "2026-12-15T03:00:16.168321+09:00",
+     "dt": "2026-12-15T03:30:20.238763+09:00",
      "cat": "corp"
     },
     {
      "title": "大深度石油掘削船（ドリルシップ）用「レックスペラ」６基を納入",
      "link": "https://www.khi.co.jp/pressrelease/detail/20101124_1.html",
      "source": "川崎重工",
-     "dt": "2026-12-15T03:00:16.168318+09:00",
+     "dt": "2026-12-15T03:30:20.238761+09:00",
      "cat": "corp"
     },
     {
      "title": "ドリルシップ、シャトルタンカー用に「レックスペラ」を連続受注",
      "link": "https://www.khi.co.jp/pressrelease/detail/20101129_1.html",
      "source": "川崎重工",
-     "dt": "2026-12-15T03:00:16.168315+09:00",
+     "dt": "2026-12-15T03:30:20.238759+09:00",
      "cat": "corp"
     },
     {
      "title": "航空機用一定周波数発電装置｢Ｔ－ＩＤＧ｣を次期固定翼哨戒機(Ｐ－１)量産機向けに初納入",
      "link": "https://www.khi.co.jp/pressrelease/detail/20101130_1.html",
      "source": "川崎重工",
-     "dt": "2026-12-15T03:00:16.168312+09:00",
+     "dt": "2026-12-15T03:30:20.238757+09:00",
      "cat": "corp"
     },
     {
      "title": "ばら積運搬船「ＫＴ ＡＬＢＡＴＲＯＳＳ」の引き渡し",
      "link": "https://www.khi.co.jp/pressrelease/detail/20101201_1.html",
      "source": "川崎重工",
-     "dt": "2026-12-15T03:00:16.168309+09:00",
+     "dt": "2026-12-15T03:30:20.238756+09:00",
      "cat": "corp"
     },
     {
      "title": "新型ホイールローダ「ＡＵＴＨＥＮＴ ５０ZV-２」を新発売",
      "link": "https://www.khi.co.jp/pressrelease/detail/20101202_1.html",
      "source": "川崎重工",
-     "dt": "2026-12-15T03:00:16.168306+09:00",
+     "dt": "2026-12-15T03:30:20.238754+09:00",
      "cat": "corp"
     },
     {
      "title": "インド洋上天然ガス圧送設備（ガスコンプレッションモジュール）用ガスタービン駆動天然ガス圧縮機トレインを出荷",
      "link": "https://www.khi.co.jp/pressrelease/detail/20101206_1.html",
      "source": "川崎重工",
-     "dt": "2026-12-15T03:00:16.168303+09:00",
+     "dt": "2026-12-15T03:30:20.238735+09:00",
      "cat": "corp"
     },
     {
      "title": "２９８，０００重量トン型鉱石専用運搬船「ＢＡＯＧＡＮＧ ＳＰＩＲＩＴ」の引き渡し",
      "link": "https://www.khi.co.jp/pressrelease/detail/20101208_1.html",
      "source": "川崎重工",
-     "dt": "2026-12-15T03:00:16.168270+09:00",
+     "dt": "2026-12-15T03:30:20.238733+09:00",
      "cat": "corp"
     },
     {
      "title": "ヴィンテージモーターサイクルが持つライディングフィールと美しさを追求したスポーツモデル「Ｗ８００」を新発売",
      "link": "https://www.khi.co.jp/pressrelease/detail/20101224_1.html",
      "source": "川崎重工",
-     "dt": "2026-12-15T03:00:16.168267+09:00",
+     "dt": "2026-12-15T03:30:20.238732+09:00",
      "cat": "corp"
     },
     {
      "title": "組織改正、業務執行体制の改正および人事異動（アーステクニカ）",
      "link": "https://www.khi.co.jp/pressrelease/detail/20101224_2.html",
      "source": "川崎重工",
-     "dt": "2026-12-15T03:00:16.168264+09:00",
+     "dt": "2026-12-15T03:30:20.238712+09:00",
      "cat": "corp"
     },
     {
      "title": "２０１０年（平成２２年）船舶進水および竣工実績",
      "link": "https://www.khi.co.jp/pressrelease/detail/20110105_1.html",
      "source": "川崎重工",
-     "dt": "2026-12-15T03:00:16.168262+09:00",
+     "dt": "2026-12-15T03:30:20.238711+09:00",
      "cat": "corp"
     },
     {
      "title": "ばら積運搬船「ＣＡＭＢＲＩＡ ＣＯＬＯＳＳＵＳ」が進水",
      "link": "https://www.khi.co.jp/pressrelease/detail/20110107_1.html",
      "source": "川崎重工",
-     "dt": "2026-12-15T03:00:16.168259+09:00",
+     "dt": "2026-12-15T03:30:20.238710+09:00",
      "cat": "corp"
     },
     {
      "title": "１８０，０００重量トン型ばら積運搬船「ＦＲＯＮＴＩＥＲ ＣＯＲＯＮＥＴ」の引き渡し",
      "link": "https://www.khi.co.jp/pressrelease/detail/20110111_1.html",
      "source": "川崎重工",
-     "dt": "2026-12-15T03:00:16.168256+09:00",
+     "dt": "2026-12-15T03:30:20.238708+09:00",
      "cat": "corp"
     },
     {
      "title": "４００ｋＷ級「川崎ＭＡＧターボ」の販売を開始",
      "link": "https://www.khi.co.jp/pressrelease/detail/20110112_1.html",
      "source": "川崎重工",
-     "dt": "2026-12-15T03:00:16.168254+09:00",
+     "dt": "2026-12-15T03:30:20.238706+09:00",
      "cat": "corp"
     },
     {
      "title": "米国で鉄道車両工場を拡張",
      "link": "https://www.khi.co.jp/pressrelease/detail/20110113_1.html",
      "source": "川崎重工",
-     "dt": "2026-12-15T03:00:16.168251+09:00",
+     "dt": "2026-12-15T03:30:20.238705+09:00",
      "cat": "corp"
     },
     {
      "title": "６，２００台積み自動車運搬船「ＣＡＰＥ ＴＯＷＮ ＨＩＧＨＷＡＹ」の引き渡し",
      "link": "https://www.khi.co.jp/pressrelease/detail/20110117_1.html",
      "source": "川崎重工",
-     "dt": "2026-12-15T03:00:16.168248+09:00",
+     "dt": "2026-12-15T03:30:20.238703+09:00",
      "cat": "corp"
     },
     {
      "title": "世界初、ＤＣ１５００Ｖき電線に直結する鉄道システム用地上蓄電設備の実証試験に成功",
      "link": "https://www.khi.co.jp/pressrelease/detail/20110118_1.html",
      "source": "川崎重工",
-     "dt": "2026-12-15T03:00:16.168245+09:00",
+     "dt": "2026-12-15T03:30:20.238683+09:00",
      "cat": "corp"
     },
     {
      "title": "双日と川崎重工、パキスタン最大規模の尿素製造設備を完工",
      "link": "https://www.khi.co.jp/pressrelease/detail/20110120_1.html",
      "source": "川崎重工",
-     "dt": "2026-12-15T03:00:16.168242+09:00",
+     "dt": "2026-12-15T03:30:20.238663+09:00",
      "cat": "corp"
     },
     {
      "title": "韓国石油公社向け天然ガス圧縮機を出荷",
      "link": "https://www.khi.co.jp/pressrelease/detail/20110125_1.html",
      "source": "川崎重工",
-     "dt": "2026-12-15T03:00:16.168239+09:00",
+     "dt": "2026-12-15T03:30:20.238643+09:00",
      "cat": "corp"
     },
     {
      "title": "「川崎式ＢＫ１１７Ｃ－２型 ドクターヘリ」を朝日航洋へ納入",
      "link": "https://www.khi.co.jp/pressrelease/detail/20110201_1.html",
      "source": "川崎重工",
-     "dt": "2026-12-15T03:00:16.168237+09:00",
+     "dt": "2026-12-15T03:30:20.238641+09:00",
      "cat": "corp"
     },
     {
      "title": "ベトナム向けセメント製造プラントを引き渡し",
      "link": "https://www.khi.co.jp/pressrelease/detail/20110208_1.html",
      "source": "川崎重工",
-     "dt": "2026-12-15T03:00:16.168235+09:00",
+     "dt": "2026-12-15T03:30:20.238639+09:00",
      "cat": "corp"
     },
     {
      "title": "「ジェットスキー」シリーズの最上級機種 「ジェットスキー ＵＬＴＲＡ ３００Ｘ」を新発売",
      "link": "https://www.khi.co.jp/pressrelease/detail/20110209_1.html",
      "source": "川崎重工",
-     "dt": "2026-12-15T03:00:16.168232+09:00",
+     "dt": "2026-12-15T03:30:20.238602+09:00",
      "cat": "corp"
     }
    ]
@@ -440,8 +440,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-15T03:00:08.430972+09:00",
+   "updated_at": "2026-12-15T03:30:06.262951+09:00",
    "items": [
+    {
+     "title": "イラン革命防衛隊、クウェートの米ドローン通信施設攻撃と表明 - Infoseek",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NSFR1NmRxR2JZUUpDTTBzVFlsOG9ub3haUVVuTmxxU1FWeFRFaldKdlJxY3UxOVF5bDU4XzY3ZGt5QUFIVjc5cmFjMDY5cUxESFRUR3F5Z0haYVZHM3EwV3ZrMGlZUTVKWkdYYg?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-15T03:30:06.262951+09:00",
+     "cat": "military"
+    },
     {
      "title": "イランが米軍施設攻撃 「空爆への報復」―クウェート - 時事ドットコム",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRE4zODhlT1U3OGUwVTFjZThXOGZMYkl3cmF1bmZEdmdoWjBqX0EzOWYwUWNBRVhKVEFMMFdmRlVDM3dGT2FoVEl6MkZONExVWFRwaF9ETklINTJDUEw3WEhBWk1EaDlWQWk2djhiR1JJMjZHTmQ0MW1TcXVjeDJWbg?oc=5",
@@ -644,13 +651,6 @@
      "source": "GN:米軍",
      "dt": "2026-12-14T08:30:06.894608+09:00",
      "cat": "military"
-    },
-    {
-     "title": "Carnegie Robotics Wins $605M Deal to Automate US Army Convoys - Yahoo",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb3Zqajc2TFpaM0ZYS0RWbnRDNDVxSk9Pdzc2eXp0WkxyRzBxWnNoOHd3SkYxQjBoNkJnUHBYY3dsc3dOTnhib1E5by1pN3VBUHhtWHI4NU8yaDJNOUJrSlpEODRxSWZ0anlpZjlTZndkQ2tuS3YtVmhQQWUxSDVJckxhRkVEeVFN?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-14T08:30:06.500942+09:00",
-     "cat": "contracts"
     }
    ]
   },
@@ -803,6 +803,13 @@
      "source": "朝日新聞",
      "dt": "2025-05-25T16:00:00+09:00",
      "cat": "china"
+    },
+    {
+     "title": "中国軍、台湾周辺の軍事演習は「掌握」能力の検証が目的 - CNN.co.jp",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tVTQ0Tzh5MEhuMlpoTkpSV2dnTU1SZE91WndoNXRubDRkdnJKd2EtWV9XalpxSWsxcFQwN29DN0JSZmlIbkJHWHNEVmdOc2dUU29R?oc=5",
+     "source": "CNN.co.jp",
+     "dt": "2024-05-24T16:00:00+09:00",
+     "cat": "taiwan"
     },
     {
      "title": "中国空母など８隻が宮古海峡通過 西太平洋で訓練 - 産経ニュース",
