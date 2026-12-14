@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-15T06:20:02.478802+09:00",
+ "generated_at": "2026-12-15T06:30:03.426103+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-15T06:10:24.365174+09:00",
+   "updated_at": "2026-12-15T06:20:18.195971+09:00",
    "items": [
+    {
+     "title": "Government funding bill includes $27B boost for military",
+     "link": "https://www.defensenews.com/pentagon/2026/12/14/government-funding-bill-includes-27b-boost-for-military/",
+     "source": "Defense News",
+     "dt": "2026-12-15T06:20:18.195971+09:00",
+     "cat": "defense"
+    },
     {
      "title": "M 4.5 - east of the Kuril Islands",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u66t",
@@ -207,13 +214,6 @@
      "source": "The Hacker News",
      "dt": "2026-12-14T17:40:16.156966+09:00",
      "cat": "cyber"
-    },
-    {
-     "title": "M 4.5 - 98 km NW of Amagi, Japan",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63h",
-     "source": "USGS",
-     "dt": "2026-12-14T17:30:15.329116+09:00",
-     "cat": "quake"
     }
    ]
   },
