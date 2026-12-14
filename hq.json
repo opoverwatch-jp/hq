@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-15T06:10:02.510241+09:00",
+ "generated_at": "2026-12-15T06:20:02.478802+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-15T05:40:16.401749+09:00",
+   "updated_at": "2026-12-15T06:10:24.365174+09:00",
    "items": [
+    {
+     "title": "M 4.5 - east of the Kuril Islands",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u66t",
+     "source": "USGS",
+     "dt": "2026-12-15T06:10:24.365174+09:00",
+     "cat": "quake"
+    },
     {
      "title": "Satellite images reveal scale of Serbia blast damage",
      "link": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
@@ -206,13 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63h",
      "source": "USGS",
      "dt": "2026-12-14T17:30:15.329116+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.9 - 236 km E of Inhambane, Mozambique",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63f",
-     "source": "USGS",
-     "dt": "2026-12-14T16:30:20.095202+09:00",
      "cat": "quake"
     }
    ]
