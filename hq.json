@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T08:10:02.452513+09:00",
+ "generated_at": "2026-12-15T08:20:02.450633+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -1019,6 +1019,13 @@
      "source": "日テレNEWS NNN",
      "dt": "2026-09-04T16:00:00+09:00",
      "cat": "station"
+    },
+    {
+     "title": "【画像・写真】《埼玉県和光市》男子高校生を切り付ける“通り魔”発生も「事件性なし」謎の情報に住民大混乱、県警の見解は - 週刊女性PRIME",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hLWt1cnVvZDJhLTZRX1gtV1plVHdIZlFiTTBsdG91UXNQV1pXaXJMNnVXZGdhMXBvdElIc2tfOWZGbi1UQ2hWYkhhRENxUEd3Rm45LQ?oc=5",
+     "source": "週刊女性PRIME",
+     "dt": "2026-07-15T16:00:00+09:00",
+     "cat": "attack"
     },
     {
      "title": "遺族「20年前のきょうは元気に…」母親と子供3人が殺害され放火された事件から20年 情報提供呼びかけ - 東海テレビ放送",
