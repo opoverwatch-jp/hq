@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-15T03:10:02.569400+09:00",
+ "generated_at": "2026-12-15T03:20:03.144087+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-15T02:30:29.969353+09:00",
+   "updated_at": "2026-12-15T03:10:29.676517+09:00",
    "items": [
+    {
+     "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
+     "link": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "dt": "2026-12-15T03:10:29.676517+09:00",
+     "cat": "incident"
+    },
     {
      "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
      "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
@@ -207,13 +214,6 @@
      "source": "USGS",
      "dt": "2026-12-14T12:30:21.278850+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "Watch: Bondi surf lifesavers reflect on first anniversary of shooting",
-     "link": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "dt": "2026-12-14T12:10:15.922142+09:00",
-     "cat": "incident"
     }
    ]
   },
@@ -823,6 +823,13 @@
      "source": "매일경제",
      "dt": "2026-12-14T22:00:35+09:00",
      "cat": "school"
+    },
+    {
+     "title": "警察が公開捜査 映像の男を追う：2026年5月「愛宕神社」に放火【新潟】 - au Webポータル",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjNm0yWUZRN1IteTYtcnNjRFAweVp4enc0bnBiNXhhQlNWUy11ZVJCbVN5YVlZa3o4Wk9GR2xWZmZVYTA0TW40N1R3bmxTdTB0dzBPRnd1aHE2RWFkWVNjc0hlOFM4NlBEa3lIb1pB?oc=5",
+     "source": "au Webポータル",
+     "dt": "2026-12-14T18:33:52+09:00",
+     "cat": "arson"
     },
     {
      "title": "乗客同士が連携…地下鉄で“刃物男”が乗客に襲い掛かろうとした想定で対応訓練 警察の到着までをしのぐ手順を確認 - locipo.jp",
