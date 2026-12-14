@@ -1,219 +1,219 @@
 {
- "generated_at": "2026-12-15T08:20:02.450633+09:00",
+ "generated_at": "2026-12-15T08:24:03.524658+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-15T07:00:23.387542+09:00",
+   "updated_at": "2026-12-15T06:58:25+09:00",
    "items": [
     {
      "title": "After C-130 loss in Iran, US Air Force seeks new capability for aircraft self-rescue",
      "link": "https://www.defensenews.com/industry/techwatch/2026/12/14/after-c-130-loss-in-iran-us-air-force-seeks-new-capability-for-aircraft-self-rescue/",
      "source": "Defense News",
-     "dt": "2026-12-15T07:00:23.387542+09:00",
+     "dt": "2026-12-15T06:58:25+09:00",
+     "cat": "defense"
+    },
+    {
+     "title": "Government funding bill includes $27B boost for military",
+     "link": "https://www.defensenews.com/pentagon/2026/12/14/government-funding-bill-includes-27b-boost-for-military/",
+     "source": "Defense News",
+     "dt": "2026-12-15T06:14:50+09:00",
      "cat": "defense"
     },
     {
      "title": "M 4.8 - Mid-Indian Ridge",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u66z",
      "source": "USGS",
-     "dt": "2026-12-15T06:30:20.539216+09:00",
+     "dt": "2026-12-15T06:03:25.044000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "Government funding bill includes $27B boost for military",
-     "link": "https://www.defensenews.com/pentagon/2026/12/14/government-funding-bill-includes-27b-boost-for-military/",
-     "source": "Defense News",
-     "dt": "2026-12-15T06:20:18.195971+09:00",
-     "cat": "defense"
     },
     {
      "title": "M 4.5 - east of the Kuril Islands",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u66t",
      "source": "USGS",
-     "dt": "2026-12-15T06:10:24.365174+09:00",
+     "dt": "2026-12-15T05:42:22.966000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "Satellite images reveal scale of Serbia blast damage",
-     "link": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "dt": "2026-12-15T05:40:16.401749+09:00",
-     "cat": "incident"
     },
     {
      "title": "Stealth jets, robots and combat drones headline splashy Chinese air show",
      "link": "https://www.defensenews.com/video/2026/12/14/stealth-jets-robots-and-combat-drones-headline-splashy-chinese-air-show/",
      "source": "Defense News",
-     "dt": "2026-12-15T03:40:12.077936+09:00",
+     "dt": "2026-12-15T03:36:20+09:00",
      "cat": "defense"
+    },
+    {
+     "title": "Satellite images reveal scale of Serbia blast damage",
+     "link": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "dt": "2026-12-15T03:07:22+09:00",
+     "cat": "incident"
     },
     {
      "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
      "link": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
-     "dt": "2026-12-15T03:10:29.676517+09:00",
+     "dt": "2026-12-15T02:55:28+09:00",
      "cat": "incident"
     },
     {
      "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
      "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
      "source": "The Hacker News",
-     "dt": "2026-12-15T02:30:29.969353+09:00",
+     "dt": "2026-12-15T01:52:05+09:00",
      "cat": "cyber"
     },
     {
      "title": "M 4.6 - Mariana Islands region",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u64m",
      "source": "USGS",
-     "dt": "2026-12-15T02:00:37.745187+09:00",
+     "dt": "2026-12-15T01:20:51.525000+09:00",
      "cat": "quake"
     },
     {
      "title": "At least 13 killed in armed attack in Colombia, president says",
      "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
-     "dt": "2026-12-15T01:30:26.242692+09:00",
+     "dt": "2026-12-15T00:59:13+09:00",
      "cat": "incident"
     },
     {
      "title": "Buzz off: US Army wants uniforms to repel insects",
      "link": "https://www.defensenews.com/industry/techwatch/2026/12/14/buzz-off-us-army-wants-uniforms-to-repel-insects/",
      "source": "Defense News",
-     "dt": "2026-12-15T01:00:06.301035+09:00",
+     "dt": "2026-12-15T00:56:37+09:00",
      "cat": "defense"
     },
     {
      "title": "M 5.2 - 103 km SE of Vilyuchinsk, Russia",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u64g",
      "source": "USGS",
-     "dt": "2026-12-15T00:20:35.442458+09:00",
+     "dt": "2026-12-14T23:53:24.640000+09:00",
      "cat": "quake"
     },
     {
-     "title": "Global arms makers notch record sales | Defense Dollars",
-     "link": "https://www.defensenews.com/video/2026/12/14/global-arms-makers-notch-record-sales-defense-dollars/",
+     "title": "Pay increases coming for troops? | Defense News Weekly Full Episode 12.15.26",
+     "link": "https://www.defensenews.com/video/2026/12/14/pay-increases-coming-for-troops-defense-news-weekly-full-episode-12-15-26/",
      "source": "Defense News",
-     "dt": "2026-12-14T23:10:16.873346+09:00",
+     "dt": "2026-12-14T23:07:53+09:00",
      "cat": "defense"
     },
     {
      "title": "More critical supplies, faster: A conversation with the Army Material Command",
      "link": "https://www.defensenews.com/video/2026/12/14/more-critical-supplies-faster-a-conversation-with-the-army-material-command/",
      "source": "Defense News",
-     "dt": "2026-12-14T23:10:16.068488+09:00",
+     "dt": "2026-12-14T23:07:35+09:00",
      "cat": "defense"
     },
     {
-     "title": "Pay increases coming for troops? | Defense News Weekly Full Episode 12.15.26",
-     "link": "https://www.defensenews.com/video/2026/12/14/pay-increases-coming-for-troops-defense-news-weekly-full-episode-12-15-26/",
+     "title": "Global arms makers notch record sales | Defense Dollars",
+     "link": "https://www.defensenews.com/video/2026/12/14/global-arms-makers-notch-record-sales-defense-dollars/",
      "source": "Defense News",
-     "dt": "2026-12-14T23:10:15.263163+09:00",
+     "dt": "2026-12-14T23:06:47+09:00",
      "cat": "defense"
-    },
-    {
-     "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-     "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-     "source": "The Hacker News",
-     "dt": "2026-12-14T23:00:26.242811+09:00",
-     "cat": "cyber"
     },
     {
      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
      "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
      "source": "The Hacker News",
-     "dt": "2026-12-14T23:00:25.409646+09:00",
+     "dt": "2026-12-14T22:16:33+09:00",
+     "cat": "cyber"
+    },
+    {
+     "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+     "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-14T22:16:08+09:00",
      "cat": "cyber"
     },
     {
      "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
      "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
-     "dt": "2026-12-14T21:50:46.924413+09:00",
+     "dt": "2026-12-14T21:38:03+09:00",
      "cat": "incident"
-    },
-    {
-     "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
-     "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
-     "source": "The Hacker News",
-     "dt": "2026-12-14T20:40:19.864932+09:00",
-     "cat": "cyber"
     },
     {
      "title": "China shows stealth jets, copters, drones at in-your-face air show for the world",
      "link": "https://www.defensenews.com/global/asia-pacific/2026/12/14/china-shows-stealth-jets-copters-drones-at-in-your-face-air-show-for-the-world/",
      "source": "Defense News",
-     "dt": "2026-12-14T20:40:09.728900+09:00",
+     "dt": "2026-12-14T20:34:35+09:00",
      "cat": "defense"
     },
     {
      "title": "M 4.6 - 31 km NNW of Bima, Indonesia",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u642",
      "source": "USGS",
-     "dt": "2026-12-14T20:30:19.657948+09:00",
+     "dt": "2026-12-14T20:06:45.530000+09:00",
      "cat": "quake"
+    },
+    {
+     "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+     "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-14T19:59:08+09:00",
+     "cat": "cyber"
     },
     {
      "title": "M 5.7 - 46 km ENE of Ossora, Russia",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63y",
      "source": "USGS",
-     "dt": "2026-12-14T19:30:13.347404+09:00",
+     "dt": "2026-12-14T19:08:23.499000+09:00",
      "cat": "quake"
     },
     {
      "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
      "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
      "source": "The Hacker News",
-     "dt": "2026-12-14T19:20:16.997143+09:00",
+     "dt": "2026-12-14T19:03:00+09:00",
      "cat": "cyber"
-    },
-    {
-     "title": "M 4.6 - 45 km W of San Agustín de Valle Fértil, Argentina",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63p",
-     "source": "USGS",
-     "dt": "2026-12-14T19:10:17.664333+09:00",
-     "cat": "quake"
     },
     {
      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
      "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
-     "dt": "2026-12-14T19:10:14.864142+09:00",
+     "dt": "2026-12-14T18:52:37+09:00",
      "cat": "incident"
-    },
-    {
-     "title": "M 4.8 - 211 km SSE of Tateyama, Japan",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63r",
-     "source": "USGS",
-     "dt": "2026-12-14T18:50:19.098558+09:00",
-     "cat": "quake"
     },
     {
      "title": "M 4.8 - Carlsberg Ridge",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63t",
      "source": "USGS",
-     "dt": "2026-12-14T18:30:18.264758+09:00",
+     "dt": "2026-12-14T18:00:38.951000+09:00",
      "cat": "quake"
     },
     {
-     "title": "A year on from Bondi shooting, a divided Australia looks for hope",
-     "link": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "dt": "2026-12-14T18:30:15.209081+09:00",
-     "cat": "incident"
+     "title": "M 4.8 - 211 km SSE of Tateyama, Japan",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63r",
+     "source": "USGS",
+     "dt": "2026-12-14T17:56:37.070000+09:00",
+     "cat": "quake"
     },
     {
-     "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-     "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "dt": "2026-12-14T18:30:14.373238+09:00",
-     "cat": "incident"
+     "title": "M 4.6 - 45 km W of San Agustín de Valle Fértil, Argentina",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63p",
+     "source": "USGS",
+     "dt": "2026-12-14T17:49:49.409000+09:00",
+     "cat": "quake"
     },
     {
-     "title": "Race to find survivors as dozens feared trapped in India coal mine",
-     "link": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "dt": "2026-12-14T18:30:13.525428+09:00",
-     "cat": "incident"
+     "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+     "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-14T16:57:25+09:00",
+     "cat": "cyber"
+    },
+    {
+     "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+     "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-14T16:48:35+09:00",
+     "cat": "cyber"
+    },
+    {
+     "title": "M 4.5 - 98 km NW of Amagi, Japan",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63h",
+     "source": "USGS",
+     "dt": "2026-12-14T16:01:52.067000+09:00",
+     "cat": "quake"
     }
    ]
   },
@@ -435,262 +435,424 @@
   },
   "cyber": {
    "label": "サイバー監視",
-   "updated_at": null,
-   "items": []
+   "updated_at": "2026-12-11T00:00:00+09:00",
+   "items": [
+    {
+     "title": "CVE-2026-140097: Vite Vite — Vite Improper Encoding or Escaping of Output Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-11T00:00:00+09:00",
+     "cat": "kev"
+    },
+    {
+     "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (公開)",
+     "link": "https://www.jpcert.or.jp/at/2026/at260039.html",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-10T15:56:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "CVE-2026-136858: JetBrains TeamCity — JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-10T00:00:00+09:00",
+     "cat": "kev"
+    },
+    {
+     "title": "CVE-2026-147577: Fortinet FortiAnalyzer and FortiManager — Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-10T00:00:00+09:00",
+     "cat": "kev"
+    },
+    {
+     "title": "CVE-2026-0342: Palo Alto Networks PAN-OS — Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-10T00:00:00+09:00",
+     "cat": "kev"
+    },
+    {
+     "title": "CVE-2026-105519: Microsoft Windows — Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-10T00:00:00+09:00",
+     "cat": "kev"
+    },
+    {
+     "title": "注意喚起: Adobe AcrobatおよびReaderの脆弱性（APSB26-204）に関する注意喚起  (公開)",
+     "link": "https://www.jpcert.or.jp/at/2026/at260038.html",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-09T12:11:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "注意喚起: 2026年12月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)",
+     "link": "https://www.jpcert.or.jp/at/2026/at260037.html",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-09T12:11:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: JetBrains TeamCity（オンプレミス版）に認証回避の脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261209.html#1",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-09T09:30:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: Microsoft Edgeに複数の脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261209.html#2",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-09T09:30:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: Acronis Backup plugin for cPanel & WHMおよびAcronis Backup extension for Pleskに不適切な認可の脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261209.html#3",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-09T09:30:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: SHIRASAGIにサーバーサイドリクエストフォージェリの脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261209.html#4",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-09T09:30:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: OpenSSLに複数の脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261209.html#5",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-09T09:30:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: Android 17 QPR2に複数の脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261209.html#6",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-09T09:30:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: 複数のHPE製品に脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261209.html#7",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-09T09:30:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: Apache Struts 2に複数の脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261209.html#8",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-09T09:30:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: WordPress用プラグインWP Rocketにディレクトリトラバーサルの脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261209.html#9",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-09T09:30:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: cjdnsを悪用したバックドア「CJDoor」",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261209.html#10",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-09T09:30:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: Movable TypeにOSコマンドインジェクションの脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261209.html#11",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-09T09:30:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "CVE-2026-142748: Microsoft .NET Framework — Microsoft .NET Framework Code Injection Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-09T00:00:00+09:00",
+     "cat": "kev"
+    },
+    {
+     "title": "CVE-2026-145717: F5 BIG-IP APM — F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-09T00:00:00+09:00",
+     "cat": "kev"
+    },
+    {
+     "title": "CVE-2026-144435: F5 AI Guardrails and Red Team — F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-09T00:00:00+09:00",
+     "cat": "kev"
+    },
+    {
+     "title": "CVE-2026-131530: Cisco Secure Email Gateway — Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-09T00:00:00+09:00",
+     "cat": "kev"
+    },
+    {
+     "title": "CVE-2026-23871: Meta Platforms WhatsApp — Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-09T00:00:00+09:00",
+     "cat": "kev"
+    },
+    {
+     "title": "CVE-2026-52910: Linux Kernel — Linux Kernel BPF Reuseport Race Condition Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-09T00:00:00+09:00",
+     "cat": "kev"
+    }
+   ]
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-15T08:00:07.384055+09:00",
+   "updated_at": "2026-12-15T07:40:20+09:00",
    "items": [
     {
      "title": "米原子力空母ジョージ・ワシントン帰港 横須賀に7カ月ぶり - 東京新聞",
      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FdVVoQ1NZYXlFTUlNTHNxRjdNa2d3TS1vN2Q5SjNtRk5RSGFzUUJ2cVgyY0pDek9iTno1UnVyRXl6bVFUN05PR2hwMXZKLVlqaXRR?oc=5",
      "source": "GN:米軍",
-     "dt": "2026-12-15T08:00:07.384055+09:00",
+     "dt": "2026-12-15T07:40:20+09:00",
      "cat": "military"
     },
     {
      "title": "Contracts for Dec. 14, 2026 - U.S. Department of War (.gov)",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY1ZmbFo0b2FYLTRPOF9KQm0xMS04ZVp6cE4zangzOUZfTFBIQlhUU0pFZXVIcm9za0tkdHVSVVhFWXo0LTd4eTduUGtJQWVsNlJfc01zdlp3VlNzdV9IZ3RuWmhfdFZPX0YwTE93X1oybmhqQ09uaGdKSF9BanNBaWVXOGhhbVBwWEZqbWFBTQ?oc=5",
      "source": "GN:DoD Contracts",
-     "dt": "2026-12-15T08:00:06.915419+09:00",
+     "dt": "2026-12-15T07:39:57+09:00",
      "cat": "contracts"
     },
     {
      "title": "イランがクウェート基地内の米軍関連施設攻撃 11月下旬以来か（毎日新聞） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iTVRGVnZkMnRZTVZFZ2NtbHpvV25seWpOSG5lcm94UGdOSzlHU0N2MGwyMFd4X2NoTWg0cXktRGFZczNodmJrS3V6S2luMU1qTlhURnViNk16Yzc4VkVsVFYzLU5wYTM0dF9EcmJTX08yNEdHMkRoWnhKMlJRRk0?oc=5",
      "source": "GN:米軍",
-     "dt": "2026-12-15T07:30:06.652838+09:00",
+     "dt": "2026-12-15T07:16:28+09:00",
      "cat": "military"
     },
     {
      "title": "Trump settlement gives hiring preference to federal workers laid off last year",
      "link": "https://www.defenseone.com/policy/2026/12/federal-workers-layoff-lawsuit/417780/",
      "source": "Defense One",
-     "dt": "2026-12-15T07:30:05.227616+09:00",
+     "dt": "2026-12-15T07:00:00+09:00",
      "cat": "military"
     },
     {
      "title": "【本日の材料と銘柄】イランが米軍施設攻撃(フィスコ) - Yahoo!ファイナンス",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQzA5cUZ3Nnl5LTE0ekJHZDhXQ21ZQUpIazVkWmM4aDU4Y203cTBNVk1ybnFrbEhpTV8wS1dHbnNIdlo2X2Z1UFZlY28waGZ1dHp3N1pxMXJ6QnVEbkdyMmxlN0Zodl9JdGQ1bGxhQ25iMGhjSGxHMVJhenVGSnFiOTNtTTI1UFU?oc=5",
      "source": "GN:米軍",
-     "dt": "2026-12-15T07:00:09.241074+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "CISA installed partially-untested cybersecurity tools at 96 agencies, watchdog finds",
-     "link": "https://www.defenseone.com/threats/2026/12/cisa-test-cybersecurity-tools/417777/",
-     "source": "Defense One",
-     "dt": "2026-12-15T07:00:07.523754+09:00",
+     "dt": "2026-12-15T06:41:13+09:00",
      "cat": "military"
     },
     {
      "title": "PACOM, state of Hawaii using AI to detect potential biothreats",
      "link": "https://www.defenseone.com/threats/2026/12/pacom-state-hawaii-using-ai-detect-potential-biothreats/417779/",
      "source": "Defense One",
-     "dt": "2026-12-15T07:00:07.523729+09:00",
+     "dt": "2026-12-15T06:40:22+09:00",
      "cat": "military"
     },
     {
-     "title": "BAE Systems Lands $421M Air Force IFF Contract for F-16s - GovCon Wire",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcHZhV3BrWXNFTnhQRVpGc0RUUlBEdmJXeUxtM0ZwU0hNcmc1SFF2ZEFLT1BHRkx6MFY2X09USjkxNHlLLU4zWVNqNXpkY0hRRGx2YUFTbmFINlJOUWp6ZE0zbV8tT2N1VktpUC1zdWpieXhEYW9lQUc0ZFR4ZTU3Wg?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-15T06:00:07.186007+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "アメリカ政府閉鎖なら海外駐留米軍の撤収も ルビオ国務長官がトランプ大統領を擁護 つなぎ予算成立は不透明 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05QzI0S1p5OGRqYmdlNXUyUDJHNVVkdDljaDVlSVRXaEFJSWxrYWxsUkk2TThGRE1TdHVvNkF6RkF2eHNkT1FJXzFoVFIxOWVGenpBZDFQZkZSMjVReWNDSFhOOXJwd1JSS3hfSUFkS0o2Vlg0S0dUcnNrR0pGSVU?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-15T05:30:05.673473+09:00",
+     "title": "CISA installed partially-untested cybersecurity tools at 96 agencies, watchdog finds",
+     "link": "https://www.defenseone.com/threats/2026/12/cisa-test-cybersecurity-tools/417777/",
+     "source": "Defense One",
+     "dt": "2026-12-15T06:00:00+09:00",
      "cat": "military"
     },
     {
      "title": "米軍Ｆ２２、那覇空港使用 空自フェス展示 県の自粛要請応じず - 琉球新報デジタル",
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xdVFnSEE4cWFsempsRGVtZDY1RnhZQVlLNU1kVVhIa1JkZDBGUDBNRktuTmhOVEFDdVFVSllxTE9TSGUxZTJBdlpJbXh4ejdaeTV1RnRsT2tTOWZWbHdwYg?oc=5",
      "source": "GN:米軍",
-     "dt": "2026-12-15T05:30:05.673426+09:00",
+     "dt": "2026-12-15T05:00:00+09:00",
      "cat": "military"
-    },
-    {
-     "title": "イラン革命防衛隊、クウェートの米ドローン通信施設攻撃と表明 - Infoseek",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NSFR1NmRxR2JZUUpDTTBzVFlsOG9ub3haUVVuTmxxU1FWeFRFaldKdlJxY3UxOVF5bDU4XzY3ZGt5QUFIVjc5cmFjMDY5cUxESFRUR3F5Z0haYVZHM3EwV3ZrMGlZUTVKWkdYYg?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-15T03:30:06.262951+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "イランが米軍施設攻撃 「空爆への報復」―クウェート - 時事ドットコム",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRE4zODhlT1U3OGUwVTFjZThXOGZMYkl3cmF1bmZEdmdoWjBqX0EzOWYwUWNBRVhKVEFMMFdmRlVDM3dGT2FoVEl6MkZONExVWFRwaF9ETklINTJDUEw3WEhBWk1EaDlWQWk2djhiR1JJMjZHTmQ0MW1TcXVjeDJWbg?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-15T03:00:08.430972+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "Army awards $606 million autonomous transport vehicle contract to Carnegie Robotics - Military Aerospace",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZHhvYS01V3JpcXBhMThZTnFBTVcyWXUwaHFrZEpDNEdBc0RKN2lGUk52bEdIRTM5RndCd0lSamNUaG8zeFlEUXMyUnJ4bm5veFhzdTkzRW1yUXBvTEFsbWxta0RWY2lodUNka19Td1B1X0QxSnluelkyYm5DUmRaaG9oZTRjTHpDTC1wVk1MU2tKcWJjMFNCRjZwXzZvUE1DMlpaY3RKWkRSSy0yUkkyRWMweWpJOGVLOTR1NnUwZnZwbk5VaEF3emc4M2Y4OThPeThUS1dseEwwQQ?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-15T03:00:07.754877+09:00",
-     "cat": "contracts"
     },
     {
      "title": "米軍、英国などの基地で警備強化―イランの秘密工作拡大を警戒、WSJ報道 - 財経新聞",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKa2VPMUVfcHNNYldLZ0x1QXJrZnRmS1RpMjNJYzk3dlpkZEJvWjI4UW9QOG1VWEo5Nl9zY0lSUVFMQjhEZmVCTlFEMDItWGhpODdoQU9mVHVWV3BLRjVhNkVnd9IBaEFVX3lxTE9Idm51NlJjakVBT1pBTWJiRm1VU3h4eEl3bXdkcnFQVy1iM191RUlNalB6MXJrRGEydnVNNWEzWkpfZ3JNeVVxMXR4bWc3enJlMEhNNl85d3hZaEJsZEZibWFsendkeHkz?oc=5",
      "source": "GN:米軍",
-     "dt": "2026-12-15T01:30:06.742133+09:00",
+     "dt": "2026-12-15T00:57:51+09:00",
      "cat": "military"
-    },
-    {
-     "title": "滑走路沖合移設に艦載機移転…住宅防音工事の対象区域は6割縮小へ～米軍岩国基地の騒音状況を12日に国が説明へ - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWlpsQ05MX1BRbDJ4Mk5rdHoxLW5VX1Q5U2VqS2FXV2FEcERGU3JhZzlCSEQ0OTZIanU0X0tOa3k2R1ZRZEF5S29KMjF0NHByZWExUjlzc2lJVHhlQkpUQjZSRWt3SWxzUWtHa0Z2enA2WHBaTEJMaVZxLTljZDJESFM2d2lXV28?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-15T00:30:06.480312+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍パラシュート降下訓練 “強行”に県が抗議 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxZDgzbHZQSzB5ZjB5ejNfdVpDeHZ1X0QzWm1nM1pMcUZjME4tWk5weXItTWNPSjNMTWF3QWpFMGR1TmdDMGtVSmR5aEE0bHp5YjFScnk4WUw3dw?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-15T00:30:06.480253+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "New certification qualifies Coeur d’Alene firm for Department of War contracts - Coeur d'Alene Press",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUXR6M0pLZVRINmNoQ0FtR2ZiRjh4bmQwR0JuVGE1TE85NTVPSmxBcjE4MkpEZHRtcVUwU0hhOXdJaFNaX0JIYkFRQ2R6UnQ0NXdzcUZzY0F6cjl0N0VuUmNpNGs0TUttcDRpN2VRZkRfZGNrXzI4blpkMHBUSmJuX3pRN3U1TXVVdERxX3lhUkpQYU81aE16dEFVWFRrZXpaaGRkYmRmMUE3N19aSk1MVGR1aWZ2T3M?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-15T00:00:05.881458+09:00",
-     "cat": "contracts"
     },
     {
      "title": "イランがクウェートの米軍施設を無人機攻撃 - NHKニュース",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYalpkUTVzb055bDdFcF9kZ0FDSTNuV2p4RVpQZU85MndvMUI3MWl1Y2xNQjBZakk0RjZJWmV0WWlpNzVrems4T1dFM3dad2x1Q1ZxdHJDNklaclVTZHZz?oc=5",
      "source": "GN:米軍",
-     "dt": "2026-12-14T22:30:13.389324+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "イラン革命防衛隊、クウェートの米ドローン通信施設攻撃と表明｜Infoseekニュース - Infoseek",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1venFJWk1GQVE0SXVVWm9sN0RNMzdUZ2tuWlZsNG53bk03MTBvX25sdzRrWm1pUzdiNXBhei1BaVh4MjZvcDJLTEI3Z0NsRkg2bzBYX2l5YVRRRW9pa1d1TFpHdnFNbTdYODFtMDN3?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-14T21:30:06.136982+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "RTX5060搭載のASUSゲーミングノート“TUF GAMING A16”を実機レビュー。『アークナイツ：エンドフィールド』はWQHD設定で平均198fps。米軍MIL規格対応の堅牢ボディも魅力 - ファミ通",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqM3d3NWNLVTZZdHRoX0tnbEVGYkQzRnBFYlJINWk4VTJyQTJvZGJtckM3alZjUE5GY2RNd1A5LVV2RXk1a3dmSjBHVGNzZ1dCbllLeUU4dw?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-14T20:30:06.095920+09:00",
+     "dt": "2026-12-14T22:21:29+09:00",
      "cat": "military"
     },
     {
      "title": "沖縄 米軍嘉手納基地所属の軍属が酒気帯び運転の疑いで逮捕 - NHKニュース",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kazBueWRKS09ZX181OUVKRUFBQjVZNnIyM1FpYTFWWUZYSllZWVVvck5uTzRxMkRHd1pnbWRBMFVyVmp0ek5VMFNjWWMxcFRjVUxrcFFRWUI1ZW85RjU4?oc=5",
      "source": "GN:米軍",
-     "dt": "2026-12-14T20:30:06.095884+09:00",
+     "dt": "2026-12-14T20:03:00+09:00",
      "cat": "military"
+    },
+    {
+     "title": "BAE Systems Lands $421M Air Force IFF Contract for F-16s - GovCon Wire",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcHZhV3BrWXNFTnhQRVpGc0RUUlBEdmJXeUxtM0ZwU0hNcmc1SFF2ZEFLT1BHRkx6MFY2X09USjkxNHlLLU4zWVNqNXpkY0hRRGx2YUFTbmFINlJOUWp6ZE0zbV8tT2N1VktpUC1zdWpieXhEYW9lQUc0ZFR4ZTU3Wg?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-14T19:36:55+09:00",
+     "cat": "contracts"
     },
     {
      "title": "D-Fend Solutions Wins $200M JIATF 401 Counter-Drone IDIQ Contract - GovCon Wire",
      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNalVtaUtWaHJ5T2FRV3NfbFh4d0JRalZmM3VRcXBPMnVPSm40a28ycVBrVW4tWl9rVWpRNmo2a3R4bl9oeEJCbFhaelAwNmVybk5aZFRYNjNiZGR6ak5hclpvZk9MMFRLQ0FyN25oZHh5VWtnMGJDeHNFcVhJeW9DMjUzYkZsZjZjVDV6dDFYNXI3RzZR?oc=5",
      "source": "GN:DoD Contracts",
-     "dt": "2026-12-14T20:30:05.476863+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "米連邦地裁、米軍基地乱射犯の死刑執行を一時差し止め　処刑の配信が中止された死刑囚 - BBC",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CUWVSVGJ4djIyT1BrVEZTMERjNVF5TnJDV21lUTNaY25fTlhJNGFMMG9WZERKQnEtWmMtcGZSemJZMnZfU2lLNVpTU1A2cE11NDNPMlVYeW5GM05tT2xUWNIBZkFVX3lxTFA4YnhLQkRpaEVaRVlwYzF0R2J5UHYxUmJ2UkMxQ0NpT3lWRmUwdGVhTm96aFJnMWl1U3kyekZIRnh6NHdwWWhXendiVGxzbUdFSmY4Y1NvNERvSEs0VGFiVVJ2M19WQQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-14T20:00:07.757220+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "基地外の飲酒禁止、1時間前倒し 勤務時間外の規制強化 在日米軍（時事通信） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZemptV1UyT1pZU1M5eVdraG40Z1pmczZoN085bTRRQndKWjVFUkVoUUZQUEt4RVNfMU9iQWVXRklORDV1ZDFLMF84dGRrX2pyZkY5ZVF2djJqYldKSHBLMGRYZWtpNHlZZ1dEcUtoM3BMMmZqNFZZUEx0dm05cjA?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-14T20:00:07.757199+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "Army awards Anduril counter-drone task order as first in new $20B ‘contract vehicle’ - Breaking Defense",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLU5ITjY5a0RGQ1o0S1hnOWwzWVVDcTU3cVM0SVdpRFFwZF95ZUh5RHVQcEpfWWtnYkRGT2lGb0FpVzJkWVBEcFFYUW1aZVpNUzRjZEdCYS00czRhNlpmaXc4bmFQUHBOWkRma1B3MEFlNWktOEhlUkR4V2drN1N2ZThrNEVKdER6R2tYM2hJNnZUWGJXdHd2RzdNYzNQbGRZLWptNlpOeDNZWTF2bnZJU0lMNHdGX1kzNlE?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-14T20:00:07.089380+09:00",
+     "dt": "2026-12-14T19:35:56+09:00",
      "cat": "contracts"
     },
     {
      "title": "オスプレイ墜落から10年…安全性の懸念残る 古謝知事「配備撤回は現実的ではない」 - au Webポータル",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZdWZzSGJMZGs2QzhmRndUWmFOMk9vaWx4MjFtcFZrTEFVZzNnX2N2c0VkQnJXUnZBOGtrbE5JaWZnZXhVeFl3dEx1QTZESFhmN0xIX3pLOU5aVjFCUUpZbm5IYkVJUTZLbnVaZUV3?oc=5",
      "source": "GN:米軍",
-     "dt": "2026-12-14T19:30:05.951429+09:00",
+     "dt": "2026-12-14T19:11:19+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "Army awards $606 million autonomous transport vehicle contract to Carnegie Robotics - Military Aerospace",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZHhvYS01V3JpcXBhMThZTnFBTVcyWXUwaHFrZEpDNEdBc0RKN2lGUk52bEdIRTM5RndCd0lSamNUaG8zeFlEUXMyUnJ4bm5veFhzdTkzRW1yUXBvTEFsbWxta0RWY2lodUNka19Td1B1X0QxSnluelkyYm5DUmRaaG9oZTRjTHpDTC1wVk1MU2tKcWJjMFNCRjZwXzZvUE1DMlpaY3RKWkRSSy0yUkkyRWMweWpJOGVLOTR1NnUwZnZwbk5VaEF3emc4M2Y4OThPeThUS1dseEwwQQ?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-14T18:45:55+09:00",
+     "cat": "contracts"
+    },
+    {
+     "title": "New certification qualifies Coeur d’Alene firm for Department of War contracts - Coeur d'Alene Press",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUXR6M0pLZVRINmNoQ0FtR2ZiRjh4bmQwR0JuVGE1TE85NTVPSmxBcjE4MkpEZHRtcVUwU0hhOXdJaFNaX0JIYkFRQ2R6UnQ0NXdzcUZzY0F6cjl0N0VuUmNpNGs0TUttcDRpN2VRZkRfZGNrXzI4blpkMHBUSmJuX3pRN3U1TXVVdERxX3lhUkpQYU81aE16dEFVWFRrZXpaaGRkYmRmMUE3N19aSk1MVGR1aWZ2T3M?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-14T18:14:44+09:00",
+     "cat": "contracts"
+    },
+    {
+     "title": "イランが米軍施設攻撃 「空爆への報復」―クウェート - 時事ドットコム",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sNVNQTklXUFlvWDVRMGpQeko3TUNDcW5oNGhkNEt4Q1RLdWNTbmpSLTQ5amdQY0tvcTRlajE0RG1SN3dhaE5rVFdhZVF3d1dPeHJBeTgzZ1NNQnpZc3MtUE1pOA?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-14T18:11:00+09:00",
      "cat": "military"
     },
     {
      "title": "イランが米軍施設攻撃＝「空爆への報復」―クウェート - 時事通信ニュース",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VSXJ1a2dDMGxYUlY5cW5qX1lJZllwR3d2Z0Q5Yk8xcEcyczU3SWljMk55al9DVHlYajdKU1NMN2V6eE9lQXRKeWo3b1ItQWRxc0ZCUQ?oc=5",
      "source": "GN:米軍",
-     "dt": "2026-12-14T18:30:06.503748+09:00",
+     "dt": "2026-12-14T18:11:00+09:00",
      "cat": "military"
-    },
-    {
-     "title": "US Navy Orders $164M in Launchers, Fire Control for Columbia, Dreadnought Subs - The Defense Post",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU2JkTFJCQ2xqazhfMnBrMmNldURqSmVhclhtQ1RWWmVSUjFhV0Y5RWtkWkFJSzZKYXk2d3pyLXJrVXc5VmVXOFVXN0NzNDA1NTJWVnVRSkJrdWdOS1dJUjZaV2dna29rS0hxeUtCMkRua1Q1dVE4SXZwOFVrQU56UkZTemx1YVJwalFmYjFsRmJPQjRUVDg3b04tamZHY1FUYXZLOE5IOEpBZjBmbDBrQjk5SFY?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-14T18:30:05.983484+09:00",
-     "cat": "contracts"
     },
     {
      "title": "米国香る街、村上龍さんの足跡 ７６年芥川賞の舞台、米軍横田基地ある東京・福生 - 朝日新聞",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mWlQ0aDBOMkNxanhLNjRsLUxma3dDN2JoeGxOREVSV1dkdzk1aWJ1V3pmSGZUd1kyN2ktcnlDZzVWeE5VbkVNZ29RYU1PSGFOTVlMYnhhUGZnREh0?oc=5",
      "source": "GN:米軍",
-     "dt": "2026-12-14T17:00:06.497742+09:00",
+     "dt": "2026-12-14T16:30:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "RTX5060搭載のASUSゲーミングノート“TUF GAMING A16”を実機レビュー。『アークナイツ：エンドフィールド』はWQHD設定で平均198fps。米軍MIL規格対応の堅牢ボディも魅力 - ファミ通",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqM3d3NWNLVTZZdHRoX0tnbEVGYkQzRnBFYlJINWk4VTJyQTJvZGJtckM3alZjUE5GY2RNd1A5LVV2RXk1a3dmSjBHVGNzZ1dCbllLeUU4dw?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-14T16:30:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "BAE Systems awarded USAF contract for APKWS production - Janes Defence Intelligence",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbXhTancwQTczd29KZXAybWFEam5uQ0U1elZWU1VtS3ZNbFFldUFIOEhNejFuczA3SmxpVVl6bFNleEJXOXljVkw5b0hiRWREX1ZSYnpNbWZwSkthdkE3RE5laVN2S242Vm55c2dPRUpRbnFLc29PMkhWalBGcXo2NmdLeFN4WDJ6eGRFMF81VmZ6MklPdFFaRzZyRGNWbjVjSGFtdHdxTTJVSDY3bUtUdkRBLXl3a09yMC1CYTVzbF9JZXVaM2JN?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-14T15:36:05+09:00",
+     "cat": "contracts"
+    },
+    {
+     "title": "イラン革命防衛隊は、クウェートにある米軍施設を攻撃するためにミサイルとドローンを発射したと主張している。 - Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQkNGY3J6Nmh0THZJc25CUWhKc05iT2I0Z0IyNUVqSXQtRXhmVkQzY3E4MkpxdTVqS0FvanVSbXVkbjhMZnJwekVWTTNRdlF6WGZ2clNMRzc4ODFrM3VjVVlrSGhaZ2hUZ2lNUGQzRV83UndDaVFuOXZxU0dlM2Z6dUQ5SHlZeTJUWndfNmh5allkakE?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-14T14:27:29+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "イラン革命防衛隊、クウェートの米ドローン通信施設攻撃と表明｜Infoseekニュース - Infoseek",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1venFJWk1GQVE0SXVVWm9sN0RNMzdUZ2tuWlZsNG53bk03MTBvX25sdzRrWm1pUzdiNXBhei1BaVh4MjZvcDJLTEI3Z0NsRkg2bzBYX2l5YVRRRW9pa1d1TFpHdnFNbTdYODFtMDN3?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-14T13:11:27+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "イラン革命防衛隊、クウェートの米ドローン通信施設攻撃と表明 - Infoseek",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NSFR1NmRxR2JZUUpDTTBzVFlsOG9ub3haUVVuTmxxU1FWeFRFaldKdlJxY3UxOVF5bDU4XzY3ZGt5QUFIVjc5cmFjMDY5cUxESFRUR3F5Z0haYVZHM3EwV3ZrMGlZUTVKWkdYYg?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-14T13:11:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "ホルムズ海峡の機雷論争が再燃：イランは「5隻のタンカーが触雷」と主張、米軍は「航路に機雷はない」と否定 - BigGo ファイナンス",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1a09hN0xSdG1ZTGdoSUVVVUh1VkxfYXFtcFVhZC1GSWRGbjZsSmx4bGlSbVNQd3pQZV92eXBUZkZPRl9UUVRCX3VqeDE3aWRvVG01RHN0aHVqZnhwZS1MU0FPZXZZdy1zbm1yendoYXRySXp4?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-14T11:36:00+09:00",
      "cat": "military"
     },
     {
      "title": "米軍の本当の恐ろしさ見せつけたベネズエラ奇襲、圧倒的な電子戦優位で反撃の隙与えず - JBpress",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkZW1VRkxvcHJIZnMtbGNCV0ZnUG1zQm5BV0VmWm16eEU5WnZ5RGV0azRiWEpDRjJhemNRQk1LR1hHbU5RcGYwZGxJN3FSZ2FOUUpHblhxLWpvYWhSdlNj?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16RzVRQTlsd3RrSk1oelN6d3ZsR1MtYmVwR2lEa2tGU1M5ZW5ZanFNQkpuUV9MOXA1cXpKZFAtZUNFNG1lOFpZRlFPM3ozLUk5V3RxSVRn?oc=5",
      "source": "GN:米軍",
-     "dt": "2026-12-14T16:30:07.984343+09:00",
+     "dt": "2026-12-14T10:00:00+09:00",
      "cat": "military"
+    },
+    {
+     "title": "2027年(令和9年)5月陸海空自衛隊･米軍･防災イベント情報 - 陸自調査団",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwQUhUNUdHSWMxQnN4eTVVcUhfS2w0alRmQmpPVXFOUFFOWGpFamZXSnQ4YkdCNXF3bjVmVUlMcDdRSG9ZSWw5U2R4ZW5lZ2dBNnBkYmNuOGZabVcwOWswVm51X19LdnlyT3QwVDZlQVVESDlS?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-14T08:20:22+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "2027年(令和9年)6月陸海空自衛隊･米軍･防災イベント情報 - 陸自調査団",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1fVTBHbkpURGQzQ1o1X2JnVjBvckJWbEZIVTVFZ3dQU1dLSVk3eXZYaVZoVjl5eW1JR0hnUUNhNjJpOTJXdkdsbGxEWk1leEUxMFhKQXd4c3prVWNvOWJISy16d0ZpV2xMM2wydEJpMG02OTU1?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-14T08:20:20+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "中国が国連で沖縄を「先住民族」の問題として扱う狙いは何か 米軍・自衛隊の基地撤退につながるナラティブと認知戦・法律戦 - 合同会社ロケットボーイズ",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV0VLYWFIVnY2LWtVUDVnMlFscU1QQ3BnbkxKdWVSSTVadjJ5R0F2VEF4Yi00R1VsbllFSEtrdE5vd1Y3Vk9tS2ZOUXBzNFMtNkNMNFBRQlNjZ0lHYkZyd3E2RnQyekVWVEcyRlJZdExBazhkV1RmaXQwa3NBQ0dSU29qcW84TXo4eGdiTEFxa0pzV21Mcm5rWjJGVjk2bmlzUm82VFZVZmp0bS1COG9vZXVJY2c?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-14T05:00:49+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "Lockheed, L3Harris, General Dynamics win $15.3B in Pentagon contracts for jets, radios, tanks - AL.com",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdmpvdW5Dc1VJWDMxTXo3aFkteTU1YjNZbXNheldUN0tGRHZvX04tczhYbDdZVHc3UHZITVUzenhyWEpic1ZjYnRJQTExNTMza2xKa01QWVctbjV4SjhNVnFrQ1hqOWZ0MVZBWjVNYnJNSmttbTktWkp3UUlJZWtvdlpOSXN3VXhpaTBoU2NfazczZ1hNNWJ6VFNOMkptVUtBb21GS21pZUZNYUtDX2NR0gHDAUFVX3lxTE5BUmIyb1Y4VTVTMUpoUlM2YXFaU2RnSGdaZkxRU09xa1JzdmJuTHBhTDFOZnEtMkZnd2xtazNFZ0gyd2NLTEdJQUdTUTJZSzhqUlVNNEpOX3oyTTlBSERFS3VXR0IzVW9mQjVrXzFwRmRiaWdnUFFxUmt5cG1EVGdmWlBubDk2ZXRSczJEbmNTSGE3RmVOWlZod2N1V01JQ2hjcWNQUldKM0VsblRJUlRuV1hhQlN3eGkzSkFGOHRPZVgwcw?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-14T02:00:00+09:00",
+     "cat": "contracts"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-15T08:04:02.429487+09:00",
+   "updated_at": "2026-12-15T08:00:00+09:00",
    "items": [
     {
      "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261214230046_0_VFVO53_010000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261214230031_0_VFVO53_010000.xml",
      "source": "気象庁",
-     "dt": "2026-12-15T08:04:02.429487+09:00",
+     "dt": "2026-12-15T08:00:00+09:00",
      "cat": "jma"
     },
     {
      "title": "震源・震度に関する情報",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261214100125_0_VXSE53_270000.xml",
      "source": "気象庁",
-     "dt": "2026-12-14T19:04:02.121616+09:00",
+     "dt": "2026-12-14T19:01:25+09:00",
      "cat": "jma"
     },
     {
      "title": "火山の状況に関する解説情報",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261214070030_0_VFVO51_400000.xml",
      "source": "気象庁",
-     "dt": "2026-12-14T16:02:02.084726+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "震度速報",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261213165530_0_VXSE51_270000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-14T01:58:02.862318+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "震源に関する情報",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261213165617_0_VXSE52_010000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-14T01:58:02.862313+09:00",
+     "dt": "2026-12-14T16:00:30+09:00",
      "cat": "jma"
     },
     {
@@ -701,11 +863,25 @@
      "cat": "quake"
     },
     {
+     "title": "震源に関する情報",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261213165617_0_VXSE52_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-14T01:56:17+09:00",
+     "cat": "jma"
+    },
+    {
      "title": "最大震度3の地震（震源情報なし）",
      "link": "https://www.jma.go.jp/bosai/map.html#contents=earthquake_map",
      "source": "P2P地震情報",
      "dt": "2026-12-14T01:56:01.484557+09:00",
      "cat": "quake"
+    },
+    {
+     "title": "震度速報",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261213165530_0_VXSE51_270000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-14T01:55:29+09:00",
+     "cat": "jma"
     }
    ]
   },
