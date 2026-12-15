@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T05:50:02.265766+09:00",
+ "generated_at": "2026-12-16T06:00:03.093344+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -1040,8 +1040,15 @@
   },
   "kokunai": {
    "label": "国内重大事件",
-   "updated_at": "2026-12-15T18:02:29+09:00",
+   "updated_at": "2026-12-15T18:32:00+09:00",
    "items": [
+    {
+     "title": "【速報】イオン京都洛南店で食品売り場の冷蔵庫の一部燃える 客ら施設外に避難 けが人なし - ABCテレビ",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGZk1mRlBadFhzWFlmMlFkZUVvZ3FFU1c2RjVKd0tHczhuZE1UWFhWNmdZNk00VmxNa0dZTVFJTlZNdkI5T0N1NGFEV21JTVFSWmtrd2ZFVFAtTmF6b01teHlR?oc=5",
+     "source": "ABCテレビ",
+     "dt": "2026-12-15T18:32:00+09:00",
+     "cat": "arson"
+    },
     {
      "title": "放火遺族「喪失感拭えない」 北新地事件5年控え会見 - 信濃毎日新聞デジタル",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uNFFtOEVQdlVXUlAyX2pZbTRsOTBZUEpkWXZEc0JGN2M0MnlkVndGamwtbkR2aGhlSU9NT2tCTHdHSFBGY3pRVVU5TFJTOHlUNlp3TWd5Nk14OFIwbkg5bUhkYUJ3ZEdfb3k0?oc=5",
@@ -1244,13 +1251,6 @@
      "source": "KFB福島放送",
      "dt": "2026-10-11T16:00:00+09:00",
      "cat": "barricade"
-    },
-    {
-     "title": "豊島区の住宅で20代の男性が刃物で刺され重傷 男は逃走 - テレ朝NEWS",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zR3p0QUJ1aUFWOUFnMTdaTWZsUXNPd2otY3NHWXBrTE5PcmFBUFg2UVJWay1OdE1JRGJOS25nd3AyeDljVHVtb0N5MFZKMkNvSXBZQ0F0S2lYT1ZaMW5INm1DYlVscGZDaTBERHFfS3ZQQQ?oc=5",
-     "source": "テレ朝NEWS",
-     "dt": "2026-10-02T16:00:00+09:00",
-     "cat": "fleeing"
     }
    ]
   }
