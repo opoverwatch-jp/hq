@@ -723,10 +723,10 @@
   var JMA_WARN = {"02":"暴風雪警報","03":"大雨警報","04":"洪水警報",
     "05":"暴風警報","06":"大雪警報","07":"波浪警報","08":"高潮警報",
     "32":"暴風雪特別警報","33":"大雨特別警報","35":"暴風特別警報",
-    "36":"大雪特別警報","37":"波浪特別警報","38":"高潮特別警報"};
+    "36":"大雪特別警報","37":"波浪特別警報","38":"高潮特別警報","40":"危険警報"};
   function loadJma(){
     var el = document.getElementById("jmainfo");
-    var warnP = fetch("https://www.jma.go.jp/bosai/warning/data/warning/map.json",
+    var warnP = fetch("https://www.jma.go.jp/bosai/warning/data/r8/map.json",
                       {cache:"no-store"})
       .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); });
     var tsuP = fetch("https://www.jma.go.jp/bosai/tsunami/data/list.json",
@@ -735,20 +735,24 @@
       .catch(function(){ return null; });
     warnP.then(function(reports){
         return tsuP.then(function(tsu){
-          var counts = {};
+          // r8体系: rep.warning.class10Items[].kinds[]（旧areaTypes形式は2026-05-28で停止）
+          var prefByCode = {};
           (reports || []).forEach(function(rep){
-            var seenCodes = {};
-            (rep.areaTypes || []).forEach(function(at){
-              (at.areas || []).forEach(function(a){
-                (a.warnings || []).forEach(function(w){
-                  if(w.code && JMA_WARN[w.code] && w.status !== "解除")
-                    seenCodes[w.code] = true;
-                });
+            var w = rep && rep.warning;
+            ((w && w.class10Items) || []).forEach(function(area){
+              var pref = String(area.areaCode || "").slice(0, 2);
+              (area.kinds || []).forEach(function(k){
+                if(!k.code || k.status === "解除") return;
+                var isDanger = k.code >= "40" && k.code <= "49";
+                if(!JMA_WARN[k.code] && !isDanger) return;
+                var key = isDanger ? "40" : k.code;
+                (prefByCode[key] = prefByCode[key] || {})[pref] = true;
               });
             });
-            Object.keys(seenCodes).forEach(function(c){
-              counts[c] = (counts[c] || 0) + 1; });
           });
+          var counts = {};
+          Object.keys(prefByCode).forEach(function(c){
+            counts[c] = Object.keys(prefByCode[c]).length; });
           var codes = Object.keys(counts).sort();
           var special = codes.some(function(c){ return c >= "32"; });
           var warnText = codes.length
