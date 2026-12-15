@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T03:40:02.043014+09:00",
+ "generated_at": "2026-12-16T03:50:02.574307+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -17,6 +17,13 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dl",
      "source": "USGS",
      "dt": "2026-12-16T02:52:06.042000+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "M 4.5 - 48 km SE of Boyuibe, Bolivia",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dj",
+     "source": "USGS",
+     "dt": "2026-12-16T02:50:56.766000+09:00",
      "cat": "quake"
     },
     {
@@ -39,6 +46,13 @@
      "source": "Defense News",
      "dt": "2026-12-16T01:12:29+09:00",
      "cat": "defense"
+    },
+    {
+     "title": "M 4.5 - 40 km W of Palaióchora, Greece",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ca",
+     "source": "USGS",
+     "dt": "2026-12-16T00:26:45.436000+09:00",
+     "cat": "quake"
     },
     {
      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
@@ -200,20 +214,6 @@
      "source": "Defense News",
      "dt": "2026-12-15T06:14:50+09:00",
      "cat": "defense"
-    },
-    {
-     "title": "M 4.8 - Mid-Indian Ridge",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u66z",
-     "source": "USGS",
-     "dt": "2026-12-15T06:03:25.044000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.5 - east of the Kuril Islands",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u66t",
-     "source": "USGS",
-     "dt": "2026-12-15T05:42:22.966000+09:00",
-     "cat": "quake"
     }
    ]
   },
