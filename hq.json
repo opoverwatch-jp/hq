@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-15T11:40:02.443553+09:00",
+ "generated_at": "2026-12-15T11:50:02.208341+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-15T06:58:25+09:00",
+   "updated_at": "2026-12-15T11:19:59.892000+09:00",
    "items": [
+    {
+     "title": "M 4.7 - 161 km ESE of Taira, Japan",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u693",
+     "source": "USGS",
+     "dt": "2026-12-15T11:19:59.892000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "After C-130 loss in Iran, US Air Force seeks new capability for aircraft self-rescue",
      "link": "https://www.defensenews.com/industry/techwatch/2026/12/14/after-c-130-loss-in-iran-us-air-force-seeks-new-capability-for-aircraft-self-rescue/",
@@ -206,13 +213,6 @@
      "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
      "source": "The Hacker News",
      "dt": "2026-12-14T16:57:25+09:00",
-     "cat": "cyber"
-    },
-    {
-     "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
-     "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
-     "source": "The Hacker News",
-     "dt": "2026-12-14T16:48:35+09:00",
      "cat": "cyber"
     }
    ]
