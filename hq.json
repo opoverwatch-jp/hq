@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-16T01:10:02.401718+09:00",
+ "generated_at": "2026-12-16T01:30:04.007838+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-15T23:27:17+09:00",
+   "updated_at": "2026-12-16T01:12:29+09:00",
    "items": [
+    {
+     "title": "South Korea considers new military command amid wartime control talks with US",
+     "link": "https://www.defensenews.com/pentagon/2026/12/15/south-korea-considers-new-military-command-amid-wartime-control-talks-with-us/",
+     "source": "Defense News",
+     "dt": "2026-12-16T01:12:29+09:00",
+     "cat": "defense"
+    },
     {
      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
      "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
@@ -207,13 +214,6 @@
      "source": "The Hacker News",
      "dt": "2026-12-15T01:52:05+09:00",
      "cat": "cyber"
-    },
-    {
-     "title": "M 4.6 - Mariana Islands region",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u64m",
-     "source": "USGS",
-     "dt": "2026-12-15T01:20:51.525000+09:00",
-     "cat": "quake"
     }
    ]
   },
