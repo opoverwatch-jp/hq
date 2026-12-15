@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T00:40:02.736583+09:00",
+ "generated_at": "2026-12-16T01:10:02.401718+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -38,6 +38,13 @@
      "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
      "source": "The Hacker News",
      "dt": "2026-12-15T21:35:00+09:00",
+     "cat": "cyber"
+    },
+    {
+     "title": "CISA Malcolm",
+     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01",
+     "source": "CISA Advisories",
+     "dt": "2026-12-15T21:00:00+09:00",
      "cat": "cyber"
     },
     {
@@ -207,13 +214,6 @@
      "source": "USGS",
      "dt": "2026-12-15T01:20:51.525000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-     "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "dt": "2026-12-15T01:03:02+09:00",
-     "cat": "incident"
     }
    ]
   },
@@ -525,8 +525,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-15T19:52:40+09:00",
+   "updated_at": "2026-12-16T00:43:09+09:00",
    "items": [
+    {
+     "title": "米軍関係者の車で自動車税1.2億円減収 山口県で過去最高に - TVer",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fX2gydDBSRWo3dmJjTFZLbUtndEdQNXN4VHNobFVtXzVDOUhGTTljS29KenVONExnbUNrMDFDNXdTNG1Od0loSjF1aw?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T00:43:09+09:00",
+     "cat": "military"
+    },
     {
      "title": "Israeli drone defense firm wins $200M US military counter-UAS contract - The Jerusalem Post",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAyOWxfS2FabTRpblJPVm1MVjVxZVVxM2hmcFJMblNFRXVwbHhaZ2F2UVdmdWwxRS1QU2xSbDF1c3VWeWgxZTcwYmUybkxNU1ZhNkZXNWlsV2xLQmNlcDExWjhmUQ?oc=5",
@@ -729,13 +736,6 @@
      "source": "GN:米軍",
      "dt": "2026-12-15T07:40:20+09:00",
      "cat": "military"
-    },
-    {
-     "title": "Contracts for Dec. 14, 2026 - U.S. Department of War (.gov)",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY1ZmbFo0b2FYLTRPOF9KQm0xMS04ZVp6cE4zangzOUZfTFBIQlhUU0pFZXVIcm9za0tkdHVSVVhFWXo0LTd4eTduUGtJQWVsNlJfc01zdlp3VlNzdV9IZ3RuWmhfdFZPX0YwTE93X1oybmhqQ09uaGdKSF9BanNBaWVXOGhhbVBwWEZqbWFBTQ?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-15T07:39:57+09:00",
-     "cat": "contracts"
     }
    ]
   },
