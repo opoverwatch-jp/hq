@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T11:10:02.885113+09:00",
+ "generated_at": "2026-12-15T11:30:03.569865+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -832,20 +832,20 @@
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-15T11:00:00+09:00",
+   "updated_at": "2026-12-15T11:23:16+09:00",
    "items": [
+    {
+     "title": "震源・震度に関する情報",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261215022316_0_VXSE53_270000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-15T11:23:16+09:00",
+     "cat": "jma"
+    },
     {
      "title": "降灰予報（定時）",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261215020040_0_VFVO53_010000.xml",
      "source": "気象庁",
      "dt": "2026-12-15T11:00:00+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "震源・震度に関する情報",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261214100125_0_VXSE53_270000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-14T19:01:25+09:00",
      "cat": "jma"
     },
     {
@@ -1239,6 +1239,13 @@
      "cat": "arson"
     },
     {
+     "title": "パチンコ店立てこもり事件 容疑者「死んでやる」と女性を休憩室に連れ込んだか 警察は過去に対面指導も・福島 - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTlh4V3hmTnMzaHFpMnJlN3JYbzRUVVNPelpoeEg3cE42ZjR0c1BpTkRmLUllLXRhT0VGcG55QjNPNEFvYjM4WWFlR3FOWDIyVFdhODYzaDdmRUhCUHBWVTZXSzlaQjR0dlg0SXducldSR2FGU3pBSWR1Q0ctQl83NjAtMzJVWmc?oc=5",
+     "source": "日テレNEWS NNN",
+     "dt": "2026-10-12T16:00:00+09:00",
+     "cat": "barricade"
+    },
+    {
      "title": "パチンコ店立てこもり事件 交際相手を監禁した疑いで32歳男を逮捕 - KFB福島放送",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaRVZLMGh3MWUwNUZZWGg5VGF4ckhBNUdrMURyWV9PUXcyWXo0bjNXSE9VVFdCYlR4WmtTM01KWG1LMW42MUVXOHI2S0NhcFlEVXY4Z3p3?oc=5",
      "source": "KFB福島放送",
@@ -1258,13 +1265,6 @@
      "source": "elhuyar.eus",
      "dt": "2026-09-18T16:00:00+09:00",
      "cat": "attack"
-    },
-    {
-     "title": "「立てこもり」突入訓練は取り壊し予定アパートで…大東建託と協定締結 埼玉県警（2026年9月9日掲載） - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xeHk3Yk41MHdQMkFmUFVHUFJ2TEZCZjhKWVVwT3BiMmJ3V2w2aERaUm84OEc0Z0JwSzgxaDl5NzNDTjBScnVEVVpqT2ZIUVg4R1k4MDR1cFNrWW9BeF9XeTRPYnpaLV9TOVJ3TnFwaktwaEV1VjBhdFRVV2s?oc=5",
-     "source": "日テレNEWS NNN",
-     "dt": "2026-09-09T16:00:00+09:00",
-     "cat": "barricade"
     }
    ]
   }
