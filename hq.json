@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-16T06:20:02.540284+09:00",
+ "generated_at": "2026-12-16T06:30:03.015262+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-16T05:26:25+09:00",
+   "updated_at": "2026-12-16T05:50:55.151000+09:00",
    "items": [
+    {
+     "title": "M 4.6 - 181 km SW of Nikolski, Alaska",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6eh",
+     "source": "USGS",
+     "dt": "2026-12-16T05:50:55.151000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "Pilot program will test firefighting drone aircraft at military bases",
      "link": "https://www.defensenews.com/congress/2026/12/15/pilot-program-will-test-firefighting-drone-aircraft-at-military-bases/",
@@ -206,13 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u69t",
      "source": "USGS",
      "dt": "2026-12-15T14:15:06.871000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.8 - 68 km E of Ossora, Russia",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u699",
-     "source": "USGS",
-     "dt": "2026-12-15T11:54:13.684000+09:00",
      "cat": "quake"
     }
    ]
