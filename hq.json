@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T23:50:02.664667+09:00",
+ "generated_at": "2026-12-16T00:00:03.214950+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -480,97 +480,6 @@
      "cat": "kev"
     },
     {
-     "title": "注意喚起: Adobe AcrobatおよびReaderの脆弱性（APSB26-204）に関する注意喚起  (公開)",
-     "link": "https://www.jpcert.or.jp/at/2026/at260038.html",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-09T12:11:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "注意喚起: 2026年12月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)",
-     "link": "https://www.jpcert.or.jp/at/2026/at260037.html",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-09T12:11:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: JetBrains TeamCity（オンプレミス版）に認証回避の脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261209.html#1",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-09T09:30:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: Microsoft Edgeに複数の脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261209.html#2",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-09T09:30:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: Acronis Backup plugin for cPanel & WHMおよびAcronis Backup extension for Pleskに不適切な認可の脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261209.html#3",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-09T09:30:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: SHIRASAGIにサーバーサイドリクエストフォージェリの脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261209.html#4",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-09T09:30:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: OpenSSLに複数の脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261209.html#5",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-09T09:30:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: Android 17 QPR2に複数の脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261209.html#6",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-09T09:30:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: 複数のHPE製品に脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261209.html#7",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-09T09:30:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: Apache Struts 2に複数の脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261209.html#8",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-09T09:30:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: WordPress用プラグインWP Rocketにディレクトリトラバーサルの脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261209.html#9",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-09T09:30:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: cjdnsを悪用したバックドア「CJDoor」",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261209.html#10",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-09T09:30:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: Movable TypeにOSコマンドインジェクションの脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261209.html#11",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-09T09:30:00+09:00",
-     "cat": "jpcert"
-    },
-    {
      "title": "CVE-2026-142748: Microsoft .NET Framework — Microsoft .NET Framework Code Injection Vulnerability",
      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
      "source": "CISA KEV",
@@ -882,6 +791,20 @@
      "source": "気象庁",
      "dt": "2026-12-14T01:55:29+09:00",
      "cat": "jma"
+    },
+    {
+     "title": "浦河沖 M5 最大震度4 深さ90km",
+     "link": "https://www.jma.go.jp/bosai/map.html#contents=earthquake_map",
+     "source": "P2P地震情報",
+     "dt": "2026-12-11T22:04:01.838230+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "最大震度4の地震（震源情報なし）",
+     "link": "https://www.jma.go.jp/bosai/map.html#contents=earthquake_map",
+     "source": "P2P地震情報",
+     "dt": "2026-12-11T22:02:02.115377+09:00",
+     "cat": "quake"
     }
    ]
   },
@@ -918,34 +841,6 @@
      "cat": "nk"
     },
     {
-     "title": "北朝鮮・金正恩総書記、訪中後初の公開活動は民生重視…国営メディアは2日連続のミサイル発射報じず - AFPBB News",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE12SFY0amRTNGFWVE04bll1T0pLMWkwdjJ0cmdBcUR6MExaZnVuNXA2SmptdW5Md0h4em9DOHA2MF95cmNKSVcxcmVwbnNSREdTR0hoNnhPZUJwaGtZaFBBWTg1a0pRaFZPYnVIdnRSVm5LZ9IBVEFVX3lxTE9fX2doZUcxWk5zQ0stb3JYbkY3dUZONnFsT3FseTNSelVZbG0zWjk0LUpDZE9fTHltN2lnSThSTTBrdHB1U2pON0VWdG8zNUdjdDB4Sg?oc=5",
-     "source": "AFPBB News",
-     "dt": "2026-12-14T13:03:44+09:00",
-     "cat": "nk"
-    },
-    {
-     "title": "北朝鮮・金正恩総書記、訪中後初の公開活動は民生重視…国営メディアは2日連続のミサイル発射報じず（KOREA WAVE） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RZDVQcnljNmM3VFZpS091ZVBkT3cxOTVUcm9YTXJNdi1sMS12bnFOM3A0WDV0UFV3bVFYOGxEZDFzMWlNNlJkeWhNek1Pc2FFQnZhd2RmWkxZOWl2TWV4cDJHMV9lS3pZRFhibFNLX3d5Vkc3Rm9ybW5ldzJjeVE?oc=5",
-     "source": "Yahoo!ニュース",
-     "dt": "2026-12-14T12:42:15+09:00",
-     "cat": "nk"
-    },
-    {
-     "title": "Taiwan tracks 7 Chinese ships, 3 military aircraft - Taiwan News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB5VDJmZVozZFctMkJpOHlOX2p6bWd5eGR0QTJVVUtGdmxiSE81Y2ZYWmI3TVlKWk53bzU4c0tCQXM2WnlueWtiUlB4UWpZRWJjTUlhU2dVVTA?oc=5",
-     "source": "Taiwan News",
-     "dt": "2026-12-14T10:59:25+09:00",
-     "cat": "taiwan"
-    },
-    {
-     "title": "日本、北海道にミサイル配備…北朝鮮「重要な標的にする」と威嚇（中央日報日本語版） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmTV9lZFpFUmJKdWJrM3loWnNMa3pjRThkeV9IOVFmWTl0alNXWDF0akdZazl6MHBhelpndkVNSWI3cFVPRWNmUldxUGpSOTJvckNVeWliUmY4M2VvUThzclFONWpuOXVCU3VqVm5uaU54ZFl4SUxGdXg0Mi1nSlU?oc=5",
-     "source": "Yahoo!ニュース",
-     "dt": "2026-12-14T07:00:04+09:00",
-     "cat": "nk"
-    },
-    {
      "title": "Taiwan tracks 8 Chinese ships - Taiwan News",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94NlJROVBjR3hpYVczTWlLQkl5RnBOTEVpbXFCUzZHOVF0a3hJQmYtd09RR1hfQUxpSWdJODJaMFZOQWtvdW5Cbm5kRjBjYUR0ZUhTQTBkOTE?oc=5",
      "source": "Taiwan News",
@@ -967,13 +862,6 @@
      "cat": "nk"
     },
     {
-     "title": "北朝鮮が2日連続で弾道ミサイル発射 日本のEEZ外に落下か 変速軌道で飛翔の可能性 防衛省「日米韓で分析中」 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EVnFjZnhGTjJ5UDYyUXFHRl9ZemZZSkhmLUlaVll6VUdad0pKTTV5LWp1MWlVaVJsX2NxSjF2b1J0MDlTbXZiWGJFN3dfWU1SOGlfMzdVOG5QTUtrWjNyMkxXRXc5NEFYc0J2Y21waXpYYURXTEhNVk40SW1xVlU?oc=5",
-     "source": "Yahoo!ニュース",
-     "dt": "2026-12-10T21:54:24+09:00",
-     "cat": "nk"
-    },
-    {
      "title": "北朝鮮が2日連続で弾道ミサイル発射 EEZ外の日本海に落下したと推定 - KAB 熊本朝日放送",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fLWxTT1ZWUjBkVklwR3JIX0M0SVNsemxpaDU2UFFwZ3JnMU9YNGpJM1NZOUdTbHJsS1A0b3huOE8zbEloQjRJR215LTlTNEdST0V3bkRB?oc=5",
      "source": "KAB 熊本朝日放送",
@@ -981,24 +869,10 @@
      "cat": "nk"
     },
     {
-     "title": "“2日連続”北朝鮮が弾道ミサイル数発発射 900キロ以上飛行…日本のEEZへの飛来は確認されず（2026年12月10日掲載） - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRWgwQUhmZWZqVmQ4Y05qYlhJYk1lXzJOR29uVjhZTkFUTnp2S0tvQWFHTmNSMUMybWlWNVpaaW4yNUR3eG0xZXpkMUhObUQwLTVidkRzZ2ktNVotOXhrbnd2T0lUUlZESHZGb1FSY19wNk5uT0gyaHktZElJR05yejczb2s?oc=5",
-     "source": "日テレNEWS NNN",
-     "dt": "2026-12-10T18:34:00+09:00",
-     "cat": "nk"
-    },
-    {
      "title": "北朝鮮が2日連続で弾道ミサイル発射 EEZ外の日本海に落下したと推定 - NCC長崎文化放送",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fR0hZdEdkTnFnaDd4aXlyNGpIZTdKWjNMamlqWkNBMlBodVVJSzlrNU5va0l1dHdpcFlwUjR6NGYtbEg5RXVZWDBpcm5iV09XdzBOMEtKTUE?oc=5",
      "source": "NCC長崎文化放送",
      "dt": "2026-12-10T18:27:02+09:00",
-     "cat": "nk"
-    },
-    {
-     "title": "北朝鮮 弾道ミサイル2発発射 いずれも日本のEEZ外に落下か 被害確認されず 防衛省 - KAB 熊本朝日放送",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpZ080YU5leU5QM2FmRXY5azBtUUEyUlFfdjFpdzhyQUdManRtZFhOZmpUQVgxaU5GenZWS2Jjam5tcmtZSm1EeW9EU3VLbG9WME5uakNR?oc=5",
-     "source": "KAB 熊本朝日放送",
-     "dt": "2026-12-09T19:04:14+09:00",
      "cat": "nk"
     },
     {
@@ -1098,6 +972,55 @@
      "source": "フネコ - Funeco",
      "dt": "2026-11-04T17:00:00+09:00",
      "cat": "china"
+    },
+    {
+     "title": "中国海軍フリゲート「荊州」、大隅海峡を東進し太平洋へ 護衛艦「てるづき」等が警戒監視 - Funeco",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE51UkVqbmtZR09sOWtwQmlCQjYwSldfUjlFUk1HOHJwa09TZU9kX2F2YkV4U3BRZkc2QmFnUTVINjF1cXVnX0QzX0Nn?oc=5",
+     "source": "Funeco",
+     "dt": "2026-10-22T16:00:00+09:00",
+     "cat": "china"
+    },
+    {
+     "title": "海自の「ベテラン護衛艦」と中国空母が睨み合い 甲板に艦載機が並ぶ「巨大な船体」を捉えた画像を防衛省が公開 - 乗りものニュース",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9JcWloczItYlo3M1NOc1prUHhLd2JCM3QycjhxblVwT1NfWTJnRkhyMG1ZV2JkTTBLRDFrWU0xX3htV0JENllWY3JB?oc=5",
+     "source": "乗りものニュース",
+     "dt": "2026-10-16T16:00:00+09:00",
+     "cat": "china"
+    },
+    {
+     "title": "《解説》陸自の空中火力を変える「多用途UAV」──令和8年度防衛予算で調達か？ - J ディフェンス ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwRGRfVHVnWVBKdG1QMnBYTGhLeTNnZ0VVM1BqRnZRbmVvakJkSzBfM21RR3JKam90X2Fod0pYOFdQeUFqMHJtQmFJUkU0ZUhmV3RfU2lfSllGM2x4QUlLd3FNVHNIQQ?oc=5",
+     "source": "J ディフェンス ニュース",
+     "dt": "2026-04-09T16:00:00+09:00",
+     "cat": "russia"
+    },
+    {
+     "title": "防衛大臣臨時記者会見 - 防衛省",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBabVpZQ2RwN3B1QUg4aW5FenVYUkM3ZF91WEdydEZRVGtndjhjTFpiR1ZwcUhYWXkza3haeExwLTVyYk1nSTg4V1V5bWc5SmJHTXBxME1SWU1zamVBZDNFQk5OOA?oc=5",
+     "source": "防衛省",
+     "dt": "2024-09-23T16:00:00+09:00",
+     "cat": "russia"
+    },
+    {
+     "title": "中国軍、台湾周辺の軍事演習は「掌握」能力の検証が目的 - CNN.co.jp",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tVTQ0Tzh5MEhuMlpoTkpSV2dnTU1SZE91WndoNXRubDRkdnJKd2EtWV9XalpxSWsxcFQwN29DN0JSZmlIbkJHWHNEVmdOc2dUU29R?oc=5",
+     "source": "CNN.co.jp",
+     "dt": "2024-05-24T16:00:00+09:00",
+     "cat": "taiwan"
+    },
+    {
+     "title": "令和4年版防衛白書 - 防衛省",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qQV8xOTlDZklWQWR2SUJYNHN5OHBmeFNNRjdKa0pTamFpNVE2U3JiXzhlSXZzcWs3NVRRbzIta0xXQm5VdkFxUFNWSE5FbTdYSWtjdHlRYzdvaWpGT2ctaDl3TEZRWW9FOWc3dg?oc=5",
+     "source": "防衛省",
+     "dt": "2023-04-21T10:24:47+09:00",
+     "cat": "russia"
+    },
+    {
+     "title": "中ロ艦艇、鹿児島県の大隅海峡を通過 共同航行は昨年10月以来 - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45VU1oUGZDdWJaOHZDM2xKSndUWXl4enY5WVRvSk5Db2l2am1RTnY1OFZTdjVEbW9YVUl4VzdqZ0ZhbFR3UHJkYTNxWnJ3ajJNeko5VGc5WVNFUS1iYlBEcW5yX0JuQQ?oc=5",
+     "source": "朝日新聞",
+     "dt": "2022-09-29T16:00:00+09:00",
+     "cat": "china"
     }
    ]
   },
@@ -1113,45 +1036,17 @@
      "cat": "arson"
     },
     {
-     "title": "「警備員に見つかると逃走」…大田の高校に侵入した外部の人物 - 매일경제",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqT0k3WXFuU0duSmZwWXJZQkZTZDBQLXJqTWNiMjFkWFRGc2ZQVFZxWDVVYVFiRXd3VTBnUzhFaW5nMEJBb0RyMFJ5amtCV0dYTmc?oc=5",
-     "source": "매일경제",
-     "dt": "2026-12-14T22:00:35+09:00",
-     "cat": "school"
+     "title": "義理の父親が住むアパートに放火し部屋を燃やそうとした疑い 31歳無職の女を逮捕 警察にトラブルの相談寄せられる - FNNプライムオンライン",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1UREt4RjdOa3FEZkt1amYySElPQXR6S0tfb1piSTF6bHlGRU5TckxzZjBLQXFkaUotWUlDQzZ2MkREdThqTklaVGFuVEl0Zw?oc=5",
+     "source": "FNNプライムオンライン",
+     "dt": "2026-12-15T11:36:18+09:00",
+     "cat": "arson"
     },
     {
      "title": "警察が公開捜査 映像の男を追う：2026年5月「愛宕神社」に放火【新潟】 - au Webポータル",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjNm0yWUZRN1IteTYtcnNjRFAweVp4enc0bnBiNXhhQlNWUy11ZVJCbVN5YVlZa3o4Wk9GR2xWZmZVYTA0TW40N1R3bmxTdTB0dzBPRnd1aHE2RWFkWVNjc0hlOFM4NlBEa3lIb1pB?oc=5",
      "source": "au Webポータル",
      "dt": "2026-12-14T18:33:52+09:00",
-     "cat": "arson"
-    },
-    {
-     "title": "乗客同士が連携…地下鉄で“刃物男”が乗客に襲い掛かろうとした想定で対応訓練 警察の到着までをしのぐ手順を確認 - locipo.jp",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55U1hSNG9TWXJuXzFwcl9LMy1ZOHJ4UktLNHhibG9kY0ZHYy1fQTFFWmtNU1NrZU03Nm9WRTRTSFBmbWxVbmt3bm82d3hUVlhJQ3g1aV9RUjJUR2JDeVhoZ29hZjRaNFpNcUozM1Uzdw?oc=5",
-     "source": "locipo.jp",
-     "dt": "2026-12-14T18:03:01+09:00",
-     "cat": "station"
-    },
-    {
-     "title": "乗客同士が連携…地下鉄で“刃物男”が乗客に襲い掛かろうとした想定で対応訓練 警察の到着までをしのぐ手順を確認 - au Webポータル",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14dldoQmxJUUhiZXFxQ09CRE9ueXVsRmRESXhKZjd6V1FNVURMSUJvV0drN0tNWE5xclVPRmRJZ3F2dXBobXJta2dFTGlPaHJmQ2pyOEdCR1RZZHI2OTUtbzhqS1NEbDZPQTRRREpB?oc=5",
-     "source": "au Webポータル",
-     "dt": "2026-12-14T17:26:19+09:00",
-     "cat": "station"
-    },
-    {
-     "title": "乗客同士が連携…地下鉄で“刃物男”が乗客に襲い掛かろうとした想定で対応訓練 警察の到着までをしのぐ手順を確認 - Infoseek",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QV0FFaWNyR3ZDYjZhMU56ZE1SUjBxSUhJV2ZaaHFxaUc4TGtNMS1XNHl6T05iUFRzY0VLUE9YN2c0Zko2NlNldU5aM3haaHJyS0dGVGlGUFBIeUhpQzV3?oc=5",
-     "source": "Infoseek",
-     "dt": "2026-12-14T17:16:01+09:00",
-     "cat": "station"
-    },
-    {
-     "title": "雑居ビル放火、安全対策を作成 日本建築学会、「竪穴区画」推奨 - 47NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9vLXJkM3VLdmN3M1pWanpsb3lSVzlpcHhFNUFSeTVIRkZaWlJSMllzNEdzWWVlVmk3Y2xLUlZSUGJtVTRSUUdUTUZNOA?oc=5",
-     "source": "47NEWS",
-     "dt": "2026-12-14T16:25:00+09:00",
      "cat": "arson"
     },
     {
@@ -1162,87 +1057,10 @@
      "cat": "arson"
     },
     {
-     "title": "雑居ビル放火、安全対策を作成 - 京都新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PMUVJUUlfMlEycEVwVFM1Yk9oSWpUZ3g4MlNRQUc5QUhfQ2dyRlVxaEdac0RRSGVsMjdwbG8ybExoNUhHNmxRT3RDXzRRQ1VHTUpxQ3RLU1o?oc=5",
-     "source": "京都新聞デジタル",
-     "dt": "2026-12-14T15:48:03+09:00",
-     "cat": "arson"
-    },
-    {
-     "title": "JR京都駅近くのイオンモールで不審物騒ぎ 爆発物処理班が確認した「黒い箱」の中身は（京都新聞） - Howl.Link",
-     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5jYlRxVDlIbW44YUl3aC1Ea3VRN1U2OFVkNDE1c3pwX3EzZFcwMGZrMmFGdnlYS1dvblNZ?oc=5",
-     "source": "Howl.Link",
-     "dt": "2026-12-14T12:54:58+09:00",
-     "cat": "suspicious"
-    },
-    {
-     "title": "JR京都駅近くのイオンモールで不審物騒ぎ 爆発物処理班が出動 - TVer",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1sRlhVSXdsQWpCclFWMTlrd0c1dEFMYlBaM19TazAzMUJRZGtCZEktOE1uYXhsQkgxenhVWFFqMVFOOVB1Si1Ic2ZSaw?oc=5",
-     "source": "TVer",
-     "dt": "2026-12-14T12:40:34+09:00",
-     "cat": "suspicious"
-    },
-    {
-     "title": "京都のイオンモールで不審物、爆発物処理班が出動し一時騒然…工具類の忘れ物か - ｄメニューニュース",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVEZrTWdpQ1BNVVE4dTFiN0lvNlR0dnpQdExwZEwxbWMyalM4ZmVCcGtJLVdqbTZUWFdPMlFFNENIaXhGWkpHMjdUOHZZS0NnRHgyTXBOR1h6c3JLWDl1aVFHUzkzTVdRbWhmTFYxOHRMWi01U2x6YUNfZjNkUFhNeUdEdzBKSDJfWFZ4Xzg3QdIBjwFBVV95cUxOVEZrTWdpQ1BNVVE4dTFiN0lvNlR0dnpQdExwZEwxbWMyalM4ZmVCcGtJLVdqbTZUWFdPMlFFNENIaXhGWkpHMjdUOHZZS0NnRHgyTXBOR1h6c3JLWDl1aVFHUzkzTVdRbWhmTFYxOHRMWi01U2x6YUNfZjNkUFhNeUdEdzBKSDJfWFZ4Xzg3QQ?oc=5",
-     "source": "ｄメニューニュース",
-     "dt": "2026-12-13T21:38:00+09:00",
-     "cat": "suspicious"
-    },
-    {
-     "title": "JR京都駅近くのイオンモールで不審物騒ぎ 爆発物処理班も - Excite エキサイト",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1eVVhWG80M2VNLU9RbTN3YkNmNkR0SUc5U0Q1MHFrLVJwVVhFLWR0X2M3amoxZU1xVDZsNEtBYTFzeTBDNk50d2dvOEZ4U2pCRXN2ellYdFZmWjNoNmVYNlNxTlhIcmg2dUVoVUJn?oc=5",
-     "source": "Excite エキサイト",
-     "dt": "2026-12-13T19:31:00+09:00",
-     "cat": "suspicious"
-    },
-    {
-     "title": "JR京都駅近くのイオンモールで不審物騒ぎ 爆発物処理班が出動（2026年12月13日掲載）｜YTV NEWS NNN - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQUJfMFdvdHFYUktjOG1oazhFYjdpOURCV1JQTHRYN3pZbG43dnoyNzg3Z2RIdnlLOEQ2Smx1eFlJVHNvejVwbVZnNlRPekJWWW1fcm1DWTY0OXdLdE1ISmNOQkRxMGowcnhfUHd2UHlSRzdpWnU0RTBpTTlhQVNjbC1tMU5tREE?oc=5",
-     "source": "日テレNEWS NNN",
-     "dt": "2026-12-13T19:30:00+09:00",
-     "cat": "suspicious"
-    },
-    {
-     "title": "北新地放火事件遺族が２６人追悼 - 京都新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BMm9fUC1IazZjTExxNWRCZHZJRVd2dEJmU2lkcklmZ0t1Xy1TWnRQaVhaWnd0R3ZldXlzUHZzREllTjlQRFhEa2h2UU5QZHd2aE5HNTdaNnQ?oc=5",
-     "source": "京都新聞デジタル",
-     "dt": "2026-12-13T17:40:37+09:00",
-     "cat": "arson"
-    },
-    {
-     "title": "イオンモールKYOTOで「不審物」の通報、一時規制 京都駅近く [京都府] - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xVVREcTVQc0VUdUxsSGZhYVNQTUhlbXVhclVtMGFhZ0ROSUxDR0tCNXJXT1MwUlBMcmhyZjlvMzRMZk5uMWdYd0c2RUdBRUVSTEloeU5NVklaT2ZpRmx0RHJXdHBOV28?oc=5",
-     "source": "朝日新聞",
-     "dt": "2026-12-13T17:01:00+09:00",
-     "cat": "suspicious"
-    },
-    {
-     "title": "【続報】イオンモールＫＹＯＴＯで不審物騒動 客が一時避難 午後４時ごろ通常営業を再開 京都・南区 - Infoseek",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vTDA5M2dLYmFac0s3bHNGSUk3ZHlEMVYtOTN4YW16NnRTTi1BWXZBZ0k3blg1YUNiZHdEMlhSQnk1UGRYa3Ewcl9BbWQtWUF6LUt6YXNxaGhEM1BIMWRV0gFkQVVfeXFMTnFpUjRpdElsX2FDUGdSTXJ0RlFXQU1mNnZrb1FibnFybWY5b1ExWHJnRkZrQnUwdzRVeW16SGphV0xMd1AxcWlWdUVPWWFWaktoR0tCcjZuQ3NLaUhfRmY2VVpTTw?oc=5",
-     "source": "Infoseek",
-     "dt": "2026-12-13T16:00:23+09:00",
-     "cat": "suspicious"
-    },
-    {
-     "title": "取引中のトレカ奪い逃走 被害額は数百万円相当か - HOME広島ホームテレビ",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SUkVxQjV1RGZkRUppcFRwNlV6SWZFYTM3R21PXzg1R2U3WE9vR3I4eWxZVEI4MEdVWkRSNkFRelZSRVc0VFhJclJNUFA0MjNKck8wWTRpcnlTMlRVajZORVJNUmhrLTht?oc=5",
-     "source": "HOME広島ホームテレビ",
-     "dt": "2026-12-12T06:25:00+09:00",
-     "cat": "fleeing"
-    },
-    {
      "title": "グループホームに放火した罪で元入居者の男は起訴内容を認める 弁護側は無罪を主張 - KAB 熊本朝日放送",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5N0paVll0dEdvVHkxS3RYVjJvcGlEOWhHSXRCRGxjUkNBUHJtVmJSRUd6Q1B0ZWpJRFNlam9wT05tUC1jdmpTWjNfSkNvcF9zQ0VCeXBn?oc=5",
      "source": "KAB 熊本朝日放送",
      "dt": "2026-12-09T18:44:13+09:00",
-     "cat": "arson"
-    },
-    {
-     "title": "北九州放火６人殺害罪で死刑求刑 - 中国新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iQ1F0LUpNb1phWWlGSG5fU21icGV0NTVfbXFSY0lEY0o3aDVQTmRnMUpYTGRWWWN6NFdVSkNwVTh4TXVva1didEVOTF9BcnEyUzZ1d19kUFdOZw?oc=5",
-     "source": "中国新聞デジタル",
-     "dt": "2026-12-03T10:48:42+09:00",
      "cat": "arson"
     },
     {
@@ -1258,13 +1076,6 @@
      "source": "sannichi.co.jp",
      "dt": "2026-11-27T17:00:00+09:00",
      "cat": "station"
-    },
-    {
-     "title": "福岡70代男性刺殺 男は逃走中 犯行に使ったか“刃物発見” - KAB 熊本朝日放送",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HdHdDTFNIUFdQRThGazkzVGFKaHpCWEFQMXFWR3ZYYmg0QWVHbTZnR1huV1dWNlZXdUR1WmJpSXB0X0Z6OHprWmxMaEk5N0M4ZVVXbnFB?oc=5",
-     "source": "KAB 熊本朝日放送",
-     "dt": "2026-11-25T19:23:36+09:00",
-     "cat": "fleeing"
     },
     {
      "title": "福岡70代男性刺殺 男は逃走中 犯行に使ったか“刃物発見” - NCC長崎文化放送",
@@ -1309,11 +1120,123 @@
      "cat": "fleeing"
     },
     {
-     "title": "日本最北の繁華街「３・６街」 保険金目的でビル放火した罪 53歳男が起訴内容認める 旭川地裁 - Infoseek",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRZ2JITVU0U1dtZldnT01UYUV1TXZsNkh1djVzTmp0MkVlNlctT192Q2ZQTV9RNDBuOFRrODJJdVVtUEwzcXRib3BmTndwVnNBYTdkNjFuR29CcTV0TWhXemN6eEFDR2JPdHE2b9IBckFVX3lxTFBleHBEc21rUDdTZGV5eWRpaGQzYlExcVdKcHUwX3dpMHFZbk9WMzVLN1RaallkMm1xd0RRdU9kR0JqbGY0T3Q5dGZOeHlyWE5tZTQ0eEF4UkNwdmVvWGxPOFg3NUhxS0pTNXJvN25RSjk2Zw?oc=5",
-     "source": "Infoseek",
-     "dt": "2026-11-24T17:00:00+09:00",
+     "title": "新鳥栖駅で刃物を持った不審者を想定 JR職員と警察が連携し対応訓練【佐賀県】 - FNNプライムオンライン",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0yMGVvVjl1Wm1XNjRjMzlZRlJkN1V0bXdFR2ktQWdIN0RvN25qWExWQTgzeEtTUk1BMlZFSHhZeGtiYWJwV0R4U1JNcWN3UQ?oc=5",
+     "source": "FNNプライムオンライン",
+     "dt": "2026-11-20T17:00:00+09:00",
+     "cat": "station"
+    },
+    {
+     "title": "午前7時すぎ、「ホテルに帰るのが面倒で」…鹿児島市の小学校に侵入疑い 酒を飲んで寝ていた男逮捕 - 南日本新聞",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB5dGtKWkV6Sk9EakpORFgtZTc0SVRYdmtkTWotYXNiUXJoRnMwN3Z4WGl1eHMtaXhoaTFLYk40S0JXSjBRdllfdjN3UWpFa0xaM3dUSzBfYw?oc=5",
+     "source": "南日本新聞",
+     "dt": "2026-11-17T17:00:00+09:00",
+     "cat": "school"
+    },
+    {
+     "title": "放火容疑、住人の男逮捕 - 広島経済新聞",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA0b1lPaTlLV1dJNUU0M1JtamlFamp1SDl5SXA1ZjVRdjVDc3EyWnFhQ1JjS0dPcHVoVkJTeTFjdXM0cFY0LXNTcUUtRUxTQnRaMFE4ZEl2QQ?oc=5",
+     "source": "広島経済新聞",
+     "dt": "2026-11-13T17:00:00+09:00",
      "cat": "arson"
+    },
+    {
+     "title": "馬橋駅の刃物事件から考える｜松戸の防犯と外国人政策、「不安」を「対策」に変えるために - 選挙ドットコム",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qUG9haU9kY0MtUkFOa2ZKZnBueGhRX3FjSGRhSDFCT0k5WUU5XzdKSm1tcGs2N2dBQlA2VnVEVERfMWdfZ3pzN2tLSHdjVDRDQXZtUGJXTk5iNWdTQ2RV?oc=5",
+     "source": "選挙ドットコム",
+     "dt": "2026-10-31T16:00:00+09:00",
+     "cat": "station"
+    },
+    {
+     "title": "路上で２０代女性刺される 刺した男は逃走中 北九州市小倉北区旦過駅近く 殺人未遂事件として警察が逃げた男の行方を捜査 福岡 - 福岡TNCニュース",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBNcnhBYVdyTGFMVml5SHpvUnlhN3F3QVNTS2JwSk1hVjBjbnMyd3VGZUpFay1McWlBZVAxQ0Y2VGxyRG8yTUFvSW8tODBxVS1yVTdxTzZ0Z01HYWlaWFpqNlktaw?oc=5",
+     "source": "福岡TNCニュース",
+     "dt": "2026-10-25T16:00:00+09:00",
+     "cat": "fleeing"
+    },
+    {
+     "title": "「刃物を捨てろ」東京・品川区のJR大崎駅でテロ対策訓練実施 JR東日本の職員らがさすまたの使い方学ぶ 警視庁大崎署 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MZmlPdmJuS29kUVQ1VmZFRHpoaTV2SzhDWldMVC0tTm1JV2xsZmtRc0VWNzJ0eFV1SW9YV2U1cDNzVmdBbHdILWZpWm8waUs1cl8tU2p3Zw?oc=5",
+     "source": "TBS NEWS DIG",
+     "dt": "2026-10-20T16:00:00+09:00",
+     "cat": "station"
+    },
+    {
+     "title": "フランスで全国規模のデモに乗じ、破壊行為や略奪横行…中部リモージュでは市庁舎が放火され大部分焼失 - 読売新聞",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FOUU3alluSHF1b1gxcHhvUi1aZVNwSWZVcTZnSURPNVJjeWVkcEl3bTl4TEl1VE1ZaklGYVFRQTByVE82eVEyekV4Wmg1dVh5cTdJTjU1NGdpbHB3QmVEbWVn?oc=5",
+     "source": "読売新聞",
+     "dt": "2026-10-18T16:00:00+09:00",
+     "cat": "arson"
+    },
+    {
+     "title": "パチンコ店立てこもり事件 容疑者「死んでやる」と女性を休憩室に連れ込んだか 警察は過去に対面指導も・福島 - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTlh4V3hmTnMzaHFpMnJlN3JYbzRUVVNPelpoeEg3cE42ZjR0c1BpTkRmLUllLXRhT0VGcG55QjNPNEFvYjM4WWFlR3FOWDIyVFdhODYzaDdmRUhCUHBWVTZXSzlaQjR0dlg0SXducldSR2FGU3pBSWR1Q0ctQl83NjAtMzJVWmc?oc=5",
+     "source": "日テレNEWS NNN",
+     "dt": "2026-10-12T16:00:00+09:00",
+     "cat": "barricade"
+    },
+    {
+     "title": "パチンコ店立てこもり事件 交際相手を監禁した疑いで32歳男を逮捕 - KFB福島放送",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaRVZLMGh3MWUwNUZZWGg5VGF4ckhBNUdrMURyWV9PUXcyWXo0bjNXSE9VVFdCYlR4WmtTM01KWG1LMW42MUVXOHI2S0NhcFlEVXY4Z3p3?oc=5",
+     "source": "KFB福島放送",
+     "dt": "2026-10-11T16:00:00+09:00",
+     "cat": "barricade"
+    },
+    {
+     "title": "豊島区の住宅で20代の男性が刃物で刺され重傷 男は逃走 - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zR3p0QUJ1aUFWOUFnMTdaTWZsUXNPd2otY3NHWXBrTE5PcmFBUFg2UVJWay1OdE1JRGJOS25nd3AyeDljVHVtb0N5MFZKMkNvSXBZQ0F0S2lYT1ZaMW5INm1DYlVscGZDaTBERHFfS3ZQQQ?oc=5",
+     "source": "テレ朝NEWS",
+     "dt": "2026-10-02T16:00:00+09:00",
+     "cat": "fleeing"
+    },
+    {
+     "title": "長野駅通り魔事件の犯人と動機は？現場の状況と捜査最新情報を徹底追跡 - elhuyar.eus",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XY2xKVlZ4YUlWLUs0NDZ4c0dMUzNpcDJPN0g0Q0xYLWV1cDZ0YXhQMjc1X2lsRGpzeENyR2R1Nk1RS2lTUkhLbFJGRHY1ZlRVMzkzamZwZ1RSajAtWmx2T2VJZ1pXdTltcUI1amhhUVM?oc=5",
+     "source": "elhuyar.eus",
+     "dt": "2026-09-18T16:00:00+09:00",
+     "cat": "attack"
+    },
+    {
+     "title": "地下鉄で刃物を持った男が暴れ出し…アジア・アジアパラ競技大会に向けて不審者対応訓練 名古屋 - 名古屋テレビ【メ～テレ】",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5yNGIwMkhRYV93WGRLem9jbm04M3ppbWp5NldGczZmQkc3WmVmUHFodWhXY3FOa2l4TG54RGlTc2taNmxLTlVCSjhLMWN6QzYzSGfSAWRBVV95cUxQc1NBQWVzNWcwcEZWZnJOTl9VSkYtYndwQ3NLNTFCWjQwUjVhZFBMXzZwSDc3ZzNnVndUdksySFRhaGExQjktNmlTekM5N29iSzBVUTlQRjg1T01tQXkwN0pQRmtK?oc=5",
+     "source": "名古屋テレビ【メ～テレ】",
+     "dt": "2026-08-05T16:00:00+09:00",
+     "cat": "station"
+    },
+    {
+     "title": "【画像・写真】《埼玉県和光市》男子高校生を切り付ける“通り魔”発生も「事件性なし」謎の情報に住民大混乱、県警の見解は - 週刊女性PRIME",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hLWt1cnVvZDJhLTZRX1gtV1plVHdIZlFiTTBsdG91UXNQV1pXaXJMNnVXZGdhMXBvdElIc2tfOWZGbi1UQ2hWYkhhRENxUEd3Rm45LQ?oc=5",
+     "source": "週刊女性PRIME",
+     "dt": "2026-07-15T16:00:00+09:00",
+     "cat": "attack"
+    },
+    {
+     "title": "高橋一生×斎藤工×水上恒司『犯罪者』第1～3話あらすじ＆予告解禁 「通り魔事件」と「謎の奇病」が3人の男を引き合わせる - 山陽新聞",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvME1DdHZ1QVhMam01Nzc0aHI3dGN5dzlRZDM5RndkNmRFc3NzSlg4bnpHYTEyY1BxUzF4SklFYjlMblJVNmdTSmhYRDMzdVZTVnc?oc=5",
+     "source": "山陽新聞",
+     "dt": "2026-07-15T16:00:00+09:00",
+     "cat": "attack"
+    },
+    {
+     "title": "不審者の侵入どう学校で防ぐ 付属池田小事件の遺族が訴え続けたこと 動画 - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3VDhEVWE0UFlLYmY1Xy1zV2JZZ0x3LWVhY1JsenEwbFJuTC0yTUhzQlN3Z2syVVQ2b1pkSG9ZUXpGZ0NzT2RJeHB4Sml6SnRhR1pvWVQxTjNycVpsSE9USjROa1diekpTNmdIaGU3cw?oc=5",
+     "source": "朝日新聞",
+     "dt": "2026-06-04T16:00:00+09:00",
+     "cat": "school"
+    },
+    {
+     "title": "容疑者の男 事件前に4か所で放火 手製爆弾の威力試したか 台北・無差別殺傷3人死亡11人重軽傷 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LR0VsYzVBOXFTd2J2RWFMSmVDM3M0eDdvcGZQU19QcG9fTnMzeHJkWTFXalo2RnczRmIwUUk1Sy03Y3BQa0pTekFzTGRDUEJMVnpINVNUb24talp6dVZHZ0gtQkRNRW5oOEpzRDB4eDdnV2Vf?oc=5",
+     "source": "TBS NEWS DIG",
+     "dt": "2025-12-20T17:00:00+09:00",
+     "cat": "arson"
+    },
+    {
+     "title": "京王線無差別刺傷 「ジョーカー」男きょう被告人質問 - 産経ニュース",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PZmpYVXZVWXp4V2dlTGdQMUpGWExwclVMUkxDWlRvZ2RTWFRNZzVNeXlUdFczNEtrTzItMG1XNXpOb1FOU3czVnpuV2hSLVB2cnRtdV81YkNrczVST0ZnR2xCUXh1QXFndmo4Sm5RSndzTUFMWHc?oc=5",
+     "source": "産経ニュース",
+     "dt": "2023-07-18T16:00:00+09:00",
+     "cat": "attack"
     }
    ]
   }
