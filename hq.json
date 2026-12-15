@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T22:50:02.353639+09:00",
+ "generated_at": "2026-12-15T23:10:02.440890+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -229,6 +229,13 @@
      "cat": "gov"
     },
     {
+     "title": "現時点で「要領について何も情報はない」と弘前駐屯地を含む第9師団 “私的訓練”に参加の陸上自衛隊員が死亡の事件を受けて小泉防衛大臣が実態解明のための「特別防衛監察」を実施すると表明 （ＡＴＶ青森テレビ） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10VWZSc2dBWmduRWZpbVlTY0EybExESEFJVFY0NUgxYVlidVN1MUgzUDlUSk5yQ24zcElweEZudEo3WVhzMVBTNk1yMHN5S0ZjcU9jc0x3OU9XdGd3Z2d0OTdVLXRvQ0lDdmR4QTVoVGwwVzhwblY0NkxiRVpFSW8?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T21:37:11+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "【“私的な訓練” 男性自衛官死亡事件】小泉防衛相への報告「格闘技イベントで死亡」 “私的な訓練”で集団暴行を受けたことは報道で知る（2026年12月15日掲載） - 日テレNEWS NNN",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaGxicWlxeGlRN2hwczJFUWNNZDFXRlhUY1ZJVmRhdUdRa3RHc2QxUDB5bmY0YW80RGlYZmJpN0xISW5oRkhQSm9jMXQyMUh4RVJQc2w4YmZYMkphalc2Z25yUWFGSGZXVG01MHJ6VHVpNnV3WUJYblFsa0VsSUdWc2t3aW85czQ?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -290,6 +297,13 @@
      "source": "川崎重工",
      "dt": "2026-12-15T20:30:16.901944+09:00",
      "cat": "corp"
+    },
+    {
+     "title": "「私的訓練」隊員の死亡報告の経緯 小泉大臣「文民統制に課題か」 - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ybXRadEpRMUxnVm13OWdOcGdmbjl1VHY1R0ZwQlpGckw3bkJtdl85eWhGSzZvVU5hVjVqaDBKRWJtT3JVNmVCSDFoUEt6ZWQtODZ5YzVlblNDSDI4Nk82b3BuVGw0QWFDbk5CYUkxWkNhbVU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T20:17:35+09:00",
+     "cat": "gov"
     },
     {
      "title": "自衛官死亡は「異様」高市首相と小泉防衛相は指導力発揮を、国民・玉木代表「報道がなければ…」（日刊スポーツ） - Yahoo!ニュース",
@@ -415,20 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FdkRvLWJBaVV5Tl9OdmVOXzlUd2ZpbHI5cTNMT2FKRl9YMFMyVEFQdGFzR1lKWWNzZ25ONVJ3YWtudGl0YjJiR252dFI1VnE1WVpBZ1lraGozZEtCX2ZCbW9JeGRKc3ZVU2tKdFF4aXJ6R0V5MU42LTczSXUxZTg?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-15T17:46:39+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "内倉統幕長が定例会見 「私的な訓練」参加の陸自隊員死亡、25式<b>高速滑空弾</b>の上富良野配備 ...",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://j-defense.ikaros.jp/docs/mod/006478.html&ct=ga&cd=CAIyHjUyMjVhNjlkYzFmMzJkN2U6Y28uanA6amE6SlA6Ug&usg=AOvVaw2yUbkhLV0ujNlE8n-mLFvS",
-     "source": "GA:高速滑空弾/能力向上",
-     "dt": "2026-12-15T17:45:44+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "ホンダが「自衛隊への小型ジェット納入」を辞退した裏事情。中国のレアアース規制だけではない“ビジネス上の現実”とは - MSRweb",
-     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBDTVlWMUwtUUoyWWplSkFhLUhLbzFCTW9fVEtlMExSbGh0QWhSNk9yU2hLVFM3SG1qQVZWUVQ0UFZ1VXZYZDlB?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T17:33:25+09:00",
      "cat": "gov"
     }
    ]
@@ -832,13 +832,13 @@
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-15T20:00:00+09:00",
+   "updated_at": "2026-12-15T23:00:00+09:00",
    "items": [
     {
      "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261215110030_0_VFVO53_010000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261215140030_0_VFVO53_010000.xml",
      "source": "気象庁",
-     "dt": "2026-12-15T20:00:00+09:00",
+     "dt": "2026-12-15T23:00:00+09:00",
      "cat": "jma"
     },
     {
