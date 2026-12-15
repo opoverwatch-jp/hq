@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T05:10:02.572124+09:00",
+ "generated_at": "2026-12-16T05:20:02.322139+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -17,6 +17,13 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e1",
      "source": "USGS",
      "dt": "2026-12-16T04:12:27.705000+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "M 4.7 - 92 km SE of Gul’cha, Kyrgyzstan",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dw",
+     "source": "USGS",
+     "dt": "2026-12-16T03:54:11.818000+09:00",
      "cat": "quake"
     },
     {
@@ -206,13 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u693",
      "source": "USGS",
      "dt": "2026-12-15T11:19:59.892000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.5 - 294 km E of Levuka, Fiji",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u67r",
-     "source": "USGS",
-     "dt": "2026-12-15T08:16:14.791000+09:00",
      "cat": "quake"
     }
    ]
