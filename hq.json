@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T03:50:02.574307+09:00",
+ "generated_at": "2026-12-16T04:10:02.687175+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -306,6 +306,13 @@
      "cat": "gov"
     },
     {
+     "title": "陸自暴行死、虚偽報告なら「大臣の首飛ぶ」小泉氏対応に疑問の声 - 毎日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yUjZlVG9rdm1BRmpfUVVSUXNYSWxMZ2ZvVzUwemRTSHFBUWJHQVN2M0FveUMxM3BxdVdaNEZGTzl0RHZWYVB3STZPTjJDT3RTX203YjB4V0ZQM2dDbE5kNGRIMGZXaVZh?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T21:16:46+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "【“私的な訓練” 男性自衛官死亡事件】小泉防衛相への報告「格闘技イベントで死亡」 “私的な訓練”で集団暴行を受けたことは報道で知る（2026年12月15日掲載） - 日テレNEWS NNN",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaGxicWlxeGlRN2hwczJFUWNNZDFXRlhUY1ZJVmRhdUdRa3RHc2QxUDB5bmY0YW80RGlYZmJpN0xISW5oRkhQSm9jMXQyMUh4RVJQc2w4YmZYMkphalc2Z25yUWFGSGZXVG01MHJ6VHVpNnV3WUJYblFsa0VsSUdWc2t3aW85czQ?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -423,13 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-15T19:10:00+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "陸自隊員“私的訓練”死亡事件 警察は病院の検視依頼で把握か - NHKニュース",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44dlc1NTBSbFhsemMxd0VTMG9sUnpTaVFKUUtxYmwySTZCZ0NlNXlzd0tGWWtLaEFzOGcwR29zc0t3emFFNlZCMWJtc3JDQkRPWXJyZmVPLTRIaURDcmZR?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T19:04:59+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -539,8 +539,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-16T01:00:00+09:00",
+   "updated_at": "2026-12-16T03:48:12+09:00",
    "items": [
+    {
+     "title": "DIU awards Hermeus $921 million for high-speed aircraft work - Breaking Defense",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZlBFMTltWndDblVZNENfZ0VRQ0FacU9NOTRlZjBYMzhJMm1HU0piaWhPRGdOMU9veDgxMGo1WHFnWDVWVkt5dG0tS0ZWTEk1ZTdiWnF1bGRHMGxJREI1cUFJbFRUUmNIdTFRR08xRjZsYUV2a2tnUFhsMWZkRWl1WnBsMWRETzBVajdpN3g1amVScnRuWVZtMVR2WEI?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-16T03:48:12+09:00",
+     "cat": "contracts"
+    },
     {
      "title": "DHS hunts aging encryption as AI advances rattle officials",
      "link": "https://www.defenseone.com/threats/2026/12/dhs-intelligence-arm-hunts-aging-encryption-ai-advances-rattle-officials/417798/",
@@ -742,13 +749,6 @@
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9EVWE1NWF1OUROU1N6ODQxOGRmejZWdXF4bDhIYjdfdVJTTEN0eDJXSlZKVFhweW5WNEZBbVY3U1c5S1pFbE5pQWM5TQ?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-15T11:13:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "巨大空母から「自爆ドローン」が発進！ イギリス海軍が初の試験を実施 米軍の「特殊なオスプレイ」も飛来 - carview!",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcGktYS1IRGhtQVdIaVF6UF9sQW5jdGFETXFUc0pKNGFOS0lFaDBseFlQb09xYzZORHZ1d05NejNKQk8wdDBYQ3VXU0RFNGEyRWZnMXM3TGNsaE1QMGNjczNfM3lTMlppamcwaTFid0pYYkRGVUtkQjdwSG1DWl92SXd5S3IwWlFP?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-15T09:42:00+09:00",
      "cat": "military"
     }
    ]
@@ -1162,6 +1162,13 @@
      "cat": "fleeing"
     },
     {
+     "title": "男女３人刺傷事件があった福岡市総合図書館、無差別襲撃を想定した初動対処訓練…職員が避難を呼びかけ - 読売新聞",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BN2YxZVRLTHN3NnR6MWdFM09Tc2d1dUZLMEE0WlJYeVpRTGQ0ZHZaY1JLMWxRSUFLdUhHZDBva2F5MW9EazBmX19FNkxMekU4LUlQTUxzZkdXcjBSS2RMWUFuQmdsVHRHNVk2SFlyTFBDQQ?oc=5",
+     "source": "読売新聞",
+     "dt": "2026-11-20T17:00:00+09:00",
+     "cat": "attack"
+    },
+    {
      "title": "新鳥栖駅で刃物を持った不審者を想定 JR職員と警察が連携し対応訓練【佐賀県】 - FNNプライムオンライン",
      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0yMGVvVjl1Wm1XNjRjMzlZRlJkN1V0bXdFR2ktQWdIN0RvN25qWExWQTgzeEtTUk1BMlZFSHhZeGtiYWJwV0R4U1JNcWN3UQ?oc=5",
      "source": "FNNプライムオンライン",
@@ -1244,13 +1251,6 @@
      "source": "elhuyar.eus",
      "dt": "2026-09-18T16:00:00+09:00",
      "cat": "attack"
-    },
-    {
-     "title": "地下鉄で刃物を持った男が暴れ出し…アジア・アジアパラ競技大会に向けて不審者対応訓練 名古屋 - 名古屋テレビ【メ～テレ】",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5yNGIwMkhRYV93WGRLem9jbm04M3ppbWp5NldGczZmQkc3WmVmUHFodWhXY3FOa2l4TG54RGlTc2taNmxLTlVCSjhLMWN6QzYzSGfSAWRBVV95cUxQc1NBQWVzNWcwcEZWZnJOTl9VSkYtYndwQ3NLNTFCWjQwUjVhZFBMXzZwSDc3ZzNnVndUdksySFRhaGExQjktNmlTekM5N29iSzBVUTlQRjg1T01tQXkwN0pQRmtK?oc=5",
-     "source": "名古屋テレビ【メ～テレ】",
-     "dt": "2026-08-05T16:00:00+09:00",
-     "cat": "station"
     }
    ]
   }
