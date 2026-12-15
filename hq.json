@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T10:40:01.915275+09:00",
+ "generated_at": "2026-12-15T10:50:02.638863+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -11,6 +11,13 @@
      "source": "Defense News",
      "dt": "2026-12-15T06:58:25+09:00",
      "cat": "defense"
+    },
+    {
+     "title": "M 4.6 - 271 km ESE of Attu Station, Alaska",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u67d",
+     "source": "USGS",
+     "dt": "2026-12-15T06:54:24.490000+09:00",
+     "cat": "quake"
     },
     {
      "title": "Government funding bill includes $27B boost for military",
@@ -207,13 +214,6 @@
      "source": "The Hacker News",
      "dt": "2026-12-14T16:48:35+09:00",
      "cat": "cyber"
-    },
-    {
-     "title": "M 4.5 - 98 km NW of Amagi, Japan",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63h",
-     "source": "USGS",
-     "dt": "2026-12-14T16:01:52.067000+09:00",
-     "cat": "quake"
     }
    ]
   },
@@ -1211,6 +1211,13 @@
      "cat": "fleeing"
     },
     {
+     "title": "「刃物を捨てろ」東京・品川区のJR大崎駅でテロ対策訓練実施 JR東日本の職員らがさすまたの使い方学ぶ 警視庁大崎署 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MZmlPdmJuS29kUVQ1VmZFRHpoaTV2SzhDWldMVC0tTm1JV2xsZmtRc0VWNzJ0eFV1SW9YV2U1cDNzVmdBbHdILWZpWm8waUs1cl8tU2p3Zw?oc=5",
+     "source": "TBS NEWS DIG",
+     "dt": "2026-10-20T16:00:00+09:00",
+     "cat": "station"
+    },
+    {
      "title": "フランスで全国規模のデモに乗じ、破壊行為や略奪横行…中部リモージュでは市庁舎が放火され大部分焼失 - 読売新聞",
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FOUU3alluSHF1b1gxcHhvUi1aZVNwSWZVcTZnSURPNVJjeWVkcEl3bTl4TEl1VE1ZaklGYVFRQTByVE82eVEyekV4Wmg1dVh5cTdJTjU1NGdpbHB3QmVEbWVn?oc=5",
      "source": "読売新聞",
@@ -1244,13 +1251,6 @@
      "source": "日テレNEWS NNN",
      "dt": "2026-09-09T16:00:00+09:00",
      "cat": "barricade"
-    },
-    {
-     "title": "【訓練】JR新潟駅で刃物をもった不審者を想定した訓練実施 利用者増で安全対策を強化《新潟》 - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS285aFhKX1l3SkxKZ0N2bmd0UmpBaWhaSnl5YzBkTjdFdHAxRS1BMk10ZTBkWFJZVHR5YkZQdE9JeXJfX2llVEFHZm1BT3hNU25YQ1JmQUR3VV8xRnBobThHeVVpWWRVZXRia0xfZDRiTU5EY1dQOFdFRlRwTXRuelFndVg0a1pQ?oc=5",
-     "source": "日テレNEWS NNN",
-     "dt": "2026-09-04T16:00:00+09:00",
-     "cat": "station"
     }
    ]
   }
