@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T23:10:02.440890+09:00",
+ "generated_at": "2026-12-15T23:40:02.674991+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,22 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-15T22:00:00+09:00",
+   "updated_at": "2026-12-15T23:00:17+09:00",
    "items": [
+    {
+     "title": "ユーリー・イフナト・ウクライナ空軍コミュニケーション局長 - ウクルインフォルム",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.ukrinform.jp/rubric-defense/4195493-yuriifunato-kong-junkomyunikeshon-ju-zhang.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1SK4QyKrSgKXI30Qo50Zdy",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-15T23:00:17+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "小泉<b>防衛</b>相､当初報告が｢報道されている内容であれば対応違った」 松本市での私的｢訓練｣",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.shinmai.co.jp/news/article/gf01dcga83sqj6e1ga88oa4g&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0-kiJR0aHQtBuEuhtDz0-P",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-15T22:11:40+09:00",
+     "cat": "alert"
+    },
     {
      "title": "陸自報告を鵜呑み、後手に回った小泉氏 私的「訓練」の実態解明は - 朝日新聞",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwY1JTWmp3dU5wWndhb0VXcXc4VkxFTl9MMFNNckpZSnhIQUg4emZUeHN4VDZqSENHYi03bTNHZlltYl91VHVPcUhxcWFrMklxSEYxcmNDN3VQb2p2WklROHZPMm5VbTQ?oc=5",
@@ -327,6 +341,13 @@
      "cat": "gov"
     },
     {
+     "title": "報道出るまで大臣に詳細報告せず 私的「訓練」事件、陸幕長が説明 - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hLWhHbWZzSkUxeVpiNS1UMWxEaS1ZYmdYZFg0OUdNNDVDTk9BR1doWWpBZHZiUVBEdTJScm1vNUJER1AtSGwtRVlIdkFHeTdwNXRkdUpxbWRRNWxENkR0RDhHb1NHYjA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T19:30:43+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "ベトナム、対米関税撤廃で関税免除を交換 190億ドル大型案件はボーイングと<b>防衛</b>が主導",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.jp/news/f6d55005-8393-4c2a-92e9-c0ffff83c66a&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3W9Ef4j_5wfD5StU8BkVkU",
      "source": "GA:式/装備/防衛",
@@ -359,6 +380,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oRlBwbjllLTZTM2M4bzRwX3FNbkRRd09odkdtcV9CQnNBa3UtWGVtQzRScHBkU3Y2dTE2R0FDREVfUWIxcDAtQW9POVVKZFNlWFg2eE5SWmtHcUN1b1Myc0U3TzhqcFJ3WVo3cmlkRjlwVXhQU1JCYkJXeU9GUlU?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-15T18:39:06+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸自3尉死亡事件、小泉防衛相「隠蔽するだけの事実は上がっていない」官邸への報告もせず（産経新聞） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EdHA4MjlBZzRiZm53YUw2aTFGNmxtY04yUENhVngxYkFabTRVdWp1YnJGeFFnUjJtT1NRUF9iVTVINnhCbzVlaTNiOGlGcHNmQ2syY0Q0bjlFUEUtSWZlOUgwSVhyMWRDeUg5UTdYclU0cjhPVlk4ZUZYVUc1N00?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T18:29:41+09:00",
      "cat": "gov"
     },
     {
@@ -401,34 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50UXdYMzlDN3JvYWNYV3YwSk9QazBDbVprd2JLOVIzTHlRZXZrN2JRMDJGenVwdWJfXzV1X3NsVEtqd1ZYbUpUMGVaalg4czZGMFN5S3VtSXcydF9XUzBxdzdJSWJiUzQ1UzFtZTcyYW1PcEdnMTdIX2hqYVZwYjQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-15T18:05:27+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【タカオカ解説】自衛隊員死亡 小泉大臣には「格闘技イベント参加後に死亡」と報告 なぜ・どこで『報告』は変化したのか…問題点ズバリ（2026年12月15日掲載）｜YTV NEWS NNN - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX2d3OTZYXzdIMTRGMGVLdnhhUXoxUHNaUjNvUnUyM0x2VnJ4ZGFBanVTTFJfdFNSVzZ4aFhKV2M3cGltcnh1STEyYWlBcFUyejVJTl91MHNfalF4MVkyYmlmQWhQZDZSejFiN0VpZ0ZacmptajNNNm9MY3g0a3AzOWZCME9wSlE?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T17:57:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「格闘技イベント参加後に死亡」報告体制を疑問視する声も 報道で内容把握か問われた幕僚長「お答えを差し控え…」 “私的な訓練”で陸上自衛隊員死亡（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mUTV3OXJPdVdtN1NkdEtHRnRFWm9VdE91enJJWlk1RFJTWUFMQ0dTRWxTODhBZThQYzFaT3dDZFY1UGdyWXloakZsZjVpNV9ycldZbGZDWFNWWUNRYVFLeV9WWGtwQUZqcWdfTU1qN1ZPTGhRZTFxdS03N25EdG8?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T17:55:12+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "NEC、Claude Partner Networkの正規リセラーとして、Claudeの提供から業務への定着までを一貫して支援 - ニコニコニュース",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE55T0wyYVQyeXJhdDVBa085V1plOFhpTTgwenBDNUJXT3BsTXhQZFpFZVFyaHVZcUlGajBuWkUzNnExQmZpUVEzV3FHYWtJbmkxZ1pReVVfV01saWpaNzFwVWowS3lWY0dTTGtfNjNKd0RrZmZobXRUNVk1UQ?oc=5",
-     "source": "GN:NEC",
-     "dt": "2026-12-15T17:48:23+09:00",
-     "cat": "corp"
-    },
-    {
-     "title": "小学校の校庭で手りゅう弾発見 自衛隊が回収【広島県福山市】（HOME広島ホームテレビ） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FdkRvLWJBaVV5Tl9OdmVOXzlUd2ZpbHI5cTNMT2FKRl9YMFMyVEFQdGFzR1lKWWNzZ25ONVJ3YWtudGl0YjJiR252dFI1VnE1WVpBZ1lraGozZEtCX2ZCbW9JeGRKc3ZVU2tKdFF4aXJ6R0V5MU42LTczSXUxZTg?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T17:46:39+09:00",
      "cat": "gov"
     }
    ]
