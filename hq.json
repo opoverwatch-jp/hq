@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T21:10:01.958995+09:00",
+ "generated_at": "2026-12-15T21:40:02.053483+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,22 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-15T20:45:00+09:00",
+   "updated_at": "2026-12-15T21:15:00+09:00",
    "items": [
+    {
+     "title": "【“私的な訓練” 男性自衛官死亡事件】小泉防衛相への報告「格闘技イベントで死亡」 “私的な訓練”で集団暴行を受けたことは報道で知る（2026年12月15日掲載） - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaGxicWlxeGlRN2hwczJFUWNNZDFXRlhUY1ZJVmRhdUdRa3RHc2QxUDB5bmY0YW80RGlYZmJpN0xISW5oRkhQSm9jMXQyMUh4RVJQc2w4YmZYMkphalc2Z25yUWFGSGZXVG01MHJ6VHVpNnV3WUJYblFsa0VsSUdWc2t3aW85czQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T21:15:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "なぜ「格闘技イベント」と小泉大臣に報告？陸自トップ「第一報そのまま」自衛隊“私的訓練”で隊員死亡、特別防衛監察へ【Nスタ解説】 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82OE1GOXRoTlJUMmw0N2JqSmp3SE1ONFNwMVZJZWhUMFV3bDdaeFdtYmI1V0JOM0o1RGNxZ08yMTBHT2trbnpCb1hOSDVLamxCRHB1ZTlfODJuSnRMNTNOck5IV1k5RHFFMWZoamRNYW9IN0ph?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T20:54:02+09:00",
+     "cat": "gov"
+    },
     {
      "title": "“私的訓練”で自衛官死亡 小泉防衛相把握まで“空白の2か月半” 当初「格闘技イベントで死亡」と報告…自衛隊に課題は - 日テレNEWS NNN",
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42RlVVcUFiTnVia0Nja001UURORm91RkJOTTVWbTBFbjFhZG8wMVhRY2pSUS13V2RzWVRRQlN6Zll1SVcyNm5tN2E3WDIwUzVZc0Z3X3BXNEhSak96dUNublE5bkFTTkNRLUUxbHNoV1MyczZpZ0FFSkpqcGpodw?oc=5",
@@ -255,6 +269,13 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-15T19:32:00+09:00",
      "cat": "gov"
+    },
+    {
+     "title": "ベトナム、対米関税撤廃で関税免除を交換 190億ドル大型案件はボーイングと<b>防衛</b>が主導",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.jp/news/f6d55005-8393-4c2a-92e9-c0ffff83c66a&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3W9Ef4j_5wfD5StU8BkVkU",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-15T19:28:56+09:00",
+     "cat": "alert"
     },
     {
      "title": "「サンタさーん！」 航空自衛隊美保基地で空からサンタクロース 地元の園児32人にお菓子の詰め合わせなどを届ける 鳥取県境港市（2026年12月15日掲載） - 日テレNEWS NNN",
@@ -348,6 +369,13 @@
      "cat": "gov"
     },
     {
+     "title": "人事発令 12月15日付け、1佐人事（空自5名） - J ディフェンス ニュース",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://j-defense.ikaros.jp/docs/mod/006486.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0AdJZrs6OLlAftsG87hnxx",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-15T17:21:16+09:00",
+     "cat": "alert"
+    },
+    {
      "title": "【速報】自衛隊私的訓練の詳細について、陸幕長は防衛相に対し、報道後に報告したと明らかにした - 時事ドットコム",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OU0pyUHRWUThmY2FjaFpnOWFXa1JHZThVbC1odFl0Rzh3NVZ0V2haTUFxS2l0amJWOVVBb29ORTlTQzNxbWNyeUYtUzF3Q0dBQ1hqVlp4VnhJeWJqaXA2clh3N3RuZw?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -401,34 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zb0VZRWFCUklyeXczUE9Eelh4NWJmUXNEWG9rVlJRQ01NU2VmUldxUkdaT28xeFZjUXFveUdhOVU1S0hVeUNmTm5kTzJjWHdpOVhIcEVjYXo0UXVDTFo4bnF0YnQ1Z19vbFdLT3ZpQ0ROS3pzZmMzclI1aUc2UVk?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-15T16:06:17+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「私的訓練」で隊員死亡…陸上自衛隊トップが会見 報告の経緯について認識は（2026年12月14日掲載） - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBSDF0d1h5NmlTNy1IbEx6ZnBTNl83TlNGTV91SnFTMGg0dXlRRVp4V2k4OFdmY1NNRjVWY0dFT0VHTndpWDhIMnpsX1ZvOEdXV3JTa0JQLXIweXU2LVV4c09jRENuNzFNY2ZObE1OcHRaX0pBWlVPaW9BajR1QQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T16:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊内の人権侵害にオンブズマン制度を 市民団体がオンライン署名開始 - 中日新聞Web",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA1TUNMZkRfdnM1Rl9ERjdCNXJIbWtVcUlNdl91SWtWcGhDZy1FZWhjdFZJRFBJbVJsV2hKN3lIQS1aVnJUOWxIUVZteWM4eVZ5czN1MTVnRlFlR0tDcjhfWG1iQQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T16:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【独自】ホンダ、<b>防衛装備</b>納入辞退 小型ジェット、政府が打診 - ライブドアニュース",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.livedoor.com/article/detail/33064150/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3hSE2SCfMilu_5_FVtewsx",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-15T15:57:10+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "「すごくもったいない」“Z世代”コメンテーター 自衛官暴行死に持論…自衛隊の“イメージ汚し”懸念に「人がなくなった事件だぞ」とSNS疑問の声（女性自身） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96QTNaVTVTZjJGTmNjbGdLMkk4emRNaWw5ZEVVZzVfWkF5NmlGdUlnZEZ5VjJrcXN4MWZoeFRVUU1MUlVpT3VxbkhDRkE0TS1YWWVnb0lHTVA1QzZOMVlSc0hkQnR5SlF2RWxHYzJfOFhTcVZMTUtudEdyV3dPZms?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T15:49:20+09:00",
      "cat": "gov"
     }
    ]
@@ -946,6 +946,13 @@
      "cat": "nk"
     },
     {
+     "title": "Taiwan tracks 8 Chinese ships - Taiwan News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94NlJROVBjR3hpYVczTWlLQkl5RnBOTEVpbXFCUzZHOVF0a3hJQmYtd09RR1hfQUxpSWdJODJaMFZOQWtvdW5Cbm5kRjBjYUR0ZUhTQTBkOTE?oc=5",
+     "source": "Taiwan News",
+     "dt": "2026-12-13T12:54:34+09:00",
+     "cat": "taiwan"
+    },
+    {
      "title": "北朝鮮、ミサイル発射に沈黙、金正恩（キム・ジョンウン）総書記の動静も途絶える - NK News",
      "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxObC1uSEJxeVN1elgzLVRLUHdpQ2s2Mk1iTnlJeUIxT0pXQWx6MmozZUJZbEoydHRmLTBUT1hBVzdzeDBVNEx5WU0yS3hWMmYyYWdDMXFiY1VXYmZnQXBDcFZ4ZVlKTzJsazdOSDlhaXBVN1ByNF9NSkt3NmJtY0V0MHVkSWRaNF81TEdkM3RoaVBFYUF0cmtKb3JJZVJEM1pfYmpkNklxQ2NuYllsTi0wSlNsd3c5Ty13ZzQ5cExtOERwTTNNU0N6eURRSmt1dWtRQnFKbk1oTXhvaUI3NWc2UkxyYk5sMlhWSE5Eenp1X2ZoOWRXWFVTRXZYZXZORXplR3JMbFBxeTdmaFdWTHdRYTdPb0JEQS14S19OeFRrZ3BJR19Ya0NxeERQZWJ0WWU4NEctRFlpMEJyeE9Sc29YZGVaektIdWROMUluaTlB?oc=5",
      "source": "NK News",
@@ -1090,13 +1097,6 @@
      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBSWXlqX0libWFpV0pucGJFamVzOV9MNW1YeTJjWmlpaDZ6djIyUDkzblN3NUN4OXd3YTB5Qi1oUzFqaS1feXJpMFNR?oc=5",
      "source": "フネコ - Funeco",
      "dt": "2026-10-15T16:00:00+09:00",
-     "cat": "china"
-    },
-    {
-     "title": "中国海軍艦艇2隻が与那国島～西表島間を北東進後、東シナ海へ航行（4月22日、ルーヤンⅢ級、ジャンカイⅡ級） - J ディフェンス ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfMThFeWpMMHlXOHJtOGstdlFSNVJmN1BKb1NaYnMybUt1SXNodTVTY1ZpYi1abWUwaVZjaFZXU1N6cWpDWEpjYmNDTzlNcGw4Sm96UFhfVXYzcGEt?oc=5",
-     "source": "J ディフェンス ニュース",
-     "dt": "2026-04-24T16:00:00+09:00",
      "cat": "china"
     }
    ]
