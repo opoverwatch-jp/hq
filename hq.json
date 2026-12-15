@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T12:50:02.213720+09:00",
+ "generated_at": "2026-12-15T13:00:03.956656+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -24,6 +24,13 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u693",
      "source": "USGS",
      "dt": "2026-12-15T11:19:59.892000+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "M 4.5 - 294 km E of Levuka, Fiji",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u67r",
+     "source": "USGS",
+     "dt": "2026-12-15T08:16:14.791000+09:00",
      "cat": "quake"
     },
     {
@@ -206,13 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63t",
      "source": "USGS",
      "dt": "2026-12-14T18:00:38.951000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.8 - 211 km SSE of Tateyama, Japan",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63r",
-     "source": "USGS",
-     "dt": "2026-12-14T17:56:37.070000+09:00",
      "cat": "quake"
     }
    ]
