@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T15:10:02.654124+09:00",
+ "generated_at": "2026-12-15T15:20:02.614016+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -1103,8 +1103,15 @@
   },
   "kokunai": {
    "label": "国内重大事件",
-   "updated_at": "2026-12-14T22:00:35+09:00",
+   "updated_at": "2026-12-15T14:56:26+09:00",
    "items": [
+    {
+     "title": "北新地放火殺人からまもなく5年 夫を亡くした女性「遺族が“あすも生きていこう”と思える制度を」遺族らが国に犯罪被害者への支援拡充を訴え - au Webポータル",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXb3VIY0d3YWN6eU00eVpJSnpwX2lyMlVub3ptMGVpWkwtQ0llOElIZTJGQmVrN2pSbXNqaGJiZnpKXzhDU3h3cEFSN0IxN0xtNnROZGM1ZlJMR0ZFcFloaEVkM09hRUQ3MnVnb2hn?oc=5",
+     "source": "au Webポータル",
+     "dt": "2026-12-15T14:56:26+09:00",
+     "cat": "arson"
+    },
     {
      "title": "「警備員に見つかると逃走」…大田の高校に侵入した外部の人物 - 매일경제",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqT0k3WXFuU0duSmZwWXJZQkZTZDBQLXJqTWNiMjFkWFRGc2ZQVFZxWDVVYVFiRXd3VTBnUzhFaW5nMEJBb0RyMFJ5amtCV0dYTmc?oc=5",
@@ -1307,13 +1314,6 @@
      "source": "読売新聞",
      "dt": "2026-10-18T16:00:00+09:00",
      "cat": "arson"
-    },
-    {
-     "title": "パチンコ店立てこもり事件 容疑者「死んでやる」と女性を休憩室に連れ込んだか 警察は過去に対面指導も・福島 - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTlh4V3hmTnMzaHFpMnJlN3JYbzRUVVNPelpoeEg3cE42ZjR0c1BpTkRmLUllLXRhT0VGcG55QjNPNEFvYjM4WWFlR3FOWDIyVFdhODYzaDdmRUhCUHBWVTZXSzlaQjR0dlg0SXducldSR2FGU3pBSWR1Q0ctQl83NjAtMzJVWmc?oc=5",
-     "source": "日テレNEWS NNN",
-     "dt": "2026-10-12T16:00:00+09:00",
-     "cat": "barricade"
     }
    ]
   }
