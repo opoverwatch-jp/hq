@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T22:30:03.352471+09:00",
+ "generated_at": "2026-12-15T22:40:02.283791+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-15T21:15:00+09:00",
+   "updated_at": "2026-12-15T22:00:00+09:00",
    "items": [
+    {
+     "title": "陸自報告を鵜呑み、後手に回った小泉氏 私的「訓練」の実態解明は - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwY1JTWmp3dU5wWndhb0VXcXc4VkxFTl9MMFNNckpZSnhIQUg4emZUeHN4VDZqSENHYi03bTNHZlltYl91VHVPcUhxcWFrMklxSEYxcmNDN3VQb2p2WklROHZPMm5VbTQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T22:00:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "【“私的な訓練” 男性自衛官死亡事件】小泉防衛相への報告「格闘技イベントで死亡」 “私的な訓練”で集団暴行を受けたことは報道で知る（2026年12月15日掲載） - 日テレNEWS NNN",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaGxicWlxeGlRN2hwczJFUWNNZDFXRlhUY1ZJVmRhdUdRa3RHc2QxUDB5bmY0YW80RGlYZmJpN0xISW5oRkhQSm9jMXQyMUh4RVJQc2w4YmZYMkphalc2Z25yUWFGSGZXVG01MHJ6VHVpNnV3WUJYblFsa0VsSUdWc2t3aW85czQ?oc=5",
@@ -233,6 +240,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lWlFoak5kYnRGeldjcGhOS2RVQ1RQdllHRFJDTGVjS21FOWxLdnl2amFjQ2lxY1c0Yi10NzRscTJvbzVvcFA1V1dna2F1YnBwU1Q1S0JfYXdqaE1OcTJaRWpmd0xWZFRfTUdvQ1hKRGExY2tYZXJiN1VoZmtvNWs?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-15T21:15:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【解説】陸自隊員死亡、なぜ実態と違った報告に？ 「シビリアンコントロール上、課題があったのかもしれない」小泉防衛相の“詳細把握”まで約2か月半（日テレNEWS NNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WZUJDUzhIT2RtVEF3dUJZaU9kc0t0ZFJKZklTSXdGYjFtMVBiMDdzTEYtVmZ2RlBQeEd3OHkyekN4Z1ZWbVVyTi03d2VQLXRKNGphR0NEUzNqOV9ybW84R2laTkU1VnFnRC1GVElRX0xjai1KcmdvY3prZVJZajg?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T21:07:00+09:00",
      "cat": "gov"
     },
     {
@@ -254,6 +268,13 @@
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82OE1GOXRoTlJUMmw0N2JqSmp3SE1ONFNwMVZJZWhUMFV3bDdaeFdtYmI1V0JOM0o1RGNxZ08yMTBHT2trbnpCb1hOSDVLamxCRHB1ZTlfODJuSnRMNTNOck5IV1k5RHFFMWZoamRNYW9IN0ph?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-15T20:54:02+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「文民統制に課題あったかも」 ３等陸尉死亡、報告巡り小泉防衛相 - 時事ドットコム",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAzTTA2azQyODFmZ2dQNm5UeFdWbTRGZUdGc3YxaUJBLWtjenJMR3ZlSzFkMG9DaGt5b2tNbk1SQVB2a2k0cENrTTZWbGtSYThpY2VEVVVZeHV6OWhUM09EWnp4Yw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T20:49:00+09:00",
      "cat": "gov"
     },
     {
@@ -297,6 +318,13 @@
      "source": "GA:式/装備/防衛",
      "dt": "2026-12-15T19:28:56+09:00",
      "cat": "alert"
+    },
+    {
+     "title": "「私的訓練」小泉大臣が知ったのは2カ月半後の報道「隠蔽とは全く違う」 20代陸上自衛隊員死亡 防衛省・自衛隊の全員調査へ - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGc3hFTnVFTjZ1cncxUVp3eTRqZVVPV3lJWE82ME1zNnhNUHItOHpMQ1pnQkRuZTlCM0dJZzhLUFYzcG9EMVNIdGRGNWYxSVQwY0YydFUyUFBFR3oyZUc3aE5DU0djd1pTOF8zOWlQMHZQVmRVWVBwSVgzendhTWM?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T19:25:30+09:00",
+     "cat": "gov"
     },
     {
      "title": "「サンタさーん！」 航空自衛隊美保基地で空からサンタクロース 地元の園児32人にお菓子の詰め合わせなどを届ける 鳥取県境港市（2026年12月15日掲載） - 日テレNEWS NNN",
@@ -401,34 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBDTVlWMUwtUUoyWWplSkFhLUhLbzFCTW9fVEtlMExSbGh0QWhSNk9yU2hLVFM3SG1qQVZWUVQ0UFZ1VXZYZDlB?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-15T17:33:25+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "人事発令 12月15日付け、1佐人事（空自5名） - J ディフェンス ニュース",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://j-defense.ikaros.jp/docs/mod/006486.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0AdJZrs6OLlAftsG87hnxx",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-15T17:21:16+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "【速報】自衛隊私的訓練の詳細について、陸幕長は防衛相に対し、報道後に報告したと明らかにした - 時事ドットコム",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OU0pyUHRWUThmY2FjaFpnOWFXa1JHZThVbC1odFl0Rzh3NVZ0V2haTUFxS2l0amJWOVVBb29ORTlTQzNxbWNyeUYtUzF3Q0dBQ1hqVlp4VnhJeWJqaXA2clh3N3RuZw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T17:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【速報】自衛隊私的訓練で、陸上幕僚長はシビリアンコントロールへの指摘について「重く受け止めている」と述べた - 時事ドットコム",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14bTd6RnJVV21laFI3SEZyM2VkNHBCaEd5WnBiOFluUGJiY09EZElkZ0JoZGs2ZkZYMGc0Y0NLVjg4REVJUUlVOTJNT194UHZibnM3U09JWkVJbEVEWWE0VEExdGlsQQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T16:40:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸幕長にも「格闘技のイベント」と報告 「私的訓練」死亡を釈明（毎日新聞） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iSlBEenVKQUhKNzFpTWdINTg4RVoyUU5fMUxTYTNydFZmUENPU01vRFBNR1laWTZVdmxPM1IyZ1RzT2oxX0RyeE55Y016TkFUMGY0NnptY3U1UDFXLXlrSlgwcTVDMFZJZlF2alAtX1V2dWdoR1JZZUJwdDRIX1k?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T16:21:59+09:00",
      "cat": "gov"
     }
    ]
@@ -1037,6 +1037,13 @@
      "cat": "russia"
     },
     {
+     "title": "中国軍の戦闘機、“停戦ライン”の「中間線」越え…防空識別圏へ進入も 台湾国防部が確認 周辺での軍事活動“常態化”か - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUNUtvMGozU3ZEVTNPNUFDazBKTm5tcTBJc2tveGJMa1ZxZzFSUFJNWXRJdTFwM201RXpNR0FVcndHcXVVV3hfUlppeFEyUEdWSEJ6Qm9IS3ZrZzNaVmRObllCZlV5UQ?oc=5",
+     "source": "TBS NEWS DIG",
+     "dt": "2026-12-03T17:00:00+09:00",
+     "cat": "taiwan"
+    },
+    {
      "title": "推定ロシア機2機が福岡県沖で13年ぶりの領空侵犯 与那国島・台湾間を抜ける異例のルートを飛行 - 東京報道新聞",
      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5IQTNNZ0NDalRvS1BXa1ZORVRyY3hJODRJRUJZM2xiYllOYnEySWFKWGI3VE9JYlF1QmZtaUM2dEI1czNXRWczVk9ka0VoOEpvV3pN?oc=5",
      "source": "東京報道新聞",
@@ -1090,13 +1097,6 @@
      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBhZ09yc3NJcW44Q3piQWNvUnVBbDJucHpmMWlKR1l4YXpmZHRiUjMzNEhudE1iQThaak16dVlzSmlPb0JYQ2ZiRXhB?oc=5",
      "source": "フネコ - Funeco",
      "dt": "2026-11-04T17:00:00+09:00",
-     "cat": "china"
-    },
-    {
-     "title": "中国海軍空母「遼寧」など4艦、宮古海峡を南東進し太平洋へ 石垣島南方で艦載機の発着艦も 護衛艦ゆうぎり等が警戒監視 - フネコ - Funeco",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBSWXlqX0libWFpV0pucGJFamVzOV9MNW1YeTJjWmlpaDZ6djIyUDkzblN3NUN4OXd3YTB5Qi1oUzFqaS1feXJpMFNR?oc=5",
-     "source": "フネコ - Funeco",
-     "dt": "2026-10-15T16:00:00+09:00",
      "cat": "china"
     }
    ]
