@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-16T04:50:02.356922+09:00",
+ "generated_at": "2026-12-16T05:10:02.572124+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-16T04:12:27.705000+09:00",
+   "updated_at": "2026-12-16T04:57:25+09:00",
    "items": [
+    {
+     "title": "These robot chefs will take your order now",
+     "link": "https://www.defensenews.com/video/2026/12/15/these-robot-chefs-will-take-your-order-now/",
+     "source": "Defense News",
+     "dt": "2026-12-16T04:57:25+09:00",
+     "cat": "defense"
+    },
     {
      "title": "M 5.3 - 24 km NW of Norsup, Vanuatu",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e1",
@@ -207,13 +214,6 @@
      "source": "USGS",
      "dt": "2026-12-15T08:16:14.791000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "After C-130 loss in Iran, US Air Force seeks new capability for aircraft self-rescue",
-     "link": "https://www.defensenews.com/industry/techwatch/2026/12/14/after-c-130-loss-in-iran-us-air-force-seeks-new-capability-for-aircraft-self-rescue/",
-     "source": "Defense News",
-     "dt": "2026-12-15T06:58:25+09:00",
-     "cat": "defense"
     }
    ]
   },
@@ -755,20 +755,20 @@
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-16T03:30:00+09:00",
+   "updated_at": "2026-12-16T05:00:00+09:00",
    "items": [
+    {
+     "title": "降灰予報（定時）",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261215200039_0_VFVO53_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-16T05:00:00+09:00",
+     "cat": "jma"
+    },
     {
      "title": "震源・震度に関する情報",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261215183000_0_VXSE53_010000.xml",
      "source": "気象庁",
      "dt": "2026-12-16T03:30:00+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261215170030_0_VFVO53_010000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-16T02:00:00+09:00",
      "cat": "jma"
     },
     {
@@ -1009,6 +1009,13 @@
      "cat": "russia"
     },
     {
+     "title": "自衛隊が懸念するサラミ「厚切り」戦術 中国のレーダー照射で負担増 - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mUHBWWGthSlhOd01tSDUwSzl0c1U0d3dOV0FTNHRFTjl2RFNfQW0zeUR1ci15RmplX2t3SW5mcHBDaHplMkxrZm9UYTEyVk0tb0ZvMWFVQncxMERDT1hyNTdGaklCNGM?oc=5",
+     "source": "朝日新聞",
+     "dt": "2025-12-08T17:00:00+09:00",
+     "cat": "airspace"
+    },
+    {
      "title": "防衛大臣臨時記者会見 - 防衛省",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBabVpZQ2RwN3B1QUg4aW5FenVYUkM3ZF91WEdydEZRVGtndjhjTFpiR1ZwcUhYWXkza3haeExwLTVyYk1nSTg4V1V5bWc5SmJHTXBxME1SWU1zamVBZDNFQk5OOA?oc=5",
      "source": "防衛省",
@@ -1028,13 +1035,6 @@
      "source": "防衛省",
      "dt": "2023-04-21T10:24:47+09:00",
      "cat": "russia"
-    },
-    {
-     "title": "中ロ艦艇、鹿児島県の大隅海峡を通過 共同航行は昨年10月以来 - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45VU1oUGZDdWJaOHZDM2xKSndUWXl4enY5WVRvSk5Db2l2am1RTnY1OFZTdjVEbW9YVUl4VzdqZ0ZhbFR3UHJkYTNxWnJ3ajJNeko5VGc5WVNFUS1iYlBEcW5yX0JuQQ?oc=5",
-     "source": "朝日新聞",
-     "dt": "2022-09-29T16:00:00+09:00",
-     "cat": "china"
     }
    ]
   },
