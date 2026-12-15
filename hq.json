@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T02:10:02.802061+09:00",
+ "generated_at": "2026-12-16T02:40:02.921310+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -11,6 +11,13 @@
      "source": "Defense News",
      "dt": "2026-12-16T01:43:53+09:00",
      "cat": "defense"
+    },
+    {
+     "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+     "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-16T01:22:43+09:00",
+     "cat": "cyber"
     },
     {
      "title": "South Korea considers new military command amid wartime control talks with US",
@@ -31,6 +38,13 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bw",
      "source": "USGS",
      "dt": "2026-12-15T23:11:57.536000+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "M 4.9 - 271 km SSW of Pagar Alam, Indonesia",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bu",
+     "source": "USGS",
+     "dt": "2026-12-15T23:05:26.654000+09:00",
      "cat": "quake"
     },
     {
@@ -200,27 +214,20 @@
      "source": "BBC World",
      "dt": "2026-12-15T03:07:22+09:00",
      "cat": "incident"
-    },
-    {
-     "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
-     "link": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "dt": "2026-12-15T02:55:28+09:00",
-     "cat": "incident"
-    },
-    {
-     "title": "Automatic draft registration is set to begin Friday. The rollout remains unclear.",
-     "link": "https://www.defensenews.com/congress/2026/12/14/automatic-draft-registration-is-set-to-begin-friday-the-rollout-remains-unclear/",
-     "source": "Defense News",
-     "dt": "2026-12-15T02:06:04+09:00",
-     "cat": "defense"
     }
    ]
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-16T01:10:34+09:00",
+   "updated_at": "2026-12-16T01:34:09+09:00",
    "items": [
+    {
+     "title": "テラドローン、迎撃ドローンの国内量産体制を強化、重要通信機器の国産化を実現 - PR TIMES",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://prtimes.jp/main/html/rd/p/000000472.000020194.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1m1uvG3eiX1R51TqTQ6D4F",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-16T01:34:09+09:00",
+     "cat": "alert"
+    },
     {
      "title": "小泉防衛大臣「知らないことを隠蔽するわけない」“私的訓練”参加の自衛隊員（25）死亡…なぜ「格闘技イベント」と報告？陸自トップの釈明【news23】 - TBS NEWS DIG",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9DVHg1ZE1jT2xoWE5UQnhqNG91V2tIdVE1b2JyZDc0RTdfMUdoODlRVm5fWnlQU0V5NzhCaEw5MmQ3bkVkbTFmeksxeGs4a2dseFJTdTZSRQ?oc=5",
@@ -254,6 +261,13 @@
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.shinmai.co.jp/news/article/gf01dcga83sqj6e1ga88oa4g&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0-kiJR0aHQtBuEuhtDz0-P",
      "source": "GA:式/装備/防衛",
      "dt": "2026-12-15T22:11:40+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "ヤマモリが生ゴミ処理機寄贈 企業版ふるさと納税で長野県諏訪市から感謝状",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://biz.chunichi.co.jp/blog/81050ICVYKYOC/article/3181050000/10342/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw27V2vIy6J0XuEQTaAwl7-b",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-15T22:04:17+09:00",
      "cat": "alert"
     },
     {
@@ -416,20 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-15T18:39:06+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "陸自3尉死亡事件、小泉防衛相「隠蔽するだけの事実は上がっていない」官邸への報告もせず（産経新聞） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EdHA4MjlBZzRiZm53YUw2aTFGNmxtY04yUENhVngxYkFabTRVdWp1YnJGeFFnUjJtT1NRUF9iVTVINnhCbzVlaTNiOGlGcHNmQ2syY0Q0bjlFUEUtSWZlOUgwSVhyMWRDeUg5UTdYclU0cjhPVlk4ZUZYVUc1N00?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T18:29:41+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「竹刀やムチで叩くことが格闘技イベントか」「拷問まがい」海外メディアなどから追及相次ぐ…荒井陸幕長「格闘技“等を含む”イベント」と言い換え 陸自隊員死亡めぐり（ABEMA TIMES） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wMmlBOEEtSVNVcE5KVExYUFEyTWFucDIta1RmQ2ZxZS00ZDM3SUxmVXR5dXcxbC1aU0UwZ2pEVUdXTE9TOUVVUjRZWW9FOWNXb1FRUEcwSlJYTlpJbU9hZ0g3Ry1ycThGVmJPSEllbml2dENFV21ONHVVX1pJVmM?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T18:27:16+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -525,8 +525,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-16T00:43:09+09:00",
+   "updated_at": "2026-12-16T01:00:00+09:00",
    "items": [
+    {
+     "title": "DHS hunts aging encryption as AI advances rattle officials",
+     "link": "https://www.defenseone.com/threats/2026/12/dhs-intelligence-arm-hunts-aging-encryption-ai-advances-rattle-officials/417798/",
+     "source": "Defense One",
+     "dt": "2026-12-16T01:00:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "米軍関係者の車で自動車税1.2億円減収 山口県で過去最高に - TVer",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fX2gydDBSRWo3dmJjTFZLbUtndEdQNXN4VHNobFVtXzVDOUhGTTljS29KenVONExnbUNrMDFDNXdTNG1Od0loSjF1aw?oc=5",
@@ -728,13 +735,6 @@
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QZTA0d2k1UUEwR2pxLU5Jc01hWm92MjdKT05wRUR3Q051WVMtcGpEX3lNMk54TXJWVzlZSGNPeWtlNmUwa0Z3cE1rM1hPQWwwd2xIMFRSRGJKd2IxVFktQkMySHJGRzJOZGpmaHBhWTF5R1c5?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-15T09:17:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米原子力空母ジョージ・ワシントン帰港 横須賀に7カ月ぶり - 東京新聞",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FdVVoQ1NZYXlFTUlNTHNxRjdNa2d3TS1vN2Q5SjNtRk5RSGFzUUJ2cVgyY0pDek9iTno1UnVyRXl6bVFUN05PR2hwMXZKLVlqaXRR?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-15T07:40:20+09:00",
      "cat": "military"
     }
    ]
