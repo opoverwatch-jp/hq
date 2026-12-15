@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T20:50:02.802310+09:00",
+ "generated_at": "2026-12-15T21:10:01.958995+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-15T20:30:16.901944+09:00",
+   "updated_at": "2026-12-15T20:45:00+09:00",
    "items": [
+    {
+     "title": "“私的訓練”で自衛官死亡 小泉防衛相把握まで“空白の2か月半” 当初「格闘技イベントで死亡」と報告…自衛隊に課題は - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42RlVVcUFiTnVia0Nja001UURORm91RkJOTTVWbTBFbjFhZG8wMVhRY2pSUS13V2RzWVRRQlN6Zll1SVcyNm5tN2E3WDIwUzVZc0Z3X3BXNEhSak96dUNublE5bkFTTkNRLUUxbHNoV1MyczZpZ0FFSkpqcGpodw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T20:45:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "国内初となる発電容量１１万ｋWのガスエンジン発電所建設工事を受注",
      "link": "https://www.khi.co.jp/pressrelease/detail/201109028_3.html",
@@ -254,6 +261,13 @@
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNGJSUkNXVGw3N2M2OTFjZzg2dUVjclJwQVFRMTl4cWY3Wm9fbEJySDhTRjFFUk05cWRMdURVMGZpYVgyMkROMWlRMXFXNnJYQzZfOGNOblNoQWI4UEZFNDVTWkdoOXNRX3pySFZ4TmlVWFd2THYzWkY2WVhjc21iaDlRa1d4MjA?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-15T19:10:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸自隊員“私的訓練”死亡事件 警察は病院の検視依頼で把握か - NHKニュース",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44dlc1NTBSbFhsemMxd0VTMG9sUnpTaVFKUUtxYmwySTZCZ0NlNXlzd0tGWWtLaEFzOGcwR29zc0t3emFFNlZCMWJtc3JDQkRPWXJyZmVPLTRIaURDcmZR?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T19:04:59+09:00",
      "cat": "gov"
     },
     {
@@ -325,6 +339,13 @@
      "source": "GA:高速滑空弾/能力向上",
      "dt": "2026-12-15T17:45:44+09:00",
      "cat": "alert"
+    },
+    {
+     "title": "ホンダが「自衛隊への小型ジェット納入」を辞退した裏事情。中国のレアアース規制だけではない“ビジネス上の現実”とは - MSRweb",
+     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBDTVlWMUwtUUoyWWplSkFhLUhLbzFCTW9fVEtlMExSbGh0QWhSNk9yU2hLVFM3SG1qQVZWUVQ0UFZ1VXZYZDlB?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T17:33:25+09:00",
+     "cat": "gov"
     },
     {
      "title": "【速報】自衛隊私的訓練の詳細について、陸幕長は防衛相に対し、報道後に報告したと明らかにした - 時事ドットコム",
@@ -408,27 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96QTNaVTVTZjJGTmNjbGdLMkk4emRNaWw5ZEVVZzVfWkF5NmlGdUlnZEZ5VjJrcXN4MWZoeFRVUU1MUlVpT3VxbkhDRkE0TS1YWWVnb0lHTVA1QzZOMVlSc0hkQnR5SlF2RWxHYzJfOFhTcVZMTUtudEdyV3dPZms?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-15T15:49:20+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "小泉防衛大臣が特別訓示 陸上自衛官の死亡事案受け（12月14日） - J ディフェンス ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zYnJoYm92SlZ5MkV1LW1TQmlRampZN1RuZk9xMjNmY3Y5M0NjLXpkUnEwdFJWZkxlbk45LTNpYS05SjVwWUtrNTlWcTZXY19xZVNyS01CdzJkUEJf?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T15:43:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "東証終値485円安 | au Webポータル",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://article.auone.jp/c1620d42-677b-4051-b91e-c97f3edd32ae&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1YgjoiF9xL3YbPgcCwbH40",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-15T15:42:58+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "小泉防衛相 陸自隊員死亡事件 防衛省・自衛隊情報共有に課題 - NHKニュース",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JOF9xVGk4WW1ZaGtTQndHVlV5T1ZkUUpGdWc0dDUxYWFhSmJpbVVaaEp5S0U3bVV5eWZSVXNlcG1sSTU1UWtZbDZ4TGFYRzdueHlzaDlrUmRnMnQ5TWQw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T15:42:32+09:00",
      "cat": "gov"
     }
    ]
