@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-16T05:20:02.322139+09:00",
+ "generated_at": "2026-12-16T05:40:02.308173+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-16T04:57:25+09:00",
+   "updated_at": "2026-12-16T05:26:25+09:00",
    "items": [
+    {
+     "title": "Pilot program will test firefighting drone aircraft at military bases",
+     "link": "https://www.defensenews.com/congress/2026/12/15/pilot-program-will-test-firefighting-drone-aircraft-at-military-bases/",
+     "source": "Defense News",
+     "dt": "2026-12-16T05:26:25+09:00",
+     "cat": "defense"
+    },
     {
      "title": "These robot chefs will take your order now",
      "link": "https://www.defensenews.com/video/2026/12/15/these-robot-chefs-will-take-your-order-now/",
@@ -207,20 +214,27 @@
      "source": "USGS",
      "dt": "2026-12-15T11:25:40.376000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "M 4.7 - 161 km ESE of Taira, Japan",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u693",
-     "source": "USGS",
-     "dt": "2026-12-15T11:19:59.892000+09:00",
-     "cat": "quake"
     }
    ]
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-16T03:58:00+09:00",
+   "updated_at": "2026-12-16T05:02:41+09:00",
    "items": [
+    {
+     "title": "自衛隊員の「私的訓練」常態化、防衛省は実態把握せず…「所属部隊の訓練物足りず」１万～数万円払い参加 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IZFJsSG9hYXlWU19XbWM0ZVd0eUdyNWhKQjRrWVdJQ1pmWkhna0xKZ081bmwxeXlWVFJOZkZUWlJFYkZIUWNUdTFrVHBrMWNMV0x3amEwYlRBNVg0MlZfdlg4TVVSd09yQW5zUHJxeEV5bXF3MjJ3emhGR0hUSFU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T05:02:41+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「私的訓練」に参加の自衛隊員「有事に備え能力高めたい」…工作員との実戦想定、緊迫の「攻防」２時間超 - 読売新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWM1ZhbGdESFg2a1h3bGxoYU1uLUl2R1VIak8zeDdpeGJsMTRFd3dSQTlOdXVyYXZwMG1pY2VtRnlpaVMxRFYyYk0tVWpwLXBkNHRXWnY5TlExVGFqVXVZOVFMN2ZXQQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T05:00:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "県申請拒否 米に抗議せず 防衛省PFAS立ち入り「前進」 - 沖縄タイムス社",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XNDlEb3RhTWRNalVVaVNSN2FiOWJwZUJIeHdmdDdTbmcyTm1uYUx3UEZuS2lEV25sZ1pGMkVZQmZXa3htQmxJXzRUc2lSbUszNkc1azJIUTQydGdCZ3c?oc=5",
@@ -416,20 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-15T19:32:00+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "報道出るまで大臣に詳細報告せず 私的「訓練」事件、陸幕長が説明 - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hLWhHbWZzSkUxeVpiNS1UMWxEaS1ZYmdYZFg0OUdNNDVDTk9BR1doWWpBZHZiUVBEdTJScm1vNUJER1AtSGwtRVlIdkFHeTdwNXRkdUpxbWRRNWxENkR0RDhHb1NHYjA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T19:30:43+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "ベトナム、対米関税撤廃で関税免除を交換 190億ドル大型案件はボーイングと<b>防衛</b>が主導",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.jp/news/f6d55005-8393-4c2a-92e9-c0ffff83c66a&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3W9Ef4j_5wfD5StU8BkVkU",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-15T19:28:56+09:00",
-     "cat": "alert"
     }
    ]
   },
