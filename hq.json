@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T07:40:02.486721+09:00",
+ "generated_at": "2026-12-16T08:10:02.702170+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-16T07:04:33+09:00",
+   "updated_at": "2026-12-16T07:54:33+09:00",
    "items": [
+    {
+     "title": "一部自衛官の「私的訓練」常態化 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rREhPQjI0NVFhMUVSLTlVSGN0OXVqRlZIZzdNdGlMT21LSkZwcS1CMXBDRHp1UDEtV3RmeENIUHJlZk9SdWhGblM4ckxUMF8z?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T07:54:33+09:00",
+     "cat": "gov"
+    },
     {
      "title": "陸自「私的訓練」で隊員死亡〉転属する隊員を歌いながら殴る蹴る…元自衛官の弁護士が体験した“暴力の儀式”「バリバリ」の実態（集英社オンライン - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vUTQ3TS1zWU5XdngyUWtHN3ktdkRhTU1LU0dRcFNRZWlzLWV1cGk4cTQ0VTNfenVTLUQ2UE9YNGdibGxWYklXdVhkbFU3akFkbWVRaVgxTUFIV1hPNnJPWk5SYVNNZlNKX2ZTSHFxcGpsLUFNNC0xMlY1Zk1Zdmc?oc=5",
@@ -259,6 +266,13 @@
     {
      "title": "「けがは自己責任」死亡した自衛官に事前誓約を要求か…「私的訓練」指導役が責任逃れの可能性も - 東京新聞",
      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yUU5qcVVVdWpBMjUtd2NxY2J2OXRGNGZKNi1wNjZNVFhPRVdhbGZOSXN0Y25uRHVyWkVneDFjZkhQSExnM1BwMG9OSmZIVExhYzc0?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T06:00:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "｢そりゃムダ遣いにしかならんわ｣どんぶり勘定しかできない防衛省の調達方式が防衛費増額を台無しにするこれだけの理由 - 東洋経済オンライン",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4ydHBUcWhPT2RtbF95UllRUWNHUlQtVTZJbU5QZ2xQX0xLdFNXd0tZaGp4T2hkSjgyZ0NFaENkQ3VDVU1ubHlYZDRHV2drT2hQVWc?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T06:00:00+09:00",
      "cat": "gov"
@@ -416,20 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-15T21:15:00+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "【解説】陸自隊員死亡、なぜ実態と違った報告に？ 「シビリアンコントロール上、課題があったのかもしれない」小泉防衛相の“詳細把握”まで約2か月半（日テレNEWS NNN） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WZUJDUzhIT2RtVEF3dUJZaU9kc0t0ZFJKZklTSXdGYjFtMVBiMDdzTEYtVmZ2RlBQeEd3OHkyekN4Z1ZWbVVyTi03d2VQLXRKNGphR0NEUzNqOV9ybW84R2laTkU1VnFnRC1GVElRX0xjai1KcmdvY3prZVJZajg?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T21:07:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊員が「私的訓練」で死亡、翌日の報告は「格闘技イベント」…小泉防衛相「率直に言って課題ある」 - 読売新聞",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Na0I0MWZ4c3plczd3OERkYnZuVElnZU05YjBxLWFIMXY2ZkFmNmltT3NyN2xfTFVNVExWTkRfNk1QcnpqZjlOVVdQUmY2RHNHczg1M0tjMHZMLUZtVE9teFdHZmp6OHlfekpRYjZrZzA3UQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T21:00:00+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -539,14 +539,28 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-16T07:00:00+09:00",
+   "updated_at": "2026-12-16T07:54:25+09:00",
    "items": [
+    {
+     "title": "イラン「米軍の海上封鎖を打破へ」 軍事当局に作戦命令 緊張高まるおそれ - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41OHp0eXQ2SHl2OGF2REdZOW1ReWI2djA5dTV3cE9yOGZ5RWVNNWljc2J4bDh4T1FjZl9NbGRuS3RWZmZjQ2VJWWZTVUt1eFNvb2VuUlBKMF9FSXlPU2owS0thdXcycmlvRXR3SW9MSFlJXzJ2?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T07:54:25+09:00",
+     "cat": "military"
+    },
     {
      "title": "＜国策と地方＞佐賀空港と米軍 「災害時や訓練で利用」議論に 是非が争点化、地元に戸惑いも 佐賀県知事選2026 - 佐賀新聞",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wMjlYLXk4cjZVQ1hvcWhpRW5TSHpnenFYMGpUQkNFZW9LU3d0SXh2QTBVRHdTV1NXVndyZWJ1Z3pmd2Q2dVhyV01nRHloMGZZbmJ4cHVB?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-16T07:00:00+09:00",
      "cat": "military"
+    },
+    {
+     "title": "Quantifind Lands DCSA Contract for AI Contractor Screening - ExecutiveGov",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeWtPbWdaQXh2a1g4NGVqOGtpSFlaUlctVGNDeWJ3amVLaWh6aE9GMW9pQW9EUXA4dzJtV1U3UnlRcXluVEdQOEhxRjRUazdWTmo3dUpJdHRuTjc1SmstY3A5SUlaSWtaX2NRek1XQzlDNzExZU04djNzckN6aUpGUjFtX0hZMDZjMU5xNzBiNExsdDNfSFBr?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-16T06:47:52+09:00",
+     "cat": "contracts"
     },
     {
      "title": "「もっと厳密な計画が必要」 イラン戦争開戦前に米軍トップがホワイトハウスに伝えた懸念とは #エキスパートトピ - Yahoo!ニュース",
@@ -689,6 +703,13 @@
      "cat": "contracts"
     },
     {
+     "title": "防衛省、米軍岩国基地の騒音度調査を基に住宅防音工事の助成区域を縮小したが…住民説明会は行わず（読売新聞オンライン） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52LWMwUzdBQ3AtQUJXRDBSeWluQUlZdGZReDRqRGNLdnhPSm9UYU9xak9Ya2MxR2xTRUZQNzJ3ZGlqTjk2UDRlRkNPa3hhX0dGR01kOXNUTlhtUnFzRTR0cXpPM3B1eEI1c0ZXN3k0b0tLcGVRZmdtalRrNGVZeHM?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-15T15:49:55+09:00",
+     "cat": "military"
+    },
+    {
      "title": "防衛省、米軍岩国基地の騒音度調査を基に住宅防音工事の助成区域を縮小したが…住民説明会は行わず - 読売新聞",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1yUTRDWnJNd2pOdTFJRUtseUFtbHFUNXE2aTU0Mi1oNUYxRGVJOHFNbXZ1TXVRNC1ScG1Cc3R1LTRNQjQ3ZU5ub0ExbV9rMEFSai0tVFZCbmtRUVF5eEtuR3ZYdk95OFMzcWs4Wi03OTlLZw?oc=5",
      "source": "GN:米軍",
@@ -729,39 +750,18 @@
      "source": "GN:米軍",
      "dt": "2026-12-15T12:59:04+09:00",
      "cat": "military"
-    },
-    {
-     "title": "岩国市の米軍岩国基地近くで住宅全焼 隣接4棟にも延焼 70代夫婦を搬送 (2026年12月15日掲載) - ライブドアニュース",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWX1FidFBYOS1fRUNZODE5dEhDd2hNc0FIYkp2cjFBNjJIQXdXMk9HaTl1aVROOXJtdmQxWEoycVRVTzJmNEhrUWVMQzg3TzZyUWdvN0RYTHRyd2R3Y0E?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-15T12:56:24+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "韓国Samsung Heavy Industries、米海軍艦艇整備資格を取得…韓国造船3社のMRO競争が本格化 - BigGo ファイナンス",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vVEpCX1lmaW9mczI4UmU2WTBVS0QyV1ZiMVRuRnR1aEJVYnctVGJSVFBVNW5nY1E1VTk2Sk9vSFhQVzJDSGhjV2JIUElaUS1oYjBKZGRmRWItVVRBRUZrdEl1ODJrUjhfbmtzZ19Oa0hOOWdX?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-15T12:26:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍の圧倒的戦力が唸る『トンネル 暗闇の中の太陽』特別映像解禁 - 映画情報どっとこむ",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA1cnVvSm1rTHJZM1REdnlzTzg5SmtRU2VJcHJRalY4SkVnMmU4Y0ozWnA2VHJsWS1wVHEtY19YemJCQXQxaFJIdzVBOC0?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-15T12:04:31+09:00",
-     "cat": "military"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-16T05:00:00+09:00",
+   "updated_at": "2026-12-16T08:00:00+09:00",
    "items": [
     {
      "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261215200039_0_VFVO53_010000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261215230030_0_VFVO53_010000.xml",
      "source": "気象庁",
-     "dt": "2026-12-16T05:00:00+09:00",
+     "dt": "2026-12-16T08:00:00+09:00",
      "cat": "jma"
     },
     {
