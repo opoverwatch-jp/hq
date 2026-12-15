@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T03:20:02.876974+09:00",
+ "generated_at": "2026-12-16T03:30:02.867291+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -11,6 +11,13 @@
      "source": "Defense News",
      "dt": "2026-12-16T03:03:17+09:00",
      "cat": "defense"
+    },
+    {
+     "title": "M 4.8 - Bonin Islands, Japan region",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dl",
+     "source": "USGS",
+     "dt": "2026-12-16T02:52:06.042000+09:00",
+     "cat": "quake"
     },
     {
      "title": "Chinese-made Wing Loong III combat drones spotted at Ethiopian air base",
@@ -207,13 +214,6 @@
      "source": "USGS",
      "dt": "2026-12-15T05:42:22.966000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "Stealth jets, robots and combat drones headline splashy Chinese air show",
-     "link": "https://www.defensenews.com/video/2026/12/14/stealth-jets-robots-and-combat-drones-headline-splashy-chinese-air-show/",
-     "source": "Defense News",
-     "dt": "2026-12-15T03:36:20+09:00",
-     "cat": "defense"
     }
    ]
   },
@@ -1085,6 +1085,20 @@
      "cat": "station"
     },
     {
+     "title": "【速報】49歳の男を別の暴行事件で逮捕 駐輪場での刺殺事件と関連か 福岡（2026年11月25日掲載）｜FBS NEWS NNN - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RSU80U2xXcUZSbmZqRzZPZTZlQWVIOEJqYzdZd1YxRGFyUTlDa3U2NDU0QVdRbEJkdUNfWjVBT1ljYi1CVkVUNGpDdHBUbmZnTzlmSFhILUk1X2VCa0RhbWlYNDNkQVJJY180T01xLWswZ3l3cTFLUVdBOWNVWHM?oc=5",
+     "source": "日テレNEWS NNN",
+     "dt": "2026-11-25T17:00:00+09:00",
+     "cat": "fleeing"
+    },
+    {
+     "title": "【画像まとめ】福岡の駐輪場で男性刺殺“男は逃走中” - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tUUJPTU1IMzhOWW5qQkF6VV9QWDdnZWhEb0tpSVFVLVk2M0lGQXBkRWpaZ3RVUmJQRE9meWw4dzY5VFEtZ2tGNGw3QThnTTZHb1ZOdFVpMjk1b2poMURQOTdVNmRTOU5tSXV4ZzUtV05VdXlHM0U5ZE5rQQ?oc=5",
+     "source": "テレ朝NEWS",
+     "dt": "2026-11-25T17:00:00+09:00",
+     "cat": "fleeing"
+    },
+    {
      "title": "福岡70代男性刺殺 男は逃走中 犯行に使ったか“刃物発見” - NCC長崎文化放送",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3cklXWmlRcHBseGJEMmxEVE4zd3RJS2FUejJobHJza1NZTEh6Mk51eHQ0S2xzQkFlRmdiOElPZ2o5R3pmYkhZaGNRN2hfWS1vQ1FNME05T20?oc=5",
      "source": "NCC長崎文化放送",
@@ -1223,20 +1237,6 @@
      "source": "Yahoo!ニュース",
      "dt": "2026-07-24T16:00:00+09:00",
      "cat": "suspicious"
-    },
-    {
-     "title": "【画像・写真】《埼玉県和光市》男子高校生を切り付ける“通り魔”発生も「事件性なし」謎の情報に住民大混乱、県警の見解は - 週刊女性PRIME",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hLWt1cnVvZDJhLTZRX1gtV1plVHdIZlFiTTBsdG91UXNQV1pXaXJMNnVXZGdhMXBvdElIc2tfOWZGbi1UQ2hWYkhhRENxUEd3Rm45LQ?oc=5",
-     "source": "週刊女性PRIME",
-     "dt": "2026-07-15T16:00:00+09:00",
-     "cat": "attack"
-    },
-    {
-     "title": "高橋一生×斎藤工×水上恒司『犯罪者』第1～3話あらすじ＆予告解禁 「通り魔事件」と「謎の奇病」が3人の男を引き合わせる - 山陽新聞",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvME1DdHZ1QVhMam01Nzc0aHI3dGN5dzlRZDM5RndkNmRFc3NzSlg4bnpHYTEyY1BxUzF4SklFYjlMblJVNmdTSmhYRDMzdVZTVnc?oc=5",
-     "source": "山陽新聞",
-     "dt": "2026-07-15T16:00:00+09:00",
-     "cat": "attack"
     }
    ]
   }
