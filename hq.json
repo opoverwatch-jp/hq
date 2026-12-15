@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T03:30:02.867291+09:00",
+ "generated_at": "2026-12-16T03:40:02.043014+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -257,6 +257,13 @@
      "cat": "gov"
     },
     {
+     "title": "Here are a few ways to translate this, depen - Pando",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://pando.life/article/4907828&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0JADqK0gGl862VaQIawarN",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-15T23:04:18+09:00",
+     "cat": "alert"
+    },
+    {
      "title": "ユーリー・イフナト・ウクライナ空軍コミュニケーション局長 - ウクルインフォルム",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.ukrinform.jp/rubric-defense/4195493-yuriifunato-kong-junkomyunikeshon-ju-zhang.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1SK4QyKrSgKXI30Qo50Zdy",
      "source": "GA:式/装備/防衛",
@@ -423,20 +430,27 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-15T19:04:59+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "“報道前から集団暴行の疑いを把握”荒井陸上幕僚長が明らかに “私的な訓練”で陸上自衛隊員死亡 小泉大臣は報道後に「格闘技イベント」ではないと把握 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9wVEN1UGJfN1c3bGpPWGprMkxGQ21LUzhGR2hiSDV3SU13VFlFdWh5UmFiNXFNLTNFR1JhU0VVY0tpUmo5eDdXSmpBdjVsWFRGX0IxLVJsMA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T18:44:23+09:00",
-     "cat": "gov"
     }
    ]
   },
   "cyber": {
    "label": "サイバー監視",
-   "updated_at": "2026-12-11T00:00:00+09:00",
+   "updated_at": "2026-12-15T00:00:00+09:00",
    "items": [
+    {
+     "title": "CVE-2026-142119: ONLYOFFICE Workspace — ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-15T00:00:00+09:00",
+     "cat": "kev"
+    },
+    {
+     "title": "CVE-2026-123903: Broadcom VMware vCenter Server — Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-15T00:00:00+09:00",
+     "cat": "kev"
+    },
     {
      "title": "CVE-2026-140097: Vite Vite — Vite Improper Encoding or Escaping of Output Vulnerability",
      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -741,20 +755,20 @@
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-16T02:00:00+09:00",
+   "updated_at": "2026-12-16T03:30:00+09:00",
    "items": [
+    {
+     "title": "震源・震度に関する情報",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261215183000_0_VXSE53_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-16T03:30:00+09:00",
+     "cat": "jma"
+    },
     {
      "title": "降灰予報（定時）",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261215170030_0_VFVO53_010000.xml",
      "source": "気象庁",
      "dt": "2026-12-16T02:00:00+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "震源・震度に関する情報",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261215094334_0_VXSE53_010000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-15T18:43:34+09:00",
      "cat": "jma"
     },
     {
@@ -1050,6 +1064,13 @@
      "cat": "arson"
     },
     {
+     "title": "雑居ビル放火、安全対策を作成 日本建築学会、「竪穴区画」推奨 - 信濃毎日新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jcEZESG8tc1BwdFNoSVRpbjc0RE93dEVyakc1TjlDSWtKeGRXOVZ2QmlscDl3QW5KaFpfMUVXSTJfMHFzbmxZcDF2NVZ0ZVRJQkx0VDNUeDRmMTZFSV9YSENkeElPeER3MTk0?oc=5",
+     "source": "信濃毎日新聞デジタル",
+     "dt": "2026-12-14T15:48:03+09:00",
+     "cat": "arson"
+    },
+    {
      "title": "雑居ビル放火、安全対策を作成 - 中国新聞デジタル",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oUWJWVlFJXzQza09tTXFscWJ2Ni1UWVlGVnd0SmtQYWNZSkFiSDEtcVkzelFtU0Q5UVFvVlNnTmxFamZJajFDa3h1SWNMQTI3T3ZKNVIwRjRJdw?oc=5",
      "source": "中国新聞デジタル",
@@ -1230,13 +1251,6 @@
      "source": "名古屋テレビ【メ～テレ】",
      "dt": "2026-08-05T16:00:00+09:00",
      "cat": "station"
-    },
-    {
-     "title": "”不審者が侵入し爆発物を仕掛けた”想定で訓練 福岡県北九州市の商業施設で実施（RKB毎日放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrMHI5T2RaOGpnT2Jsd3hJZjFSQUtuTy1YV2daYlAwd0VYZ05YWm8wODIyQ3hKUnMtX3pNWndDRWpSNUR4eFp6WjUxbVdKUDBDcEVaNk9hTE5yRVhyb3hLbHlha21fejFVNHBFZ1VYSWxkVlhJR19tcU9MUDVJejA?oc=5",
-     "source": "Yahoo!ニュース",
-     "dt": "2026-07-24T16:00:00+09:00",
-     "cat": "suspicious"
     }
    ]
   }
