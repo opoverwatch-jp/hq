@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T20:10:02.997906+09:00",
+ "generated_at": "2026-12-15T20:13:11.850485+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,217 +219,217 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-15T20:00:17.506378+09:00",
+   "updated_at": "2026-12-15T20:00:17.506253+09:00",
    "items": [
     {
-     "title": "ばら積運搬船「IPSEA COLOSSUS」が進水",
-     "link": "https://www.khi.co.jp/pressrelease/detail/20101022_1.html",
+     "title": "国内初となる発電容量１１万ｋWのガスエンジン発電所建設工事を受注",
+     "link": "https://www.khi.co.jp/pressrelease/detail/201109028_3.html",
      "source": "川崎重工",
-     "dt": "2026-12-15T20:00:17.506378+09:00",
+     "dt": "2026-12-15T20:00:17.506253+09:00",
      "cat": "corp"
     },
     {
-     "title": "ニッケル水素電池を用いた多機能電力貯蔵装置の開発について",
-     "link": "https://www.khi.co.jp/pressrelease/detail/20101026_1.html",
-     "source": "川崎重工",
-     "dt": "2026-12-15T20:00:17.506377+09:00",
+     "title": "インドNewSpace社とAIで多数のドローンを自律制御する「スウォームドローン」の共同開発・提案に向けた協業契約を締結 ～少人数で多数のドローンを一つの群れとして運用。防衛省・自衛隊向けに、少人数での運用を支える次世代防衛技術の事業化を推進～ | Terra Drone株 - Terra Drone株式会社",
+     "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5LTU5kdU00azE1SFUtZHdCVVdQOWU5MUg2cHdpek02MVE5aDZpbTV1T0U5SFBVVUFXaHI3TC05NVJzZHc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T19:35:08+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "小学校から手りゅう弾発見 自衛隊が回収 広島・福山市（2026年12月15日掲載） - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMUFRQzhXcHhGb29rMXZvM0h6N2RYRXFVSkNrY3FNUFUyemxKb01nRDVYMUxMVzlwNXRRcC1SRHZHeGFCc0QzcVk1eGVFaEtFWFUtUnVBMHFMd3cyRHdtY0d5YV9Hc0p5blZpT3lqbkFNTzllMHN3b2xoYkRiVWduX3lvd3ZiRkk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T19:32:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「サンタさーん！」 航空自衛隊美保基地で空からサンタクロース 地元の園児32人にお菓子の詰め合わせなどを届ける 鳥取県境港市（2026年12月15日掲載） - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNGJSUkNXVGw3N2M2OTFjZzg2dUVjclJwQVFRMTl4cWY3Wm9fbEJySDhTRjFFUk05cWRMdURVMGZpYVgyMkROMWlRMXFXNnJYQzZfOGNOblNoQWI4UEZFNDVTWkdoOXNRX3pySFZ4TmlVWFd2THYzWkY2WVhjc21iaDlRa1d4MjA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T19:10:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "3人死傷の自衛隊射撃場での発砲事件 被告の責任能力めぐり検察側と弁護側が真っ向から対立 「完全責任能力あった」「精神障害以外では説明がつかない」（CBCテレビ） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XTFdFSVdOYkwxX2NDSnFkMDBQRThsWGFJU3JsbElRNmpPWWMyM2hUbGFUS0VvOTNMd1kzWkNtWnpaeFVGWUVZVzN2Umw4ejhjek5LWTdCQzZaWGFzMi1PTE80QUhvbXNNeVg5U3VLdy1mODVuMTVIci1JYkU0WEU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T18:17:14+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "3人死傷の自衛隊射撃場での発砲事件 被告の責任能力めぐり検察側と弁護側が真っ向から対立 ｢完全責任能力あった｣｢精神障害以外では説明がつかない｣ | 名古屋・愛知・岐阜・三重のニュース【CBC news】 | CBC web - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50Wmo2emhhenNQODJObzdmMWNMcEFVVGZ0ZzBzemRmTU9SdXlzRlp0MGMzTFFxNkhJb3o0cWVQV2xmTzZOazdkNzFiWW9rcWVVLXhncERpTVVjUQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T18:16:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "3人死傷の自衛隊射撃場での発砲事件 被告の責任能力めぐり検察側と弁護側が真っ向から対立 ｢完全責任能力あった｣｢精神障害以外では説明がつかない｣ - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxRGRLVmtSdU1EbTlDMzNNSGt2aENOcGJPVWFJd3FpQ1pzSndLQUlCOTQzQkw4X1hWZm52TkZpWlFyV2xiNEhkQTBvV013elQ5MndTbnRWSW5UZ20ySkRB?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T18:16:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【タカオカ解説】自衛隊員死亡 小泉大臣には「格闘技イベント参加後に死亡」と報告 なぜ・どこで『報告』は変化したのか…問題点ズバリ（2026年12月15日掲載）｜YTV NEWS NNN - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX2d3OTZYXzdIMTRGMGVLdnhhUXoxUHNaUjNvUnUyM0x2VnJ4ZGFBanVTTFJfdFNSVzZ4aFhKV2M3cGltcnh1STEyYWlBcFUyejVJTl91MHNfalF4MVkyYmlmQWhQZDZSejFiN0VpZ0ZacmptajNNNm9MY3g0a3AzOWZCME9wSlE?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T17:57:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "NEC、Claude Partner Networkの正規リセラーとして、Claudeの提供から業務への定着までを一貫して支援 - ニコニコニュース",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE55T0wyYVQyeXJhdDVBa085V1plOFhpTTgwenBDNUJXT3BsTXhQZFpFZVFyaHVZcUlGajBuWkUzNnExQmZpUVEzV3FHYWtJbmkxZ1pReVVfV01saWpaNzFwVWowS3lWY0dTTGtfNjNKd0RrZmZobXRUNVk1UQ?oc=5",
+     "source": "GN:NEC",
+     "dt": "2026-12-15T17:48:23+09:00",
      "cat": "corp"
     },
     {
-     "title": "茨城県向け「川崎式ＢＫ１１７Ｃ－２型 防災ヘリコプター」を納入",
-     "link": "https://www.khi.co.jp/pressrelease/detail/20101027_1.html",
-     "source": "川崎重工",
-     "dt": "2026-12-15T20:00:17.506375+09:00",
-     "cat": "corp"
+     "title": "小学校の校庭で手りゅう弾発見 自衛隊が回収【広島県福山市】（HOME広島ホームテレビ） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FdkRvLWJBaVV5Tl9OdmVOXzlUd2ZpbHI5cTNMT2FKRl9YMFMyVEFQdGFzR1lKWWNzZ25ONVJ3YWtudGl0YjJiR252dFI1VnE1WVpBZ1lraGozZEtCX2ZCbW9JeGRKc3ZVU2tKdFF4aXJ6R0V5MU42LTczSXUxZTg?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T17:46:39+09:00",
+     "cat": "gov"
     },
     {
-     "title": "メガワット級超電導モータで国内最高出力達成 －高効率の電気推進船の実現に向けて－",
-     "link": "https://www.khi.co.jp/pressrelease/detail/20101101_1.html",
-     "source": "川崎重工",
-     "dt": "2026-12-15T20:00:17.506374+09:00",
-     "cat": "corp"
+     "title": "内倉統幕長が定例会見 「私的な訓練」参加の陸自隊員死亡、25式<b>高速滑空弾</b>の上富良野配備 ...",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://j-defense.ikaros.jp/docs/mod/006478.html&ct=ga&cd=CAIyHjUyMjVhNjlkYzFmMzJkN2U6Y28uanA6amE6SlA6Ug&usg=AOvVaw2yUbkhLV0ujNlE8n-mLFvS",
+     "source": "GA:高速滑空弾/能力向上",
+     "dt": "2026-12-15T17:45:44+09:00",
+     "cat": "alert"
     },
     {
-     "title": "Ｈ－ⅡＢロケット２号機用フェアリングを出荷",
-     "link": "https://www.khi.co.jp/pressrelease/detail/20101104_1.html",
-     "source": "川崎重工",
-     "dt": "2026-12-15T20:00:17.506372+09:00",
-     "cat": "corp"
+     "title": "【速報】自衛隊私的訓練の詳細について、陸幕長は防衛相に対し、報道後に報告したと明らかにした - 時事ドットコム",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OU0pyUHRWUThmY2FjaFpnOWFXa1JHZThVbC1odFl0Rzh3NVZ0V2haTUFxS2l0amJWOVVBb29ORTlTQzNxbWNyeUYtUzF3Q0dBQ1hqVlp4VnhJeWJqaXA2clh3N3RuZw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T17:00:00+09:00",
+     "cat": "gov"
     },
     {
-     "title": "韓国で建設機械用油圧ポンプの生産工場を拡張",
-     "link": "https://www.khi.co.jp/pressrelease/detail/20101108_1.html",
-     "source": "川崎重工",
-     "dt": "2026-12-15T20:00:17.506371+09:00",
-     "cat": "corp"
+     "title": "【速報】自衛隊私的訓練で、陸上幕僚長はシビリアンコントロールへの指摘について「重く受け止めている」と述べた - 時事ドットコム",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14bTd6RnJVV21laFI3SEZyM2VkNHBCaEd5WnBiOFluUGJiY09EZElkZ0JoZGs2ZkZYMGc0Y0NLVjg4REVJUUlVOTJNT194UHZibnM3U09JWkVJbEVEWWE0VEExdGlsQQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T16:40:00+09:00",
+     "cat": "gov"
     },
     {
-     "title": "６，２００台積み自動車運搬船「ＣＨＥＳＡＰＥＡＫＥ ＨＩＧＨＷＡＹ」の引き渡し",
-     "link": "https://www.khi.co.jp/pressrelease/detail/20101109_1.html",
-     "source": "川崎重工",
-     "dt": "2026-12-15T20:00:17.506369+09:00",
-     "cat": "corp"
+     "title": "陸幕長にも「格闘技のイベント」と報告 「私的訓練」死亡を釈明（毎日新聞） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iSlBEenVKQUhKNzFpTWdINTg4RVoyUU5fMUxTYTNydFZmUENPU01vRFBNR1laWTZVdmxPM1IyZ1RzT2oxX0RyeE55Y016TkFUMGY0NnptY3U1UDFXLXlrSlgwcTVDMFZJZlF2alAtX1V2dWdoR1JZZUJwdDRIX1k?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T16:21:59+09:00",
+     "cat": "gov"
     },
     {
-     "title": "双日と川崎重工、2012年APECサミット開催会場および海洋センター向けにガスタービン発電設備を追加受注",
-     "link": "https://www.khi.co.jp/pressrelease/detail/20101110_2.html",
-     "source": "川崎重工",
-     "dt": "2026-12-15T20:00:17.506367+09:00",
-     "cat": "corp"
+     "title": "垂直ミサイル発射装置搭載の潜水艦取得に1.3兆円 - 航空万能論GF",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://grandfleet.info/japan-related/1-3-trillion-yen-for-the-acquisition-of-submarines-equipped-with-vertical-missile-launch-systems-construction-costs-amount-to-640-billion-yen/&ct=ga&cd=CAIyHjUyMjVhNjlkYzFmMzJkN2U6Y28uanA6amE6SlA6Ug&usg=AOvVaw2kv-X-Jgmi0eRgBfqZgXny",
+     "source": "GA:高速滑空弾/能力向上",
+     "dt": "2026-12-15T16:19:11+09:00",
+     "cat": "alert"
     },
     {
-     "title": "潜水艦「けんりゅう」が進水",
-     "link": "https://www.khi.co.jp/pressrelease/detail/20101115_1.html",
-     "source": "川崎重工",
-     "dt": "2026-12-15T20:00:17.506366+09:00",
-     "cat": "corp"
+     "title": "小泉大臣 報道後に「格闘技イベント」ではないと把握 “私的な訓練”で陸上自衛隊員死亡「報告体制の課題」にも言及 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE90RmZlWFYxb2wycWtsS0dGOUpSMnJNWEtTTFAxRExkSThQVk40WERlQWVVdXFTSVFKUWlFQk81Y3N5UFpseDhNSFkybWw2MFJtajBuaTRvcw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T16:11:29+09:00",
+     "cat": "gov"
     },
     {
-     "title": "大深度石油掘削船（ドリルシップ）用「レックスペラ」６基を納入",
-     "link": "https://www.khi.co.jp/pressrelease/detail/20101124_1.html",
-     "source": "川崎重工",
-     "dt": "2026-12-15T20:00:17.506364+09:00",
-     "cat": "corp"
+     "title": "【速報】自衛隊私的訓練で、陸上幕僚長は当初「格闘技などのイベントに参加した後に死亡した」と報告を受けていたと明らかにした - 時事ドットコム",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xelI0ZzNpU0VhZ1RFdHRwLTBsREdtSlRHQVA0aEFwLTNhcXdWTFhFd2hoQURpN3BNaHVET3lENnY3bkZyalBDQVFqQ0l5bkRNcElEeE9URnAzcE00RzdSNEU5aXppZw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T16:11:00+09:00",
+     "cat": "gov"
     },
     {
-     "title": "ドリルシップ、シャトルタンカー用に「レックスペラ」を連続受注",
-     "link": "https://www.khi.co.jp/pressrelease/detail/20101129_1.html",
-     "source": "川崎重工",
-     "dt": "2026-12-15T20:00:17.506363+09:00",
-     "cat": "corp"
+     "title": "「今更言い訳しているようにしか見えない」小泉防衛大臣 自衛官死亡から2カ月半で“後出し説明連発”に批判殺到（女性自身） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9US011Ukl2cnNjSTNmUlRpZkhUTlVoTm5rZnhpaU1ka2hVN1JsQk81RmxHdUZxWUxxSFhIVmVaYm9jbExLcWctcWhfOF9oQVViU2JXQUdSTXRGM2NCeWotTVV0QXpXRTVlSkc3QTg1LWZYMDZDYV9UVVFGSE1Oa1E?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T16:10:36+09:00",
+     "cat": "gov"
     },
     {
-     "title": "航空機用一定周波数発電装置｢Ｔ－ＩＤＧ｣を次期固定翼哨戒機(Ｐ－１)量産機向けに初納入",
-     "link": "https://www.khi.co.jp/pressrelease/detail/20101130_1.html",
-     "source": "川崎重工",
-     "dt": "2026-12-15T20:00:17.506361+09:00",
-     "cat": "corp"
+     "title": "陸上自衛隊の30代隊員を懲戒処分 任務中の福岡で事故し別の隊員が重傷 鹿児島・奄美駐屯地（MBC南日本放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zb0VZRWFCUklyeXczUE9Eelh4NWJmUXNEWG9rVlJRQ01NU2VmUldxUkdaT28xeFZjUXFveUdhOVU1S0hVeUNmTm5kTzJjWHdpOVhIcEVjYXo0UXVDTFo4bnF0YnQ1Z19vbFdLT3ZpQ0ROS3pzZmMzclI1aUc2UVk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T16:06:17+09:00",
+     "cat": "gov"
     },
     {
-     "title": "ばら積運搬船「ＫＴ ＡＬＢＡＴＲＯＳＳ」の引き渡し",
-     "link": "https://www.khi.co.jp/pressrelease/detail/20101201_1.html",
-     "source": "川崎重工",
-     "dt": "2026-12-15T20:00:17.506360+09:00",
-     "cat": "corp"
+     "title": "「私的訓練」で隊員死亡…陸上自衛隊トップが会見 報告の経緯について認識は（2026年12月14日掲載） - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBSDF0d1h5NmlTNy1IbEx6ZnBTNl83TlNGTV91SnFTMGg0dXlRRVp4V2k4OFdmY1NNRjVWY0dFT0VHTndpWDhIMnpsX1ZvOEdXV3JTa0JQLXIweXU2LVV4c09jRENuNzFNY2ZObE1OcHRaX0pBWlVPaW9BajR1QQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T16:00:00+09:00",
+     "cat": "gov"
     },
     {
-     "title": "新型ホイールローダ「ＡＵＴＨＥＮＴ ５０ZV-２」を新発売",
-     "link": "https://www.khi.co.jp/pressrelease/detail/20101202_1.html",
-     "source": "川崎重工",
-     "dt": "2026-12-15T20:00:17.506358+09:00",
-     "cat": "corp"
+     "title": "自衛隊内の人権侵害にオンブズマン制度を 市民団体がオンライン署名開始 - 中日新聞Web",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA1TUNMZkRfdnM1Rl9ERjdCNXJIbWtVcUlNdl91SWtWcGhDZy1FZWhjdFZJRFBJbVJsV2hKN3lIQS1aVnJUOWxIUVZteWM4eVZ5czN1MTVnRlFlR0tDcjhfWG1iQQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T16:00:00+09:00",
+     "cat": "gov"
     },
     {
-     "title": "インド洋上天然ガス圧送設備（ガスコンプレッションモジュール）用ガスタービン駆動天然ガス圧縮機トレインを出荷",
-     "link": "https://www.khi.co.jp/pressrelease/detail/20101206_1.html",
-     "source": "川崎重工",
-     "dt": "2026-12-15T20:00:17.506357+09:00",
-     "cat": "corp"
+     "title": "【独自】ホンダ、<b>防衛装備</b>納入辞退 小型ジェット、政府が打診 - ライブドアニュース",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.livedoor.com/article/detail/33064150/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3hSE2SCfMilu_5_FVtewsx",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-15T15:57:10+09:00",
+     "cat": "alert"
     },
     {
-     "title": "２９８，０００重量トン型鉱石専用運搬船「ＢＡＯＧＡＮＧ ＳＰＩＲＩＴ」の引き渡し",
-     "link": "https://www.khi.co.jp/pressrelease/detail/20101208_1.html",
-     "source": "川崎重工",
-     "dt": "2026-12-15T20:00:17.506355+09:00",
-     "cat": "corp"
+     "title": "「すごくもったいない」“Z世代”コメンテーター 自衛官暴行死に持論…自衛隊の“イメージ汚し”懸念に「人がなくなった事件だぞ」とSNS疑問の声（女性自身） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96QTNaVTVTZjJGTmNjbGdLMkk4emRNaWw5ZEVVZzVfWkF5NmlGdUlnZEZ5VjJrcXN4MWZoeFRVUU1MUlVpT3VxbkhDRkE0TS1YWWVnb0lHTVA1QzZOMVlSc0hkQnR5SlF2RWxHYzJfOFhTcVZMTUtudEdyV3dPZms?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T15:49:20+09:00",
+     "cat": "gov"
     },
     {
-     "title": "ヴィンテージモーターサイクルが持つライディングフィールと美しさを追求したスポーツモデル「Ｗ８００」を新発売",
-     "link": "https://www.khi.co.jp/pressrelease/detail/20101224_1.html",
-     "source": "川崎重工",
-     "dt": "2026-12-15T20:00:17.506354+09:00",
-     "cat": "corp"
+     "title": "小泉防衛大臣が特別訓示 陸上自衛官の死亡事案受け（12月14日） - J ディフェンス ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zYnJoYm92SlZ5MkV1LW1TQmlRampZN1RuZk9xMjNmY3Y5M0NjLXpkUnEwdFJWZkxlbk45LTNpYS05SjVwWUtrNTlWcTZXY19xZVNyS01CdzJkUEJf?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T15:43:00+09:00",
+     "cat": "gov"
     },
     {
-     "title": "組織改正、業務執行体制の改正および人事異動（アーステクニカ）",
-     "link": "https://www.khi.co.jp/pressrelease/detail/20101224_2.html",
-     "source": "川崎重工",
-     "dt": "2026-12-15T20:00:17.506352+09:00",
-     "cat": "corp"
+     "title": "東証終値485円安 | au Webポータル",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://article.auone.jp/c1620d42-677b-4051-b91e-c97f3edd32ae&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1YgjoiF9xL3YbPgcCwbH40",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-15T15:42:58+09:00",
+     "cat": "alert"
     },
     {
-     "title": "２０１０年（平成２２年）船舶進水および竣工実績",
-     "link": "https://www.khi.co.jp/pressrelease/detail/20110105_1.html",
-     "source": "川崎重工",
-     "dt": "2026-12-15T20:00:17.506351+09:00",
-     "cat": "corp"
+     "title": "小泉防衛相 陸自隊員死亡事件 防衛省・自衛隊情報共有に課題 - NHKニュース",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JOF9xVGk4WW1ZaGtTQndHVlV5T1ZkUUpGdWc0dDUxYWFhSmJpbVVaaEp5S0U3bVV5eWZSVXNlcG1sSTU1UWtZbDZ4TGFYRzdueHlzaDlrUmRnMnQ5TWQw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T15:42:32+09:00",
+     "cat": "gov"
     },
     {
-     "title": "ばら積運搬船「ＣＡＭＢＲＩＡ ＣＯＬＯＳＳＵＳ」が進水",
-     "link": "https://www.khi.co.jp/pressrelease/detail/20110107_1.html",
-     "source": "川崎重工",
-     "dt": "2026-12-15T20:00:17.506350+09:00",
-     "cat": "corp"
+     "title": "5年で66.3兆円、<b>防衛</b>財源の詳細判明 予算改革などで16兆円 - 朝日新聞",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.asahi.com/articles/ASVDH1HTNVDHULFA00WM.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0qW_ZjtQmu-5J4hqfZG5Of",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-15T15:41:02+09:00",
+     "cat": "alert"
     },
     {
-     "title": "１８０，０００重量トン型ばら積運搬船「ＦＲＯＮＴＩＥＲ ＣＯＲＯＮＥＴ」の引き渡し",
-     "link": "https://www.khi.co.jp/pressrelease/detail/20110111_1.html",
-     "source": "川崎重工",
-     "dt": "2026-12-15T20:00:17.506348+09:00",
-     "cat": "corp"
+     "title": "ホンダ、<b>防衛装備</b>納入辞退 小型ジェット、政府が打診 中国レアアース調達懸念 - 中日BIZナビ",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://biz.chunichi.co.jp/news/article/10/135077/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3fu2ghjtU8dUYWEhtFTz3s",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-15T15:39:04+09:00",
+     "cat": "alert"
     },
     {
-     "title": "４００ｋＷ級「川崎ＭＡＧターボ」の販売を開始",
-     "link": "https://www.khi.co.jp/pressrelease/detail/20110112_1.html",
-     "source": "川崎重工",
-     "dt": "2026-12-15T20:00:17.506346+09:00",
-     "cat": "corp"
+     "title": "ライブストリーミング - NHKニュース",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TQkRzQlM3aWZOdldieTdoNHJmOGp3aTBZandBOW02Qjl3UE5MQ3pSdmlqS2JqcnR5M3VoNnk3MXBxamlEdjhqVWstS09TNzF3b1ZsN0JZZ1Q5U0s4NV8xNQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T15:30:19+09:00",
+     "cat": "gov"
     },
     {
-     "title": "米国で鉄道車両工場を拡張",
-     "link": "https://www.khi.co.jp/pressrelease/detail/20110113_1.html",
-     "source": "川崎重工",
-     "dt": "2026-12-15T20:00:17.506345+09:00",
-     "cat": "corp"
-    },
-    {
-     "title": "６，２００台積み自動車運搬船「ＣＡＰＥ ＴＯＷＮ ＨＩＧＨＷＡＹ」の引き渡し",
-     "link": "https://www.khi.co.jp/pressrelease/detail/20110117_1.html",
-     "source": "川崎重工",
-     "dt": "2026-12-15T20:00:17.506343+09:00",
-     "cat": "corp"
-    },
-    {
-     "title": "世界初、ＤＣ１５００Ｖき電線に直結する鉄道システム用地上蓄電設備の実証試験に成功",
-     "link": "https://www.khi.co.jp/pressrelease/detail/20110118_1.html",
-     "source": "川崎重工",
-     "dt": "2026-12-15T20:00:17.506342+09:00",
-     "cat": "corp"
-    },
-    {
-     "title": "双日と川崎重工、パキスタン最大規模の尿素製造設備を完工",
-     "link": "https://www.khi.co.jp/pressrelease/detail/20110120_1.html",
-     "source": "川崎重工",
-     "dt": "2026-12-15T20:00:17.506340+09:00",
-     "cat": "corp"
-    },
-    {
-     "title": "韓国石油公社向け天然ガス圧縮機を出荷",
-     "link": "https://www.khi.co.jp/pressrelease/detail/20110125_1.html",
-     "source": "川崎重工",
-     "dt": "2026-12-15T20:00:17.506339+09:00",
-     "cat": "corp"
-    },
-    {
-     "title": "「川崎式ＢＫ１１７Ｃ－２型 ドクターヘリ」を朝日航洋へ納入",
-     "link": "https://www.khi.co.jp/pressrelease/detail/20110201_1.html",
-     "source": "川崎重工",
-     "dt": "2026-12-15T20:00:17.506338+09:00",
-     "cat": "corp"
-    },
-    {
-     "title": "ベトナム向けセメント製造プラントを引き渡し",
-     "link": "https://www.khi.co.jp/pressrelease/detail/20110208_1.html",
-     "source": "川崎重工",
-     "dt": "2026-12-15T20:00:17.506336+09:00",
-     "cat": "corp"
-    },
-    {
-     "title": "「ジェットスキー」シリーズの最上級機種 「ジェットスキー ＵＬＴＲＡ ３００Ｘ」を新発売",
-     "link": "https://www.khi.co.jp/pressrelease/detail/20110209_1.html",
-     "source": "川崎重工",
-     "dt": "2026-12-15T20:00:17.506334+09:00",
-     "cat": "corp"
+     "title": "大雨から4日経っても続く“冠水” 陸上自衛隊佐賀駐屯地「排水対策施設」が要因か 佐賀空港周辺の農作物に甚大被害 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDUVJSbUFXS3pIVm94YVZDazJtRF8tOWxaSFBheGFIQ2Z5T3VVeTRrZlFoMGVSNHloVnB1UkRQZHNZZmV6a25mUUNrRlc5UW41X0wyNlNOZlE1ajBzTF9leDdGNVZlYlJnNEN4TGcxT1F5QkNYeG5sUTd4WFE2MGc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T15:29:20+09:00",
+     "cat": "gov"
     }
    ]
   },
@@ -1309,11 +1309,11 @@
      "cat": "station"
     },
     {
-     "title": "馬橋駅の刃物事件から考える｜松戸の防犯と外国人政策、「不安」を「対策」に変えるために - 選挙ドットコム",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qUG9haU9kY0MtUkFOa2ZKZnBueGhRX3FjSGRhSDFCT0k5WUU5XzdKSm1tcGs2N2dBQlA2VnVEVERfMWdfZ3pzN2tLSHdjVDRDQXZtUGJXTk5iNWdTQ2RV?oc=5",
-     "source": "選挙ドットコム",
-     "dt": "2026-10-31T16:00:00+09:00",
-     "cat": "station"
+     "title": "放火容疑、住人の男逮捕 - 広島経済新聞",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA0b1lPaTlLV1dJNUU0M1JtamlFamp1SDl5SXA1ZjVRdjVDc3EyWnFhQ1JjS0dPcHVoVkJTeTFjdXM0cFY0LXNTcUUtRUxTQnRaMFE4ZEl2QQ?oc=5",
+     "source": "広島経済新聞",
+     "dt": "2026-11-13T17:00:00+09:00",
+     "cat": "arson"
     }
    ]
   }
