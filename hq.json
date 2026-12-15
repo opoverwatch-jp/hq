@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T08:10:02.702170+09:00",
+ "generated_at": "2026-12-16T08:40:02.394112+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -539,8 +539,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-16T07:54:25+09:00",
+   "updated_at": "2026-12-16T08:09:41+09:00",
    "items": [
+    {
+     "title": "イラン「米軍の海上封鎖を打破へ」 軍事当局に作戦命令 緊張高まるおそれ（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wbkVTXzY5d3BxNk9BTmkyamNUZE1Qbm03MG1nU1AzQUdvYUZYMkRkRmp0R0FKZFBQbE5kWEk5YW81dGFPcUxsY016RkhFZDN2YXB6Sm5uc2w0NUNVSkxYREg2UjRkNjlyQ2IzSjdXdGphZzBBSzdQZkdPcVd1SjQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T08:09:41+09:00",
+     "cat": "military"
+    },
     {
      "title": "イラン「米軍の海上封鎖を打破へ」 軍事当局に作戦命令 緊張高まるおそれ - TBS NEWS DIG",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41OHp0eXQ2SHl2OGF2REdZOW1ReWI2djA5dTV3cE9yOGZ5RWVNNWljc2J4bDh4T1FjZl9NbGRuS3RWZmZjQ2VJWWZTVUt1eFNvb2VuUlBKMF9FSXlPU2owS0thdXcycmlvRXR3SW9MSFlJXzJ2?oc=5",
@@ -742,13 +749,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94MGdtSW0xaFlPYnRjWkdoSXFBSzJFQjRZV1JxV2UxVFBjazFpUTZzV3I2UmVMNVVyTlNtY3hPQ3AwNy1rWVZNTmZxRjd5S1FZdFpXd3R0MXJsUVUtdzZjcFV5TDlkcTlTUkVyTW1sdExmdkxDelpVMWJnaEV0MVE?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-15T13:01:46+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍関係者の現行犯逮捕相次ぐ 酒気帯びや窃盗 - QAB 琉球朝日放送",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2MXFMUFdqLWVfZ3ZzUll4MjB6MUNYREVaWl9aajdHelEwQUh5MXdOc3g5RWxGcFRlUHhkS2g0U21Ec2JJS1JFaHl2UHFvOUJkYnNDQ1hZUk04dw?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-15T12:59:04+09:00",
      "cat": "military"
     }
    ]
