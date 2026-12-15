@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-15T15:40:02.038159+09:00",
+ "generated_at": "2026-12-15T15:50:02.544119+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-15T11:54:13.684000+09:00",
+   "updated_at": "2026-12-15T15:21:57.042000+09:00",
    "items": [
+    {
+     "title": "M 5.3 - 52 km ENE of Ossora, Russia",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a3",
+     "source": "USGS",
+     "dt": "2026-12-15T15:21:57.042000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 4.8 - 68 km E of Ossora, Russia",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u699",
@@ -207,13 +214,6 @@
      "source": "BBC World",
      "dt": "2026-12-14T18:52:37+09:00",
      "cat": "incident"
-    },
-    {
-     "title": "M 4.8 - Carlsberg Ridge",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63t",
-     "source": "USGS",
-     "dt": "2026-12-14T18:00:38.951000+09:00",
-     "cat": "quake"
     }
    ]
   },
@@ -1267,6 +1267,13 @@
      "cat": "fleeing"
     },
     {
+     "title": "武装集団がスーパーに立てこもり 複数人が人質に 南米コロンビア - KAB 熊本朝日放送",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMUkx3WVpJR1RBcndNR2xoNjZvQko5M1ZUbFZRdl9pUzEzLTBTTDU2aVR1TjY3TjhoTFMzS21xRTc0UE16R1Q1eWJsSEJrWWM4Qmc3N19B?oc=5",
+     "source": "KAB 熊本朝日放送",
+     "dt": "2026-11-25T17:00:00+09:00",
+     "cat": "barricade"
+    },
+    {
      "title": "日本最北の繁華街「３・６街」 保険金目的でビル放火した罪 53歳男が起訴内容認める 旭川地裁 - Infoseek",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRZ2JITVU0U1dtZldnT01UYUV1TXZsNkh1djVzTmp0MkVlNlctT192Q2ZQTV9RNDBuOFRrODJJdVVtUEwzcXRib3BmTndwVnNBYTdkNjFuR29CcTV0TWhXemN6eEFDR2JPdHE2b9IBckFVX3lxTFBleHBEc21rUDdTZGV5eWRpaGQzYlExcVdKcHUwX3dpMHFZbk9WMzVLN1RaallkMm1xd0RRdU9kR0JqbGY0T3Q5dGZOeHlyWE5tZTQ0eEF4UkNwdmVvWGxPOFg3NUhxS0pTNXJvN25RSjk2Zw?oc=5",
      "source": "Infoseek",
@@ -1307,13 +1314,6 @@
      "source": "TBS NEWS DIG",
      "dt": "2026-10-20T16:00:00+09:00",
      "cat": "station"
-    },
-    {
-     "title": "フランスで全国規模のデモに乗じ、破壊行為や略奪横行…中部リモージュでは市庁舎が放火され大部分焼失 - 読売新聞",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FOUU3alluSHF1b1gxcHhvUi1aZVNwSWZVcTZnSURPNVJjeWVkcEl3bTl4TEl1VE1ZaklGYVFRQTByVE82eVEyekV4Wmg1dVh5cTdJTjU1NGdpbHB3QmVEbWVn?oc=5",
-     "source": "読売新聞",
-     "dt": "2026-10-18T16:00:00+09:00",
-     "cat": "arson"
     }
    ]
   }
