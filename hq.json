@@ -1,10 +1,24 @@
 {
- "generated_at": "2026-12-15T18:50:02.705509+09:00",
+ "generated_at": "2026-12-15T19:00:03.767747+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-15T17:52:47+09:00",
+   "updated_at": "2026-12-15T18:43:30+09:00",
    "items": [
+    {
+     "title": "Four European nations order Patriot interceptors worth $2.6 billion made in Bavaria",
+     "link": "https://www.defensenews.com/global/europe/2026/12/15/four-european-nations-order-patriot-interceptors-worth-2-6-billion-made-in-bavaria/",
+     "source": "Defense News",
+     "dt": "2026-12-15T18:43:30+09:00",
+     "cat": "defense"
+    },
+    {
+     "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+     "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-15T18:27:30+09:00",
+     "cat": "cyber"
+    },
     {
      "title": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
      "link": "https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses/",
@@ -25,6 +39,13 @@
      "source": "BBC World",
      "dt": "2026-12-15T16:53:41+09:00",
      "cat": "incident"
+    },
+    {
+     "title": "M 4.6 - 97 km WSW of Abra Pampa, Argentina",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a6",
+     "source": "USGS",
+     "dt": "2026-12-15T15:43:48.868000+09:00",
+     "cat": "quake"
     },
     {
      "title": "M 5.3 - 52 km ENE of Ossora, Russia",
@@ -193,27 +214,6 @@
      "source": "The Hacker News",
      "dt": "2026-12-14T22:16:08+09:00",
      "cat": "cyber"
-    },
-    {
-     "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
-     "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "dt": "2026-12-14T21:38:03+09:00",
-     "cat": "incident"
-    },
-    {
-     "title": "China shows stealth jets, copters, drones at in-your-face air show for the world",
-     "link": "https://www.defensenews.com/global/asia-pacific/2026/12/14/china-shows-stealth-jets-copters-drones-at-in-your-face-air-show-for-the-world/",
-     "source": "Defense News",
-     "dt": "2026-12-14T20:34:35+09:00",
-     "cat": "defense"
-    },
-    {
-     "title": "M 4.6 - 31 km NNW of Bima, Indonesia",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u642",
-     "source": "USGS",
-     "dt": "2026-12-14T20:06:45.530000+09:00",
-     "cat": "quake"
     }
    ]
   },
