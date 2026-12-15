@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-16T03:10:02.596473+09:00",
+ "generated_at": "2026-12-16T03:20:02.876974+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-16T01:43:53+09:00",
+   "updated_at": "2026-12-16T03:03:17+09:00",
    "items": [
+    {
+     "title": "Automatic draft registration set to begin",
+     "link": "https://www.defensenews.com/video/2026/12/15/automatic-draft-registration-set-to-begin/",
+     "source": "Defense News",
+     "dt": "2026-12-16T03:03:17+09:00",
+     "cat": "defense"
+    },
     {
      "title": "Chinese-made Wing Loong III combat drones spotted at Ethiopian air base",
      "link": "https://www.defensenews.com/global/asia-pacific/2026/12/15/chinese-made-wing-loong-iii-combat-drones-spotted-at-ethiopian-air-base/",
@@ -207,13 +214,6 @@
      "source": "Defense News",
      "dt": "2026-12-15T03:36:20+09:00",
      "cat": "defense"
-    },
-    {
-     "title": "Satellite images reveal scale of Serbia blast damage",
-     "link": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "dt": "2026-12-15T03:07:22+09:00",
-     "cat": "incident"
     }
    ]
   },
