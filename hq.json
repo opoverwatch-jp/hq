@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T05:40:02.308173+09:00",
+ "generated_at": "2026-12-16T05:50:02.265766+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -18,6 +18,13 @@
      "source": "Defense News",
      "dt": "2026-12-16T04:57:25+09:00",
      "cat": "defense"
+    },
+    {
+     "title": "M 4.6 - 140 km NW of Tobelo, Indonesia",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e5",
+     "source": "USGS",
+     "dt": "2026-12-16T04:23:08.421000+09:00",
+     "cat": "quake"
     },
     {
      "title": "M 5.3 - 24 km NW of Norsup, Vanuatu",
@@ -206,13 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u699",
      "source": "USGS",
      "dt": "2026-12-15T11:54:13.684000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.7 - 14 km W of Sarangani, Philippines",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u694",
-     "source": "USGS",
-     "dt": "2026-12-15T11:25:40.376000+09:00",
      "cat": "quake"
     }
    ]
