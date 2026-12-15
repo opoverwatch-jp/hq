@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-15T22:20:02.692860+09:00",
+ "generated_at": "2026-12-15T22:30:03.352471+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-15T20:15:07+09:00",
+   "updated_at": "2026-12-15T21:35:00+09:00",
    "items": [
+    {
+     "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+     "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-15T21:35:00+09:00",
+     "cat": "cyber"
+    },
     {
      "title": "Massive search operation after mine explosion in West Bengal",
      "link": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
@@ -206,13 +213,6 @@
      "link": "https://www.defensenews.com/video/2026/12/14/more-critical-supplies-faster-a-conversation-with-the-army-material-command/",
      "source": "Defense News",
      "dt": "2026-12-14T23:07:35+09:00",
-     "cat": "defense"
-    },
-    {
-     "title": "Global arms makers notch record sales | Defense Dollars",
-     "link": "https://www.defensenews.com/video/2026/12/14/global-arms-makers-notch-record-sales-defense-dollars/",
-     "source": "Defense News",
-     "dt": "2026-12-14T23:06:47+09:00",
      "cat": "defense"
     }
    ]
