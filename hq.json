@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-16T01:40:02.717774+09:00",
+ "generated_at": "2026-12-16T02:00:03.157066+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-16T01:12:29+09:00",
+   "updated_at": "2026-12-16T01:43:53+09:00",
    "items": [
+    {
+     "title": "Chinese-made Wing Loong III combat drones spotted at Ethiopian air base",
+     "link": "https://www.defensenews.com/global/asia-pacific/2026/12/15/chinese-made-wing-loong-iii-combat-drones-spotted-at-ethiopian-air-base/",
+     "source": "Defense News",
+     "dt": "2026-12-16T01:43:53+09:00",
+     "cat": "defense"
+    },
     {
      "title": "South Korea considers new military command amid wartime control talks with US",
      "link": "https://www.defensenews.com/pentagon/2026/12/15/south-korea-considers-new-military-command-amid-wartime-control-talks-with-us/",
@@ -207,13 +214,6 @@
      "source": "Defense News",
      "dt": "2026-12-15T02:06:04+09:00",
      "cat": "defense"
-    },
-    {
-     "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-     "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-     "source": "The Hacker News",
-     "dt": "2026-12-15T01:52:05+09:00",
-     "cat": "cyber"
     }
    ]
   },
@@ -1134,6 +1134,13 @@
      "cat": "school"
     },
     {
+     "title": "米首都ワシントンの住宅街で5人死傷の銃撃 容疑者は立てこもり死亡 - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0QnV0S3JuUWVHVjlzNHZZSDcxZng3Q0RJeWI3TEpldzdRTk1DcXpZaklIM0FaZVRkLXhtdWpHUE5nY3Q3eWRrTFduMVpYRG1Hd3BvTG9QN1BycmhRamZMdmxaMkFwcmtvdHF4ZElxNWFGVi03N2swUEVR?oc=5",
+     "source": "テレ朝NEWS",
+     "dt": "2026-11-13T17:00:00+09:00",
+     "cat": "barricade"
+    },
+    {
      "title": "放火容疑、住人の男逮捕 - 広島経済新聞",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA0b1lPaTlLV1dJNUU0M1JtamlFamp1SDl5SXA1ZjVRdjVDc3EyWnFhQ1JjS0dPcHVoVkJTeTFjdXM0cFY0LXNTcUUtRUxTQnRaMFE4ZEl2QQ?oc=5",
      "source": "広島経済新聞",
@@ -1230,13 +1237,6 @@
      "source": "TBS NEWS DIG",
      "dt": "2025-12-20T17:00:00+09:00",
      "cat": "arson"
-    },
-    {
-     "title": "京王線無差別刺傷 「ジョーカー」男きょう被告人質問 - 産経ニュース",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PZmpYVXZVWXp4V2dlTGdQMUpGWExwclVMUkxDWlRvZ2RTWFRNZzVNeXlUdFczNEtrTzItMG1XNXpOb1FOU3czVnpuV2hSLVB2cnRtdV81YkNrczVST0ZnR2xCUXh1QXFndmo4Sm5RSndzTUFMWHc?oc=5",
-     "source": "産経ニュース",
-     "dt": "2023-07-18T16:00:00+09:00",
-     "cat": "attack"
     }
    ]
   }
