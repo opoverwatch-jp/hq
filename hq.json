@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-16T04:10:02.687175+09:00",
+ "generated_at": "2026-12-16T04:40:02.377325+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-16T03:03:17+09:00",
+   "updated_at": "2026-12-16T04:12:27.705000+09:00",
    "items": [
+    {
+     "title": "M 5.3 - 24 km NW of Norsup, Vanuatu",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e1",
+     "source": "USGS",
+     "dt": "2026-12-16T04:12:27.705000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "Automatic draft registration set to begin",
      "link": "https://www.defensenews.com/video/2026/12/15/automatic-draft-registration-set-to-begin/",
@@ -207,25 +214,32 @@
      "source": "USGS",
      "dt": "2026-12-15T06:54:24.490000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "Government funding bill includes $27B boost for military",
-     "link": "https://www.defensenews.com/pentagon/2026/12/14/government-funding-bill-includes-27b-boost-for-military/",
-     "source": "Defense News",
-     "dt": "2026-12-15T06:14:50+09:00",
-     "cat": "defense"
     }
    ]
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-16T01:34:09+09:00",
+   "updated_at": "2026-12-16T03:58:00+09:00",
    "items": [
+    {
+     "title": "県申請拒否 米に抗議せず 防衛省PFAS立ち入り「前進」 - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XNDlEb3RhTWRNalVVaVNSN2FiOWJwZUJIeHdmdDdTbmcyTm1uYUx3UEZuS2lEV25sZ1pGMkVZQmZXa3htQmxJXzRUc2lSbUszNkc1azJIUTQydGdCZ3c?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T03:58:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "テラドローン、迎撃ドローンの国内量産体制を強化、重要通信機器の国産化を実現 - PR TIMES",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://prtimes.jp/main/html/rd/p/000000472.000020194.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1m1uvG3eiX1R51TqTQ6D4F",
      "source": "GA:式/装備/防衛",
      "dt": "2026-12-16T01:34:09+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "画像 | なぜ陸自の戦闘車両はクーラーすら搭載できなかったのか､自衛隊のあまりにもお粗末な ...",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://toyokeizai.net/articles/photo/965733%3Fpn%3D4&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1CeOWwcLyMQCH0ekdXbCm0",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-16T01:11:49+09:00",
      "cat": "alert"
     },
     {
@@ -416,20 +430,6 @@
      "source": "GA:式/装備/防衛",
      "dt": "2026-12-15T19:28:56+09:00",
      "cat": "alert"
-    },
-    {
-     "title": "「私的訓練」小泉大臣が知ったのは2カ月半後の報道「隠蔽とは全く違う」 20代陸上自衛隊員死亡 防衛省・自衛隊の全員調査へ - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGc3hFTnVFTjZ1cncxUVp3eTRqZVVPV3lJWE82ME1zNnhNUHItOHpMQ1pnQkRuZTlCM0dJZzhLUFYzcG9EMVNIdGRGNWYxSVQwY0YydFUyUFBFR3oyZUc3aE5DU0djd1pTOF8zOWlQMHZQVmRVWVBwSVgzendhTWM?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T19:25:30+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「サンタさーん！」 航空自衛隊美保基地で空からサンタクロース 地元の園児32人にお菓子の詰め合わせなどを届ける 鳥取県境港市（2026年12月15日掲載） - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNGJSUkNXVGw3N2M2OTFjZzg2dUVjclJwQVFRMTl4cWY3Wm9fbEJySDhTRjFFUk05cWRMdURVMGZpYVgyMkROMWlRMXFXNnJYQzZfOGNOblNoQWI4UEZFNDVTWkdoOXNRX3pySFZ4TmlVWFd2THYzWkY2WVhjc21iaDlRa1d4MjA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T19:10:00+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -539,8 +539,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-16T03:48:12+09:00",
+   "updated_at": "2026-12-16T03:59:00+09:00",
    "items": [
+    {
+     "title": "［不安消えぬ空 オスプレイ名護墜落10年］（下） 米軍優先 市長も排除 状況把握できず 不信募る 稲嶺進さん（81） - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05ay10NmVRandhcS10bmZ3aWNsMXhqNWM1em85bjloc2RvZ1ZtM2hUM193X0QtaGpIUXd2TDBkZWU0ekZIQ0JBMVlnUEJYbEg1T0lvZG5XcHUtRUNWWVE?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T03:59:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "DIU awards Hermeus $921 million for high-speed aircraft work - Breaking Defense",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZlBFMTltWndDblVZNENfZ0VRQ0FacU9NOTRlZjBYMzhJMm1HU0piaWhPRGdOMU9veDgxMGo1WHFnWDVWVkt5dG0tS0ZWTEk1ZTdiWnF1bGRHMGxJREI1cUFJbFRUUmNIdTFRR08xRjZsYUV2a2tnUFhsMWZkRWl1WnBsMWRETzBVajdpN3g1amVScnRuWVZtMVR2WEI?oc=5",
@@ -742,13 +749,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ta3NPcUIwSFdNWHRxb1RndG5IVFBybGFHaGlOR3UwM0FxYzUwSkl2ZTM5TkpWS01hY1U1TVg4Ql9CRHlUc0dlbmdDcmxfbmFSNWpaLVpmNWlDU3Zyb1NDeUkyX0h5OE5ERUFxaDFYV2k2NGZSU3pGQ3hiZURkQWc?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-15T11:54:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍岩国基地周辺 防音工事助成区域縮小へ 対象世帯１．８万→４８００に 和木町、交付金対象外に 段階的削減へ - 47NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9EVWE1NWF1OUROU1N6ODQxOGRmejZWdXF4bDhIYjdfdVJTTEN0eDJXSlZKVFhweW5WNEZBbVY3U1c5S1pFbE5pQWM5TQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-15T11:13:00+09:00",
      "cat": "military"
     }
    ]
