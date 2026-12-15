@@ -1,10 +1,24 @@
 {
- "generated_at": "2026-12-15T23:40:02.674991+09:00",
+ "generated_at": "2026-12-15T23:50:02.664667+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-15T22:11:51.274000+09:00",
+   "updated_at": "2026-12-15T23:27:17+09:00",
    "items": [
+    {
+     "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+     "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-15T23:27:17+09:00",
+     "cat": "cyber"
+    },
+    {
+     "title": "M 5.2 - South Sandwich Islands region",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bw",
+     "source": "USGS",
+     "dt": "2026-12-15T23:11:57.536000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 4.9 - 3 km WNW of Nuing, Philippines",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6br",
@@ -199,20 +213,6 @@
      "link": "https://www.defensenews.com/industry/techwatch/2026/12/14/buzz-off-us-army-wants-uniforms-to-repel-insects/",
      "source": "Defense News",
      "dt": "2026-12-15T00:56:37+09:00",
-     "cat": "defense"
-    },
-    {
-     "title": "M 5.2 - 103 km SE of Vilyuchinsk, Russia",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u64g",
-     "source": "USGS",
-     "dt": "2026-12-14T23:53:24.640000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "Pay increases coming for troops? | Defense News Weekly Full Episode 12.15.26",
-     "link": "https://www.defensenews.com/video/2026/12/14/pay-increases-coming-for-troops-defense-news-weekly-full-episode-12-15-26/",
-     "source": "Defense News",
-     "dt": "2026-12-14T23:07:53+09:00",
      "cat": "defense"
     }
    ]
