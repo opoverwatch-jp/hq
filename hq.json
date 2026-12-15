@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-15T20:13:11.850485+09:00",
+ "generated_at": "2026-12-15T20:50:02.802310+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-15T18:43:30+09:00",
+   "updated_at": "2026-12-15T20:15:07+09:00",
    "items": [
+    {
+     "title": "Massive search operation after mine explosion in West Bengal",
+     "link": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "dt": "2026-12-15T20:15:07+09:00",
+     "cat": "incident"
+    },
     {
      "title": "Four European nations order Patriot interceptors worth $2.6 billion made in Bavaria",
      "link": "https://www.defensenews.com/global/europe/2026/12/15/four-european-nations-order-patriot-interceptors-worth-2-6-billion-made-in-bavaria/",
@@ -207,26 +214,26 @@
      "source": "The Hacker News",
      "dt": "2026-12-14T22:16:33+09:00",
      "cat": "cyber"
-    },
-    {
-     "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-     "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-     "source": "The Hacker News",
-     "dt": "2026-12-14T22:16:08+09:00",
-     "cat": "cyber"
     }
    ]
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-15T20:00:17.506253+09:00",
+   "updated_at": "2026-12-15T20:30:16.901944+09:00",
    "items": [
     {
      "title": "国内初となる発電容量１１万ｋWのガスエンジン発電所建設工事を受注",
      "link": "https://www.khi.co.jp/pressrelease/detail/201109028_3.html",
      "source": "川崎重工",
-     "dt": "2026-12-15T20:00:17.506253+09:00",
+     "dt": "2026-12-15T20:30:16.901944+09:00",
      "cat": "corp"
+    },
+    {
+     "title": "自衛官死亡は「異様」高市首相と小泉防衛相は指導力発揮を、国民・玉木代表「報道がなければ…」（日刊スポーツ） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MUGJpbGFndnpDenFRSW9GbVpvU1loa3BEVEttQmpRZEc4WWZpeWxudDNNd2ZLQWhlWFpWMHpPYkNuT08zTDF3dFNmeVdEekVSOWd6bjFrclJTVnNINS1MVldsck1ISUwxc0pNQ1F1c3pxMDhKWGxhTVhNbjdyYVU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T19:43:36+09:00",
+     "cat": "gov"
     },
     {
      "title": "インドNewSpace社とAIで多数のドローンを自律制御する「スウォームドローン」の共同開発・提案に向けた協業契約を締結 ～少人数で多数のドローンを一つの群れとして運用。防衛省・自衛隊向けに、少人数での運用を支える次世代防衛技術の事業化を推進～ | Terra Drone株 - Terra Drone株式会社",
@@ -247,6 +254,13 @@
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNGJSUkNXVGw3N2M2OTFjZzg2dUVjclJwQVFRMTl4cWY3Wm9fbEJySDhTRjFFUk05cWRMdURVMGZpYVgyMkROMWlRMXFXNnJYQzZfOGNOblNoQWI4UEZFNDVTWkdoOXNRX3pySFZ4TmlVWFd2THYzWkY2WVhjc21iaDlRa1d4MjA?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-15T19:10:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "“報道前から集団暴行の疑いを把握”荒井陸上幕僚長が明らかに “私的な訓練”で陸上自衛隊員死亡 小泉大臣は報道後に「格闘技イベント」ではないと把握（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oRlBwbjllLTZTM2M4bzRwX3FNbkRRd09odkdtcV9CQnNBa3UtWGVtQzRScHBkU3Y2dTE2R0FDREVfUWIxcDAtQW9POVVKZFNlWFg2eE5SWmtHcUN1b1Myc0U3TzhqcFJ3WVo3cmlkRjlwVXhQU1JCYkJXeU9GUlU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T18:39:06+09:00",
      "cat": "gov"
     },
     {
@@ -271,10 +285,24 @@
      "cat": "gov"
     },
     {
+     "title": "小泉進次郎防衛大臣「報道によって、格闘技イベントではないと知った…」2か月以上経って、報道きっかけで事実把握…男性隊員の死因「病死などではなく、他の疑いがありうる」【私的訓練・陸上自衛隊員死亡事件】（ＳＢＣ信越放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15R0RzSVdZazgxbS04WXlzd3VGMkJySGQ3ZFNFUjFjblltM211a0dCMVdKeUFscUk2Nmd1M253QklpOV95bGZmMy1tN08xWWl1LVJneHN1Wmp2bDJ0U04tdjJvWmJNUUVjV1NBNWd3TEJMRDg1NE54RVVpMmVTbTQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T18:08:13+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "【タカオカ解説】自衛隊員死亡 小泉大臣には「格闘技イベント参加後に死亡」と報告 なぜ・どこで『報告』は変化したのか…問題点ズバリ（2026年12月15日掲載）｜YTV NEWS NNN - 日テレNEWS NNN",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX2d3OTZYXzdIMTRGMGVLdnhhUXoxUHNaUjNvUnUyM0x2VnJ4ZGFBanVTTFJfdFNSVzZ4aFhKV2M3cGltcnh1STEyYWlBcFUyejVJTl91MHNfalF4MVkyYmlmQWhQZDZSejFiN0VpZ0ZacmptajNNNm9MY3g0a3AzOWZCME9wSlE?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-15T17:57:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「格闘技イベント参加後に死亡」報告体制を疑問視する声も 報道で内容把握か問われた幕僚長「お答えを差し控え…」 “私的な訓練”で陸上自衛隊員死亡（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mUTV3OXJPdVdtN1NkdEtHRnRFWm9VdE91enJJWlk1RFJTWUFMQ0dTRWxTODhBZThQYzFaT3dDZFY1UGdyWXloakZsZjVpNV9ycldZbGZDWFNWWUNRYVFLeV9WWGtwQUZqcWdfTU1qN1ZPTGhRZTFxdS03N25EdG8?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T17:55:12+09:00",
      "cat": "gov"
     },
     {
@@ -401,34 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JOF9xVGk4WW1ZaGtTQndHVlV5T1ZkUUpGdWc0dDUxYWFhSmJpbVVaaEp5S0U3bVV5eWZSVXNlcG1sSTU1UWtZbDZ4TGFYRzdueHlzaDlrUmRnMnQ5TWQw?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-15T15:42:32+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "5年で66.3兆円、<b>防衛</b>財源の詳細判明 予算改革などで16兆円 - 朝日新聞",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.asahi.com/articles/ASVDH1HTNVDHULFA00WM.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0qW_ZjtQmu-5J4hqfZG5Of",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-15T15:41:02+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "ホンダ、<b>防衛装備</b>納入辞退 小型ジェット、政府が打診 中国レアアース調達懸念 - 中日BIZナビ",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://biz.chunichi.co.jp/news/article/10/135077/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3fu2ghjtU8dUYWEhtFTz3s",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-15T15:39:04+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "ライブストリーミング - NHKニュース",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TQkRzQlM3aWZOdldieTdoNHJmOGp3aTBZandBOW02Qjl3UE5MQ3pSdmlqS2JqcnR5M3VoNnk3MXBxamlEdjhqVWstS09TNzF3b1ZsN0JZZ1Q5U0s4NV8xNQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T15:30:19+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "大雨から4日経っても続く“冠水” 陸上自衛隊佐賀駐屯地「排水対策施設」が要因か 佐賀空港周辺の農作物に甚大被害 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDUVJSbUFXS3pIVm94YVZDazJtRF8tOWxaSFBheGFIQ2Z5T3VVeTRrZlFoMGVSNHloVnB1UkRQZHNZZmV6a25mUUNrRlc5UW41X0wyNlNOZlE1ajBzTF9leDdGNVZlYlJnNEN4TGcxT1F5QkNYeG5sUTd4WFE2MGc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T15:29:20+09:00",
      "cat": "gov"
     }
    ]
