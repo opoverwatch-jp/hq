@@ -10,6 +10,7 @@ import base64
 import hashlib
 import json
 import os
+import re
 import sys
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -62,6 +63,28 @@ def parse_date(v):
     return d.astimezone(JST).isoformat()
 
 
+def url_date(link):
+    """Publication date embedded in a URL path, e.g.
+    /pressrelease/detail/20101022_1.html or /news/2026/12/15/x.
+    Returns JST isoformat or ''. Future dates are ignored (they are
+    usually event dates, not publication dates)."""
+    if not link:
+        return ""
+    m = (re.search(r"/(20\d{2})(\d{2})(\d{2})(?:[_\-./]|$)", link)
+         or re.search(r"/(20\d{2})/(\d{2})/(\d{2})/", link)
+         or re.search(r"[-_](20\d{2})(\d{2})(\d{2})[-_.]", link))
+    if not m:
+        return ""
+    try:
+        d = datetime(int(m.group(1)), int(m.group(2)), int(m.group(3)),
+                     tzinfo=JST)
+    except ValueError:
+        return ""
+    if d > datetime.now(JST) + timedelta(days=1):
+        return ""
+    return d.isoformat()
+
+
 def read_items(bot_dir, days=2):
     now = datetime.now(JST)
     items = []
@@ -81,12 +104,15 @@ def read_items(bot_dir, days=2):
             title = it.get("title_ja") or it.get("title") or ""
             if not title:
                 continue
-            dt = it.get("dt") or parse_date(it.get("date", "")) or it.get("found_at") or ""
+            # real publication date: feed date, else date embedded in URL
+            # (page-watch items have no date field; without this, old
+            # archive links re-surfaced by a bot look brand new)
+            pub = parse_date(it.get("date", "")) or url_date(it.get("link", ""))
             # drop stale items whose real publication date is old
             # (e.g. company press-release feeds re-surfacing old releases)
-            pub = parse_date(it.get("date", ""))
             if pub and pub < (now - timedelta(days=30)).isoformat():
                 continue
+            dt = it.get("dt") or pub or it.get("found_at") or ""
             items.append({
                 "title": title,
                 "link": it.get("link", ""),
