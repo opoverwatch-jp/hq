@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T07:10:02.890864+09:00",
+ "generated_at": "2026-12-16T07:40:02.486721+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-16T06:05:45+09:00",
+   "updated_at": "2026-12-16T07:04:33+09:00",
    "items": [
+    {
+     "title": "陸自「私的訓練」で隊員死亡〉転属する隊員を歌いながら殴る蹴る…元自衛官の弁護士が体験した“暴力の儀式”「バリバリ」の実態（集英社オンライン - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vUTQ3TS1zWU5XdngyUWtHN3ktdkRhTU1LU0dRcFNRZWlzLWV1cGk4cTQ0VTNfenVTLUQ2UE9YNGdibGxWYklXdVhkbFU3akFkbWVRaVgxTUFIV1hPNnJPWk5SYVNNZlNKX2ZTSHFxcGpsLUFNNC0xMlY1Zk1Zdmc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T07:04:33+09:00",
+     "cat": "gov"
+    },
     {
      "title": "「そりゃムダ遣いにしかならんわ」どんぶり勘定しかできない防衛省の調達方式が防衛費増額を台無しにするこれだけの理由 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNc1hnUUpTZkJDam9waGh6ZmJwcXFZWTBvN00wS2REd1oxaXozZV9QR3ZUTFFvNFc4aUQ4X2w1NFBhZTEyYVhXN0Y3bHhtT3F6NUhoOHBLOUpmdUV0VTE0UWlDWUpOR0N3azBBUlBTcEdwelduWmtuQjlzcnUzYms?oc=5",
@@ -423,13 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-15T21:00:00+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "なぜ「格闘技イベント」と小泉大臣に報告?陸自トップ「第一報そのまま」自衛隊“私的訓練”で隊員死亡、特別防衛監察へ【Nスタ解説】（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LbDNzMTBNb3VXS3ZFWXdmUUlGRURWMU5QUFBaUnYxZ2h6bUVQLXVoXzdLemExYWtZUjZUZl9DQlMyaFBNdkotT2dadVRYeExjQmhMbW42S1d6Tlo4cmswckdrZ3RRUl9XOVFhY3d4NG1kclJyQkhhOUtySk14STQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T20:55:25+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -539,8 +539,22 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-16T03:59:00+09:00",
+   "updated_at": "2026-12-16T07:00:00+09:00",
    "items": [
+    {
+     "title": "＜国策と地方＞佐賀空港と米軍 「災害時や訓練で利用」議論に 是非が争点化、地元に戸惑いも 佐賀県知事選2026 - 佐賀新聞",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wMjlYLXk4cjZVQ1hvcWhpRW5TSHpnenFYMGpUQkNFZW9LU3d0SXh2QTBVRHdTV1NXVndyZWJ1Z3pmd2Q2dVhyV01nRHloMGZZbmJ4cHVB?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T07:00:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "「もっと厳密な計画が必要」 イラン戦争開戦前に米軍トップがホワイトハウスに伝えた懸念とは #エキスパートトピ - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVWJja1hRaE4yWk5rMUxWZFFuWEF4eGJYWWRqV3hfb0hscFVBdVNQc0FTNWJqWjJ2azNsZTBMOFpYa2RHcnBkU2gtU3BzUXdCZmVKYVI4ZkRsREpFNllEbmR3dDUxQzNEbHU0cjc4Y2l5NG0yamxtWlJvLVFvWmFQaWhLZS03M2pi?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T06:33:31+09:00",
+     "cat": "military"
+    },
     {
      "title": "［不安消えぬ空 オスプレイ名護墜落10年］（下） 米軍優先 市長も排除 状況把握できず 不信募る 稲嶺進さん（81） - 沖縄タイムス社",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05ay10NmVRandhcS10bmZ3aWNsMXhqNWM1em85bjloc2RvZ1ZtM2hUM193X0QtaGpIUXd2TDBkZWU0ekZIQ0JBMVlnUEJYbEg1T0lvZG5XcHUtRUNWWVE?oc=5",
@@ -735,20 +749,6 @@
      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA1cnVvSm1rTHJZM1REdnlzTzg5SmtRU2VJcHJRalY4SkVnMmU4Y0ozWnA2VHJsWS1wVHEtY19YemJCQXQxaFJIdzVBOC0?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-15T12:04:31+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "岩国市の米軍岩国基地近くで住宅全焼　隣接4棟にも延焼　70代夫婦を搬送 - Infoseek",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uNlZjRGZpZGdaSUlvWVdTWVNHOFkyWWEzZFFKQjhjUFltWEg4X0NiM0F2MnVNTnhuZEZsWjk4aUpjWVBzZUdCb3BRWFRXcUwxdW9nYnZaenNOZVAtdXUtclQtbTAtUXRM0gFuQVVfeXFMUDU3eDNYdFY4dHZzR2pyZkpuNnJJNGVhUDUzVlRha0FNSmEwYkhQVF9qYkhJcHhvWC1iZVM1SnJhRUpuMjl1bUw3UnFsSWhaT3loT1VfM2E2RWIwWm4tdDZMSHU0QTVVbkNtWU1QWVE?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-15T11:54:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "岩国市の米軍岩国基地近くで住宅全焼 隣接4棟にも延焼 70代夫婦を搬送（2026年12月14日掲載）｜KRY NEWS NNN - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ta3NPcUIwSFdNWHRxb1RndG5IVFBybGFHaGlOR3UwM0FxYzUwSkl2ZTM5TkpWS01hY1U1TVg4Ql9CRHlUc0dlbmdDcmxfbmFSNWpaLVpmNWlDU3Zyb1NDeUkyX0h5OE5ERUFxaDFYV2k2NGZSU3pGQ3hiZURkQWc?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-15T11:54:00+09:00",
      "cat": "military"
     }
    ]
