@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T00:10:02.700941+09:00",
+ "generated_at": "2026-12-16T00:40:02.736583+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -24,6 +24,13 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6br",
      "source": "USGS",
      "dt": "2026-12-15T22:11:51.274000+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "M 4.7 - 6 km NW of Sarangani, Philippines",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bq",
+     "source": "USGS",
+     "dt": "2026-12-15T22:01:21.038000+09:00",
      "cat": "quake"
     },
     {
@@ -181,6 +188,13 @@
      "cat": "incident"
     },
     {
+     "title": "Automatic draft registration is set to begin Friday. The rollout remains unclear.",
+     "link": "https://www.defensenews.com/congress/2026/12/14/automatic-draft-registration-is-set-to-begin-friday-the-rollout-remains-unclear/",
+     "source": "Defense News",
+     "dt": "2026-12-15T02:06:04+09:00",
+     "cat": "defense"
+    },
+    {
      "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
      "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
      "source": "The Hacker News",
@@ -200,27 +214,27 @@
      "source": "BBC World",
      "dt": "2026-12-15T01:03:02+09:00",
      "cat": "incident"
-    },
-    {
-     "title": "At least 13 killed in armed attack in Colombia, president says",
-     "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "dt": "2026-12-15T00:59:13+09:00",
-     "cat": "incident"
-    },
-    {
-     "title": "Buzz off: US Army wants uniforms to repel insects",
-     "link": "https://www.defensenews.com/industry/techwatch/2026/12/14/buzz-off-us-army-wants-uniforms-to-repel-insects/",
-     "source": "Defense News",
-     "dt": "2026-12-15T00:56:37+09:00",
-     "cat": "defense"
     }
    ]
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-15T23:00:17+09:00",
+   "updated_at": "2026-12-15T23:45:09+09:00",
    "items": [
+    {
+     "title": "海上自衛隊の新型「イージス・システム搭載艦」1番艦にマスト搭載！ 巨大な艦橋の上に出現 進水 ...",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://trafficnews.jp/post/736972&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2AW-3Sk8cB_pOkVdRWbXjX",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-15T23:45:09+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "「小泉大臣の管理責任問われる」有識者会議座長が語る“自衛官死亡”防衛省の問題点 - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05WDJ2d3NJeDBZaGNWS3E2TVBmRjlIbzlvSkJvTVA4ZTFqUzFCSmpuNmhLaEgtY1dOb2lSMWdoSGY2NmJna2NGdDU1dmE1U3AzYUF1T3pJN0laYVFMR0hwMnl4OE0yLVFqc0dQYkxzOHlVU00?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T23:42:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "ユーリー・イフナト・ウクライナ空軍コミュニケーション局長 - ウクルインフォルム",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.ukrinform.jp/rubric-defense/4195493-yuriifunato-kong-junkomyunikeshon-ju-zhang.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1SK4QyKrSgKXI30Qo50Zdy",
@@ -415,20 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50Wmo2emhhenNQODJObzdmMWNMcEFVVGZ0ZzBzemRmTU9SdXlzRlp0MGMzTFFxNkhJb3o0cWVQV2xmTzZOazdkNzFiWW9rcWVVLXhncERpTVVjUQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-15T18:16:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "3人死傷の自衛隊射撃場での発砲事件 被告の責任能力めぐり検察側と弁護側が真っ向から対立 ｢完全責任能力あった｣｢精神障害以外では説明がつかない｣ - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxRGRLVmtSdU1EbTlDMzNNSGt2aENOcGJPVWFJd3FpQ1pzSndLQUlCOTQzQkw4X1hWZm52TkZpWlFyV2xiNEhkQTBvV013elQ5MndTbnRWSW5UZ20ySkRB?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T18:16:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "小泉進次郎防衛大臣「報道によって、格闘技イベントではないと知った…」2か月以上経って、報道きっかけで事実把握…男性隊員の死因「病死などではなく、他の疑いがありうる」【私的訓練・陸上自衛隊員死亡事件】（ＳＢＣ信越放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15R0RzSVdZazgxbS04WXlzd3VGMkJySGQ3ZFNFUjFjblltM211a0dCMVdKeUFscUk2Nmd1M253QklpOV95bGZmMy1tN08xWWl1LVJneHN1Wmp2bDJ0U04tdjJvWmJNUUVjV1NBNWd3TEJMRDg1NE54RVVpMmVTbTQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T18:08:13+09:00",
      "cat": "gov"
     }
    ]
