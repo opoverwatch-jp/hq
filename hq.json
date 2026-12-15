@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T02:40:02.921310+09:00",
+ "generated_at": "2026-12-16T03:10:02.596473+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -236,6 +236,13 @@
      "cat": "gov"
     },
     {
+     "title": "「小泉大臣の管理責任問われる」有識者会議座長が語る“自衛官死亡”防衛省の問題点（テレビ朝日系（ANN）） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5taUdVcTN0YzQ4WmVmYU1SNlk3S3BDSXFWYjBsSmlBazB3SXllNmV3MF9oQ3hXQkp0R2FpR2ZlaXZQekFsN1BqX08tNDZCV0pEYlRSaUNqWGZSNmw2UVF1LUkyNW1zekZCMmczTmlxMDlrUDEzNjEySl9TOERjYW8?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-15T23:45:31+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "海上自衛隊の新型「イージス・システム搭載艦」1番艦にマスト搭載！ 巨大な艦橋の上に出現 進水 ...",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://trafficnews.jp/post/736972&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2AW-3Sk8cB_pOkVdRWbXjX",
      "source": "GA:式/装備/防衛",
@@ -423,13 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-15T18:44:23+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "“報道前から集団暴行の疑いを把握”荒井陸上幕僚長が明らかに “私的な訓練”で陸上自衛隊員死亡 小泉大臣は報道後に「格闘技イベント」ではないと把握（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oRlBwbjllLTZTM2M4bzRwX3FNbkRRd09odkdtcV9CQnNBa3UtWGVtQzRScHBkU3Y2dTE2R0FDREVfUWIxcDAtQW9POVVKZFNlWFg2eE5SWmtHcUN1b1Myc0U3TzhqcFJ3WVo3cmlkRjlwVXhQU1JCYkJXeU9GUlU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T18:39:06+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -542,6 +542,20 @@
      "cat": "military"
     },
     {
+     "title": "Anduril, Palantir, and SpaceX Win U.S. Contract to Orchestrate Mixed Unmanned Fleets - Naval News",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObWM1WVpKWldIMUlBdzVxY3VvT2tjX2xYeFIxQ2RtZ294czlrcGNleTNqM1hCSHI1NTVjT05mSTA1b3FvR2dlaUJFUmFLTXlmNkxHQ19fMEJvRk9zWlFObmlYdDl4RjdYVG9HRkg2d002OG01SFJ4Nndvd0ViaE5RMkdPbnhiNlpfLUR0WHNuY3RwYTlpNTVv?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-15T20:59:34+09:00",
+     "cat": "contracts"
+    },
+    {
+     "title": "米軍関係者の車で自動車税1.2億円減収 山口県で過去最高に (2026年12月15日掲載) - ライブドアニュース",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05Q2g0QTZ0Z2VDYnloZ2RtbUpzeVgzbzNHZmNMZGZ6LXNib2VSanQxR1ZiRmpqWUVVY0tiQ081d0xWWnVjTFlLQVZDVkUtSTFGX1ZTQXh0OUtsdkdTUVE?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-15T20:46:27+09:00",
+     "cat": "military"
+    },
+    {
      "title": "Israeli drone defense firm wins $200M US military counter-UAS contract - The Jerusalem Post",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAyOWxfS2FabTRpblJPVm1MVjVxZVVxM2hmcFJMblNFRXVwbHhaZ2F2UVdmdWwxRS1QU2xSbDF1c3VWeWgxZTcwYmUybkxNU1ZhNkZXNWlsV2xLQmNlcDExWjhmUQ?oc=5",
      "source": "GN:DoD Contracts",
@@ -588,6 +602,13 @@
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE51OXRNUzFSelF3d29ULUtMSGdtdWJzSXJncTlzemZOZS12MEc0Z0Y0bzdJWHZ4NHJHMTE4czIxbXpIQndzMlB3T1lldw?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-15T17:37:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "名護市への米軍再編交付金、新制度で継続へ - Excite エキサイト",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WQzlERDJ6NFFkQld6YnBLcjFRWFB5TU44eHJudFBoOFNUcV8wWS1NZG1uekpuYzFpXzZFMERHQVJKSzJuYUhwNFJYVE1LbVB1NV95dzgtek5fVlRxZnBrWXZiZ2p5dDM3WHRlaXc2Y3U?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-15T17:18:00+09:00",
      "cat": "military"
     },
     {
@@ -714,27 +735,6 @@
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcGktYS1IRGhtQVdIaVF6UF9sQW5jdGFETXFUc0pKNGFOS0lFaDBseFlQb09xYzZORHZ1d05NejNKQk8wdDBYQ3VXU0RFNGEyRWZnMXM3TGNsaE1QMGNjczNfM3lTMlppamcwaTFid0pYYkRGVUtkQjdwSG1DWl92SXd5S3IwWlFP?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-15T09:42:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "巨大空母から「自爆ドローン」が発進！ イギリス海軍が初の試験を実施 米軍の「特殊なオスプレイ」も飛来（乗りものニュース） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wdkt0Z0s2YmlvTDcyVjNOYUFfeFV3ajhKdmw3dG9IcWVKcUhhQzdXNmVYbllfOTJ6N192OFBYYmZvc3VmMk9HdW9OMExGTC12Y21GU0h2N2hrR0V0dXpveDV5U0dDeWV6NWx4ZjZZa01hMDFWYTdGRkFDMllRUzQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-15T09:42:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "巨大空母から「自爆ドローン」が発進！ イギリス海軍が初の試験を実施 米軍の「特殊なオスプレイ」も飛来 - 乗りものニュース",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAyUER4Sk9vYjRTSTJwTXdaaDRLbnoyeGFGdnY1ajhvN3A2b2VaS21TSDRIZ3VmYi1pY3hZZTFJTGJXeWtkMTBiZm93?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-15T09:42:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "危険な米軍基地撤去を/京都・京丹後 いらんちゃフェスタ | しんぶん赤旗 - 日本共産党",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QZTA0d2k1UUEwR2pxLU5Jc01hWm92MjdKT05wRUR3Q051WVMtcGpEX3lNMk54TXJWVzlZSGNPeWtlNmUwa0Z3cE1rM1hPQWwwd2xIMFRSRGJKd2IxVFktQkMySHJGRzJOZGpmaHBhWTF5R1c5?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-15T09:17:00+09:00",
      "cat": "military"
     }
    ]
@@ -1071,6 +1071,13 @@
      "cat": "suspicious"
     },
     {
+     "title": "サンタモニカで不審物が2日連続で発見 警察が周辺を封鎖、爆発物処理班も出動（11/30） - LALALA USA",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE54VExraThzYnVMeFpDV0dWR3hTX3p3eXdIYUpYSTdzX05BS0w5dUdscE1TT183OXR4VTRwMmQ3MkU2M1lIZ1FrNXdvclI?oc=5",
+     "source": "LALALA USA",
+     "dt": "2026-12-01T07:41:36+09:00",
+     "cat": "suspicious"
+    },
+    {
      "title": "「甲府駅に刃物男」想定し訓練〈動画〉 - sannichi.co.jp",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tazZnZDJEcmNYUHhBbnN6RjFheWhpMmdOWnpOcFQ3cHNEWDZ5NDN0c3VkTnFSMU9YZlhWSklTNllXeEY4Z1Rwc09MVGxHcjNjbVpkaUZvc0xqZ0thOGpkNmJzODI?oc=5",
      "source": "sannichi.co.jp",
@@ -1211,6 +1218,13 @@
      "cat": "station"
     },
     {
+     "title": "”不審者が侵入し爆発物を仕掛けた”想定で訓練 福岡県北九州市の商業施設で実施（RKB毎日放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrMHI5T2RaOGpnT2Jsd3hJZjFSQUtuTy1YV2daYlAwd0VYZ05YWm8wODIyQ3hKUnMtX3pNWndDRWpSNUR4eFp6WjUxbVdKUDBDcEVaNk9hTE5yRVhyb3hLbHlha21fejFVNHBFZ1VYSWxkVlhJR19tcU9MUDVJejA?oc=5",
+     "source": "Yahoo!ニュース",
+     "dt": "2026-07-24T16:00:00+09:00",
+     "cat": "suspicious"
+    },
+    {
      "title": "【画像・写真】《埼玉県和光市》男子高校生を切り付ける“通り魔”発生も「事件性なし」謎の情報に住民大混乱、県警の見解は - 週刊女性PRIME",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hLWt1cnVvZDJhLTZRX1gtV1plVHdIZlFiTTBsdG91UXNQV1pXaXJMNnVXZGdhMXBvdElIc2tfOWZGbi1UQ2hWYkhhRENxUEd3Rm45LQ?oc=5",
      "source": "週刊女性PRIME",
@@ -1223,20 +1237,6 @@
      "source": "山陽新聞",
      "dt": "2026-07-15T16:00:00+09:00",
      "cat": "attack"
-    },
-    {
-     "title": "不審者の侵入どう学校で防ぐ 付属池田小事件の遺族が訴え続けたこと 動画 - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3VDhEVWE0UFlLYmY1Xy1zV2JZZ0x3LWVhY1JsenEwbFJuTC0yTUhzQlN3Z2syVVQ2b1pkSG9ZUXpGZ0NzT2RJeHB4Sml6SnRhR1pvWVQxTjNycVpsSE9USjROa1diekpTNmdIaGU3cw?oc=5",
-     "source": "朝日新聞",
-     "dt": "2026-06-04T16:00:00+09:00",
-     "cat": "school"
-    },
-    {
-     "title": "容疑者の男 事件前に4か所で放火 手製爆弾の威力試したか 台北・無差別殺傷3人死亡11人重軽傷 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LR0VsYzVBOXFTd2J2RWFMSmVDM3M0eDdvcGZQU19QcG9fTnMzeHJkWTFXalo2RnczRmIwUUk1Sy03Y3BQa0pTekFzTGRDUEJMVnpINVNUb24talp6dVZHZ0gtQkRNRW5oOEpzRDB4eDdnV2Vf?oc=5",
-     "source": "TBS NEWS DIG",
-     "dt": "2025-12-20T17:00:00+09:00",
-     "cat": "arson"
     }
    ]
   }
