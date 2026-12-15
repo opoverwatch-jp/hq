@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T16:40:02.744459+09:00",
+ "generated_at": "2026-12-15T17:00:02.927716+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -111,6 +111,13 @@
      "cat": "quake"
     },
     {
+     "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+     "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "dt": "2026-12-15T01:03:02+09:00",
+     "cat": "incident"
+    },
+    {
      "title": "At least 13 killed in armed attack in Colombia, president says",
      "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
@@ -207,13 +214,6 @@
      "source": "The Hacker News",
      "dt": "2026-12-14T19:03:00+09:00",
      "cat": "cyber"
-    },
-    {
-     "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-     "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "dt": "2026-12-14T18:52:37+09:00",
-     "cat": "incident"
     }
    ]
   },
