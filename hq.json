@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T06:30:03.015262+09:00",
+ "generated_at": "2026-12-16T06:40:02.640343+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,43 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-16T05:02:41+09:00",
+   "updated_at": "2026-12-16T06:05:45+09:00",
    "items": [
+    {
+     "title": "「そりゃムダ遣いにしかならんわ」どんぶり勘定しかできない防衛省の調達方式が防衛費増額を台無しにするこれだけの理由 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNc1hnUUpTZkJDam9waGh6ZmJwcXFZWTBvN00wS2REd1oxaXozZV9QR3ZUTFFvNFc4aUQ4X2w1NFBhZTEyYVhXN0Y3bHhtT3F6NUhoOHBLOUpmdUV0VTE0UWlDWUpOR0N3azBBUlBTcEdwelduWmtuQjlzcnUzYms?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T06:05:45+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「そりゃムダ遣いにしかならんわ」どんぶり勘定しかできない<b>防衛</b>省の調達方式が<b>防衛</b>費増額を ...",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://finance.yahoo.co.jp/news/detail/57ec6346d0c25432f9b1e92c1bbbceafcbc8f513&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2-eM9VB7yhrsHglTuPeDy6",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-16T06:03:22+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "一昼夜歩き統御実践 - 未来への翼-航空自衛隊幹部候補生学校(6)【60キロ徒歩行進訓練(上)】 - 奈良新聞",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WOFRSVFI1OW9hc2EwVlRGXzRRb0JBeVhoc25Dd3Bja05wZWlBQUdadktHclYwSnp4UExJSVYwZE16TmdkMi1WalVEeGcxNEkxbG52ZFlWMnd5cFFFcjNv?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T06:00:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【核心】日本の<b>防衛</b>は、「アメリカ頼み」の時代とまるで違う - NewsPicks",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://newspicks.com/news/18123696/body/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2IL81zpLXQMwWlVIy5Aspw",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-16T05:54:11+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "［社説］自衛官死亡で新事実 文民統制脅かす事態だ（沖縄タイムス） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NQWtsYnNHMVRKQ2JXcjJVVGRIZmFsaDc5SS1FMHdjUmswZE9JSDFNNThGZ0k5dW9YczBzQi1UVW83bUl4RjJTOFhKZVJpTVNJLUtQTldBVXI1M19XaDA0d2ZkZlVLSktxdDRkRTY3b3RtSTlxZ3RjdEx3YnplNDg?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T05:36:29+09:00",
+     "cat": "gov"
+    },
     {
      "title": "自衛隊員の「私的訓練」常態化、防衛省は実態把握せず…「所属部隊の訓練物足りず」１万～数万円払い参加 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IZFJsSG9hYXlWU19XbWM0ZVd0eUdyNWhKQjRrWVdJQ1pmWkhna0xKZ081bmwxeXlWVFJOZkZUWlJFYkZIUWNUdTFrVHBrMWNMV0x3amEwYlRBNVg0MlZfdlg4TVVSd09yQW5zUHJxeEV5bXF3MjJ3emhGR0hUSFU?oc=5",
@@ -394,41 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAzTTA2azQyODFmZ2dQNm5UeFdWbTRGZUdGc3YxaUJBLWtjenJMR3ZlSzFkMG9DaGt5b2tNbk1SQVB2a2k0cENrTTZWbGtSYThpY2VEVVVZeHV6OWhUM09EWnp4Yw?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-15T20:49:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "“私的訓練”で自衛官死亡 小泉防衛相把握まで“空白の2か月半” 当初「格闘技イベントで死亡」と報告…自衛隊に課題は - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42RlVVcUFiTnVia0Nja001UURORm91RkJOTTVWbTBFbjFhZG8wMVhRY2pSUS13V2RzWVRRQlN6Zll1SVcyNm5tN2E3WDIwUzVZc0Z3X3BXNEhSak96dUNublE5bkFTTkNRLUUxbHNoV1MyczZpZ0FFSkpqcGpodw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T20:45:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "国内初となる発電容量１１万ｋWのガスエンジン発電所建設工事を受注",
-     "link": "https://www.khi.co.jp/pressrelease/detail/201109028_3.html",
-     "source": "川崎重工",
-     "dt": "2026-12-15T20:30:16.901944+09:00",
-     "cat": "corp"
-    },
-    {
-     "title": "「私的訓練」隊員の死亡報告の経緯 小泉大臣「文民統制に課題か」 - テレ朝NEWS",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ybXRadEpRMUxnVm13OWdOcGdmbjl1VHY1R0ZwQlpGckw3bkJtdl85eWhGSzZvVU5hVjVqaDBKRWJtT3JVNmVCSDFoUEt6ZWQtODZ5YzVlblNDSDI4Nk82b3BuVGw0QWFDbk5CYUkxWkNhbVU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T20:17:35+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛官死亡は「異様」高市首相と小泉防衛相は指導力発揮を、国民・玉木代表「報道がなければ…」（日刊スポーツ） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MUGJpbGFndnpDenFRSW9GbVpvU1loa3BEVEttQmpRZEc4WWZpeWxudDNNd2ZLQWhlWFpWMHpPYkNuT08zTDF3dFNmeVdEekVSOWd6bjFrclJTVnNINS1MVldsck1ISUwxc0pNQ1F1c3pxMDhKWGxhTVhNbjdyYVU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T19:43:36+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "インドNewSpace社とAIで多数のドローンを自律制御する「スウォームドローン」の共同開発・提案に向けた協業契約を締結 ～少人数で多数のドローンを一つの群れとして運用。防衛省・自衛隊向けに、少人数での運用を支える次世代防衛技術の事業化を推進～ | Terra Drone株 - Terra Drone株式会社",
-     "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5LTU5kdU00azE1SFUtZHdCVVdQOWU5MUg2cHdpek02MVE5aDZpbTV1T0U5SFBVVUFXaHI3TC05NVJzZHc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T19:35:08+09:00",
      "cat": "gov"
     }
    ]
