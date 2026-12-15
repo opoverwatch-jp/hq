@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T10:10:02.648840+09:00",
+ "generated_at": "2026-12-15T10:20:02.583879+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -1197,6 +1197,13 @@
      "cat": "barricade"
     },
     {
+     "title": "豊島区の住宅で20代の男性が刃物で刺され重傷 男は逃走 - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zR3p0QUJ1aUFWOUFnMTdaTWZsUXNPd2otY3NHWXBrTE5PcmFBUFg2UVJWay1OdE1JRGJOS25nd3AyeDljVHVtb0N5MFZKMkNvSXBZQ0F0S2lYT1ZaMW5INm1DYlVscGZDaTBERHFfS3ZQQQ?oc=5",
+     "source": "テレ朝NEWS",
+     "dt": "2026-10-02T16:00:00+09:00",
+     "cat": "fleeing"
+    },
+    {
      "title": "長野駅通り魔事件の犯人と動機は？現場の状況と捜査最新情報を徹底追跡 - elhuyar.eus",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XY2xKVlZ4YUlWLUs0NDZ4c0dMUzNpcDJPN0g0Q0xYLWV1cDZ0YXhQMjc1X2lsRGpzeENyR2R1Nk1RS2lTUkhLbFJGRHY1ZlRVMzkzamZwZ1RSajAtWmx2T2VJZ1pXdTltcUI1amhhUVM?oc=5",
      "source": "elhuyar.eus",
@@ -1229,13 +1236,6 @@
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Oc1R6bm5XWFFzMlNyRGpqbnV4TU83VUppek9NbE1pR2FQcXVRZzU2NXhUM05fVkRxNW9DU1dsaGY4cjNoTDdVZUJzU1p3TmY4VWtUTTkwV1FwOV9vbnA3WmZPbnpsZGNR?oc=5",
      "source": "東海テレビ放送",
      "dt": "2024-09-08T16:00:00+09:00",
-     "cat": "arson"
-    },
-    {
-     "title": "市役所で“刃物男”による“放火”事件があった愛知県高浜市 事件後初めて市職員対象の対応訓練 280人全員が研修を受けられるよう今後も継続の方針 | 名古屋・愛知・岐阜・三重のニュース【CBC news】 | CBC web - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZbzRzX0ZLUVVmc3BsOXVkZHFER01DMTVVaE9HdkdlRktmTHU4QzFPZGF2S3ZSOW1SRk5vNjNnamhXMGViOGRyMW1RRG9Wam1BS1hGNUlOWG5rQQ?oc=5",
-     "source": "TBS NEWS DIG",
-     "dt": "2024-09-04T16:00:00+09:00",
      "cat": "arson"
     }
    ]
