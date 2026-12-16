@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T09:40:02.390469+09:00",
+ "generated_at": "2026-12-16T10:07:35.975918+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,13 +219,34 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-16T09:27:15+09:00",
+   "updated_at": "2026-12-16T09:44:02+09:00",
    "items": [
+    {
+     "title": "高市首相「防衛省は報告体制の反省を」 陸自3尉死亡で厳正に対処 - 日本経済新聞",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KNTRRdjZKdnl4dl9UTGNmYkRLem5FaVZwU256ajRNSHVVOTlaTU13cE85Nk93LVlLM1h3MWl4LWx6UHFoOEptX0hIV1cteEVRR0QwZGtyWWxXUVJ1Ni1IaUlwVC1fOW11bUw3ZA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T09:44:02+09:00",
+     "cat": "gov"
+    },
     {
      "title": "自衛隊員の公務外の活動における死亡事案ならびに報告遅延・不適切報告に関する声明 - 新・国民民主党",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fWnZxdHdaMTNER3B2TnVFekNiRUFTbHUySDE5ZEdBWVMyY0cyWkNNUWF5eWprV2RHb1RTU1F5b0lVT1E2eXNKUHNyS0s3bVVpc3N6RVQ1V1ZBQVhl?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T09:27:15+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "ホンダ、<b>防衛装備</b>品として小型ジェット納入を辞退［新聞ウォッチ］ - carview! - Yahoo! JAPAN",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://carview.yahoo.co.jp/news/detail/f54f3905368dbf1e46d252ea7bffd736ff8fa9ba/%3Fmode%3Dshort&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1omZhVKrdnFpx-8hSPPKKK",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-16T09:18:27+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "高市首相、陸自「私的訓練」事件は「あってはならない」「私への報告のあり方も防衛省でしっかり反省を」 - 読売新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sZGMtTDZKdVB1ZjRNaXFBUVMzYm9qYldPV1VmMHIzLXZ3RVlBU0kxMDZZTlZNdXRlU3lpbkdpR1pPZ0NtbHA0bFM2ZUZnSVZjUWV2M3ZENFhIcFNhRzVuN3ZQT1dyQQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T09:18:00+09:00",
      "cat": "gov"
     },
     {
@@ -292,6 +313,13 @@
      "cat": "gov"
     },
     {
+     "title": "「そりゃムダ遣いにしかならんわ」どんぶり勘定しかできない<b>防衛</b>省の調達方式が<b>防衛</b>費増額を ...",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.yahoo.co.jp/articles/57ec6346d0c25432f9b1e92c1bbbceafcbc8f513/images/000&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3yauAiyr-xs1czrNY0hP6P",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-16T07:17:50+09:00",
+     "cat": "alert"
+    },
+    {
      "title": "陸自「私的訓練」で隊員死亡〉転属する隊員を歌いながら殴る蹴る…元自衛官の弁護士が体験した“暴力の儀式”「バリバリ」の実態（集英社オンライン - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vUTQ3TS1zWU5XdngyUWtHN3ktdkRhTU1LU0dRcFNRZWlzLWV1cGk4cTQ0VTNfenVTLUQ2UE9YNGdibGxWYklXdVhkbFU3akFkbWVRaVgxTUFIV1hPNnJPWk5SYVNNZlNKX2ZTSHFxcGpsLUFNNC0xMlY1Zk1Zdmc?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -304,13 +332,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T06:05:45+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "「そりゃムダ遣いにしかならんわ」どんぶり勘定しかできない<b>防衛</b>省の調達方式が<b>防衛</b>費増額を ...",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://finance.yahoo.co.jp/news/detail/57ec6346d0c25432f9b1e92c1bbbceafcbc8f513&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2-eM9VB7yhrsHglTuPeDy6",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-16T06:03:22+09:00",
-     "cat": "alert"
     },
     {
      "title": "一昼夜歩き統御実践 - 未来への翼-航空自衛隊幹部候補生学校(6)【60キロ徒歩行進訓練(上)】 - 奈良新聞",
@@ -408,27 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9DVHg1ZE1jT2xoWE5UQnhqNG91V2tIdVE1b2JyZDc0RTdfMUdoODlRVm5fWnlQU0V5NzhCaEw5MmQ3bkVkbTFmeksxeGs4a2dseFJTdTZSRQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T01:10:34+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「小泉大臣の管理責任問われる」有識者会議座長が語る“自衛官死亡”防衛省の問題点（テレビ朝日系（ANN）） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5taUdVcTN0YzQ4WmVmYU1SNlk3S3BDSXFWYjBsSmlBazB3SXllNmV3MF9oQ3hXQkp0R2FpR2ZlaXZQekFsN1BqX08tNDZCV0pEYlRSaUNqWGZSNmw2UVF1LUkyNW1zekZCMmczTmlxMDlrUDEzNjEySl9TOERjYW8?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T23:45:31+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "海上自衛隊の新型「イージス・システム搭載艦」1番艦にマスト搭載！ 巨大な艦橋の上に出現 進水 ...",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://trafficnews.jp/post/736972&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2AW-3Sk8cB_pOkVdRWbXjX",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-15T23:45:09+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "「小泉大臣の管理責任問われる」有識者会議座長が語る“自衛官死亡”防衛省の問題点 - テレ朝NEWS",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05WDJ2d3NJeDBZaGNWS3E2TVBmRjlIbzlvSkJvTVA4ZTFqUzFCSmpuNmhLaEgtY1dOb2lSMWdoSGY2NmJna2NGdDU1dmE1U3AzYUF1T3pJN0laYVFMR0hwMnl4OE0yLVFqc0dQYkxzOHlVU00?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T23:42:00+09:00",
      "cat": "gov"
     }
    ]
@@ -623,8 +623,22 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-16T09:23:00+09:00",
+   "updated_at": "2026-12-16T09:38:11+09:00",
    "items": [
+    {
+     "title": "強殺事件を受け 米軍幹部に講話 沖縄大使 - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91OF9JNmhFN0d2MkQ5MHFaVUdwYUkyT0ptcnBFUVJCQkFNakoxR3BJRUtQcE1iWndmV0tfVkV6OGY2MlJDTnJ3MkI4aExtZWJDanV2Rzc1eXcwSmRyT2c?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T09:38:11+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "Army cuts red tape to speed up international arms deals",
+     "link": "https://www.defenseone.com/business/2026/12/army-cuts-red-tape-speed-international-arms-deals/417815/",
+     "source": "Defense One",
+     "dt": "2026-12-16T09:28:25+09:00",
+     "cat": "military"
+    },
     {
      "title": "5万円相当のサングラスを盗んだ疑い 那覇署が21歳の米兵逮捕 米軍は「リバティー制度」の改定を発表したばかり - 沖縄タイムス社",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PT3hNeGJTS25pVjBxajhtRTdBc2RqUnhZM1BLZ0ZLeEdTcF9wRnlMZ2s4Q1NHdnVHRjBrVkFEM2pGcGgzcXdIeEVZa1d5QkZrajg4RlRJMlBjN0o5eUE?oc=5",
@@ -820,20 +834,6 @@
      "source": "GN:米軍",
      "dt": "2026-12-15T15:49:55+09:00",
      "cat": "military"
-    },
-    {
-     "title": "防衛省、米軍岩国基地の騒音度調査を基に住宅防音工事の助成区域を縮小したが…住民説明会は行わず - 読売新聞",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1yUTRDWnJNd2pOdTFJRUtseUFtbHFUNXE2aTU0Mi1oNUYxRGVJOHFNbXZ1TXVRNC1ScG1Cc3R1LTRNQjQ3ZU5ub0ExbV9rMEFSai0tVFZCbmtRUVF5eEtuR3ZYdk95OFMzcWs4Wi03OTlLZw?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-15T15:49:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "サムスン重工業、米海軍の戦闘艦MROへの道開く…艦艇整備の資格を取得 - 매일경제",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51M3RPcGkzanN0RXJtdDNTQ3lQMklNVGFJNzRNR0NXeHNUVDhGd0laeEdnNUlsa1d0Tk5ZV1NFWDItMExaaF85OFEwOTEzaV9sM2lJ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-15T15:25:41+09:00",
-     "cat": "military"
     }
    ]
   },
@@ -946,11 +946,25 @@
      "cat": "taiwan"
     },
     {
+     "title": "9 Chinese ships tracked around Taiwan - Taiwan News",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DT2FNMmp2REgzM19PZkJDaDlJcVQ4SHYyYkJjelZfelE4SmYwTDhra0VVeVhRVE9iTU9sNllCVERRQVlHaDNYTnc0aFZiek16YldYWA?oc=5",
+     "source": "Taiwan News",
+     "dt": "2026-12-12T12:31:00+09:00",
+     "cat": "taiwan"
+    },
+    {
      "title": "北朝鮮、ミサイル発射に沈黙、金正恩（キム・ジョンウン）総書記の動静も途絶える - NK News",
      "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxObC1uSEJxeVN1elgzLVRLUHdpQ2s2Mk1iTnlJeUIxT0pXQWx6MmozZUJZbEoydHRmLTBUT1hBVzdzeDBVNEx5WU0yS3hWMmYyYWdDMXFiY1VXYmZnQXBDcFZ4ZVlKTzJsazdOSDlhaXBVN1ByNF9NSkt3NmJtY0V0MHVkSWRaNF81TEdkM3RoaVBFYUF0cmtKb3JJZVJEM1pfYmpkNklxQ2NuYllsTi0wSlNsd3c5Ty13ZzQ5cExtOERwTTNNU0N6eURRSmt1dWtRQnFKbk1oTXhvaUI3NWc2UkxyYk5sMlhWSE5Eenp1X2ZoOWRXWFVTRXZYZXZORXplR3JMbFBxeTdmaFdWTHdRYTdPb0JEQS14S19OeFRrZ3BJR19Ya0NxeERQZWJ0WWU4NEctRFlpMEJyeE9Sc29YZGVaektIdWROMUluaTlB?oc=5",
      "source": "NK News",
      "dt": "2026-12-11T17:00:00+09:00",
      "cat": "nk"
+    },
+    {
+     "title": "Taiwan tracks 8 Chinese ships, 2 military aircraft - Taiwan News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84MGJNX25LTGZHM2FvR3R2dkJPY2VPQTJ5Wk04Tm9lVko1VU9hZy1fcVdqb3pKZ3pFLXdEM1J2dU1GelhFNW1xLUowWEZkQ29sRmhMWmNNWWo?oc=5",
+     "source": "Taiwan News",
+     "dt": "2026-12-11T11:36:02+09:00",
+     "cat": "taiwan"
     },
     {
      "title": "2日連続“弾道ミサイル”発射 防衛省「日米韓で緊密に連携して分析中」（FNNプライムオンライン） - ｄメニューニュース",
@@ -1030,6 +1044,13 @@
      "cat": "russia"
     },
     {
+     "title": "Taiwan tracks 8 Chinese ships and 5 military aircraft - Taiwan News",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxNHBuU2psTTdsRFFEVzVfSVhxYklLUFQ4Vjl1em1oTkt4dXRadGM4LVl0am8yZFE0eDZfZHVxWUo1ZDJ5YzJWMFRSU0NOeHVKWkV4bA?oc=5",
+     "source": "Taiwan News",
+     "dt": "2026-11-17T17:00:00+09:00",
+     "cat": "taiwan"
+    },
+    {
      "title": "ロシア軍機2機が日本の領空侵犯か 小泉防衛大臣「主権の重大な侵害、全く受け入れられない」と厳重抗議 福岡・沖ノ島周辺 - FNNプライムオンライン",
      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBxR1NVZ1lVNG1uUEhDc0VSQ3lRc1NHSUMzVEpucENzdmdCT2V3ZDNQTWZ0b2JYTzc5cWI2cmZhTTlYTWxEcjdYUGpmanNtZw?oc=5",
      "source": "FNNプライムオンライン",
@@ -1072,6 +1093,13 @@
      "cat": "china"
     },
     {
+     "title": "Taiwan tracks 10 Chinese ships around nation - Taiwan News",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xX0YtWldxeUdaQlI2bGUyZVNBV2xENWkwRURwaXZ2dC16WEgwV3c2WF9ubDBjalQ3WklPSDk4b0hGM084aFNuR00xNnBPLW9udm9mNA?oc=5",
+     "source": "Taiwan News",
+     "dt": "2026-10-23T16:00:00+09:00",
+     "cat": "taiwan"
+    },
+    {
      "title": "中国海軍フリゲート「荊州」、大隅海峡を東進し太平洋へ 護衛艦「てるづき」等が警戒監視 - Funeco",
      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE51UkVqbmtZR09sOWtwQmlCQjYwSldfUjlFUk1HOHJwa09TZU9kX2F2YkV4U3BRZkc2QmFnUTVINjF1cXVnX0QzX0Nn?oc=5",
      "source": "Funeco",
@@ -1091,34 +1119,6 @@
      "source": "Funeco",
      "dt": "2026-10-15T16:00:00+09:00",
      "cat": "china"
-    },
-    {
-     "title": "《解説》陸自の空中火力を変える「多用途UAV」──令和8年度防衛予算で調達か？ - J ディフェンス ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwRGRfVHVnWVBKdG1QMnBYTGhLeTNnZ0VVM1BqRnZRbmVvakJkSzBfM21RR3JKam90X2Fod0pYOFdQeUFqMHJtQmFJUkU0ZUhmV3RfU2lfSllGM2x4QUlLd3FNVHNIQQ?oc=5",
-     "source": "J ディフェンス ニュース",
-     "dt": "2026-04-09T16:00:00+09:00",
-     "cat": "russia"
-    },
-    {
-     "title": "自衛隊が懸念するサラミ「厚切り」戦術 中国のレーダー照射で負担増 - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mUHBWWGthSlhOd01tSDUwSzl0c1U0d3dOV0FTNHRFTjl2RFNfQW0zeUR1ci15RmplX2t3SW5mcHBDaHplMkxrZm9UYTEyVk0tb0ZvMWFVQncxMERDT1hyNTdGaklCNGM?oc=5",
-     "source": "朝日新聞",
-     "dt": "2025-12-08T17:00:00+09:00",
-     "cat": "airspace"
-    },
-    {
-     "title": "防衛大臣臨時記者会見 - 防衛省",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBabVpZQ2RwN3B1QUg4aW5FenVYUkM3ZF91WEdydEZRVGtndjhjTFpiR1ZwcUhYWXkza3haeExwLTVyYk1nSTg4V1V5bWc5SmJHTXBxME1SWU1zamVBZDNFQk5OOA?oc=5",
-     "source": "防衛省",
-     "dt": "2024-09-23T16:00:00+09:00",
-     "cat": "russia"
-    },
-    {
-     "title": "中国軍、台湾周辺の軍事演習は「掌握」能力の検証が目的 - CNN.co.jp",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tVTQ0Tzh5MEhuMlpoTkpSV2dnTU1SZE91WndoNXRubDRkdnJKd2EtWV9XalpxSWsxcFQwN29DN0JSZmlIbkJHWHNEVmdOc2dUU29R?oc=5",
-     "source": "CNN.co.jp",
-     "dt": "2024-05-24T16:00:00+09:00",
-     "cat": "taiwan"
     }
    ]
   },
@@ -1341,54 +1341,24 @@
  },
  "taiwan": [
   {
-   "date": "2026-11-07",
-   "aircraft": 11,
-   "vessels": 13
-  },
-  {
-   "date": "2026-11-08",
-   "aircraft": 4,
-   "vessels": 8
-  },
-  {
-   "date": "2026-11-13",
-   "aircraft": 30,
-   "vessels": 11
-  },
-  {
-   "date": "2026-11-14",
-   "aircraft": 10,
-   "vessels": 11
-  },
-  {
-   "date": "2026-11-18",
-   "aircraft": 9,
-   "vessels": 8
-  },
-  {
-   "date": "2026-11-21",
-   "aircraft": 2,
-   "vessels": 7
-  },
-  {
-   "date": "2026-11-23",
-   "vessels": 12,
-   "aircraft": 6
-  },
-  {
-   "date": "2026-11-25",
-   "vessels": 9,
-   "aircraft": 3
-  },
-  {
-   "date": "2026-11-26",
-   "vessels": 6,
-   "aircraft": 2
+   "date": "2026-11-27",
+   "vessels": 7,
+   "aircraft": 1
   },
   {
    "date": "2026-11-28",
    "aircraft": 33,
    "vessels": 12
+  },
+  {
+   "date": "2026-11-29",
+   "vessels": 13,
+   "aircraft": 0
+  },
+  {
+   "date": "2026-11-30",
+   "vessels": 10,
+   "aircraft": 3
   },
   {
    "date": "2026-12-03",
@@ -1409,6 +1379,36 @@
    "date": "2026-12-06",
    "aircraft": 2,
    "vessels": 8
+  },
+  {
+   "date": "2026-12-10",
+   "vessels": 9,
+   "aircraft": 0
+  },
+  {
+   "date": "2026-12-11",
+   "vessels": 8,
+   "aircraft": 2
+  },
+  {
+   "date": "2026-12-12",
+   "vessels": 9,
+   "aircraft": 0
+  },
+  {
+   "date": "2026-12-13",
+   "vessels": 8,
+   "aircraft": 0
+  },
+  {
+   "date": "2026-12-14",
+   "vessels": 7,
+   "aircraft": 3
+  },
+  {
+   "date": "2026-12-15",
+   "vessels": 8,
+   "aircraft": 3
   }
  ]
 }
