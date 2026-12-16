@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T23:00:02.532811+09:00",
+ "generated_at": "2026-12-16T23:10:01.601210+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,13 +219,27 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-16T22:06:56+09:00",
+   "updated_at": "2026-12-16T22:23:50+09:00",
    "items": [
+    {
+     "title": "中谷前防衛相、防衛省と自衛隊の対応を批判 3等陸尉死亡巡り（毎日新聞） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GcW5XX0NWRnp0QXhNV1BlMmZROFdadGdjUTQ4Q2RLTVI2eEowdVM0eFNLa3JrZmNjeXZsZGFZTDRsYnd4ZmxfZ0diRXRnYUxiWmRsTUVoRXB4a2JCTHZSTnEwRDdhX1l3dUhmSkNpLTd6ZHdRU2hsaGN0M0Z2TWM?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T22:23:50+09:00",
+     "cat": "gov"
+    },
     {
      "title": "高市早苗首相、防衛省に厳正な対処要求「私への報告の在り方を含めしっかり反省し、改善すべきだ」 - サンスポ",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LYVVRbFRUbmRYUjNvQ210NG9zRW5lZTFhdW80VzItNXFaNEhvY3NSLWJhMERWMTduZTA5eU96QjFKZzBCMThfNVc4ZkRGS3o2V1ZDZ2dyWUJ1cTN6WjZZOTBwY0ZlVWltSXZoRGxPbzJTVGFrU1E?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T22:06:56+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "玉川徹氏 陸自3尉死亡事件の“格闘技イベント”報告に「なぜそれ以上深掘りしなかったんだろう」（スポニチアネックス） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1X1FONFFrcGJnSTVRX1V4c241M3hVUUVZU01NSzNzM3NKSU5LN1FTaV9yTlBjaW1jRzhQcHg4YUY0WmVzN01RX1FobGhJcGM3aU5IazZZbnI1Z3NYNjVzXzQ4X3FPR0tPbEdOTzJncUtfUjR2SW84dzlJbUh1bU0?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T22:02:33+09:00",
      "cat": "gov"
     },
     {
@@ -415,20 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vTmNvRFpER0thMTdqeUwzVVFFN0NndW9vNkRMWnVaSGFSa3l5RW9rTEJVZHBna2VnZXFIVmloQzlrNVBmSGc3SHJLTEtZbmNWLWJzZVRNVnctRnMyMGw3cy1faHJrVnU2SWIySFU5TWFENUhMazJJUlJEMUY4NGc?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T18:23:10+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸上自衛隊奄美駐屯地の隊員 交通事故で減給の懲戒処分 処分までに６年以上…自衛隊「調査と厳正な処分のため」 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtNEphM0s4OU9WMFA0OEV4UVZhTWFxZzUwaEpXbWhxOVJSZW5MTWp0akpRMlhNbEszbkhWLXhfalEzQjRtaElzRDlmS1FEbWVkMzBTVVhMcGNGS09wc2xGQkI3VUNQY2c1RmVhSkpxMzl6RXRTMHR3VnZpcEozYjg?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T18:23:10+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊員が後輩の顔を平手で5回殴打 「一方的に殴った」と説明 空自那覇基地が停職30日（沖縄タイムス） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSNjFId0IxOEl4azZZVmdEeEtWYzM3YV9aVms5S0MwX05RcTN2NnZMUk1kSEo5Y29NNFJ0RFFwMzFZdWtZS2FfcE5KaXJObWo5bGk3V281YVA4a0ZsOTZWUlA5cm80R1BIbkg3OTVGZUFqUU1vX2drdTg3T0d0MkE?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T18:16:17+09:00",
      "cat": "gov"
     }
    ]
@@ -839,13 +839,13 @@
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-16T20:00:00+09:00",
+   "updated_at": "2026-12-16T23:00:00+09:00",
    "items": [
     {
      "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261216110035_0_VFVO53_010000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261216140031_0_VFVO53_010000.xml",
      "source": "気象庁",
-     "dt": "2026-12-16T20:00:00+09:00",
+     "dt": "2026-12-16T23:00:00+09:00",
      "cat": "jma"
     },
     {
@@ -953,6 +953,13 @@
      "cat": "nk"
     },
     {
+     "title": "北朝鮮が弾道ミサイル発射 北西部・定州から黄海に - 中日新聞Web",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wcjFBQkRXdkZaamRWNUFZNGNsUm1Pc09PMUFGS2RTTFAwNmlhMXlaRXM5a3EzSnA0TllCTll6anIwREIwWU12VHNmTEtVLUVBQklucA?oc=5",
+     "source": "中日新聞Web",
+     "dt": "2026-12-16T18:58:00+09:00",
+     "cat": "nk"
+    },
+    {
      "title": "北朝鮮、黄海に短距離弾道ミサイル発射 韓国軍発表、関係国協議を牽制か（産経新聞） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPYm5Obll1MDlJTmVTRXVQc0RNdUhNUzEtVDZYVmo2eW84b0l6c0JrZWtuemFzSkJnV2RONTVENnZrOGplWTROMHF6cXBobVhHNXgyQ1FrNlh4dXRpZmxoZ0piYnoxS3p6S2RIbWxIVmc5dXNST1VUU0JTSGEwLTg?oc=5",
      "source": "Yahoo!ニュース",
@@ -985,6 +992,13 @@
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yVWd5Ul9ZUTYxWUpnZGhrRGpQamF0Yy0xUHI2WmxNa2MtUGc2NndMQnJSYm83RHRkSklKU29kUnVFbGRHNncycHZKanZnM1cwZ0FBTnluQ0NxS0tIMXpyX3U3LXVxWVBuZlNhUG1KeG5jNmZlMWpKbktFaENtUdIBgwFBVV95cUxQb3NKN2JlcEx2alZQZE1pd2VWc3BLTW5kNmtVV29sSjBoajl1UUhTQ0RKbWw2MVNKck1pX0M4UEVjLVBpNkRzTEZ0cjdrbWpsMTU2Vm9VMnF4Tjh0eWNVaEtnaEhZU1FBc3Z6TXVuYlEyVnlxVTBiaVRMSkl2YXoxemRHZw?oc=5",
      "source": "ｄメニューニュース",
      "dt": "2026-12-16T18:44:00+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "韓国軍「北朝鮮が黄海に短距離の弾道ミサイルなど発射」 - NHKニュース",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VTkg3RUNmVU1iUTY2TGowbHZiTndjcWpZYm5HSFZoaFZNdTZxdEpscUMwV193SHNpT282MjRoNmw1RVhISk9fMVZ5N1JlUlM0bV81dmhzaUFlclRSZG1J?oc=5",
+     "source": "NHKニュース",
+     "dt": "2026-12-16T18:27:48+09:00",
      "cat": "nk"
     },
     {
@@ -1058,6 +1072,13 @@
      "cat": "nk"
     },
     {
+     "title": "北朝鮮が弾道ミサイル発射 北西部・定州から黄海に - 信濃毎日新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3TERtS0F0b0EybUtock83NHhBbWJ5QkRSNW94VUtsWmFIY0F1ZVc2bUFVdHJGa1h0MDFXM0ZUdFJsWjBDZ1ZQdXB2QjBlMWdCdThxWXJYZk1EWmNwODVmSDBmVVcwODNxV1FR?oc=5",
+     "source": "信濃毎日新聞デジタル",
+     "dt": "2026-12-16T18:08:41+09:00",
+     "cat": "nk"
+    },
+    {
      "title": "北朝鮮が弾道ミサイルを発射、黄海に向け数発 韓国軍発表 - 日本経済新聞",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fVDdYWkFDRGkxdHdESFVRb1h0dE1jNzczSWtaUUNCSTJCRjdHOENPSUU2a0VEdGI4M0dsUUhtUjJMdTMybFZTS2gwaV9jb01LTmZNQXJvVEx0RmM5NXI1SjY0bkNUMkRZNGNTRA?oc=5",
      "source": "日本経済新聞",
@@ -1097,27 +1118,6 @@
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQXNCRkY5VmNmb2VWUFlZRXhhdDU5Mk1TeV9TbWRVbE91TmN0MTB2VE4wc3JyM2pVRXpzX1BWejJyMGk2Z3JiMEZXa3ZwM0RzcTFsVkJfTl9NbmlXYlp5Q1pleDBYOS1NeUFOSGo3NERRS3ZNbVJJQjJOT2Rnc2RXa3ZoZXg?oc=5",
      "source": "日テレNEWS NNN",
      "dt": "2026-12-16T17:04:00+09:00",
-     "cat": "nk"
-    },
-    {
-     "title": "長射程ミサイル配備「抑止力を高める」 木原官房長官 - テレ朝NEWS",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrYVhXMmJpQmttWUFMM1RFcFloRTh0RFEwSGdhc214Zi1UWWtjRlNzWUR2WXR0SGFYYXRzejVzelZhWTZTS0VpenBXY1FFdGczWGZ2Yi1xMm5MQ01BSU9pOXFwSjNHV2U1WUppaVRDYWU5Q3c?oc=5",
-     "source": "テレ朝NEWS",
-     "dt": "2026-12-15T12:49:34+09:00",
-     "cat": "nk"
-    },
-    {
-     "title": "金正恩総書記が核兵器施設を訪問 朝鮮中央通信報じる 日本の長射程ミサイル配備に改めて反発 核方針で追加措置も ミサイル開発担当談話 - au Webポータル",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xRVd6ekJxVVlUampFcThfaU5oNksteWZ0S2tzdGl1VkVadVEwMXBQZHR3OVBLNVY4aUpSY1c0ZlAxZ0FUQWl5bmtDM0o5UWlfMjY5alNHVjR1aVpDTHF0UHNkMDlzaTN0RFo4dWRR?oc=5",
-     "source": "au Webポータル",
-     "dt": "2026-12-15T10:53:23+09:00",
-     "cat": "nk"
-    },
-    {
-     "title": "北朝鮮 韓米の「非核化」目標に改めて反発＝ミサイル配備の日本威嚇も - 聯合ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvS2NzWmROM2JONThMNXROWWZCeGllUlRyd1YzZGtVVXc5amExYUx1NTJpckl6Z21aaDQ5SnNoS0pnblVZWktRZzNkdmZWM2ZHZVR3cVRrS1k3Zw?oc=5",
-     "source": "聯合ニュース",
-     "dt": "2026-12-15T09:52:39+09:00",
      "cat": "nk"
     }
    ]
