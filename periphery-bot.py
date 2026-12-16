@@ -36,6 +36,8 @@ FEEDS = [
     ("nk_missile", "nk", "ja", "北朝鮮 ミサイル 発射"),
     ("nk_mod", "nk", "ja", "北朝鮮 ミサイル 防衛省 発表 EEZ"),
     ("taiwan_news", "taiwan", "en", "Taiwan tracks Chinese naval ships military aircraft"),
+    ("taiwan_news2", "taiwan", "en", '"Taiwan tracks" "Chinese ships"'),
+    ("taiwan_news3", "taiwan", "en", '"Chinese ships tracked around Taiwan"'),
     ("taiwan_ex", "taiwan", "ja", "台湾 中国軍 演習 中間線"),
 ]
 
@@ -187,19 +189,46 @@ def norm_key(title):
     return t[:60]
 
 
-TAIWAN_NUM_RE = re.compile(
-    r"(\d+)\s+Chinese\s+(?:naval\s+)?(?:ships|vessels)\b.*?(\d+)\s+(?:military\s+|PLA\s+)?aircraft", re.I)
-TAIWAN_NUM_RE2 = re.compile(
-    r"(\d+)\s+(?:Chinese\s+)?(?:military\s+|PLA\s+)?aircraft\b.*?(\d+)\s+(?:naval\s+)?(?:ships|vessels)", re.I)
+# fix4: taiwan ships-only headlines record aircraft=0; extraction runs on
+# every fetched headline (seen or not) so a headline first seen before a
+# regex fix is still recorded on a later poll (backfill within 21 days).
+TAIWAN_SHIPS_RE = re.compile(
+    r"(\d+)\s+Chinese\s+(?:naval\s+|navy\s+)?(?:ships|vessels)\b", re.I)
+TAIWAN_SHIPS_BARE_RE = re.compile(
+    r"(\d+)\s+(?:naval\s+|navy\s+)?(?:ships|vessels)\b", re.I)
+TAIWAN_AIRCRAFT_RE = re.compile(
+    r"(\d+)\s+(?:Chinese\s+)?(?:military\s+|PLA\s+)?aircraft\b", re.I)
+TAIWAN_DRONE_RE = re.compile(r"(\d+)\s+(?:Chinese\s+)?(?:PLA\s+)?drones?\b", re.I)
 
 
 def extract_taiwan_numbers(title):
-    m = TAIWAN_NUM_RE.search(title)
-    if m:
-        return {"vessels": int(m.group(1)), "aircraft": int(m.group(2))}
-    m = TAIWAN_NUM_RE2.search(title)
-    if m:
-        return {"aircraft": int(m.group(1)), "vessels": int(m.group(2))}
+    t = title or ""
+    low = t.lower()
+    # Daily MND-report context only; avoids unrelated ship/aircraft news.
+    if "taiwan" not in low:
+        return None
+    if not ("track" in low or "around taiwan" in low or "detected" in low):
+        return None
+    ships = TAIWAN_SHIPS_RE.search(t)
+    aircraft_m = TAIWAN_AIRCRAFT_RE.search(t)
+    drone_m = TAIWAN_DRONE_RE.search(t)
+    aircraft = None
+    if aircraft_m or drone_m:
+        aircraft = (int(aircraft_m.group(1)) if aircraft_m else 0) + \
+            (int(drone_m.group(1)) if drone_m else 0)
+    if ships and aircraft is not None:
+        return {"vessels": int(ships.group(1)), "aircraft": aircraft}
+    if ships:
+        # Ships-only headline (e.g. "Taiwan tracks 8 Chinese ships",
+        # "9 Chinese ships tracked around Taiwan", "..., no military
+        # aircraft"): MND detected no aircraft that day.
+        return {"vessels": int(ships.group(1)), "aircraft": 0}
+    if aircraft is not None:
+        # Aircraft-first headline with bare ship count:
+        # "Taiwan tracks 23 Chinese military aircraft and 10 ships"
+        bare = TAIWAN_SHIPS_BARE_RE.search(t, aircraft_m.end() if aircraft_m else 0)
+        if bare:
+            return {"aircraft": aircraft, "vessels": int(bare.group(1))}
     return None
 
 
@@ -216,9 +245,14 @@ def load_taiwan():
 
 def save_taiwan_numbers(date_iso, nums):
     rows = load_taiwan()
-    if any(r["date"] == date_iso for r in rows):
-        return False
-    rows.append({"date": date_iso, **nums})
+    for r in rows:
+        if r["date"] == date_iso:
+            if r.get("aircraft", 0) == 0 and nums.get("aircraft", 0) > 0:
+                r.update(nums)
+                break
+            return False
+    else:
+        rows.append({"date": date_iso, **nums})
     rows = sorted(rows, key=lambda r: r["date"])[-90:]
     os.makedirs(DATA, exist_ok=True)
     with open(TAIWAN_FILE, "w", encoding="utf-8") as f:
@@ -302,6 +336,17 @@ def poll():
         except Exception as e:
             print(f"{key}: fetch error {e}")
             continue
+        if cat == "taiwan" and lang == "en":
+            for it in items:
+                nums = extract_taiwan_numbers(it["title"])
+                if not nums:
+                    continue
+                dt = parse_pubdate(it["pub"])
+                if not dt or not (now - timedelta(days=21) <= dt <= now + timedelta(days=1)):
+                    continue
+                d = dt.strftime("%Y-%m-%d")
+                if save_taiwan_numbers(d, nums) and d >= (now - timedelta(days=1)).strftime("%Y-%m-%d"):
+                    taiwan_today = {"date": d, **nums}
         got = 0
         for it in items[:25]:
             it["cat"] = cat
@@ -314,11 +359,6 @@ def poll():
             known.add(k)
             got += 1
             if cat == "taiwan" and lang == "en":
-                nums = extract_taiwan_numbers(it["title"])
-                if nums:
-                    d = (dt or now).strftime("%Y-%m-%d")
-                    if save_taiwan_numbers(d, nums):
-                        taiwan_today = {"date": d, **nums}
                 ja = translate_ja(it["title"])
                 if ja:
                     it["title_ja"] = ja
