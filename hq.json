@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T08:10:02.460263+09:00",
+ "generated_at": "2026-12-17T08:40:02.282085+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,13 +219,41 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-17T07:15:00+09:00",
+   "updated_at": "2026-12-17T08:11:00+09:00",
    "items": [
+    {
+     "title": "【中継】“私的な訓練”自衛官ら5人を傷害の疑いで逮捕 長野・松本市（2026年12月16日掲載） - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CYUV5YkJ2Z2hERXhIWlFxdklIQ1hvTFFxUGcxSmJyQXNuX2kxeml2WmZ5WFpsb25teVVFMzVlN3NZOTFxMWdsU2hXMmpOV2tIbHY5aGRtdUt4SjljbVVRY1NzemEzaGkwdFg0YXc5RE1Iejg1WWVFRVpsa1M?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T08:11:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【時系列まとめ】現役自衛官ら5人を逮捕 陸上自衛隊「私的訓練」で隊員死亡 逮捕に至る3カ月間の経緯 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41eEk2a0F5cl9fS3hBdE5TYXRnT2hONWdqSThzOF9URzBpUGZZamFJa0JkdXdlYjNzcmRMNG1KV1h5dlMtNnBrZ2dSOVlQQkY5QUwwTDJRT1pRczhvdkI3TWJDaFEyQ19ESmJnOUY0LTNoOEVzbDA2bmE0YmxuQnM?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T08:08:38+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【自衛隊・私的訓練死亡事件】外交官を夢見た“空手少年”の命が奪われるまで かつての恩師が明かす「おとなしい感じで闘争心は強くなかった」（NEWSポストセブン） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hNEltS19za25HSEdfYmJ6X19UNlJwSWVhNlZHbUcxUHNWVDZjVjdrZEk1bWV0WkFOdVB6SWJ4UHJfUmxvWkJsbTduMDA5VG0tT3YxeVRTZ1dzYThDSWFYcno4TlFQWmdOYmVYR0g1Y3FpRi1Db0hMZHVBMVJwSG8?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T07:20:09+09:00",
+     "cat": "gov"
+    },
     {
      "title": "【自衛隊・私的訓練死亡事件】外交官を夢見た“空手少年”の命が奪われるまで かつての恩師が明かす「おとなしい感じで闘争心は強くなかった」 - au Webポータル",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ILWF3VzVfb1ZVYjNBcjM2anZtU08zbWFkazF2M3MtbldTVG5zbkJrMHkwUHlfN2dMcXhiRXZPM21pbFUwMmYxRllVOWt4M0c4RV9Xd21nbk9Ca1RYNm91Ry1FWlMyRE55WWZRM05R?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T07:15:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【速報】“私的訓練”参加の陸自隊員死亡事件 自衛隊員ら5人を傷害容疑で逮捕（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fQ3ZxU2FFSVVwWXp6UkNMV0dZV01yN1hLXzVwbmFoUHNwOXZUUTVKN1BDWVNBYzBWLUs5ZjJLUHpaeE9nenZEWDZ6anZsT3BTQzJDRTVlTXBBcHIxRElvd3FnczZfNEVkUWlpUW5SSlhGMWdmeGdTNmE3VHo3RVE?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T07:11:01+09:00",
      "cat": "gov"
     },
     {
@@ -243,10 +271,24 @@
      "cat": "gov"
     },
     {
+     "title": "【逮捕へ】 自衛隊パワハラ1,115件、隠蔽、甘い処分―「たかが先輩」が人生を壊す同質的組織の病理 #エキスパートトピ - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUUljUFkwUTlMT3Yxa0duRGZjLVI3enpROWQyc3c0MFhsY1RjNUJ3Q2Vya0ZKMVoyaEk3NFdHc2ZFRXg0LVdTQzIzVHEtNUtkdzBQSGpfTTd0RlVxRGVNc0VXR0o0OE84ZHV6SFhRRV9jbGItX3NOenJHU0NpYVVpMzdKTHc3XzM5?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T07:02:11+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "【速報】“私的訓練”参加の陸自隊員死亡事件 自衛隊員ら5人を傷害容疑で逮捕 - TBS NEWS DIG",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FUUZjRjRhekF3NmdpWVRULXpDT0xpMXEyUnd5MGtIX0J3elNUT3k2bXlSWG9SSHpRcWh1QmF3NEUtSy1HM0w1bUItOFJZMUpKNU9QUDhUaVhER0lpYXNuZ2xhZ1o?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T07:00:45+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【速報】「私的な訓練」自衛官が死亡 傷害の疑いで陸上自衛隊OBと現役自衛官4人逮捕 5人から集団で暴行を受けたか 体には鞭や竹刀によるものとみられる多数の傷 - NBS 長野放送",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xc0dHYXJjYTJwUUFMeV9rM05SeWxrblNvblFZM1gzVE1BR29FZjhPa0hRb2NSendQSFU5TnlrYnNmdi1YempoYzNWWkVEMFpHdld2UEljOXB4SlhXRUE?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T07:00:00+09:00",
      "cat": "gov"
     },
     {
@@ -257,10 +299,17 @@
      "cat": "gov"
     },
     {
-     "title": "【速報】「私的訓練」で陸上自衛隊の3等陸尉死亡 「指導役」5人を傷害の疑いで逮捕へ【陸上自衛隊員死亡事件】 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYmpFQUlLeWQ4Nmx2eEQzbDZFOHl1MTZYZFlpa1N0RHRMLU9seGlXSTdhaTUtS2s2RDF0eU4tSlM4VlhtQk9NTTBYRzdkNG83aVc3eWphM3dpNWtyZF9kMEczZFpZRmdvWDZtdkllSmVKNW9ibzlMSGdEREE5NUZQaXRkWk1hbjEwc2RRaGdB?oc=5",
+     "title": "「私的な訓練」での自衛隊員暴行死が重大な政治問題・社会問題にもなり得る理由 #エキスパートトピ（西山守） - エキスパート - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMUJUSGJCZW80ZEd6V2VVSnYxbHdrZm12c05OTVZIdHpOZEt3OTgwN1BFT0x3WUVyTjJDN1V1b1JadV9VaHg2akR2TGIwcWg3SUFmTXlHXzJnMmlWcXNlbHRHbG5KMHRBazZPSjA2dm9oWVZ3eXVWdU1jY0dmSzVfNExqOTNJMEZ3?oc=5",
      "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T06:47:59+09:00",
+     "dt": "2026-12-17T06:48:31+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【速報】「私的訓練」で陸上自衛隊の3等陸尉死亡 「指導役」5人を傷害の疑いで逮捕へ【陸上自衛隊員死亡事件】 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rU3dmcFZJcDBuTTZZaE5rN01Db2RlVzk2WnVWdFl4a3NsSnhIQWpzaTNtb3ZlU0d6aHFwNU5qVjRSR3JaSXJIb1dIWmZLOXZTTFNkR1BIVkNIUjc5RlBfUnl3cEdhRVVSRzRCaGtsLTRHcUxHcjNlRXRkeDVpRW8?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T06:48:31+09:00",
      "cat": "gov"
     },
     {
@@ -380,55 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95ZFRYcTNRUmVXQW5BRERmME80dXpRNWsySklQZGIyOUg0MlMzUWt1NVRQWEY2d0J2ckkzTG9wQS0weG5ZMF81VmNPbUNnbjlJZzk2V25mMUpRSXo1RUE?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T04:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "首相、防衛省へ改善要求 私的訓練死亡 報告に2カ月半 - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wRzUtLThlRHdiVDY2M3dGOGNqQ3BoTmE4YUhKTENuMFNvLXdlZ3lKdDNoQkQ2cERZVGNRN0NrTmJ5SkdxNkRzZU1UOVFSeDA1aE9JQ1NUSldaS0QyT0E?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T03:57:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【独自】ＩＨＩ、品質不正で一時生産停止 福島の航空エンジン工場 - 沖縄タイムス＋プラス",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.okinawatimes.co.jp/articles/-/1989869&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw29dotj35tT8h5k4aGN5I3I",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-17T03:46:55+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "｢そりゃムダ遣いにしかならんわ｣どんぶり勘定しかできない<b>防衛</b>省の調達方式が<b>防衛</b>費増額を ...",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://toyokeizai.net/articles/-/967500&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0TY6TUv1lchFYLaPfrsrQq",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-17T03:42:03+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "F-35のエンジン製造に携わるIHI相馬工場で不正、<b>防衛</b>分野の認証を停止 - 航空万能論GF",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://grandfleet.info/japan-related/misconduct-uncovered-at-ihis-soma-plant-involved-in-f-35-engine-production-leads-to-suspension-of-defense-sector-certification/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw01iNJ2iA8Zz-j793tLuPvt",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-17T02:48:42+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "<b>防衛</b>費圧縮で海自はP-1やSH-60L、空自は有人戦闘機の取得数を削減",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://grandfleet.info/japan-related/defense-budget-squeeze-hits-jmsdf-p-1-sh-60l-and-jasdf-manned-fighter-procurement/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2nSYNkx6QkneiKzHIP9fdz",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-17T01:40:36+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "【独自】ＩＨＩ、品質不正で一時生産停止 - 大分のニュースなら 大分合同新聞プレミアム ...",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.oita-press.co.jp/1002000000/2026/12/16/NP2026121601001231&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1wYZXye6jM5a9Ht4FU8nvR",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-17T00:23:37+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "【陸自隊員“私的訓練”死亡】橋下徹氏「『格闘技イベントで死んだ』と聞いたら『どういうこと？』と普通は思う。小泉大臣や幹部は誰も質問しなかったのか？」危うさ指摘「まるで戦前。組織を根本的に変えて！」 - ktv.jp",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE93bGgwcWl5LWVzMHlVMVExeENrWV9KQVBQWkJkSU90Q1RUTHJsc2ZSbU5RSS1LRnRfY1VMby1rcUJZekl2UFVZR3dyREdfSWw2eTM2Qw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T00:14:59+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-17T07:40:00+09:00",
+   "updated_at": "2026-12-17T08:03:15+09:00",
    "items": [
+    {
+     "title": "Pentagon Awards Gentex a $145.8 Million Helmet Contract Without Competition - Howl.Link",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9Pd1VpWlViSEV2MHlvMW1Ga0hhQi0wdC1UR3JpTVVlamNrV1pPVFFUYWJXeHQxS2FSa1c4?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-17T08:03:15+09:00",
+     "cat": "contracts"
+    },
     {
      "title": "女性宅の敷地に侵入か 夜間外出を取り締まるMPに見つかり逃走 沖縄県警が米兵を聴取 - 沖縄タイムス社",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NWFREb21Ld1FpY2NCODlic3pvMEtMSHVqdmZMaHozTXM4LWRoaF9zX3RxeDUtU1JnenoxVEtjQVdrcEJXelpHSk16MEFoTVlTbHNaU0tQOHpSUGpOblE?oc=5",
@@ -855,13 +862,6 @@
      "source": "GN:米軍",
      "dt": "2026-12-16T16:06:24+09:00",
      "cat": "military"
-    },
-    {
-     "title": "「米軍は受け入れない」「災害対応での米軍訓練の可能性はある」 佐賀駐屯地の“米軍”利用めぐり論戦 佐賀県知事選挙 - FNNプライムオンライン",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE90Q1RnUEVwWmpyTWdNTlJXSHFpMEpfNnQzSk05eDlGbVFBeGtQQzlpR0JBUlNXLUh5cU1uaU9iX0lZaVRqY3N0Yk1FMXhjUQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-16T16:06:00+09:00",
-     "cat": "military"
     }
    ]
   },
@@ -936,8 +936,15 @@
   },
   "periphery": {
    "label": "周辺事態",
-   "updated_at": "2026-12-16T20:59:46+09:00",
+   "updated_at": "2026-12-17T08:00:41+09:00",
    "items": [
+    {
+     "title": "北朝鮮、6日ぶり西海に弾道ミサイル発射…米中の韓半島問題協議に存在感誇示（中央日報日本語版） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54RlB3SFBkQUNSQ19pZDlJSk9EMkFodnhVb2ZqQWJZTFhRZk83NmpiT2VxejFaN01PN1hMdjJsNFFkV1BpeDZyT2pTNU12cThqOThQMW0zcjljNzFuRXdRU2VRWGs1d2VCbFlHaDdBZ1BYSFJhTEFuU0RtWlNxM2c?oc=5",
+     "source": "Yahoo!ニュース",
+     "dt": "2026-12-17T08:00:41+09:00",
+     "cat": "nk"
+    },
     {
      "title": "北朝鮮が少なくとも1発の弾道ミサイルを発射＝韓国軍 - アラブニュース",
      "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNSzc4ODBHcWJHVzE5bDNKUEwyUUxFRlpLUHFwN1hxOG5OWTNwQzJLcXh1UERubmhEWGF3SFpNRUYzRWRNWTVQRmttcXM3eHZ5c2FUTEh2eUJuSzZ0OVhKUTFydlVCMWZaU2dodU51eUZBX19qTXZERVNFeGRUOG5VbGE2MkRjZXR1eEFGeFhMb3RUTXV1TU0tQkNsUVd4czJrQ2JGcjdPREpVNkZKUFBxSDVNYTRTWE0tRUFJNXEwc0RXa2l0bzZoYlVyZi1uNXhwNDA1RGRTZjBLM1BTT2xYdzdQNFRvN3pBcGt2Z1ZBN0pJVm5XZ3RtVlZKZFhUa292OGJXUjBickF6N1d4ZjkzUlpVS2dmTTFzRzlOR0FIaUpxMWIwQ2ZMeFVVSmgwTVNFMWdjZmN5ekpMMS1ySlg3aFpMcmNEOE5IM2xxR1dNN3dZUTBnTzkybEo4TmNqRno0d09NMw?oc=5",
@@ -1139,13 +1146,6 @@
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtTWNXLWVKWG9SNnNOVnJOWmdQcURLdnpIMTJoYWQ4UFJTMnlrUUlXaHowWGFCbVdXdERqazk0Qlp6dk9rOXpVNHgxSkNocDl5?oc=5",
      "source": "日本海新聞",
      "dt": "2026-12-16T18:08:45+09:00",
-     "cat": "nk"
-    },
-    {
-     "title": "北朝鮮が弾道ミサイル発射 北西部・定州から黄海に - 信濃毎日新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3TERtS0F0b0EybUtock83NHhBbWJ5QkRSNW94VUtsWmFIY0F1ZVc2bUFVdHJGa1h0MDFXM0ZUdFJsWjBDZ1ZQdXB2QjBlMWdCdThxWXJYZk1EWmNwODVmSDBmVVcwODNxV1FR?oc=5",
-     "source": "信濃毎日新聞デジタル",
-     "dt": "2026-12-16T18:08:41+09:00",
      "cat": "nk"
     }
    ]
