@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-16T20:20:01.650459+09:00",
+ "generated_at": "2026-12-16T20:30:02.719508+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-16T19:45:38.117000+09:00",
+   "updated_at": "2026-12-16T19:53:59.428000+09:00",
    "items": [
+    {
+     "title": "M 5.2 - southeast of Easter Island",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ik",
+     "source": "USGS",
+     "dt": "2026-12-16T19:53:59.428000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 4.5 - 22 km NNE of Sincik, Turkey",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ij",
@@ -207,13 +214,6 @@
      "source": "USGS",
      "dt": "2026-12-15T22:01:21.038000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-     "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-     "source": "The Hacker News",
-     "dt": "2026-12-15T21:35:00+09:00",
-     "cat": "cyber"
     }
    ]
   },
