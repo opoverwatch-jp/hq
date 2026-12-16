@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-16T15:10:02.864129+09:00",
+ "generated_at": "2026-12-16T15:30:02.594963+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-16T13:53:17.389000+09:00",
+   "updated_at": "2026-12-16T14:59:49.675000+09:00",
    "items": [
+    {
+     "title": "M 5.4 - 91 km SW of El Palmarcito, Mexico",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hb",
+     "source": "USGS",
+     "dt": "2026-12-16T14:59:49.675000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 5.0 - 150 km ENE of Santa Cruz das Flores, Portugal",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6h6",
@@ -207,13 +214,6 @@
      "source": "The Hacker News",
      "dt": "2026-12-15T18:27:30+09:00",
      "cat": "cyber"
-    },
-    {
-     "title": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
-     "link": "https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses/",
-     "source": "Defense News",
-     "dt": "2026-12-15T17:52:47+09:00",
-     "cat": "defense"
     }
    ]
   },
