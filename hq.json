@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T07:40:02.062918+09:00",
+ "generated_at": "2026-12-17T08:10:02.460263+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -229,6 +229,13 @@
      "cat": "gov"
     },
     {
+     "title": "【速報】「私的訓練」陸自3尉死亡でOBや隊員5人逮捕 傷害の疑い - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1acDgyeFFPRm9vYklkMGNlSzM3SGdXdjdjdU1KY0E5UWJ6R09CejdmU0FuTXdJcGlLZFNldW5TQ0tVTW94R2hlYnlFSC0tNW1GSmhvaGVpdzBBY3I0YXREajNaYWlEcjEyNXd3cW1qcms3UQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T07:05:17+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "【速報】傷害の疑いで陸上自衛隊のOBと現役隊員の計5人を逮捕【“私的訓練”に参加した3等陸尉の男性死亡事件】集団暴行でけがをさせたか | SBC NEWS | 長野のニュース | SBC信越放送 - TBS NEWS DIG",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wZVhJcURtVExUYi1QZk9sR3drQy1qdEp2dWJrVDF3OFhPVlM5bDhPUkgyUWtCV2stVFpTbzVyNFdJVFJidzh2V29FOThSX2FYdUNWdU5ZNEFqdw?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -240,6 +247,13 @@
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FUUZjRjRhekF3NmdpWVRULXpDT0xpMXEyUnd5MGtIX0J3elNUT3k2bXlSWG9SSHpRcWh1QmF3NEUtSy1HM0w1bUItOFJZMUpKNU9QUDhUaVhER0lpYXNuZ2xhZ1o?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T07:00:45+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "私的「訓練」に参加の陸自隊員ら5人を逮捕 傷害容疑 長野県警 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OaEZTd3FEWktNa3dCcVYzNVRmdG9vYWNzc3dyMnNqd2puMkJPSTFOZVZzT19sa0ZYVEI2TzZERXZ2YlFRXzZPcldtNk1NMDFj?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T06:54:42+09:00",
      "cat": "gov"
     },
     {
@@ -415,20 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE93bGgwcWl5LWVzMHlVMVExeENrWV9KQVBQWkJkSU90Q1RUTHJsc2ZSbU5RSS1LRnRfY1VMby1rcUJZekl2UFVZR3dyREdfSWw2eTM2Qw?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T00:14:59+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【解説】「文民統制が形骸化している」専門家指摘 小泉防衛相の責任を指摘する声も “私的訓練”国会で質疑へ - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoTGdYME9jc25odjJacHRBaVFJS05KbTBLbmdBUEhvamlCQzZHQmo0N0h0VDZJZ3RmZzBoXzdRakEzdjdsYUoyTFBXQUNwX1NMUkpQREItUFRpUjZ2LVByN3B0VmYydjZkd2FNYXo0cHBIR01MYzdveUF2bTJhUQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T00:10:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【陸自隊員死亡】小泉防衛相、17日の国会で追及受ける見通し “私的訓練参加を口外で数百万円要求”遺族から防衛省に伝えられるも…報告は （日テレNEWS NNN） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ocmdtcWUwM2YzODYxUEF5WncxZlgxSzBESlFGRUhCcEhTUk1CTEhkVDZ4eWU5UlpGdDRqV2FtaGtNZzFLOGFCeHUwYjl0S0NvX25rM3NsVUhoeHpkVjUzN19oRXNLaEFHWFFKR0gyZmp2cjNMMV9QX1F4ejJOZmM?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T00:10:00+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,22 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-17T07:00:55+09:00",
+   "updated_at": "2026-12-17T07:40:00+09:00",
    "items": [
+    {
+     "title": "女性宅の敷地に侵入か 夜間外出を取り締まるMPに見つかり逃走 沖縄県警が米兵を聴取 - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NWFREb21Ld1FpY2NCODlic3pvMEtMSHVqdmZMaHozTXM4LWRoaF9zX3RxeDUtU1JnenoxVEtjQVdrcEJXelpHSk16MEFoTVlTbHNaU0tQOHpSUGpOblE?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-17T07:40:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "Contracts for Dec. 16, 2026 - U.S. Department of War (.gov)",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS2dWUzNLZy1RaS1yVkFRSkl5aXlLWDhGVUk4LVpUTWVxQmN5ZjJwQ2Jtd09KVGxkQnd5SWtUaGtNZ3BxU21vZzFaQjYybmFKTVdDLThCOV9FM09LeElNZ29FTTBhczIxc1FyVUZfS0kzTEpEMGhEQVNyYjBob1F2N2MwZFRkd0plNDU0U1BRVQ?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-17T07:18:39+09:00",
+     "cat": "contracts"
+    },
     {
      "title": "県主体の再発防止策求める 米兵強盗殺人事件受け特別委 新制度の実効性も焦点 - 沖縄八重山日報",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0STIxWjEzOW5iTUhMU0l1MmlLRTA5Q0Fua3ZaUUpqQXRzVWhIa0Z5Rl9FUmFFODZLUVJKYm1RNjF5cnV2ZU44R19fMXJzWF9VYVVLa3JGaTk?oc=5",
@@ -848,39 +862,25 @@
      "source": "GN:米軍",
      "dt": "2026-12-16T16:06:00+09:00",
      "cat": "military"
-    },
-    {
-     "title": "米軍岩国基地の騒音コンター〜21日に岩国市議会全員協議会開催へ　中国四国防衛局が説明 - ｄメニューニュース",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSld6Z0p1ZmZGbTIyaXB3cUlWQUpNZ05ZYlhGOTFEQmRaZmZxSFFQNWFqaEx4Nk1nWmNTQVIzTnp4YmlDMVl1RUNfbWw5X00wX1hXc2Z4RGFoOWxScGFRSWJZUERmTVZnd3AzdGJJVnU0cTlOMFc3Ql9YX2xaYzMxbFk4Zl9yc1ZWYnpYdHVB0gGAAUFVX3lxTE1aUW9FYnNOY19IVjBFVUVBcXN3c0tWanRabzc2RV81RWpmMTROa1JibWd1dDRiT1owS3liNy1Ncld2TjN1Zk9iODFCV292T010M1otN3o2dDRFdXZwRWxka1V5Y2xENlZ3MW5IWFdmMC1XSmRjc3RoRE8wV05aXy12?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-16T15:50:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍岩国基地の騒音コンター～21日に岩国市議会全員協議会開催へ 中国四国防衛局が説明（ＫＲＹ山口放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrenplTkR0bjMxX0pva3dJdmotOTVqMVVYaDdOVUpLVDdwU2IwcVhJZ0RBTnJ5OFNEa3R6bWY5Q2s4TG9Nci1sYlJ6dkNJcW1TQktNd052NURDTUt0RDlYZUdHaHgtMG1vVldXM0FwWEV0ZU1yd1NHNFdrNkZ2TzA?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-16T15:50:00+09:00",
-     "cat": "military"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-17T06:39:05+09:00",
+   "updated_at": "2026-12-17T08:00:00+09:00",
    "items": [
+    {
+     "title": "降灰予報（定時）",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261216230031_0_VFVO53_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-17T08:00:00+09:00",
+     "cat": "jma"
+    },
     {
      "title": "震源・震度に関する情報",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261216213905_0_VXSE53_270000.xml",
      "source": "気象庁",
      "dt": "2026-12-17T06:39:05+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261216200046_0_VFVO53_010000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-17T05:00:00+09:00",
      "cat": "jma"
     },
     {
@@ -1006,6 +1006,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPYm5Obll1MDlJTmVTRXVQc0RNdUhNUzEtVDZYVmo2eW84b0l6c0JrZWtuemFzSkJnV2RONTVENnZrOGplWTROMHF6cXBobVhHNXgyQ1FrNlh4dXRpZmxoZ0piYnoxS3p6S2RIbWxIVmc5dXNST1VUU0JTSGEwLTg?oc=5",
      "source": "Yahoo!ニュース",
      "dt": "2026-12-16T18:48:39+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮 黄海へ弾道ミサイル数発発射＝米中・韓米の動きに軍事力誇示か - 聯合ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12azZlaWt5TDJSekoxeW03TjRIZURoUHN0NGFTRXZaay1uLXJITTdTMDJhQzhUWnVKWUtlemQ1Z3pSZ0FrVDJwemRJa2hta0pXLXMtaFRFaEJFdw?oc=5",
+     "source": "聯合ニュース",
+     "dt": "2026-12-16T18:47:57+09:00",
      "cat": "nk"
     },
     {
@@ -1139,13 +1146,6 @@
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3TERtS0F0b0EybUtock83NHhBbWJ5QkRSNW94VUtsWmFIY0F1ZVc2bUFVdHJGa1h0MDFXM0ZUdFJsWjBDZ1ZQdXB2QjBlMWdCdThxWXJYZk1EWmNwODVmSDBmVVcwODNxV1FR?oc=5",
      "source": "信濃毎日新聞デジタル",
      "dt": "2026-12-16T18:08:41+09:00",
-     "cat": "nk"
-    },
-    {
-     "title": "北朝鮮が弾道ミサイル発射 - 埼玉新聞",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53ZWpNblI0LVV5anYyXzlBVnNBNlM1TVlCSGwycHNIUkNfbWl2cWxMVU1aRjBfVTNXN3Rpa2t0Y205b1pXcGtCcUlRcldnbjJTX2VhZS0xQQ?oc=5",
-     "source": "埼玉新聞",
-     "dt": "2026-12-16T18:08:00+09:00",
      "cat": "nk"
     }
    ]
