@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T20:30:02.719508+09:00",
+ "generated_at": "2026-12-16T20:40:02.553543+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,36 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-16T19:27:00+09:00",
+   "updated_at": "2026-12-16T20:23:01+09:00",
    "items": [
+    {
+     "title": "“私的な訓練”自衛官が死亡 受講者2人は「指導役」1人とサバゲー通じ交友関係 高市総理「防衛省がしっかり反省を」 荒井陸幕長「逐次情報が入ってきていた」…しかし、報道が出るまで小泉大臣に報告せず（NBS長野放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvY1BBMEM4cGtPSzFWMm5nZVZPQUNVbzdDUk9GTnVXcFlkcFdncmRqb3BmcGdpMF9yaVFXUEQxZ1BPdGdJbGR4NE5TdDBSaGRGS2p3dFZmbGdSS3dwNjZwbGwwTkE4bjYzOTNNc2cxZUxZeFJPODkxakNhNTdKNG8?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T20:23:01+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "自衛官が死亡 “私的な訓練”受講者2人は「指導役1人」とサバゲー通じ交友 高市総理「防衛省がしっかり反省を」 荒井陸幕長「逐次情報が入ってきていた」…しかし、報道が出るまで小泉大臣に報告せず 最初は「格闘技含むイベント」 - au Webポータル",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUZnFYYlZKR0tNUmhURmh2a190R0JhNHkxR3Z0cUJyalFOdElNaTJKeVhjbHctWVFoZElaTTU4OGRyZjNDYnlxdzlGRjRUMmZKM1RwV0tXMEZrNDFORU9oVzl1UEstNktUNVRtd0l3?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T20:04:29+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "私的訓練を格闘イベントと報告。自衛隊員死亡事件が浮き彫りにした文民統制の危機 - TBSラジオ",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3MTU0T0NKMmJvR2w2YTNtN29PS1IxdUhHQWw3Qkpwc1NqUkNfZ3dOVFUxTUh5T1dULV8weG12NThNdmRkXzRXemQ4UVZ3WXpkemc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T19:55:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「私的な訓練」死亡当日 遺族が防衛省に伝える“訓練”口外で隊員に数百万円要求（テレビ朝日系（ANN）） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DOUM4bGh1bmMwNjNCOEpZY2RkVHBtVDZtUmw2MEQyQWVydFBsdHJIdGphb0RiRFoxTGlEYk5CY3cyMVJFRC15M1M3QTAtaFE3ZTRJd29LQ1pfMF8xOE5QMHE3QUVkNnYtcTRjQlBwdmJ0WGhGNk8xYXBTYUg4OVE?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T19:29:19+09:00",
+     "cat": "gov"
+    },
     {
      "title": "防衛省が進めるさつま町弾薬庫整備――｢国防のために必要｣｢もし何かあったら｣約230人参加の説明会で賛否 - 日テレNEWS NNN",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObXNHeDBTMkZ2dDNNTkRPRk5pay1iZU50VW0xUGF5QVpMRUxON251Z0s5NEY0Y0tlX3czN3RBcDNtUzdsN1pHZm9CS2xodXpiNXZsa3h4dm1WVWtfT0t0bUl0clk3TVRaWHRERVJCV1Y4Y2Zoelk2MlM4eEtESXFoUlMtR2JuWVU?oc=5",
@@ -327,6 +355,13 @@
      "cat": "gov"
     },
     {
+     "title": "自衛隊員が後輩の顔を平手で5回殴打 「一方的に殴った」と説明 空自那覇基地が停職30日 - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9GdkE4SXNfVjZ1VDJuV3pVQlRPVTNJd3AtQjdaX25QNi1lZ0JCUDhVc0ZWaDB4SV9vOFctd1l3VjY3UlRSMk5VVTJYOA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T18:06:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "「あまりにひどい」小泉防衛相 会見で自衛隊員死亡の核心に触れずSNS大荒れ…「リスク管理能力も磨く必要が」識者が指摘する大臣の資質（女性自身） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0NWpFeDJLei0zTFQtcDNURlhiQnNWbkg3VTVFUG1Fd3diWmpKdUg4LTd5ZmZ5eUJpYVpLbXpHM1F4eWFMZGFESlpJRzlIVXlUdVYyeUh3X2l0TlJtX01QMkx3aHFFZVotOTgtMzlCQWswR0dWTWhoUWlWMnI5TG8?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -394,41 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBbU9QSjdtTE5fUkxOTm02SHdHYjBSSEFmcU90M016V0NaNkRWOHBhbFE5TmlSc01FaTltN1ViSlkyYjNJcHFrdHE0c2xubkM5MEdmeEZiTm82eUZ4MXNIMVRIOHZSbmZWVlF5ck1QMFByNDJETEVkdzhzUmlsNk0?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T17:20:56+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【独自】IHI、品質不正で一時生産停止 福島の航空エンジン工場 - 47NEWS",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.47news.jp/15387334.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3a8GH_4lOedfQFzGTDP760",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-16T17:14:51+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "品質マネジメントシステム認証の一時停止について",
-     "link": "https://www.ihi.co.jp/all_news/2026/aeroengine_space_defense/1202307_13805.html",
-     "source": "IHI",
-     "dt": "2026-12-16T17:00:26.498106+09:00",
-     "cat": "corp"
-    },
-    {
-     "title": "「理解できないことがたくさんありすぎて…」安住紳一郎アナ、自衛隊員による私的訓練後に死亡事案巡り、問題点を指摘 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPcHZHUUt3dWoyb1BIeERscV9CVHBxLXpWbmtJRDJuU0RhY0VLOENuTi1VRFlwVWZlZTBRNng0MElyUkxUWlFPM2lUZUxvOEFhNzFCRTh3WTJOZW55aHdKazU0eVJLV0tpNkE2RXN1VXNyNmE0V09VOFVLMkJMZ0U?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T16:45:52+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「私的な訓練」死亡当日 遺族が防衛省に伝える“訓練”口外で隊員に数百万円要求 - NCC長崎文化放送",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PNDk5OGVyS1ZKUnh4MW02UU83QTBNajJEWlBKV2FZU1h4WDNLTS1LdzZvS3dMYUQtVGYzNjloMW9wWkRUUHBqNW5XTC1VVXkwb004amlpSzg?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T16:40:12+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "“私的な訓練”で陸自隊員死亡 報道後も「格闘を伴うイベントで死亡」と説明するよう部隊内で共有 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXb1FpczVha2x1MHBpd0xHVXFJcTl4QURrQ2prM3hWVUFQenFVWjRobVNKaEU4dFE5cV9BQlNsdlhTeUlOVTJsQ1NEUkJ4aENkOWNlanZJSUZTZENZZXBjNk1xZnVycllORzN3S3BWQ0dSOF9xQXFQQ25kclRWV1E?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T16:04:24+09:00",
      "cat": "gov"
     }
    ]
@@ -623,8 +623,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-16T19:35:56+09:00",
+   "updated_at": "2026-12-16T19:54:45+09:00",
    "items": [
+    {
+     "title": "サムスン重工業も米海軍艦艇の整備資格を確保…韓国造船３社のＭＲＯ受注戦（ハンギョレ新聞） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82aTQyUHpEOWItSnZQNmdNVDlGTXowTnlicmpUVmdVVjVrM1JGNjhnUHNZcmdzNlV5MG1VSUg5ZF80dGRrY0tuUVJtcGZXWWZFSjNNanJkMk9iQVJObG5SdVNkZ0l0RG5LTG5aa2VmTnNQUnE4QXgzZzRJRlZQNDg?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T19:54:45+09:00",
+     "cat": "military"
+    },
     {
      "title": "Parsons Lands $95M Classified OTA for PACOM Operations Support - GovCon Wire",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRk9EeGxoZ0FfQmp1S0tXSWE5RGRJNGhuLXk4UTlCRjJNTUR4Y1poaHUwSlgzNE00aGhKZHNOVDlOdVhPZXNpQjRJRnhkWWdZekxrN1dwZ2dvTDNaWi1IQ0FybngwNmYtemhXTVcwQkhSelFaaHMwMGJZclViQTBuX1ZDcjE?oc=5",
@@ -827,13 +834,6 @@
      "source": "GN:米軍",
      "dt": "2026-12-16T08:09:41+09:00",
      "cat": "military"
-    },
-    {
-     "title": "イラン「米軍の海上封鎖を打破へ」 軍事当局に作戦命令 緊張高まるおそれ - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41OHp0eXQ2SHl2OGF2REdZOW1ReWI2djA5dTV3cE9yOGZ5RWVNNWljc2J4bDh4T1FjZl9NbGRuS3RWZmZjQ2VJWWZTVUt1eFNvb2VuUlBKMF9FSXlPU2owS0thdXcycmlvRXR3SW9MSFlJXzJ2?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-16T07:54:25+09:00",
-     "cat": "military"
     }
    ]
   },
@@ -908,8 +908,15 @@
   },
   "periphery": {
    "label": "周辺事態",
-   "updated_at": "2026-12-16T19:35:00+09:00",
+   "updated_at": "2026-12-16T20:09:38+09:00",
    "items": [
+    {
+     "title": "北朝鮮が弾道ミサイル発射 G20閉幕直後、米国などけん制か - 毎日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XSWRXempwWDUwTXJrQ1g2UllpNXJFSHMxS2FoaW1IcGIyZWZ3UVpfd0R4SERYREprQ3RJdWd5NXlZeUdoS3p0STZvbmNUWnZzRmJqaURuTFBueWpkSEFfTG9QMmV4M2tU?oc=5",
+     "source": "毎日新聞",
+     "dt": "2026-12-16T20:09:38+09:00",
+     "cat": "nk"
+    },
     {
      "title": "北朝鮮が黄海へ弾道ミサイル発射 米韓会談の発表直後 | スマートニュース - SmartNews",
      "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPa3VuTHNIMGdyalJ2RWUyd3FVRnVhV3g0Y1Qzd3IzLTd1c21zVEswdVhOZGNaQ3dYY0lkTDRDSEVRMHRVclVGZW9ISnIydVBfSWJWd09wN183UDkwcnl0bUM0UkR0U2xnMnR5ZUdpeTIxdmVyV1dWZTJIV0Vmc044ZXhiRnRCUGtrVDQzNTVodlZ3UnE0blVvWGJaNFBrUDNnbDJqUVA4V0NMbER5dUExWmRfeXYyZjd4eXBKVWkwMnRnazh2ekp1bXRIS1dQa0NZZVEzMHhQcHpoankyM0tScW9FZ2pHWjY2ajVBWUdUWUtGOWVTV0tYSlFTQkpXbWhQVXljS1hWdDdzakV6cHZzVHRzbk1wTXJUbEZXWkZ5dnctWjdtX3lVekNqalBXbEozQVQzaUpDZ3pmVWdxWnNWcjBnUXhrNTFQUFdBOTJwNkplSU1XU0RwaEFob3ZNMFA0ZWE4TWd5WTlUUFprVTRwZmxkRjJtVDZOU29ZVnNmSVJaSU1kQU0tcEZWelFRMFFTUEVuakpBNA?oc=5",
@@ -943,6 +950,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPYm5Obll1MDlJTmVTRXVQc0RNdUhNUzEtVDZYVmo2eW84b0l6c0JrZWtuemFzSkJnV2RONTVENnZrOGplWTROMHF6cXBobVhHNXgyQ1FrNlh4dXRpZmxoZ0piYnoxS3p6S2RIbWxIVmc5dXNST1VUU0JTSGEwLTg?oc=5",
      "source": "Yahoo!ニュース",
      "dt": "2026-12-16T18:48:39+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮 黄海へ弾道ミサイル数発発射＝米中・韓米の動きに対し軍事力誇示か - 聯合ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12azZlaWt5TDJSekoxeW03TjRIZURoUHN0NGFTRXZaay1uLXJITTdTMDJhQzhUWnVKWUtlemQ1Z3pSZ0FrVDJwemRJa2hta0pXLXMtaFRFaEJFdw?oc=5",
+     "source": "聯合ニュース",
+     "dt": "2026-12-16T18:47:57+09:00",
      "cat": "nk"
     },
     {
@@ -1105,20 +1119,6 @@
      "source": "AFPBB News",
      "dt": "2026-12-15T09:43:00+09:00",
      "cat": "nk"
-    },
-    {
-     "title": "Taiwan tracks 8 Chinese ships - Taiwan News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94NlJROVBjR3hpYVczTWlLQkl5RnBOTEVpbXFCUzZHOVF0a3hJQmYtd09RR1hfQUxpSWdJODJaMFZOQWtvdW5Cbm5kRjBjYUR0ZUhTQTBkOTE?oc=5",
-     "source": "Taiwan News",
-     "dt": "2026-12-13T12:54:34+09:00",
-     "cat": "taiwan"
-    },
-    {
-     "title": "9 Chinese ships tracked around Taiwan - Taiwan News",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DT2FNMmp2REgzM19PZkJDaDlJcVQ4SHYyYkJjelZfelE4SmYwTDhra0VVeVhRVE9iTU9sNllCVERRQVlHaDNYTnc0aFZiek16YldYWA?oc=5",
-     "source": "Taiwan News",
-     "dt": "2026-12-12T12:31:00+09:00",
-     "cat": "taiwan"
     }
    ]
   },
