@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T07:10:02.063509+09:00",
+ "generated_at": "2026-12-17T07:40:02.062918+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,13 +219,76 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-17T06:47:59+09:00",
+   "updated_at": "2026-12-17T07:15:00+09:00",
    "items": [
+    {
+     "title": "【自衛隊・私的訓練死亡事件】外交官を夢見た“空手少年”の命が奪われるまで かつての恩師が明かす「おとなしい感じで闘争心は強くなかった」 - au Webポータル",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ILWF3VzVfb1ZVYjNBcjM2anZtU08zbWFkazF2M3MtbldTVG5zbkJrMHkwUHlfN2dMcXhiRXZPM21pbFUwMmYxRllVOWt4M0c4RV9Xd21nbk9Ca1RYNm91Ry1FWlMyRE55WWZRM05R?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T07:15:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【速報】傷害の疑いで陸上自衛隊のOBと現役隊員の計5人を逮捕【“私的訓練”に参加した3等陸尉の男性死亡事件】集団暴行でけがをさせたか | SBC NEWS | 長野のニュース | SBC信越放送 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wZVhJcURtVExUYi1QZk9sR3drQy1qdEp2dWJrVDF3OFhPVlM5bDhPUkgyUWtCV2stVFpTbzVyNFdJVFJidzh2V29FOThSX2FYdUNWdU5ZNEFqdw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T07:04:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【速報】“私的訓練”参加の陸自隊員死亡事件 自衛隊員ら5人を傷害容疑で逮捕 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FUUZjRjRhekF3NmdpWVRULXpDT0xpMXEyUnd5MGtIX0J3elNUT3k2bXlSWG9SSHpRcWh1QmF3NEUtSy1HM0w1bUItOFJZMUpKNU9QUDhUaVhER0lpYXNuZ2xhZ1o?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T07:00:45+09:00",
+     "cat": "gov"
+    },
     {
      "title": "【速報】「私的訓練」で陸上自衛隊の3等陸尉死亡 「指導役」5人を傷害の疑いで逮捕へ【陸上自衛隊員死亡事件】 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYmpFQUlLeWQ4Nmx2eEQzbDZFOHl1MTZYZFlpa1N0RHRMLU9seGlXSTdhaTUtS2s2RDF0eU4tSlM4VlhtQk9NTTBYRzdkNG83aVc3eWphM3dpNWtyZF9kMEczZFpZRmdvWDZtdkllSmVKNW9ibzlMSGdEREE5NUZQaXRkWk1hbjEwc2RRaGdB?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T06:47:59+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【逮捕】\"私的な訓練\" 自衛官らを傷害の疑いで逮捕 （2026年12月16日掲載） - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5tcWlqblAxLWVGbDN2b0hUUW5mSjFvNEhSUmVxaUJ4UkNoMDFaOFF4bXZEY2QzVTRDbWZFWW9CYnNyVE1hMFh0eXQ0Tl8tTVozQV9xNTBEblRwd0NvZVMxR2xkY0dtTTNaU2VUZERzOS0wcFRydVpNWU5OdG4?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T06:38:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "<b>防衛</b>費「ローン地獄」が待っている…新規<b>装備</b>契約の約半分、33兆円を将来へ先送り",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.tokyo-np.co.jp/article/535340&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0iOh84trW1sU7uFwTbsEx9",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-17T06:36:07+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "ホンダが「<b>防衛</b>案件」を辞退 中国のレアアースに揺さぶられる日本の製造業 - carview!",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://carview.yahoo.co.jp/news/detail/6c88461c1558dd4a9f992431bee1fe3a1410cf6a/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3gqmyAil16Fhmh4isVMrQv",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-17T06:35:46+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "ホンダが「<b>防衛</b>案件」を辞退 中国のレアアースに揺さぶられる日本の製造業（Merkmal）",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/article/merkmalbiz/business/merkmalbiz-128408&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2vRv9mVJcSKWBLXi3XySbC",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-17T06:32:28+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "私的「訓練」に参加の陸自隊員ら5人を逮捕へ 傷害容疑 長野県警 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13MXM2cmVGdzhsb1RBUkJkeGtrVWkzOGJpRkxPQ2Zqa0hSc29ZUk03RGhYRHFxSFNqT212TWFaZEI5UUJkNExESmJyMlRublAw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T06:28:42+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【速報】自衛官ら5人を傷害の疑いで逮捕 \"私的な訓練\"で20代男性自衛官死亡事件 関係先への捜索や関係者への聴取を重ねる【長野】（2026年12月16日掲載） - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb3F0d1YyRTlSS2ZyY2hiUHRBZzQzN1Jlek1xR3RoV0VxMThQalQ1UkdQOHhvSGJUU1M4cDNYUnpiX3N3b1dyWmRya2YxSFJhVFM0a2RZSWJKSmpzdlZOTVBBVkw0Qm9JMzdIX09nZmk2ZlhYdVR5ekxYR19nYmRSdzB1eHVzazA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T06:25:00+09:00",
      "cat": "gov"
     },
     {
@@ -236,6 +299,20 @@
      "cat": "gov"
     },
     {
+     "title": "陸自OBや隊員5人逮捕へ 松本市での「訓練」で自衛官死亡 - 信濃毎日新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WR2dJMFFSVkFjM2lveEVjaDVLUGxHOGs3NmNFM21CTFlRRm9PZ184aHlyQkFwTFdfZEpSU1R4WDR1Y3didnhDaFgyRGRNdm1KclA5R0c0OFFpZkxhLW9Gc3dtbmU4REcxS2hLMVJRaXU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T06:14:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "F1とホンダジェットの技術を「eVTOL」投入 400km飛行を狙う異色の勝算 - Merkmal",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://merkmal-biz.jp/post/128408&ct=ga&cd=CAIyHjljMjc2OGQxODcyOGQ4ZWE6Y28uanA6amE6SlA6Ug&usg=AOvVaw1Dg19TMDUY93Naw_spKj_x",
+     "source": "GA:防衛装備庁/試作",
+     "dt": "2026-12-17T06:08:25+09:00",
+     "cat": "alert"
+    },
+    {
      "title": "“私的訓練”死亡事件 元隊員と隊員ら５人を傷害容疑で逮捕へ - NHKニュース",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CbWhUUDdnWlV0UkprNDI1bGd3NTY5a0xCRTBkN2tRekc1OXM2ZzlhalpUeU53MkRsQTlMajZOSGR6VmItSEg4MVNmOXdrZHU1S1lOY1dBRWZURmtzUnhB?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -243,11 +320,11 @@
      "cat": "gov"
     },
     {
-     "title": "F1とホンダジェットの技術を「eVTOL」投入 400km飛行を狙う異色の勝算 - Merkmal",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://merkmal-biz.jp/post/128408&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1Dg19TMDUY93Naw_spKj_x",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-17T05:52:10+09:00",
-     "cat": "alert"
+     "title": "“口外で数百万円要求”…報告は 小泉防衛相「隠ぺいではない」野党側が国会で追及へ “逐一の情報共有されず”高市首相も苦言 “私的訓練”で自衛隊員死亡（2026年12月16日掲載） - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4SjQ5SXpyYms3ZWptZjcyNEMxT1lNWWZvZWV1VERVM082NnF3b2ZVZDNucGJmVzJOczZjakg1TjBpY1VQNE1GNFRKQnZXSGVSdG9UdzBac2tsUTYtcW15LXJiVXM3b3FTNTdiNEFKOExMSU5LQnphTWRPb3ladw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T05:55:00+09:00",
+     "cat": "gov"
     },
     {
      "title": "\"私的な訓練\" 自衛官ら5人を傷害の疑いで逮捕へ（2026年12月16日掲載） - 日テレNEWS NNN",
@@ -255,13 +332,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T05:22:00+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "<b>防衛</b>費「ローン地獄」が待っている…新規<b>装備</b>契約の約半分、33兆円を将来へ先送り",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.tokyo-np.co.jp/article/535340%3Frct%3Dpolitics&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw347aHB1QoH1xzzObFCV1yZ",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-17T05:01:47+09:00",
-     "cat": "alert"
     },
     {
      "title": "（社説）幹部自衛官の死 文民統制に重大な疑念 - 朝日新聞",
@@ -355,81 +425,11 @@
      "cat": "gov"
     },
     {
-     "title": "【陸自私的訓練】首相、防衛省に改善要求 詳細報告に２カ月半／監察、部署間の連携検証へ - デーリー東北",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CNzdYRWhOWFVzQ0tzaFNfWmM5QWNOTHFfS3VJVEZoREJlRV9vbUVOVzk2TS15cDJRc1ktWlp4aXZxQ3Y2ZGNMX1NsSFVQU09DckZNN2lKWFN2QXJ5YmRjcTBRU0NLSGM?oc=5",
+     "title": "【陸自隊員死亡】小泉防衛相、17日の国会で追及受ける見通し “私的訓練参加を口外で数百万円要求”遺族から防衛省に伝えられるも…報告は （日テレNEWS NNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ocmdtcWUwM2YzODYxUEF5WncxZlgxSzBESlFGRUhCcEhTUk1CTEhkVDZ4eWU5UlpGdDRqV2FtaGtNZzFLOGFCeHUwYjl0S0NvX25rM3NsVUhoeHpkVjUzN19oRXNLaEFHWFFKR0gyZmp2cjNMMV9QX1F4ejJOZmM?oc=5",
      "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T00:09:28+09:00",
+     "dt": "2026-12-17T00:10:00+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "「訓練参加を漏らした」と死亡3尉に金銭要求 企画したOBら 防衛省、経緯調査 - 産経ニュース",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94N3NXN3UwVjFaVm56Wmc2S3otaU56RjU3NW1fUVZIVmlyOE82YzUwdkZkUi1Nc0drcFdjQ05SOWdKajFGT0tOVE9CVkpsTEo4RDlvNWVpdTU4cVZZamFoTnNUZkRkVlhfV3BXbzBuU0dyeWtsQ3c?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T23:54:55+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "私的訓練の主催者“数百万円”要求か…死亡当日に遺族から防衛省へ伝達 - テレ朝NEWS",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRaXk2OVlabzdtdzl0YnJBZVFlUU9lMURVa3dyemtiTVg2TnF2Z2J6QzFiQl9qM1NiWFh4OUZNeDNpQnhwRk9XX2lNV2VPM0lBUEZlc0l1Z3Z2akJxX2Z6dlAxTmZFRFAwOWdpS0t0RTF6WkU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T23:50:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「けがは自己責任」指導役が同意書求めたか “私的な訓練”で男性自衛官死亡事件 訓練の後に歩けなくなり車で松本駐屯地まで運ばれた可能性【長野】（2026年12月16日掲載） - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV2JRMGxTbTF6cWhtLUdkN2N5VUVFUjhNSzlTWTRSR1I0NWhOaDBEdkhuQlpZMVFQMkFSeWl2QjBUSkdzbHBoU2g0eUh3ZUx1a1RJTEdDejFBZGt5UWc5UTNnLXlqbC12VDBITXBnVlFfa25SMl9wd1Q1RlpVYzdxenhqQ0JEVG8?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T22:55:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "テラドローン、ドローン多数機制御のAI開発に向け印ニュースペース社と協業契約（12月15日）",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://j-defense.ikaros.jp/docs/mod/006490.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2hT2uq9XmKAf1i9ZvUlL1N",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-16T22:51:27+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "中谷前防衛相、防衛省と自衛隊の対応を批判 3等陸尉死亡巡り (毎日新聞) - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR2V4YnV4UXJ0T1FkSnFlREpGeGxrS1JWNF80Um52VUtRZVFneTNlblFxNDV2amVWeUFDQ083SVo0ejBkSHNkV29oSzNaYXNlSk5OZEFjWm1DbnFfNjVsN2tMSW5xbWd4VWpXd2NkdkRmbzdmdXRUUHpxLTYta0FfaWhzUFByb0trRVV2MmVn?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T22:23:50+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "中谷前防衛相、防衛省と自衛隊の対応を批判 3等陸尉死亡巡り（毎日新聞） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GcW5XX0NWRnp0QXhNV1BlMmZROFdadGdjUTQ4Q2RLTVI2eEowdVM0eFNLa3JrZmNjeXZsZGFZTDRsYnd4ZmxfZ0diRXRnYUxiWmRsTUVoRXB4a2JCTHZSTnEwRDdhX1l3dUhmSkNpLTd6ZHdRU2hsaGN0M0Z2TWM?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T22:23:50+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "中谷前防衛相、防衛省と自衛隊の対応を批判 3等陸尉死亡巡り - 毎日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PM0p2U1JmbzVSeHVpQjJnUWF2SnhDdVlnVVUzb0VlMDhXT3FMZ2kwS2FhdUlQQkdoYWFMVHhaY0ZITUZ4eEFOcXpJM0ptRjAwQ0lVZUtINEZlX3hqWWQ3aTF2dTlobE9j?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T22:23:37+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "高市早苗首相、防衛省に厳正な対処要求「私への報告の在り方を含めしっかり反省し、改善すべきだ」 - サンスポ",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LYVVRbFRUbmRYUjNvQ210NG9zRW5lZTFhdW80VzItNXFaNEhvY3NSLWJhMERWMTduZTA5eU96QjFKZzBCMThfNVc4ZkRGS3o2V1ZDZ2dyWUJ1cTN6WjZZOTBwY0ZlVWltSXZoRGxPbzJTVGFrU1E?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T22:06:56+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "玉川徹氏 陸自3尉死亡事件の“格闘技イベント”報告に「なぜそれ以上深掘りしなかったんだろう」（スポニチアネックス） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1X1FONFFrcGJnSTVRX1V4c241M3hVUUVZU01NSzNzM3NKSU5LN1FTaV9yTlBjaW1jRzhQcHg4YUY0WmVzN01RX1FobGhJcGM3aU5IazZZbnI1Z3NYNjVzXzQ4X3FPR0tPbEdOTzJncUtfUjR2SW84dzlJbUh1bU0?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T22:02:33+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【独自】ＩＨＩ、品質不正で一時生産停止 福島の航空エンジン工場 - 秋田魁新報",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.sakigake.jp/news/article/20261216CO0090/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw068FEENECY0bnTMkFiHQ1r",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-16T21:50:55+09:00",
-     "cat": "alert"
     }
    ]
   },
@@ -651,8 +651,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-17T06:53:54+09:00",
+   "updated_at": "2026-12-17T07:00:55+09:00",
    "items": [
+    {
+     "title": "県主体の再発防止策求める 米兵強盗殺人事件受け特別委 新制度の実効性も焦点 - 沖縄八重山日報",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0STIxWjEzOW5iTUhMU0l1MmlLRTA5Q0Fua3ZaUUpqQXRzVWhIa0Z5Rl9FUmFFODZLUVJKYm1RNjF5cnV2ZU44R19fMXJzWF9VYVVLa3JGaTk?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-17T07:00:55+09:00",
+     "cat": "military"
+    },
     {
      "title": "CBP Eyes Sustainment Cliff After Border Funding Awards - ExecutiveGov",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNWRxN3lseFhVQWtKRHpvTGRWaWk0ZUZjTkFDQWJ1VHlIcHBiYmJ4N3pIVVU4QUREaHhOdWRqZDhUZUNzMThpMjZvaXFQNTMweGU3Nm1xSXV1aUdyNXNrckFtSHhhSUNDTGt0N190RWxlUjBBYjFSUmV1c29McHRpcVZfZXNEM0Jjd1JLSA?oc=5",
@@ -854,13 +861,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrenplTkR0bjMxX0pva3dJdmotOTVqMVVYaDdOVUpLVDdwU2IwcVhJZ0RBTnJ5OFNEa3R6bWY5Q2s4TG9Nci1sYlJ6dkNJcW1TQktNd052NURDTUt0RDlYZUdHaHgtMG1vVldXM0FwWEV0ZU1yd1NHNFdrNkZ2TzA?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-16T15:50:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米国防総省＝2022年3月（ロイター＝共同） - 米軍、グアンタナモで演習計画 キューバに圧力強化 - 写真・画像(1/1) - 西日本新聞me",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1obEd5bEZhRTdGTWowR0lDYTcwVWU5WmxTOGV6R01wLUt5YU1Zc1YyX01sdVBKbVIyZ0RfUGFhQTlGaks0dzgtUmZJNjYtbDFwUUdWeUtJSQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-16T15:35:38+09:00",
      "cat": "military"
     }
    ]
