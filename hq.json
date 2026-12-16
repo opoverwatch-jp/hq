@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T04:10:02.165017+09:00",
+ "generated_at": "2026-12-17T04:40:01.859670+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,22 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-17T02:48:42+09:00",
+   "updated_at": "2026-12-17T04:01:23+09:00",
    "items": [
+    {
+     "title": "IHI、不正で生産停止 福島の工場 航空エンジン製品 自衛隊向け<b>装備</b>品も | 沖縄タイムス＋プラス",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.okinawatimes.co.jp/articles/-/1990199&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2MfDUg7RA2Mwa_B55TYtRa",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-17T04:01:23+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "｢そりゃムダ遣いにしかならんわ｣どんぶり勘定しかできない<b>防衛</b>省の調達方式が<b>防衛</b>費増額を ...",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://toyokeizai.net/articles/-/967500&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0TY6TUv1lchFYLaPfrsrQq",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-17T03:42:03+09:00",
+     "cat": "alert"
+    },
     {
      "title": "F-35のエンジン製造に携わるIHI相馬工場で不正、<b>防衛</b>分野の認証を停止 - 航空万能論GF",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://grandfleet.info/japan-related/misconduct-uncovered-at-ihis-soma-plant-involved-in-f-35-engine-production-leads-to-suspension-of-defense-sector-certification/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw01iNJ2iA8Zz-j793tLuPvt",
@@ -283,6 +297,13 @@
      "source": "GA:式/装備/防衛",
      "dt": "2026-12-16T22:51:27+09:00",
      "cat": "alert"
+    },
+    {
+     "title": "中谷前防衛相、防衛省と自衛隊の対応を批判 3等陸尉死亡巡り (毎日新聞) - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR2V4YnV4UXJ0T1FkSnFlREpGeGxrS1JWNF80Um52VUtRZVFneTNlblFxNDV2amVWeUFDQ083SVo0ejBkSHNkV29oSzNaYXNlSk5OZEFjWm1DbnFfNjVsN2tMSW5xbWd4VWpXd2NkdkRmbzdmdXRUUHpxLTYta0FfaWhzUFByb0trRVV2MmVn?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T22:23:50+09:00",
+     "cat": "gov"
     },
     {
      "title": "中谷前防衛相、防衛省と自衛隊の対応を批判 3等陸尉死亡巡り（毎日新聞） - Yahoo!ニュース",
@@ -408,27 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3MTU0T0NKMmJvR2w2YTNtN29PS1IxdUhHQWw3Qkpwc1NqUkNfZ3dOVFUxTUh5T1dULV8weG12NThNdmRkXzRXemQ4UVZ3WXpkemc?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T19:55:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "防衛省が進めるさつま町弾薬庫整備――｢国防のために必要｣｢もし何かあったら｣約230人参加の ...",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.infoseek.co.jp/article/kyt_2026121604422733/&ct=ga&cd=CAIyHjUyMjVhNjlkYzFmMzJkN2U6Y28uanA6amE6SlA6Ug&usg=AOvVaw1fIQfP04bkDTZjgt66Y8Q-",
-     "source": "GA:高速滑空弾/能力向上",
-     "dt": "2026-12-16T19:31:45+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "「私的な訓練」死亡当日 遺族が防衛省に伝える“訓練”口外で隊員に数百万円要求（テレビ朝日系（ANN）） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DOUM4bGh1bmMwNjNCOEpZY2RkVHBtVDZtUmw2MEQyQWVydFBsdHJIdGphb0RiRFoxTGlEYk5CY3cyMVJFRC15M1M3QTAtaFE3ZTRJd29LQ1pfMF8xOE5QMHE3QUVkNnYtcTRjQlBwdmJ0WGhGNk8xYXBTYUg4OVE?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T19:29:19+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "小泉防衛大臣は「隊務運営の責任大きい」中谷前大臣が指摘 「私的訓練」で隊員死亡「主体性もって解明する努力を」【インタビュー全文】（FNNプライムオンライン（フジテレビ系）） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iYzR3dzlNZGo1WmhMa0pkU255d1J5OEk0cDlUc2p1YnZZcWJ3aS1hLVIwX0VoTlJZbHRsSmVVZzNfS0tNckpvQ1dlTUtBalZwRHZmeGo2eGN0MExJcFBGMURrbkxBeEducDJsWVViaDVHWm5USUhlT0lkMHM3QzQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T19:27:22+09:00",
      "cat": "gov"
     }
    ]
