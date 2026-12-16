@@ -1,10 +1,24 @@
 {
- "generated_at": "2026-12-17T04:40:01.859670+09:00",
+ "generated_at": "2026-12-17T05:00:03.427575+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-17T03:19:22+09:00",
+   "updated_at": "2026-12-17T04:26:51+09:00",
    "items": [
+    {
+     "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+     "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-17T04:26:51+09:00",
+     "cat": "cyber"
+    },
+    {
+     "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+     "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-17T03:49:03+09:00",
+     "cat": "cyber"
+    },
     {
      "title": "Army sends crewless cargo ship on 90-day logistics trial",
      "link": "https://www.defensenews.com/industry/techwatch/2026/12/16/army-sends-crewless-cargo-ship-on-90-day-logistics-trial/",
@@ -200,20 +214,6 @@
      "source": "USGS",
      "dt": "2026-12-16T05:50:55.151000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "Pilot program will test firefighting drone aircraft at military bases",
-     "link": "https://www.defensenews.com/congress/2026/12/15/pilot-program-will-test-firefighting-drone-aircraft-at-military-bases/",
-     "source": "Defense News",
-     "dt": "2026-12-16T05:26:25+09:00",
-     "cat": "defense"
-    },
-    {
-     "title": "These robot chefs will take your order now",
-     "link": "https://www.defensenews.com/video/2026/12/15/these-robot-chefs-will-take-your-order-now/",
-     "source": "Defense News",
-     "dt": "2026-12-16T04:57:25+09:00",
-     "cat": "defense"
     }
    ]
   },
