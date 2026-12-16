@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T21:40:01.798500+09:00",
+ "generated_at": "2026-12-16T22:10:02.178172+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,22 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-16T20:50:07+09:00",
+   "updated_at": "2026-12-16T21:37:13+09:00",
    "items": [
+    {
+     "title": "「事実関係を一刻も早く解明して厳正に対処」“私的訓練”に参加の陸上自衛隊員が死亡の事件で高市総理が初めて言及 事件への対応で防衛省から総理への報告が遅れたことについては「防衛省においてしっかり反省し改善するべき」（ＡＴＶ青森テレビ） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oTEUyTXhEamxTRTVqVk9lTGlZMWxGY2VmRXUxU3RTc0Z4by1hZWJsTVNhWktoMEdtUjY5R3c3dXR0WUVsRmdpS3pjSjlabjl5QmZnaDFCbVFDcENUZWdDaGxKWUZOaHNwTW5JU3pybC1abXpwSUZtUDg2YXF2ZzA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T21:37:13+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "\"私的訓練\"参加口外で「主催者が数百万円要求」死亡した自衛隊員の遺族が防衛省に伝える（日テレNEWS NNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BdXlwZWRLY1htQ1VGY245cWtJX1FiR1pQRlFfWmZoNjJlMGVqWXFUVW83Zzc3N2kwOXVGTmV0RTJMSS1pemt3Qk5fZHlfTWhKRkI3U2ZpMXZKaEUyenBVb1M3VGRwZlRoSU5KY3lxZ3JiYTJHRjd6NjZ2QkROS1k?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T21:28:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "“私的訓練”主催者側から金銭「数百万円」要求 陸自隊員家族が防衛省側に伝える - テレ朝NEWS",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mOWNVQU5VblFsS2hhemk5cFZLMnRRMWlQOTFnZ3VqdGdxZGxUQ3h6dnkwRXNLd2ZGZ3gwejhrVVA3LXQ0NXhzTmJFaVpWaWdxbVpoaC1jenYxT1FVaFBtMDNjZEtPdlFjZnVOM1ZNTFVfdEk?oc=5",
@@ -341,6 +355,13 @@
      "cat": "gov"
     },
     {
+     "title": "報道後も「格闘技イベントと説明を」 陸自内の一部で共有 内部文書で明らかに 「私的訓練」で自衛官死亡 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tMDdHX19iMl9Bci1oRU9KbVc1RlFyYkZtRG9mVmgwbHBRclRKNDgyTWVFclVkbjRiS0FtUXNXaXR1LUltQzVhQThXdDY2aHJwRGNWbG9jam13TmJFWWlvdjVOTDQyT1NYU0RTTm84Q3FGZ1U5ZGIyQ2s4WWxzM2M?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T18:40:34+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "【自衛隊員死亡「私的訓練」】これまでの経緯 - 朝日新聞",
      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPRjNTWHl6WnpxN25lTG85ZkR5MjRDV2xJQTJiQXpFRTdwRVBCYmVlQk9FQ3MyRDhiZU5Tc0hQekZpYXRiejZINXd1aU5lTkFnaGRBYm5PUFgtb3NBVUZzR3Fpdk9CWjJqMEdPWEthSE9ERVRWdUV1MF9MY2lJd0h4Uld2OWZ6b1h1Smk1VTFuOHNYWE9fVGRocHF2RS1DQUF2NUtqRmMxdElkcWFJc3RfWFlzRjk2T05rZ2gwaUNNTU9nM3dOd1VXNkpDaFhRbXVTRHM4R0JxcmtGRWV4UE5CYlNWLURTU0E0bFdpenluamN4WGlaNkV5anhNd3piZFdFWW4wMTNKVUF0RVlocHM3YjJrZElDek50TzJ5Vk5R?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -408,27 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpTzg4aXgtbDJ5bVNwOEZOblNyMExZRGJWajQzV293NnFDLU85TFRIZ3pqbDdIUzdGa1pFd2hLVUlpVnktNTVjd0swU2pzdnZTUThILXhranY2dHhtSExaMHB5OWVpcWxRVlpZS3RkaF81VnZqQ2Y0aUVhSFRlY2M?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T17:30:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「私的な訓練」死亡当日 遺族が防衛省に伝える“訓練”口外で隊員に数百万円要求 - テレ朝NEWS",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tcWxTWXRJRFVMQ3VGUmtqZ3p3cFREVm1lNHpaZFdUNy1qM1Z1X1lPZS1PdU04Z2VnM0lsTzJOSUdENk5hekFBNjNDMUM5d2F6bmc0MXc3OEg2SUwxVjlfTi1kQVJIQk91UWgyRDNrRE1lNFE?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T17:29:12+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「私的な訓練」死亡当日 遺族が防衛省に伝える“訓練”口外で隊員に数百万円要求 - khb東日本放送",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1LYS1WOVAyLWNjWE9FdnFYNnlMSXVaNXBoeFBNQ0U3SnR3dTg1Z2owWHNnQ2syTzNfbFBTSGRrbFU2NXo4d0hvRlpYcVVFdFk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T17:29:12+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「私的な訓練」死亡当日 遺族が防衛省に伝える“訓練”口外で隊員に数百万円要求 - HOME広島ホームテレビ",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02RVVKZUU1ckFWcF82UXBnUmlfUjdnMDlKYWJadTdnQXdib1F0NGtsOXdKYzkzOS1OVUVYbWhob05wQmJyUXZqY3J2QldKVnExZThTV2FyazNJTXM4YzJLamM3ckdabkNQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T17:29:00+09:00",
      "cat": "gov"
     }
    ]
@@ -623,8 +623,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-16T19:54:45+09:00",
+   "updated_at": "2026-12-16T21:25:57+09:00",
    "items": [
+    {
+     "title": "宿泊客救助の米兵に感謝状、沖縄　8月のホテル火災で - Infoseek",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNR2tlNFJZNVc2TGczMTFsamVjbzN0LWhWY211YWwydnNEa3FKcXp2Ni1PTWVNMkEtS0d5REEwNEhreldkOFNEYzR0VHMwWUtudS14cXNpRDJNdVVnTHBaVV9LbVJKNnM5aWI3X1VHMNIBdEFVX3lxTE0tTmYzS2xjUVIyMmhQQzdPZjBmQm42YzVNN0ItZjRGU0c4NlpqMkF0X3VrNExMSWx6cUtrZmlTemVzbU5WbEUzOWFKTmZsa0RYcEh3UTE0cWJ5TmZCcDdTR25sbFFMQXA3NHl2dG0zSlNwQWx6?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T21:25:57+09:00",
+     "cat": "military"
+    },
     {
      "title": "サムスン重工業も米海軍艦艇の整備資格を確保…韓国造船３社のＭＲＯ受注戦（ハンギョレ新聞） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82aTQyUHpEOWItSnZQNmdNVDlGTXowTnlicmpUVmdVVjVrM1JGNjhnUHNZcmdzNlV5MG1VSUg5ZF80dGRrY0tuUVJtcGZXWWZFSjNNanJkMk9iQVJObG5SdVNkZ0l0RG5LTG5aa2VmTnNQUnE4QXgzZzRJRlZQNDg?oc=5",
@@ -826,13 +833,6 @@
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PT3hNeGJTS25pVjBxajhtRTdBc2RqUnhZM1BLZ0ZLeEdTcF9wRnlMZ2s4Q1NHdnVHRjBrVkFEM2pGcGgzcXdIeEVZa1d5QkZrajg4RlRJMlBjN0o5eUE?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-16T09:23:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "イランは封鎖を破り、米軍艦艇への発砲をちらつかせている。 - Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUGw2bHM3clpBdkc3c3RuTjFlWjE0THFOT2JfdjVhekVFUEQzSTNQOGhEYzB4Q2FJSGpRTzNReG9EY0dJcWpERkZpYXBaTk1abjBLaTdrSlhnQ2lnYW9nVENNMzU4VVBiRnVMNjdLUnRsNFdXWjlLek1wM28zMzBlMGVRSERUYXRhcU1B?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-16T09:11:07+09:00",
      "cat": "military"
     }
    ]
