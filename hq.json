@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-17T05:10:01.958282+09:00",
+ "generated_at": "2026-12-17T05:30:02.678473+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-17T04:26:51+09:00",
+   "updated_at": "2026-12-17T05:10:17+09:00",
    "items": [
+    {
+     "title": "Hegseth’s ‘Elite 8’ to expand Pentagon ‘Drone Dominance’ program",
+     "link": "https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
+     "source": "Defense News",
+     "dt": "2026-12-17T05:10:17+09:00",
+     "cat": "defense"
+    },
     {
      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
      "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
@@ -206,13 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fb",
      "source": "USGS",
      "dt": "2026-12-16T07:23:24.798000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.6 - 181 km SW of Nikolski, Alaska",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6eh",
-     "source": "USGS",
-     "dt": "2026-12-16T05:50:55.151000+09:00",
      "cat": "quake"
     }
    ]
