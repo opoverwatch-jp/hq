@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-16T17:40:01.973600+09:00",
+ "generated_at": "2026-12-16T17:50:02.055978+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-16T14:59:49.675000+09:00",
+   "updated_at": "2026-12-16T17:09:02.169000+09:00",
    "items": [
+    {
+     "title": "M 4.6 - 3 km E of Kimbe, Papua New Guinea",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hu",
+     "source": "USGS",
+     "dt": "2026-12-16T17:09:02.169000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 5.4 - 91 km SW of El Palmarcito, Mexico",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hb",
@@ -207,13 +214,6 @@
      "source": "BBC World",
      "dt": "2026-12-15T20:15:07+09:00",
      "cat": "incident"
-    },
-    {
-     "title": "Four European nations order Patriot interceptors worth $2.6 billion made in Bavaria",
-     "link": "https://www.defensenews.com/global/europe/2026/12/15/four-european-nations-order-patriot-interceptors-worth-2-6-billion-made-in-bavaria/",
-     "source": "Defense News",
-     "dt": "2026-12-15T18:43:30+09:00",
-     "cat": "defense"
     }
    ]
   },
