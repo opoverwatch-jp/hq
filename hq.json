@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T15:40:02.584899+09:00",
+ "generated_at": "2026-12-16T16:00:03.418173+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -1204,6 +1204,13 @@
      "cat": "suspicious"
     },
     {
+     "title": "韓国の学校で刃物による襲撃事件が発生し、2人が重傷を負った。 - Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOEFOLXJDMW5GWkQ1ZXdKcC1rdHczUjZRbGI4QnkzTWlUbjBfM3VHSjN1aWNZWlR6dkJ2VVpJQlRuUHV2cHFBLWtfSkFIVVRwcWtRQmR1ZTlxbU5hczRUcDUtcWgwVGFHMkR0eS1wMlYyaFVYTnhvZVhncG4zenIwZnhVd3hwOUdQWmdpcU9jRGF5QQ?oc=5",
+     "source": "Vietnam.vn",
+     "dt": "2026-11-30T17:00:00+09:00",
+     "cat": "school"
+    },
+    {
      "title": "「甲府駅に刃物男」想定し訓練〈動画〉 - sannichi.co.jp",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tazZnZDJEcmNYUHhBbnN6RjFheWhpMmdOWnpOcFQ3cHNEWDZ5NDN0c3VkTnFSMU9YZlhWSklTNllXeEY4Z1Rwc09MVGxHcjNjbVpkaUZvc0xqZ0thOGpkNmJzODI?oc=5",
      "source": "sannichi.co.jp",
@@ -1328,13 +1335,6 @@
      "source": "Yahoo!ニュース",
      "dt": "2026-10-21T16:00:00+09:00",
      "cat": "barricade"
-    },
-    {
-     "title": "「刃物を捨てろ」東京・品川区のJR大崎駅でテロ対策訓練実施 JR東日本の職員らがさすまたの使い方学ぶ 警視庁大崎署 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MZmlPdmJuS29kUVQ1VmZFRHpoaTV2SzhDWldMVC0tTm1JV2xsZmtRc0VWNzJ0eFV1SW9YV2U1cDNzVmdBbHdILWZpWm8waUs1cl8tU2p3Zw?oc=5",
-     "source": "TBS NEWS DIG",
-     "dt": "2026-10-20T16:00:00+09:00",
-     "cat": "station"
     }
    ]
   }
