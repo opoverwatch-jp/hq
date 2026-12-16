@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T22:10:02.178172+09:00",
+ "generated_at": "2026-12-16T22:40:02.081185+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,29 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-16T21:37:13+09:00",
+   "updated_at": "2026-12-16T22:06:56+09:00",
    "items": [
+    {
+     "title": "高市早苗首相、防衛省に厳正な対処要求「私への報告の在り方を含めしっかり反省し、改善すべきだ」 - サンスポ",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LYVVRbFRUbmRYUjNvQ210NG9zRW5lZTFhdW80VzItNXFaNEhvY3NSLWJhMERWMTduZTA5eU96QjFKZzBCMThfNVc4ZkRGS3o2V1ZDZ2dyWUJ1cTN6WjZZOTBwY0ZlVWltSXZoRGxPbzJTVGFrU1E?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T22:06:56+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【独自】ＩＨＩ、品質不正で一時生産停止 福島の航空エンジン工場 - 秋田魁新報",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.sakigake.jp/news/article/20261216CO0090/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw068FEENECY0bnTMkFiHQ1r",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-16T21:50:55+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "IHI不正で一時生産停止 福島の航空エンジン工場 自衛隊向け<b>装備</b>品も - 中日BIZナビ",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://biz.chunichi.co.jp/news/article/10/135162/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw26cq9BA7G_y4zv_NNANIOw",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-16T21:42:46+09:00",
+     "cat": "alert"
+    },
     {
      "title": "「事実関係を一刻も早く解明して厳正に対処」“私的訓練”に参加の陸上自衛隊員が死亡の事件で高市総理が初めて言及 事件への対応で防衛省から総理への報告が遅れたことについては「防衛省においてしっかり反省し改善するべき」（ＡＴＶ青森テレビ） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oTEUyTXhEamxTRTVqVk9lTGlZMWxGY2VmRXUxU3RTc0Z4by1hZWJsTVNhWktoMEdtUjY5R3c3dXR0WUVsRmdpS3pjSjlabjl5QmZnaDFCbVFDcENUZWdDaGxKWUZOaHNwTW5JU3pybC1abXpwSUZtUDg2YXF2ZzA?oc=5",
@@ -233,6 +254,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BdXlwZWRLY1htQ1VGY245cWtJX1FiR1pQRlFfWmZoNjJlMGVqWXFUVW83Zzc3N2kwOXVGTmV0RTJMSS1pemt3Qk5fZHlfTWhKRkI3U2ZpMXZKaEUyenBVb1M3VGRwZlRoSU5KY3lxZ3JiYTJHRjd6NjZ2QkROS1k?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T21:28:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸自内部文書に「報道以外は認知せず」と通知…“私的訓練”で自衛官死亡も2か月半報告されず、高市総理が防衛省に苦言【Nスタ解説】（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00V0RrREtCeWE4aVExWmZLcnVON24yUG9RRXdma3ZETGhMeVQybnhqQVVqYUNyZ1djd0Q1eXA4SXJrbVJITVhKYmplTlZEZUV0SWVJTTNZc0IyYUltVEUwejJscklVdDI2RVVvcjd2elg4NlpFRk5wMkNvZjAxTkk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T21:24:17+09:00",
      "cat": "gov"
     },
     {
@@ -362,6 +390,13 @@
      "cat": "gov"
     },
     {
+     "title": "陸自“山中リンチ”で死亡〉３重の意味で弱者だった若き３等陸尉と “クレイジーサーティーン”と呼ばれる厳しい山岳部隊…小泉防衛相の「２か月半知らなかった」は本当か（集英社オンライン - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYk1QYUE1WlJSUWRvZi1VRGZqN3gwSFAzMVRUMG50c2JYYm1IZ2QwXzR2cVhqUUc5Wm9leDZWeTZtQWhucE1jTXFoS29rT0toRVA3TVVfb0UtT1FLcFo5bUNtMjRmdFY5eE5xY3docFd2eEZTWkROdkJENUxxMDF6anRhdk1RSnNu?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T18:39:16+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "【自衛隊員死亡「私的訓練」】これまでの経緯 - 朝日新聞",
      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPRjNTWHl6WnpxN25lTG85ZkR5MjRDV2xJQTJiQXpFRTdwRVBCYmVlQk9FQ3MyRDhiZU5Tc0hQekZpYXRiejZINXd1aU5lTkFnaGRBYm5PUFgtb3NBVUZzR3Fpdk9CWjJqMEdPWEthSE9ERVRWdUV1MF9MY2lJd0h4Uld2OWZ6b1h1Smk1VTFuOHNYWE9fVGRocHF2RS1DQUF2NUtqRmMxdElkcWFJc3RfWFlzRjk2T05rZ2gwaUNNTU9nM3dOd1VXNkpDaFhRbXVTRHM4R0JxcmtGRWV4UE5CYlNWLURTU0E0bFdpenluamN4WGlaNkV5anhNd3piZFdFWW4wMTNKVUF0RVlocHM3YjJrZElDek50TzJ5Vk5R?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -394,41 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSNjFId0IxOEl4azZZVmdEeEtWYzM3YV9aVms5S0MwX05RcTN2NnZMUk1kSEo5Y29NNFJ0RFFwMzFZdWtZS2FfcE5KaXJObWo5bGk3V281YVA4a0ZsOTZWUlA5cm80R1BIbkg3OTVGZUFqUU1vX2drdTg3T0d0MkE?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T18:16:17+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊員が後輩の顔を平手で5回殴打 「一方的に殴った」と説明 空自那覇基地が停職30日 - 47NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9GdkE4SXNfVjZ1VDJuV3pVQlRPVTNJd3AtQjdaX25QNi1lZ0JCUDhVc0ZWaDB4SV9vOFctd1l3VjY3UlRSMk5VVTJYOA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T18:06:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「あまりにひどい」小泉防衛相 会見で自衛隊員死亡の核心に触れずSNS大荒れ…「リスク管理能力も磨く必要が」識者が指摘する大臣の資質（女性自身） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0NWpFeDJLei0zTFQtcDNURlhiQnNWbkg3VTVFUG1Fd3diWmpKdUg4LTd5ZmZ5eUJpYVpLbXpHM1F4eWFMZGFESlpJRzlIVXlUdVYyeUh3X2l0TlJtX01QMkx3aHFFZVotOTgtMzlCQWswR0dWTWhoUWlWMnI5TG8?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T18:00:23+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊の陸士長 現金を盗んだか - NCC長崎文化放送",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pX0cxX3NuYzE2Y0hRb1ZNTXExQ1dPOHFLRmNjRVdkRFdCSkRjQkhyU0U2OEE3M3VFS3NzUU1XR2lBeHhZMTVDVjZTdlhvMGNMNXJsbUFSNVA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T17:48:56+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【陸自隊員死亡】元陸自\"ヒゲの隊長\"佐藤正久氏 小泉大臣会見に「自分だけ安全圏で他が悪いと見られる会見はいけない」初動対応は「第一報は疑ってかかるのが原則。死亡翌日の報告は普通の死亡事故でない裏返し」（関西テレビ） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UOVhNa3lzblVpUXlWNHRuSUNZbnV2RnF2eEVSa0hSeXJSVTVSNHRBVG9CajY2U0dGSmF4blNjcFdnd2d4Wjh4Y2p1Ml96ck1xYnRTZGxzM1pFajYyZlNYUVZXU2FOTmtfX0lzVXBadnc3X09ORGM3cmItUkVoTjQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T17:46:01+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "鹿児島・さつま町の弾薬庫「10棟可能」 防衛省が地元住民に説明（朝日新聞） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpTzg4aXgtbDJ5bVNwOEZOblNyMExZRGJWajQzV293NnFDLU85TFRIZ3pqbDdIUzdGa1pFd2hLVUlpVnktNTVjd0swU2pzdnZTUThILXhranY2dHhtSExaMHB5OWVpcWxRVlpZS3RkaF81VnZqQ2Y0aUVhSFRlY2M?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T17:30:00+09:00",
      "cat": "gov"
     }
    ]
