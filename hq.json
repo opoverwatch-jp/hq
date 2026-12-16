@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-16T20:10:01.902098+09:00",
+ "generated_at": "2026-12-16T20:20:01.650459+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-16T19:37:40+09:00",
+   "updated_at": "2026-12-16T19:45:38.117000+09:00",
    "items": [
+    {
+     "title": "M 4.5 - 22 km NNE of Sincik, Turkey",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ij",
+     "source": "USGS",
+     "dt": "2026-12-16T19:45:38.117000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "Zelenskyy says he would be willing to step down if Russia ends the war",
      "link": "https://www.defensenews.com/global/europe/2026/12/16/zelenskyy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war/",
@@ -206,13 +213,6 @@
      "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
      "source": "The Hacker News",
      "dt": "2026-12-15T21:35:00+09:00",
-     "cat": "cyber"
-    },
-    {
-     "title": "CISA Malcolm",
-     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01",
-     "source": "CISA Advisories",
-     "dt": "2026-12-15T21:00:00+09:00",
      "cat": "cyber"
     }
    ]
