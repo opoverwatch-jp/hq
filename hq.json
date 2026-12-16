@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T00:00:03.281767+09:00",
+ "generated_at": "2026-12-17T00:10:02.468781+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-16T22:51:27+09:00",
+   "updated_at": "2026-12-16T22:55:00+09:00",
    "items": [
+    {
+     "title": "「けがは自己責任」指導役が同意書求めたか “私的な訓練”で男性自衛官死亡事件 訓練の後に歩けなくなり車で松本駐屯地まで運ばれた可能性【長野】（2026年12月16日掲載） - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV2JRMGxTbTF6cWhtLUdkN2N5VUVFUjhNSzlTWTRSR1I0NWhOaDBEdkhuQlpZMVFQMkFSeWl2QjBUSkdzbHBoU2g0eUh3ZUx1a1RJTEdDejFBZGt5UWc5UTNnLXlqbC12VDBITXBnVlFfa25SMl9wd1Q1RlpVYzdxenhqQ0JEVG8?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T22:55:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "テラドローン、ドローン多数機制御のAI開発に向け印ニュースペース社と協業契約（12月15日）",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://j-defense.ikaros.jp/docs/mod/006490.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2hT2uq9XmKAf1i9ZvUlL1N",
@@ -390,6 +397,13 @@
      "cat": "gov"
     },
     {
+     "title": "防衛省と自衛隊、真剣に向き合わずと中谷氏｜全国のニュース｜Web東奥 - 東奥日報社",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5UYmZ1MDRoMEVINGtoRWQwblctbVVYcS1QZkRXVXpmZ085c0NMUzR1LW9odjJ5VkRSQUJQRDJsdzJVcnk4YzJxajZZTzR4dTZ2YW9JaWVobzM?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T18:47:42+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "防衛省と自衛隊、真剣に向き合わずと中谷氏 - 沖縄タイムス社",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHc1Q2ekZjNFBRc3V0UklEMWVpVW4wSUFacHZ5bFRVYXRDdG0zajZTZTJSZ24yblhWLV9OQWpGR01SZDNCdUx2V3ZkZG1BcmU3d0EtRVJVQ1lrdVFMaGc?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -415,20 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92ME9Zd0VESUExa3FnVWE1bEl3eS1qSG9kV0sxc1VEWVNrR2R4MU0tVHZNRlJPTktTQkRfaHZ1bjdGZ3dEcDhhalJvaE1BZ2FFOEpXTWljZUJrNHBPWE8tZ2JRbVJwUDZmUVJYd1FWUlFrR2dvRlN2R1Nfd3lJaU0?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T18:41:01+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "報道後も「格闘技イベントと説明を」 陸自内の一部で共有 内部文書で明らかに 「私的訓練」で自衛官死亡 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tMDdHX19iMl9Bci1oRU9KbVc1RlFyYkZtRG9mVmgwbHBRclRKNDgyTWVFclVkbjRiS0FtUXNXaXR1LUltQzVhQThXdDY2aHJwRGNWbG9jam13TmJFWWlvdjVOTDQyT1NYU0RTTm84Q3FGZ1U5ZGIyQ2s4WWxzM2M?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T18:40:34+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自“山中リンチ”で死亡〉３重の意味で弱者だった若き３等陸尉と “クレイジーサーティーン”と呼ばれる厳しい山岳部隊…小泉防衛相の「２か月半知らなかった」は本当か（集英社オンライン - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYk1QYUE1WlJSUWRvZi1VRGZqN3gwSFAzMVRUMG50c2JYYm1IZ2QwXzR2cVhqUUc5Wm9leDZWeTZtQWhucE1jTXFoS29rT0toRVA3TVVfb0UtT1FLcFo5bUNtMjRmdFY5eE5xY3docFd2eEZTWkROdkJENUxxMDF6anRhdk1RSnNu?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T18:39:16+09:00",
      "cat": "gov"
     }
    ]
@@ -623,8 +623,22 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-16T21:25:57+09:00",
+   "updated_at": "2026-12-16T23:46:37+09:00",
    "items": [
+    {
+     "title": "イランの将軍は、封鎖が続く場合、米軍艦艇への先制攻撃を行うと警告した。 - Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVzhtUWhMbU8yMHJrMjdJZDhMVy1SOTRZd2dsejdiaG1ZVHNmWHRkRERkeVdCX0VCWUdocHc2eTlRVjBtemJxWlBMR2t1ZlVtMF8tWVJPbWpKQjhFNV9UWFRGXzhEZVNHZTczTUd4eTZybWtRVW5FRHNZWk12bHF1VWZobE1ieVdxZW0tYzJfcmZneGY4NHBGcnI2Y0pscDRHSHZaRC1YOA?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T23:46:37+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "イラン、米軍基地への報復を警告―「遠近を問わずどの国でも」 - 財経新聞",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44V2tMMlNEUU5aSVZnSmUzRWM4aEotdXhqUzhFMFA1V0gybmJJSFlCeUY2a0xUWFh3UUM2bHFoTTlJVTNsbEZMX0F3MDRKQzhMcGQxdGVKMTcydE9xREl4OWoyc9IBaEFVX3lxTE9HY0VjV1lRRmJIUUdVbWZxZG5BMTdlQVRMeDBxSWJfdE9aZDVKNjFRaEo5ZDFScHVZUWVYbjN1dUh1eGdIZ0poeG9TWDhDeWk3TjlHVHhxUzdZaWdCaE1oOVNGRl9QelhU?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T23:43:20+09:00",
+     "cat": "military"
+    },
     {
      "title": "宿泊客救助の米兵に感謝状、沖縄　8月のホテル火災で - Infoseek",
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNR2tlNFJZNVc2TGczMTFsamVjbzN0LWhWY211YWwydnNEa3FKcXp2Ni1PTWVNMkEtS0d5REEwNEhreldkOFNEYzR0VHMwWUtudS14cXNpRDJNdVVnTHBaVV9LbVJKNnM5aWI3X1VHMNIBdEFVX3lxTE0tTmYzS2xjUVIyMmhQQzdPZjBmQm42YzVNN0ItZjRGU0c4NlpqMkF0X3VrNExMSWx6cUtrZmlTemVzbU5WbEUzOWFKTmZsa0RYcEh3UTE0cWJ5TmZCcDdTR25sbFFMQXA3NHl2dG0zSlNwQWx6?oc=5",
@@ -819,20 +833,6 @@
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91OF9JNmhFN0d2MkQ5MHFaVUdwYUkyT0ptcnBFUVJCQkFNakoxR3BJRUtQcE1iWndmV0tfVkV6OGY2MlJDTnJ3MkI4aExtZWJDanV2Rzc1eXcwSmRyT2c?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-16T09:38:11+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "Army cuts red tape to speed up international arms deals",
-     "link": "https://www.defenseone.com/business/2026/12/army-cuts-red-tape-speed-international-arms-deals/417815/",
-     "source": "Defense One",
-     "dt": "2026-12-16T09:28:25+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "5万円相当のサングラスを盗んだ疑い 那覇署が21歳の米兵逮捕 米軍は「リバティー制度」の改定を発表したばかり - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PT3hNeGJTS25pVjBxajhtRTdBc2RqUnhZM1BLZ0ZLeEdTcF9wRnlMZ2s4Q1NHdnVHRjBrVkFEM2pGcGgzcXdIeEVZa1d5QkZrajg4RlRJMlBjN0o5eUE?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-16T09:23:00+09:00",
      "cat": "military"
     }
    ]
