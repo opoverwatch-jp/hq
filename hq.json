@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T01:30:02.751457+09:00",
+ "generated_at": "2026-12-17T01:40:01.751331+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,13 +219,27 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-16T23:54:55+09:00",
+   "updated_at": "2026-12-17T00:09:28+09:00",
    "items": [
+    {
+     "title": "【陸自私的訓練】首相、防衛省に改善要求 詳細報告に２カ月半／監察、部署間の連携検証へ - デーリー東北",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CNzdYRWhOWFVzQ0tzaFNfWmM5QWNOTHFfS3VJVEZoREJlRV9vbUVOVzk2TS15cDJRc1ktWlp4aXZxQ3Y2ZGNMX1NsSFVQU09DckZNN2lKWFN2QXJ5YmRjcTBRU0NLSGM?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T00:09:28+09:00",
+     "cat": "gov"
+    },
     {
      "title": "「訓練参加を漏らした」と死亡3尉に金銭要求 企画したOBら 防衛省、経緯調査 - 産経ニュース",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94N3NXN3UwVjFaVm56Wmc2S3otaU56RjU3NW1fUVZIVmlyOE82YzUwdkZkUi1Nc0drcFdjQ05SOWdKajFGT0tOVE9CVkpsTEo4RDlvNWVpdTU4cVZZamFoTnNUZkRkVlhfV3BXbzBuU0dyeWtsQ3c?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T23:54:55+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "私的訓練の主催者“数百万円”要求か…死亡当日に遺族から防衛省へ伝達 - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRaXk2OVlabzdtdzl0YnJBZVFlUU9lMURVa3dyemtiTVg2TnF2Z2J6QzFiQl9qM1NiWFh4OUZNeDNpQnhwRk9XX2lNV2VPM0lBUEZlc0l1Z3Z2akJxX2Z6dlAxTmZFRFAwOWdpS0t0RTF6WkU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T23:50:00+09:00",
      "cat": "gov"
     },
     {
@@ -299,6 +313,13 @@
      "cat": "gov"
     },
     {
+     "title": "\"私的訓練\"参加口外で「主催者が数百万円要求」死亡した自衛隊員の遺族が防衛省に伝える（2026年12月16日掲載） - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14bW9wMlcyR2NvWnZ2UWhwbGdQTUljeUZMVmNDN09pOVphWkJnd0oxV0lZM1B2a05rT0RpTG1ZQVJVUFhhdXlHRnVNVnpZY1dMUnBXc0pDMmNjVTVkS3JEcGtjSHBtRmVvSV83SHFZYXZGRVhhMjllOXZrZkdlZw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T21:28:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "\"私的訓練\"参加口外で「主催者が数百万円要求」死亡した自衛隊員の遺族が防衛省に伝える（日テレNEWS NNN） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BdXlwZWRLY1htQ1VGY245cWtJX1FiR1pQRlFfWmZoNjJlMGVqWXFUVW83Zzc3N2kwOXVGTmV0RTJMSS1pemt3Qk5fZHlfTWhKRkI3U2ZpMXZKaEUyenBVb1M3VGRwZlRoSU5KY3lxZ3JiYTJHRjd6NjZ2QkROS1k?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -355,10 +376,24 @@
      "cat": "gov"
     },
     {
+     "title": "防衛省が進めるさつま町弾薬庫整備――｢国防のために必要｣｢もし何かあったら｣約230人参加の ...",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.infoseek.co.jp/article/kyt_2026121604422733/&ct=ga&cd=CAIyHjUyMjVhNjlkYzFmMzJkN2U6Y28uanA6amE6SlA6Ug&usg=AOvVaw1fIQfP04bkDTZjgt66Y8Q-",
+     "source": "GA:高速滑空弾/能力向上",
+     "dt": "2026-12-16T19:31:45+09:00",
+     "cat": "alert"
+    },
+    {
      "title": "「私的な訓練」死亡当日 遺族が防衛省に伝える“訓練”口外で隊員に数百万円要求（テレビ朝日系（ANN）） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DOUM4bGh1bmMwNjNCOEpZY2RkVHBtVDZtUmw2MEQyQWVydFBsdHJIdGphb0RiRFoxTGlEYk5CY3cyMVJFRC15M1M3QTAtaFE3ZTRJd29LQ1pfMF8xOE5QMHE3QUVkNnYtcTRjQlBwdmJ0WGhGNk8xYXBTYUg4OVE?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T19:29:19+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "小泉防衛大臣は「隊務運営の責任大きい」中谷前大臣が指摘 「私的訓練」で隊員死亡「主体性もって解明する努力を」【インタビュー全文】（FNNプライムオンライン（フジテレビ系）） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iYzR3dzlNZGo1WmhMa0pkU255d1J5OEk0cDlUc2p1YnZZcWJ3aS1hLVIwX0VoTlJZbHRsSmVVZzNfS0tNckpvQ1dlTUtBalZwRHZmeGo2eGN0MExJcFBGMURrbkxBeEducDJsWVViaDVHWm5USUhlT0lkMHM3QzQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T19:27:22+09:00",
      "cat": "gov"
     },
     {
@@ -394,41 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5GYlNfcEpTZEtZQ01lLUJsU3pUWVByWS1tVzFLMG9ZZGdjYkZwdWp0Wjl3LWJzdHNIclhla2p5N3lVVjJ4V0JOTFM2UHl6alpwS29BSkVlT2Zxa05tczFmaklCRndVWEdQanc3bGx2UUxjZFpj?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T19:04:21+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "“私的な訓練” 報告体制のずさんさに高市総理が苦言「防衛省で反省し改善を」陸自の一部部隊では「格闘技イベで死亡」と回答するよう通知する内部文書も（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XYzlKd1pORkMxLTYyMDFrV1U2cE9sVGJPaVhGNlVDVm0xaTRUNThQUk9yWF90Q3FhRzRIZ2l5bG5JSjdZZHYtUHhJemJKUEJkUlJnb1NHQkFyTkpWZ3lpTUFucmdfa2lVQUxGZDZBNVJMVFRFT0F0SVRqVXlBRmc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T18:56:18+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "防衛省と自衛隊、真剣に向き合わずと中谷氏｜全国のニュース｜Web東奥 - 東奥日報社",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5UYmZ1MDRoMEVINGtoRWQwblctbVVYcS1QZkRXVXpmZ085c0NMUzR1LW9odjJ5VkRSQUJQRDJsdzJVcnk4YzJxajZZTzR4dTZ2YW9JaWVobzM?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T18:47:42+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "防衛省と自衛隊、真剣に向き合わずと中谷氏 - 下野新聞社",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81anNPZUZFZmxyckFGbDRiUTlUZkhmcmdEZ0FiWXpTRUFQMXhUaGh4N3Jvay1YX3BsYmNRZVpmRnRKamE5ZnZ3eFVJS18yNUVZbFRMUm5YcTAzc3M?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T18:47:42+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "防衛省と自衛隊、真剣に向き合わずと中谷氏 - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHc1Q2ekZjNFBRc3V0UklEMWVpVW4wSUFacHZ5bFRVYXRDdG0zajZTZTJSZ24yblhWLV9OQWpGR01SZDNCdUx2V3ZkZG1BcmU3d0EtRVJVQ1lrdVFMaGc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T18:47:42+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【速報】防衛省と自衛隊、真剣に向き合わずと中谷氏 - 47NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xNjFiWGhtY253NTF4WTVXREttVEJ1NWlWMnJ6M21tNG5yeWQxTXlTUkpzalJXRG1TQndvZEViVUlIM0ZrODV6V2Exbw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T18:47:42+09:00",
      "cat": "gov"
     }
    ]
@@ -623,8 +623,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-16T23:46:37+09:00",
+   "updated_at": "2026-12-16T23:57:53+09:00",
    "items": [
+    {
+     "title": "ホテル火災 客救助の米兵に感謝状 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05dTNzMTdsMWtTM2tnNUNqYVkxaHctLWhZMURsSDVSOHRsRkVFa3pMUXRRRjFyV2hUcmNkN2RZOXlEVVlGdTYtcEdGUXJyNHhL?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T23:57:53+09:00",
+     "cat": "military"
+    },
     {
      "title": "イランの将軍は、封鎖が続く場合、米軍艦艇への先制攻撃を行うと警告した。 - Vietnam.vn",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVzhtUWhMbU8yMHJrMjdJZDhMVy1SOTRZd2dsejdiaG1ZVHNmWHRkRERkeVdCX0VCWUdocHc2eTlRVjBtemJxWlBMR2t1ZlVtMF8tWVJPbWpKQjhFNV9UWFRGXzhEZVNHZTczTUd4eTZybWtRVW5FRHNZWk12bHF1VWZobE1ieVdxZW0tYzJfcmZneGY4NHBGcnI2Y0pscDRHSHZaRC1YOA?oc=5",
@@ -826,13 +833,6 @@
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzSDc2Wnh1Qk9Ka2s4MmRrckZWUUlONElDSTZ2MnMyY2p6WWo0QWZVbktBTnVZSnBKaUNzV0dUdFVGM3NWMEZMaGMwOU5uRzVEU2t3MDloNURobldwRU5fZ2V4eExoU2JY?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-16T14:54:08+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米兵による強盗殺人事件の県民大会、沖縄県議会は開催主体とならず 遺族のコメント受け慎重意見 - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CeUQxc2NJZjB5UnkwdGZpRFZYMnVwTUpnaVZ2TXlEMTJHWHVJeWZad2hncGU5czd4dmliWGhnaUcwZGdKSmFYNXE2a3ZIazZ5VU5sYWI5ZmJmOFZvX3c?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-16T13:22:00+09:00",
      "cat": "military"
     }
    ]
