@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-17T02:10:02.401436+09:00",
+ "generated_at": "2026-12-17T02:20:02.358147+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-17T00:52:53+09:00",
+   "updated_at": "2026-12-17T02:07:49+09:00",
    "items": [
+    {
+     "title": "General Atomics to spend around $600 million to resume Reaper drone production",
+     "link": "https://www.defensenews.com/industry/techwatch/2026/12/16/general-atomics-to-spend-around-600-million-to-resume-reaper-drone-production/",
+     "source": "Defense News",
+     "dt": "2026-12-17T02:07:49+09:00",
+     "cat": "defense"
+    },
     {
      "title": "Erdogan says Turkey in talks with Indonesia, Russia over offloading S-400",
      "link": "https://www.defensenews.com/pentagon/2026/12/16/erdogan-says-turkey-in-talks-with-indonesia-russia-over-offloading-s-400/",
@@ -207,13 +214,6 @@
      "source": "USGS",
      "dt": "2026-12-16T02:50:56.766000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "Chinese-made Wing Loong III combat drones spotted at Ethiopian air base",
-     "link": "https://www.defensenews.com/global/asia-pacific/2026/12/15/chinese-made-wing-loong-iii-combat-drones-spotted-at-ethiopian-air-base/",
-     "source": "Defense News",
-     "dt": "2026-12-16T01:43:53+09:00",
-     "cat": "defense"
     }
    ]
   },
