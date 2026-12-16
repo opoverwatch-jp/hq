@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T11:20:02.365487+09:00",
+ "generated_at": "2026-12-16T11:40:02.102583+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,13 +219,41 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-16T10:42:54+09:00",
+   "updated_at": "2026-12-16T11:19:45+09:00",
    "items": [
+    {
+     "title": "防衛省の報告巡り首相「反省を」 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5paTZmSGd2WkxCNWExVU5rQ2xZenZxMl9VelNDTVhuS0phaVZJUS1CYzRMbzhCRk1acXlDclAycndrRlVfNXh4UWFPQWRWSDZH?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T11:19:45+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "政府は事実を解明せよ - 公明党",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkMFMtcDNEcmprbWhtVFVhc3NWaTJianp1M2ZjRzUyT2RKWjJ4eF9MN3RLbkdtalJQNWlXNkxzbGp0cTJmS1JpS2dKSHdZVzc2dTUtNA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T11:12:17+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "新明和工業／作業効率を向上させた2～3トン車級「アームロール」新モデルを発売 - トラックニュース",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qanRsM0xNQkNwRHQyVWx4Y2NWaHZjQVUwWWJITHc5alZCWlJGS0FJdlVad1BZcmc2SW9jUGxfYVdSZ3MzcGZZNWVoTHJILWZZYTRJRA?oc=5",
+     "source": "GN:新明和工業",
+     "dt": "2026-12-16T11:05:00+09:00",
+     "cat": "corp"
+    },
     {
      "title": "高市首相「防衛省で反省し、改善を」 私的「訓練」陸尉死亡受け（毎日新聞） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsUC1NUmlBVWNjVmRXaWxtZWwtQl95WEFiYkpFbEk1Y0YxUnpwSzI4T1d5Q0ZldzA1ZG9mbVliZ0JSOUwwQVMzb2hWVjlBM1l4V3pWQ2RUSTBySXRZY1hlNzk0cHJyUWNDSnZ2VkpZRG1fV0stdEdJcmJQd1BTcmc?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T10:42:54+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "高市首相「防衛省で反省し、改善を」 私的「訓練」陸尉死亡受け - 毎日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81MkJjR3ZtNHFmLXJOZV9iR2JHNUI3a0NTSERuSEVDNXdBY3NJQTBVcGJZNGpiZGtxUy1SU0ZBbTU4Y3psVl81SklpQURPTzZNZ0R5YktKUnByWUpIa29rMFdwXzFSWFhp?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T10:42:39+09:00",
      "cat": "gov"
     },
     {
@@ -257,6 +285,20 @@
      "cat": "gov"
     },
     {
+     "title": "｢そりゃムダ遣いにしかならんわ｣どんぶり勘定しかできない<b>防衛</b>省の調達方式が<b>防衛</b>費増額を ...",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://toyokeizai.net/articles/-/967500%3Fpage%3D2&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2-X_LcFKstj04S-cDG5WoH",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-16T10:19:10+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "テラドローン、インド大手<b>防衛</b>企業向けに迎撃ドローンの飛行デモに成功 - エキサイトニュース",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=http://www.excite.co.jp/news/article/Prtimes_2026-12-16-20194-474/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2fKBsSjT-xkoSDoRLyAwOe",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-16T10:16:26+09:00",
+     "cat": "alert"
+    },
+    {
      "title": "高市首相「防衛省は反省し、改善すべき」 私的な「訓練」で報告遅れ - 朝日新聞",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZR2pqaUl1c3RFWUZJSVNLUzR4aGNBQkFrREQxcVdZY21aNWxJSDRRdmVFMkpGQXNPdGt6RHBpbFRobkxzNFZLcWxmM0FBdjZ5ZnYwS2l0QmNWTjdSNm10VTlldHBtX3NqX2pTU1dvQjNZQQ?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -276,6 +318,20 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T10:02:42+09:00",
      "cat": "gov"
+    },
+    {
+     "title": "欧州「国によって<b>装備</b>を変えられる次世代コルベット」が本格始動！ フランス・イタリア ...",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://article.auone.jp/51674a38-c0e9-4338-a8ba-94999400ed6b&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2uBJqxNMslEPu3fL-p25DN",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-16T09:48:12+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "<b>防衛</b>費圧縮で弾薬・ミサイル調達費が約33％減、聖域の無人機関連も約43％減",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://grandfleet.info/japan-related/defense-budget-squeeze-cuts-munitions-and-missile-procurement-by-about-33-once-untouchable-drone-spending-down-roughly-43/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0_q8PjdWZMoedI2-6RVfwJ",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-16T09:45:53+09:00",
+     "cat": "alert"
     },
     {
      "title": "高市首相「防衛省は報告体制の反省を」 陸自3尉死亡で厳正に対処 - 日本経済新聞",
@@ -373,62 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rREhPQjI0NVFhMUVSLTlVSGN0OXVqRlZIZzdNdGlMT21LSkZwcS1CMXBDRHp1UDEtV3RmeENIUHJlZk9SdWhGblM4ckxUMF8z?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T07:54:33+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「そりゃムダ遣いにしかならんわ」どんぶり勘定しかできない<b>防衛</b>省の調達方式が<b>防衛</b>費増額を ...",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.yahoo.co.jp/articles/57ec6346d0c25432f9b1e92c1bbbceafcbc8f513/images/000&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3yauAiyr-xs1czrNY0hP6P",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-16T07:17:50+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "陸自「私的訓練」で隊員死亡〉転属する隊員を歌いながら殴る蹴る…元自衛官の弁護士が体験した“暴力の儀式”「バリバリ」の実態（集英社オンライン - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vUTQ3TS1zWU5XdngyUWtHN3ktdkRhTU1LU0dRcFNRZWlzLWV1cGk4cTQ0VTNfenVTLUQ2UE9YNGdibGxWYklXdVhkbFU3akFkbWVRaVgxTUFIV1hPNnJPWk5SYVNNZlNKX2ZTSHFxcGpsLUFNNC0xMlY1Zk1Zdmc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T07:04:33+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "“私的訓練”で自衛官死亡…いつ把握？ 小泉防衛相への詳細報告は報道後に “空白の2か月半”報告体制に「課題」も - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5fanRHN0ZGXzBzNVhReC1YOXhTNmp3SVNaakhHT0ZRdUFnNHdEd0JFOGNOWWU2X2l4clFkRllVSmpXYjVCTEhHQzQxc2x3bGt6WDFpVExxNF80UTUzV0RtdlRNUTBLMXEzNE5lZkdlbHJadGpmaHhfUFVvdk92UQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T06:11:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「そりゃムダ遣いにしかならんわ」どんぶり勘定しかできない防衛省の調達方式が防衛費増額を台無しにするこれだけの理由 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNc1hnUUpTZkJDam9waGh6ZmJwcXFZWTBvN00wS2REd1oxaXozZV9QR3ZUTFFvNFc4aUQ4X2w1NFBhZTEyYVhXN0Y3bHhtT3F6NUhoOHBLOUpmdUV0VTE0UWlDWUpOR0N3azBBUlBTcEdwelduWmtuQjlzcnUzYms?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T06:05:45+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "一昼夜歩き統御実践 - 未来への翼-航空自衛隊幹部候補生学校(6)【60キロ徒歩行進訓練(上)】 - 奈良新聞",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WOFRSVFI1OW9hc2EwVlRGXzRRb0JBeVhoc25Dd3Bja05wZWlBQUdadktHclYwSnp4UExJSVYwZE16TmdkMi1WalVEeGcxNEkxbG52ZFlWMnd5cFFFcjNv?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T06:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "防衛省「抑止力高まる」――弾薬庫整備で全町民向け説明会 - 南日本新聞",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wNncybUt0Mm95cHByNDYxR3k4R0J1TUNlb0JrYmlRYUFHWVMxekxrazZqX3NZVV80dDFKYmNjNXlNdE1ROVNVZEpNeTJBc1U5WVhJdWM1aUE?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T06:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「けがは自己責任」死亡した自衛官に事前誓約を要求か…「私的訓練」指導役が責任逃れの可能性も - 東京新聞",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yUU5qcVVVdWpBMjUtd2NxY2J2OXRGNGZKNi1wNjZNVFhPRVdhbGZOSXN0Y25uRHVyWkVneDFjZkhQSExnM1BwMG9OSmZIVExhYzc0?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T06:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "｢そりゃムダ遣いにしかならんわ｣どんぶり勘定しかできない防衛省の調達方式が防衛費増額を台無しにするこれだけの理由 - 東洋経済オンライン",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4ydHBUcWhPT2RtbF95UllRUWNHUlQtVTZJbU5QZ2xQX0xLdFNXd0tZaGp4T2hkSjgyZ0NFaENkQ3VDVU1ubHlYZDRHV2drT2hQVWc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T06:00:00+09:00",
      "cat": "gov"
     }
    ]
@@ -696,6 +696,13 @@
      "cat": "military"
     },
     {
+     "title": "決議は18回目 嘉手納町議会、パラシュート訓練に厳重抗議 米兵事件、騒音激化にも 沖縄 - 琉球新報デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBWWszLWhQLVc2MEgwam1NWWExejhibjFDMGhERmJwX3c4SnA1dFdFbm5iOGw0RlJDR0lJTVo4US1HY1FYdUtBNVVzLUNteE9pWE9CWWNuZlNUWFkxdndYTQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T05:00:00+09:00",
+     "cat": "military"
+    },
+    {
      "title": "［不安消えぬ空 オスプレイ名護墜落10年］（下） 米軍優先 市長も排除 状況把握できず 不信募る 稲嶺進さん（81） - 沖縄タイムス社",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05ay10NmVRandhcS10bmZ3aWNsMXhqNWM1em85bjloc2RvZ1ZtM2hUM193X0QtaGpIUXd2TDBkZWU0ekZIQ0JBMVlnUEJYbEg1T0lvZG5XcHUtRUNWWVE?oc=5",
      "source": "GN:米軍",
@@ -827,13 +834,6 @@
      "source": "GN:DoD Contracts",
      "dt": "2026-12-15T16:48:00+09:00",
      "cat": "contracts"
-    },
-    {
-     "title": "防衛省、米軍岩国基地の騒音度調査を基に住宅防音工事の助成区域を縮小したが…住民説明会は行わず（読売新聞オンライン） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52LWMwUzdBQ3AtQUJXRDBSeWluQUlZdGZReDRqRGNLdnhPSm9UYU9xak9Ya2MxR2xTRUZQNzJ3ZGlqTjk2UDRlRkNPa3hhX0dGR01kOXNUTlhtUnFzRTR0cXpPM3B1eEI1c0ZXN3k0b0tLcGVRZmdtalRrNGVZeHM?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-15T15:49:55+09:00",
-     "cat": "military"
     }
    ]
   },
