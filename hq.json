@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-17T06:30:02.684554+09:00",
+ "generated_at": "2026-12-17T06:40:02.491389+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-17T06:13:02.336000+09:00",
+   "updated_at": "2026-12-17T06:13:03.171000+09:00",
    "items": [
     {
      "title": "M 5.7 - Rat Islands, Aleutian Islands, Alaska",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ywgcde",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6me",
      "source": "USGS",
-     "dt": "2026-12-17T06:13:02.336000+09:00",
+     "dt": "2026-12-17T06:13:03.171000+09:00",
      "cat": "quake"
     },
     {
@@ -219,8 +219,22 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-17T05:22:00+09:00",
+   "updated_at": "2026-12-17T06:01:35+09:00",
    "items": [
+    {
+     "title": "“私的訓練”死亡事件 元隊員と隊員ら５人を傷害容疑で逮捕へ - NHKニュース",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CbWhUUDdnWlV0UkprNDI1bGd3NTY5a0xCRTBkN2tRekc1OXM2ZzlhalpUeU53MkRsQTlMajZOSGR6VmItSEg4MVNmOXdrZHU1S1lOY1dBRWZURmtzUnhB?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T06:01:35+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "F1とホンダジェットの技術を「eVTOL」投入 400km飛行を狙う異色の勝算 - Merkmal",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://merkmal-biz.jp/post/128408&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1Dg19TMDUY93Naw_spKj_x",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-17T05:52:10+09:00",
+     "cat": "alert"
+    },
     {
      "title": "\"私的な訓練\" 自衛官ら5人を傷害の疑いで逮捕へ（2026年12月16日掲載） - 日テレNEWS NNN",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SbEsxYWVkcENiYmZTNDhaTnpubVFrMFRZZ2duWnJOSkUwRThOa054dlNSZTgxWkQ5dm5LeVF6a2J5N1dXMFVjVlZPbWRndS1ObWRsNlZ2eTVJSGwzOUplc0l0VkpoMzRmc3NDekJGUHJUcVVRdFhVNlBRT1c?oc=5",
@@ -241,6 +255,13 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T05:00:00+09:00",
      "cat": "gov"
+    },
+    {
+     "title": "ＩＨＩ、不正で一時生産停止 福島の航空エンジン工場 自衛隊向け<b>装備</b>品も | 山陰中央新報デジタル",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.sanin-chuo.co.jp/articles/-/1136193&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1IW7KD79k8mfuNJ3ksiNUI",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-17T04:52:41+09:00",
+     "cat": "alert"
     },
     {
      "title": "私的「訓練」に参加の陸自隊員ら5人を逮捕へ 傷害容疑 長野県警 - 朝日新聞",
@@ -408,27 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oTEUyTXhEamxTRTVqVk9lTGlZMWxGY2VmRXUxU3RTc0Z4by1hZWJsTVNhWktoMEdtUjY5R3c3dXR0WUVsRmdpS3pjSjlabjl5QmZnaDFCbVFDcENUZWdDaGxKWUZOaHNwTW5JU3pybC1abXpwSUZtUDg2YXF2ZzA?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T21:37:13+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "\"私的訓練\"参加口外で「主催者が数百万円要求」死亡した自衛隊員の遺族が防衛省に伝える（2026年12月16日掲載） - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14bW9wMlcyR2NvWnZ2UWhwbGdQTUljeUZMVmNDN09pOVphWkJnd0oxV0lZM1B2a05rT0RpTG1ZQVJVUFhhdXlHRnVNVnpZY1dMUnBXc0pDMmNjVTVkS3JEcGtjSHBtRmVvSV83SHFZYXZGRVhhMjllOXZrZkdlZw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T21:28:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "\"私的訓練\"参加口外で「主催者が数百万円要求」死亡した自衛隊員の遺族が防衛省に伝える（日テレNEWS NNN） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BdXlwZWRLY1htQ1VGY245cWtJX1FiR1pQRlFfWmZoNjJlMGVqWXFUVW83Zzc3N2kwOXVGTmV0RTJMSS1pemt3Qk5fZHlfTWhKRkI3U2ZpMXZKaEUyenBVb1M3VGRwZlRoSU5KY3lxZ3JiYTJHRjd6NjZ2QkROS1k?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T21:28:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自内部文書に「報道以外は認知せず」と通知…“私的訓練”で自衛官死亡も2か月半報告されず、高市総理が防衛省に苦言【Nスタ解説】（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00V0RrREtCeWE4aVExWmZLcnVON24yUG9RRXdma3ZETGhMeVQybnhqQVVqYUNyZ1djd0Q1eXA4SXJrbVJITVhKYmplTlZEZUV0SWVJTTNZc0IyYUltVEUwejJscklVdDI2RVVvcjd2elg4NlpFRk5wMkNvZjAxTkk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T21:24:17+09:00",
      "cat": "gov"
     }
    ]
@@ -1216,6 +1216,13 @@
      "source": "Vietnam.vn",
      "dt": "2026-11-30T17:00:00+09:00",
      "cat": "school"
+    },
+    {
+     "title": "現金輸送車襲撃失敗の武装集団がスーパー立てこもり 30人人質、特殊部隊が救出 - NCC長崎文化放送",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15NW5VdzhwZ0FleUU5OVY4aGlpOXNhbVVwQnMxNjNRS3EycHEyYXlQdTctV3J2WXZLZWN4WktMYWNCNjZfa2RLNjhrdFU0R2ZOVVFxaXpBazU?oc=5",
+     "source": "NCC長崎文化放送",
+     "dt": "2026-11-26T07:38:02+09:00",
+     "cat": "barricade"
     },
     {
      "title": "【速報】49歳の男を別の暴行事件で逮捕 駐輪場での刺殺事件と関連か 福岡（2026年11月25日掲載）｜FBS NEWS NNN - 日テレNEWS NNN",
