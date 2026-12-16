@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T16:10:02.075484+09:00",
+ "generated_at": "2026-12-16T16:30:02.798727+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -11,6 +11,13 @@
      "source": "USGS",
      "dt": "2026-12-16T14:59:49.675000+09:00",
      "cat": "quake"
+    },
+    {
+     "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+     "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-16T14:46:48+09:00",
+     "cat": "cyber"
     },
     {
      "title": "M 5.0 - 150 km ENE of Santa Cruz das Flores, Portugal",
@@ -207,13 +214,6 @@
      "source": "Defense News",
      "dt": "2026-12-15T18:43:30+09:00",
      "cat": "defense"
-    },
-    {
-     "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-     "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-     "source": "The Hacker News",
-     "dt": "2026-12-15T18:27:30+09:00",
-     "cat": "cyber"
     }
    ]
   },
