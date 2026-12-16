@@ -1,10 +1,24 @@
 {
- "generated_at": "2026-12-17T06:20:01.876892+09:00",
+ "generated_at": "2026-12-17T06:30:02.684554+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-17T05:10:17+09:00",
+   "updated_at": "2026-12-17T06:13:02.336000+09:00",
    "items": [
+    {
+     "title": "M 5.7 - Rat Islands, Aleutian Islands, Alaska",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ywgcde",
+     "source": "USGS",
+     "dt": "2026-12-17T06:13:02.336000+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "M 4.9 - 64 km NE of Ossora, Russia",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6m1",
+     "source": "USGS",
+     "dt": "2026-12-17T05:49:27.493000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "Hegseth’s ‘Elite 8’ to expand Pentagon ‘Drone Dominance’ program",
      "link": "https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
@@ -199,20 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fx",
      "source": "USGS",
      "dt": "2026-12-16T10:00:47.281000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "US immigration agent charged with murder over Alex Pretti shooting",
-     "link": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "dt": "2026-12-16T09:07:01+09:00",
-     "cat": "incident"
-    },
-    {
-     "title": "M 4.5 - 25 km E of Lata, Solomon Islands",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fb",
-     "source": "USGS",
-     "dt": "2026-12-16T07:23:24.798000+09:00",
      "cat": "quake"
     }
    ]
@@ -867,20 +867,20 @@
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-17T05:00:00+09:00",
+   "updated_at": "2026-12-17T06:26:45+09:00",
    "items": [
+    {
+     "title": "震源・震度に関する情報",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261216212645_0_VXSE53_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-17T06:26:45+09:00",
+     "cat": "jma"
+    },
     {
      "title": "降灰予報（定時）",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261216200046_0_VFVO53_010000.xml",
      "source": "気象庁",
      "dt": "2026-12-17T05:00:00+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "震源・震度に関する情報",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261216160408_0_VXSE53_270000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-17T01:04:08+09:00",
      "cat": "jma"
     },
     {
