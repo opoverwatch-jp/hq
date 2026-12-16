@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T12:40:03.105424+09:00",
+ "generated_at": "2026-12-16T13:10:02.836870+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,22 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-16T12:21:47+09:00",
+   "updated_at": "2026-12-16T12:34:14+09:00",
    "items": [
+    {
+     "title": "「金銭ほしさにやった」31歳自衛官を懲戒免職処分 同僚隊員から現金5万5000円盗む 陸上自衛隊･福岡駐屯地（RKB毎日放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yZ1hHTDBOcUMwSi1SZ1FiTXJQQmhWQThPY0NCVjNNdFlQRGkwaGJEVGhaUk10R3Q4Mkh6b19wVndHZFBod2gxd2FheWlzcUpVTEV2VHdoSWNwWUUxZjlUaFVhSUU2d0dHNTUtTmdqTTRvYmlnaWhNZEZBajh0N28?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T12:34:14+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "｢金銭ほしさにやった｣31歳自衛官を懲戒免職処分 同僚隊員から現金5万5000円盗む 陸上自衛隊･福岡駐屯地 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XNHdKOGxsWndoOE84OWtfaXFySEVIb3FUcWxiM2lGSXRuVmN0V2gyeVFMX2lKbHR0QWtLZVN5bXRtUUFLWEpxM1FJY3BuLVd6ODZHNFRFdkhiUQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T12:34:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "高市総理「防衛省で反省し改善すべき」 陸自「私的な訓練」隊員死亡 「報告のあり方」にも言及 - au Webポータル",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mZmYtNUFncDItQU1sVkVwSlVSdlFVT29MaHIzeXdkU0lUdU5mUVJMMUxMMlZ0V2R6aW9TYmJER3RSR3F6bUg3YVJKX0Y1eGZodWRoOEdELUFjSUVweWZ2THFzcjFvVkwzOVRrdm93?oc=5",
@@ -233,6 +247,13 @@
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5keVpDaTVlMlJQOGVUVEhFX3JTTWo2RUZUNTJBTDN6SENLN3ZsOTBHTWpGaHMxU2VWQ2QzWGhFR0lSNnVmaC1iOHhodFNpcVdFcGtqbHZ4QQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T12:17:21+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "高市総理「防衛省で反省し改善すべき」 陸自「私的な訓練」隊員死亡 「報告のあり方」にも言及 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5YS1SOW1CbXc3d1Q5UFp1dno1U1l0ZC1NMkxXcnB6WHVWUkM0WmFqQ3ZlY1lab3FXMmp5ODJiSFdDb1Z4STBzU1NaSmwtZnFtYkFlTW5YZEV3ZUh4T2xNNjI1bkgwamIzQ0Q3dGtWTS1aQktCNHJPd0JpQzlfT2s?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T12:17:20+09:00",
      "cat": "gov"
     },
     {
@@ -254,6 +275,13 @@
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yT2JWQlRpdWI3Q3dpaE1kS3RNMlNSc1FEVzVMWkNiOEVMdFY3ZTRBdUllMlE4NzAycGZxUU5wejFBVzVrdk1nOThHRVV6OWtHbnJ2ZXlVQ3h4OXFGSGp3?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T12:01:09+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "“私的な訓練”で陸自隊員死亡 高市総理が速やかな実態把握など要求 報告遅れめぐり「防衛省においてしっかり反省し改善するべき」 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4ybXZkSWY3WDBuMnIzT2pHNXZ5TmlJQXpTcGlXMF9lRE9md0xac0VPMDY5YTRyNEJZanlzaGhURmVXWlVjZFl2dXRGQjFCanROSXMxbTlEQQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T11:57:25+09:00",
      "cat": "gov"
     },
     {
@@ -402,34 +430,6 @@
      "source": "GA:式/装備/防衛",
      "dt": "2026-12-16T09:48:12+09:00",
      "cat": "alert"
-    },
-    {
-     "title": "<b>防衛</b>費圧縮で弾薬・ミサイル調達費が約33％減、聖域の無人機関連も約43％減",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://grandfleet.info/japan-related/defense-budget-squeeze-cuts-munitions-and-missile-procurement-by-about-33-once-untouchable-drone-spending-down-roughly-43/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0_q8PjdWZMoedI2-6RVfwJ",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-16T09:45:53+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "高市首相「防衛省は報告体制の反省を」 陸自3尉死亡で厳正に対処 - 日本経済新聞",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KNTRRdjZKdnl4dl9UTGNmYkRLem5FaVZwU256ajRNSHVVOTlaTU13cE85Nk93LVlLM1h3MWl4LWx6UHFoOEptX0hIV1cteEVRR0QwZGtyWWxXUVJ1Ni1IaUlwVC1fOW11bUw3ZA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T09:44:02+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「そりゃムダ遣いにしかならんわ」どんぶり勘定しかできない<b>防衛</b>省の調達方式が<b>防衛</b>費増額を ...",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.yahoo.co.jp/articles/57ec6346d0c25432f9b1e92c1bbbceafcbc8f513%3Fpage%3D6&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0W3crvxjV5m3CcyGHfAMcN",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-16T09:35:40+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "自衛隊員の公務外の活動における死亡事案ならびに報告遅延・不適切報告に関する声明 - 新・国民民主党",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fWnZxdHdaMTNER3B2TnVFekNiRUFTbHUySDE5ZEdBWVMyY0cyWkNNUWF5eWprV2RHb1RTU1F5b0lVT1E2eXNKUHNyS0s3bVVpc3N6RVQ1V1ZBQVhl?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T09:27:15+09:00",
-     "cat": "gov"
     }
    ]
   },
