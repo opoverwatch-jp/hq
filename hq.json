@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T11:00:03.412635+09:00",
+ "generated_at": "2026-12-16T11:10:02.867800+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,36 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-16T10:21:00+09:00",
+   "updated_at": "2026-12-16T10:42:54+09:00",
    "items": [
+    {
+     "title": "高市首相「防衛省で反省し、改善を」 私的「訓練」陸尉死亡受け（毎日新聞） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsUC1NUmlBVWNjVmRXaWxtZWwtQl95WEFiYkpFbEk1Y0YxUnpwSzI4T1d5Q0ZldzA1ZG9mbVliZ0JSOUwwQVMzb2hWVjlBM1l4V3pWQ2RUSTBySXRZY1hlNzk0cHJyUWNDSnZ2VkpZRG1fV0stdEdJcmJQd1BTcmc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T10:42:54+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "多数の迎撃ドローンを「群れ」で自律運用 テラドローン、自衛隊向けにAI技術を開発へ - CNET Japan",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9lT1lIVjg1OVNfT0tNTzl3bjcteGlwaXpoUEw3WVlUQjlHLW5rN0RvcW5YNkhKcXBoYm9oczFweVpKOGg0dUhfM3VRbkFVUVRuSkE?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T10:42:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "高市首相\"防衛省は報告含め反省 改善すべき\" 陸自隊員死亡事件 - NHKニュース",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kZGNaSUprVjQ3MFpMMXFnZUlVazVfdUxDNEswWDk1TWhhcWdJdHJnMlJQOHJHc2gtcHA0eGxQb25CbDNVRGtReGRmZTJnUUFQenYwZlkySFQwZXMyQ3Jz?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T10:37:41+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "3尉死亡事件「厳正に対処」 防衛省に「反省」要求 高市首相記者会見（時事通信） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VSXFoN2lHRmFQbFBnMHkwU2JGbmc5STVHUjlVQkxLcTYxaHBVZ1FyWFIzUmFPRW9QX0xFVURFUFpPd0podWo2MGdpaFFCcFFKeldTUm9EZW5GdlY3cmxiRWdfaDAxcnhjaWNXaHJTQnJiQlNyNUR5NjNpVENyZDA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T10:22:03+09:00",
+     "cat": "gov"
+    },
     {
      "title": "３尉死亡事件「厳正に対処」 防衛省に「反省」要求―高市首相記者会見 - 時事ドットコム",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3NWtudlZzNkdiODZDN1BONVR1M3JIeXBpNXYtd1VHN1h5NW1Mc3pOY0Y4b1lPaEJlQnBaVzlIVXB6Q0NBOUdrTHNGMnNZSzlIbGlJbkdzU0hqWmttRnA1SWllYw?oc=5",
@@ -233,6 +261,20 @@
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZR2pqaUl1c3RFWUZJSVNLUzR4aGNBQkFrREQxcVdZY21aNWxJSDRRdmVFMkpGQXNPdGt6RHBpbFRobkxzNFZLcWxmM0FBdjZ5ZnYwS2l0QmNWTjdSNm10VTlldHBtX3NqX2pTU1dvQjNZQQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T10:13:29+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "高市首相「防衛省は反省し、改善すべき」 私的な「訓練」で報告遅れ（朝日新聞） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tdEdUQ212QVBBNTYzWldqSHducFMycUhBUXBMV1hsbFFTN0JZdDJVUG51M0NRWEtWUjdTTmRTUjl0UXY0OGJJZXVKaHhHTGJGaFJ2R1MwQjRzNFhaVXN2SGRBRzVndW5UQnp0ZDFnaXJBOVktcDFsMFNQOTY3b1k?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T10:13:29+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "高市首相「厳正対処、再発防止徹底が重要」 防衛省に実態把握要求 陸自3尉死亡事件 - 産経ニュース",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SUE9MemYzWU9ROFU4aXFRMDc5ckdhWDlvdGZ1QlREeWMwZEZUMWREQXpCWjRWUEhEcDZJRG9CZWRLaHNLLUhpVmFQMXdsYnMyN1EzcWd0YURmRlkwOS1lQ2llYmlSMXk5SV91ZFplQ2sta2k5d2c?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T10:02:42+09:00",
      "cat": "gov"
     },
     {
@@ -348,6 +390,13 @@
      "cat": "gov"
     },
     {
+     "title": "“私的訓練”で自衛官死亡…いつ把握？ 小泉防衛相への詳細報告は報道後に “空白の2か月半”報告体制に「課題」も - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5fanRHN0ZGXzBzNVhReC1YOXhTNmp3SVNaakhHT0ZRdUFnNHdEd0JFOGNOWWU2X2l4clFkRllVSmpXYjVCTEhHQzQxc2x3bGt6WDFpVExxNF80UTUzV0RtdlRNUTBLMXEzNE5lZkdlbHJadGpmaHhfUFVvdk92UQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T06:11:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "「そりゃムダ遣いにしかならんわ」どんぶり勘定しかできない防衛省の調達方式が防衛費増額を台無しにするこれだけの理由 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNc1hnUUpTZkJDam9waGh6ZmJwcXFZWTBvN00wS2REd1oxaXozZV9QR3ZUTFFvNFc4aUQ4X2w1NFBhZTEyYVhXN0Y3bHhtT3F6NUhoOHBLOUpmdUV0VTE0UWlDWUpOR0N3azBBUlBTcEdwelduWmtuQjlzcnUzYms?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -380,55 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4ydHBUcWhPT2RtbF95UllRUWNHUlQtVTZJbU5QZ2xQX0xLdFNXd0tZaGp4T2hkSjgyZ0NFaENkQ3VDVU1ubHlYZDRHV2drT2hQVWc?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T06:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【核心】日本の<b>防衛</b>は、「アメリカ頼み」の時代とまるで違う - NewsPicks",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://newspicks.com/news/18123696/body/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2IL81zpLXQMwWlVIy5Aspw",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-16T05:54:11+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "［社説］自衛官死亡で新事実 文民統制脅かす事態だ（沖縄タイムス） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NQWtsYnNHMVRKQ2JXcjJVVGRIZmFsaDc5SS1FMHdjUmswZE9JSDFNNThGZ0k5dW9YczBzQi1UVW83bUl4RjJTOFhKZVJpTVNJLUtQTldBVXI1M19XaDA0d2ZkZlVLSktxdDRkRTY3b3RtSTlxZ3RjdEx3YnplNDg?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T05:36:29+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「私的訓練」に参加の自衛隊員「有事に備え能力高めたい」…工作員との実戦想定、緊迫の「攻防」２時間超（読売新聞オンライン） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTXJRTkoteVVyOWlUQTEzNEtLQllreFNfVXZlUXZxbzRONFVLM0RHSG1zTkZiSFJKbm1FVUY0Sk55SDR0WmZKbEdpT3RQQjJYOEtBRkhMQlh5X2RjcFp2QWtZdXB1aGNNTnVub0tHb0I0amlJR0FnWnVCZ2hmVEV0Y2tPODE3ZVhN?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T05:21:54+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊員の「私的訓練」常態化、防衛省は実態把握せず…「所属部隊の訓練物足りず」１万～数万円払い参加 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IZFJsSG9hYXlWU19XbWM0ZVd0eUdyNWhKQjRrWVdJQ1pmWkhna0xKZ081bmwxeXlWVFJOZkZUWlJFYkZIUWNUdTFrVHBrMWNMV0x3amEwYlRBNVg0MlZfdlg4TVVSd09yQW5zUHJxeEV5bXF3MjJ3emhGR0hUSFU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T05:02:41+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「私的訓練」に参加の自衛隊員「有事に備え能力高めたい」…工作員との実戦想定、緊迫の「攻防」２時間超 - 読売新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWM1ZhbGdESFg2a1h3bGxoYU1uLUl2R1VIak8zeDdpeGJsMTRFd3dSQTlOdXVyYXZwMG1pY2VtRnlpaVMxRFYyYk0tVWpwLXBkNHRXWnY5TlExVGFqVXVZOVFMN2ZXQQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T05:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊員の「私的訓練」常態化、防衛省は実態把握せず…「所属部隊の訓練物足りず」１万～数万円払い参加 - 読売新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hTTE3X1dmNTh4c3gwdDRCMDlOeUJ4Y01QeS0xejFxeXA0YmdfbVEyMVBIUFZDRDNONUNleEpuanZIWkV5bklhM2xyTmpBdlNPdEhYdVJvM3lqd3p3bUhwX1hwcmhLZw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T05:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "県申請拒否 米に抗議せず 防衛省PFAS立ち入り「前進」 - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XNDlEb3RhTWRNalVVaVNSN2FiOWJwZUJIeHdmdDdTbmcyTm1uYUx3UEZuS2lEV25sZ1pGMkVZQmZXa3htQmxJXzRUc2lSbUszNkc1azJIUTQydGdCZ3c?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T03:58:00+09:00",
      "cat": "gov"
     }
    ]
@@ -839,20 +839,20 @@
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-16T10:50:26+09:00",
+   "updated_at": "2026-12-16T11:00:00+09:00",
    "items": [
+    {
+     "title": "降灰予報（定時）",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261216020046_0_VFVO53_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-16T11:00:00+09:00",
+     "cat": "jma"
+    },
     {
      "title": "震源・震度に関する情報",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261216015027_0_VXSE53_270000.xml",
      "source": "気象庁",
      "dt": "2026-12-16T10:50:26+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261215230030_0_VFVO53_010000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-16T08:00:00+09:00",
      "cat": "jma"
     },
     {
@@ -1341,11 +1341,6 @@
  },
  "taiwan": [
   {
-   "date": "2026-11-27",
-   "vessels": 7,
-   "aircraft": 1
-  },
-  {
    "date": "2026-11-28",
    "aircraft": 33,
    "vessels": 12
@@ -1409,6 +1404,11 @@
    "date": "2026-12-15",
    "vessels": 8,
    "aircraft": 3
+  },
+  {
+   "date": "2026-12-16",
+   "vessels": 8,
+   "aircraft": 2
   }
  ]
 }
