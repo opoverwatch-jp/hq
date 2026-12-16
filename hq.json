@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T00:30:02.608000+09:00",
+ "generated_at": "2026-12-17T00:40:01.758586+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -668,6 +668,13 @@
      "cat": "contracts"
     },
     {
+     "title": "CBP has awarded most contracts needed to spend reconciliation funds - Federal News Network",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNFg5OW5FVFk1REx0ZHNTSVRhT3lGRjVXMjJjY1ctdGxDVnpyakRaRlM2VnhWVGo3UkZNZ1lMUjZIQXVVNzE0c1ozTWFuaDR3M09uNGdkRnBYbDRNc3BnVWphdGR0RUw5czM4Uy13SnQwT3ZwMmFVcWppcTZSdEdrYzRfSDR1RmtaYllnelFSMTlyOTdjVWlkNkRpNUg2SkZXZGhPbWtsbTlKbTFHd3F5WlNpU3dyTUFBR2xzcjVvakM?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-16T19:24:20+09:00",
+     "cat": "contracts"
+    },
+    {
      "title": "問われる日本の姿勢 トランプ氏“米軍撤退”で揺さぶり - TVer",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtWWo0NG0tdkJZU0hwMHZSdGJNZV9PQ2dkbDRYb1pZN3luOUYyd2VMUTNKTzdudWw5Vko3TzYyZjVyeV9aQmNOcUxjdw?oc=5",
      "source": "GN:米軍",
@@ -827,13 +834,6 @@
      "source": "Defense One",
      "dt": "2026-12-16T12:58:03+09:00",
      "cat": "military"
-    },
-    {
-     "title": "強殺事件を受け 米軍幹部に講話 沖縄大使 - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91OF9JNmhFN0d2MkQ5MHFaVUdwYUkyT0ptcnBFUVJCQkFNakoxR3BJRUtQcE1iWndmV0tfVkV6OGY2MlJDTnJ3MkI4aExtZWJDanV2Rzc1eXcwSmRyT2c?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-16T09:38:11+09:00",
-     "cat": "military"
     }
    ]
   },
@@ -939,10 +939,24 @@
      "cat": "nk"
     },
     {
+     "title": "北朝鮮が弾道ミサイル発射 北西部・定州から黄海に - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Wb1NKcnByWFZHYmRyRDVGMVlHZ1ViT2VSUFp2MEFfajl4dXVNRkRUUHVjd0YwZVV3V1BwSWEtY1lhRXowZ21jXzZ0Y2ZOMENHbE4zX0hfV2oxbW1vYVE?oc=5",
+     "source": "沖縄タイムス社",
+     "dt": "2026-12-16T19:28:24+09:00",
+     "cat": "nk"
+    },
+    {
      "title": "北朝鮮が弾道ミサイル発射 北西部・定州から黄海に - 47NEWS",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HSHNZazBFckhVRzR1NzllUV9DT0U2N0NaNU1hblNmNUZYUVJTYmRiVlJZa1p0R0NXLTJkWDdxaEJZTl9wbGhlSjlmTQ?oc=5",
      "source": "47NEWS",
      "dt": "2026-12-16T19:28:00+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮が黄海に向け近距離弾道ミサイルなど数発発射 米韓首脳会談をけん制か （FNNプライムオンライン（フジテレビ系）） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmh5V0lGeTNaOVNRTE1XMl9ZMS1RekMtdzA4M0hYMjNvSzhpd0lJazRaTV95S0xzOTVaZElYdzNyeTV1TU5HMTZnc0NKWndwR3VXLU4tekt1X0hCYWNmRmdtdXhnT2tQZjBRM1MzLTVmbzN2Wk9pVHljOU5zclU?oc=5",
+     "source": "Yahoo!ニュース",
+     "dt": "2026-12-16T19:11:20+09:00",
      "cat": "nk"
     },
     {
@@ -1079,6 +1093,20 @@
      "cat": "nk"
     },
     {
+     "title": "北朝鮮が弾道ミサイル発射 - 山陰中央新報デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zdEFRSnFORkVkSUdvUHR4UVg4RkZSdFlVOVpKbF9UMUdDU1dnNjdZWDFOUF9TcF9BUnh1SVBqa0phTjhtcHl0dllrRjF2Rkh3aDI2ckx4OEQzdXc?oc=5",
+     "source": "山陰中央新報デジタル",
+     "dt": "2026-12-16T18:08:45+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮が弾道ミサイル発射 北西部・定州から黄海に - 日本海新聞",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtTWNXLWVKWG9SNnNOVnJOWmdQcURLdnpIMTJoYWQ4UFJTMnlrUUlXaHowWGFCbVdXdERqazk0Qlp6dk9rOXpVNHgxSkNocDl5?oc=5",
+     "source": "日本海新聞",
+     "dt": "2026-12-16T18:08:45+09:00",
+     "cat": "nk"
+    },
+    {
      "title": "北朝鮮が弾道ミサイル発射 北西部・定州から黄海に - 信濃毎日新聞デジタル",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3TERtS0F0b0EybUtock83NHhBbWJ5QkRSNW94VUtsWmFIY0F1ZVc2bUFVdHJGa1h0MDFXM0ZUdFJsWjBDZ1ZQdXB2QjBlMWdCdThxWXJYZk1EWmNwODVmSDBmVVcwODNxV1FR?oc=5",
      "source": "信濃毎日新聞デジタル",
@@ -1090,34 +1118,6 @@
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fVDdYWkFDRGkxdHdESFVRb1h0dE1jNzczSWtaUUNCSTJCRjdHOENPSUU2a0VEdGI4M0dsUUhtUjJMdTMybFZTS2gwaV9jb01LTmZNQXJvVEx0RmM5NXI1SjY0bkNUMkRZNGNTRA?oc=5",
      "source": "日本経済新聞",
      "dt": "2026-12-16T17:15:43+09:00",
-     "cat": "nk"
-    },
-    {
-     "title": "【速報】北朝鮮が黄海へ向け飛翔体を発射 韓国軍 - KSBニュース",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QUEhTdV9zQ1l2aWxhbXF5d2p3ekcxSVVxbzFHVzJEY1VTZUwtLUhrd0xUazAtb0dHM0JRQTdfR2JDMk5JWlMyNUV6OE5Ec0pSOVBoeVZ3?oc=5",
-     "source": "KSBニュース",
-     "dt": "2026-12-16T17:13:18+09:00",
-     "cat": "nk"
-    },
-    {
-     "title": "【速報】北朝鮮が黄海へ向け飛翔体を発射 韓国軍 - テレ朝NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBDOHBFMENVZlJtRllQRHhkZE1QUUZ2bDJ0aGtYZml4Z3dudWRHYzJDbkFINngxSFNiZGl1QkN0Wmpaa2tFQURxYk02Yld3NEFxTnhocExYbzlJWXlvUUxhd3BNakxUbkV4eHdFdkRpZG9UekZSa2l1TUN3?oc=5",
-     "source": "テレ朝NEWS",
-     "dt": "2026-12-16T17:13:18+09:00",
-     "cat": "nk"
-    },
-    {
-     "title": "合同参謀本部「北朝鮮、朝鮮半島西の黄海上に未確認飛翔体を発射」 - 매일경제",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wX3Z5eG1hQm56Sy1hQnBpeEx6X3pjRmlRTHluUF8xYUZmVXlpdEpaQUNpWkZYVm13N2xHVlhscDd4ekJ6aGczOUgzcjdFSlZzUmtV?oc=5",
-     "source": "매일경제",
-     "dt": "2026-12-16T17:09:39+09:00",
-     "cat": "nk"
-    },
-    {
-     "title": "北朝鮮 黄海上に未詳の飛翔体発射＝韓国軍 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EVXVmTUotYnRPU0JDUUdxWXJhcVlUcWtZcUlSWFhBSWhxYzdTRmNadWtLUTZsSURjNDl1UzhkWTZhOFJoZ2NyeHN6QmdZV1BSRVNMc19QVUhvTkdPX2F4UkRVcXJ3X1lBMGdSdTBJMExmZEZtWlh1UmlDYXZqVkU?oc=5",
-     "source": "Yahoo!ニュース",
-     "dt": "2026-12-16T17:04:37+09:00",
      "cat": "nk"
     }
    ]
