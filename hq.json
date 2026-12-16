@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-16T14:20:02.876780+09:00",
+ "generated_at": "2026-12-16T14:30:02.869807+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-16T11:43:53.043000+09:00",
+   "updated_at": "2026-12-16T13:53:17.389000+09:00",
    "items": [
+    {
+     "title": "M 5.0 - 150 km ENE of Santa Cruz das Flores, Portugal",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6h6",
+     "source": "USGS",
+     "dt": "2026-12-16T13:53:17.389000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 4.5 - 120 km WSW of Santiago de Cao, Peru",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6gr",
@@ -207,13 +214,6 @@
      "source": "Defense News",
      "dt": "2026-12-15T17:52:47+09:00",
      "cat": "defense"
-    },
-    {
-     "title": "M 4.8 - 48 km E of Ossora, Russia",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ac",
-     "source": "USGS",
-     "dt": "2026-12-15T17:08:11.754000+09:00",
-     "cat": "quake"
     }
    ]
   },
