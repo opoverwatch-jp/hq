@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T18:40:02.354305+09:00",
+ "generated_at": "2026-12-16T19:10:02.294347+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,13 +219,62 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-16T18:26:46+09:00",
+   "updated_at": "2026-12-16T18:47:42+09:00",
    "items": [
+    {
+     "title": "防衛省と自衛隊、真剣に向き合わずと中谷氏 - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHc1Q2ekZjNFBRc3V0UklEMWVpVW4wSUFacHZ5bFRVYXRDdG0zajZTZTJSZ24yblhWLV9OQWpGR01SZDNCdUx2V3ZkZG1BcmU3d0EtRVJVQ1lrdVFMaGc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T18:47:42+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【速報】防衛省と自衛隊、真剣に向き合わずと中谷氏 - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xNjFiWGhtY253NTF4WTVXREttVEJ1NWlWMnJ6M21tNG5yeWQxTXlTUkpzalJXRG1TQndvZEViVUlIM0ZrODV6V2Exbw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T18:47:42+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "鹿児島・さつま町の弾薬庫整備で防衛省が住民説明会 約230人が参加も質疑応答は非公開 町長は「完全に不安が払拭されたかはなかなか難しい」 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92ME9Zd0VESUExa3FnVWE1bEl3eS1qSG9kV0sxc1VEWVNrR2R4MU0tVHZNRlJPTktTQkRfaHZ1bjdGZ3dEcDhhalJvaE1BZ2FFOEpXTWljZUJrNHBPWE8tZ2JRbVJwUDZmUVJYd1FWUlFrR2dvRlN2R1Nfd3lJaU0?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T18:41:01+09:00",
+     "cat": "gov"
+    },
     {
      "title": "【自衛隊員死亡「私的訓練」】これまでの経緯 - 朝日新聞",
      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPRjNTWHl6WnpxN25lTG85ZkR5MjRDV2xJQTJiQXpFRTdwRVBCYmVlQk9FQ3MyRDhiZU5Tc0hQekZpYXRiejZINXd1aU5lTkFnaGRBYm5PUFgtb3NBVUZzR3Fpdk9CWjJqMEdPWEthSE9ERVRWdUV1MF9MY2lJd0h4Uld2OWZ6b1h1Smk1VTFuOHNYWE9fVGRocHF2RS1DQUF2NUtqRmMxdElkcWFJc3RfWFlzRjk2T05rZ2gwaUNNTU9nM3dOd1VXNkpDaFhRbXVTRHM4R0JxcmtGRWV4UE5CYlNWLURTU0E0bFdpenluamN4WGlaNkV5anhNd3piZFdFWW4wMTNKVUF0RVlocHM3YjJrZElDek50TzJ5Vk5R?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T18:26:46+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "火薬庫整備計画で防衛省が住民説明会 住民の受け止め様々 鹿児島（KKB鹿児島放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vTmNvRFpER0thMTdqeUwzVVFFN0NndW9vNkRMWnVaSGFSa3l5RW9rTEJVZHBna2VnZXFIVmloQzlrNVBmSGc3SHJLTEtZbmNWLWJzZVRNVnctRnMyMGw3cy1faHJrVnU2SWIySFU5TWFENUhMazJJUlJEMUY4NGc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T18:23:10+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸上自衛隊奄美駐屯地の隊員 交通事故で減給の懲戒処分 処分までに６年以上…自衛隊「調査と厳正な処分のため」 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtNEphM0s4OU9WMFA0OEV4UVZhTWFxZzUwaEpXbWhxOVJSZW5MTWp0akpRMlhNbEszbkhWLXhfalEzQjRtaElzRDlmS1FEbWVkMzBTVVhMcGNGS09wc2xGQkI3VUNQY2c1RmVhSkpxMzl6RXRTMHR3VnZpcEozYjg?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T18:23:10+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "自衛隊員が後輩の顔を平手で5回殴打 「一方的に殴った」と説明 空自那覇基地が停職30日（沖縄タイムス） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSNjFId0IxOEl4azZZVmdEeEtWYzM3YV9aVms5S0MwX05RcTN2NnZMUk1kSEo5Y29NNFJ0RFFwMzFZdWtZS2FfcE5KaXJObWo5bGk3V281YVA4a0ZsOTZWUlA5cm80R1BIbkg3OTVGZUFqUU1vX2drdTg3T0d0MkE?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T18:16:17+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「あまりにひどい」小泉防衛相 会見で自衛隊員死亡の核心に触れずSNS大荒れ…「リスク管理能力も磨く必要が」識者が指摘する大臣の資質（女性自身） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0NWpFeDJLei0zTFQtcDNURlhiQnNWbkg3VTVFUG1Fd3diWmpKdUg4LTd5ZmZ5eUJpYVpLbXpHM1F4eWFMZGFESlpJRzlIVXlUdVYyeUh3X2l0TlJtX01QMkx3aHFFZVotOTgtMzlCQWswR0dWTWhoUWlWMnI5TG8?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T18:00:23+09:00",
      "cat": "gov"
     },
     {
@@ -381,55 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T15:00:00+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "隊員｢私的訓練｣死亡事件を起こした陸上自衛隊の不可解な実態､本業の国防よりも私的｢運動会｣を優先する陸自の言い訳 - 東洋経済オンライン",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFaEtaSERZZWlDUGRxc3Q2RkZKNW1TMFZzU0JuZ3FHb0RBMmNKQjEwbXBSeGtrMW5waENRTmg1Y3lHTVRvRWczdkFKdEp2MHN5MHN4WjVQM3NRZlVuN2Zv?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T15:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「私的訓練」を「格闘技イベント」とウソの報告…相次ぐ暴走自衛官と旧日本軍の“ゾッとする”共通点 | 情報戦の裏側 - ダイヤモンド・オンライン",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5FQ3lzVjNWdWRkcHFhbFh6d1ZwdHk4OXJ6SVZILW5jcWhUT2ZjWHJ5OHZfOFlsT0JUNEh0bVRrOFAwMWJxaVZSN3BjOXg?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T15:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "別の「私的訓練」の様子 密着取材 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE83OEhNVVl0aFhwS3kzQVlhNTJzX01tX0l1NXBkVGM0UHkzQWZmejFYeVhydFBOcGh0WGc1ZGU5RDNOemtycWZXczN1dUlUTFM4?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T14:49:34+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸上自衛隊「私的訓練」から小泉大臣・高市総理への報告、特別防衛監察までの3カ月 隊員死亡と経緯 時系列まとめ - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CLUtlV2NOSjFvamRBUWx2ZldXbzQxQXdJMXNxdFN0czVqY1RIUkxWdFQ3SEIwLUllbGlvQ0owNndPZ1YxTW1RTEM5WnhscVlDTmZhRFJlWDBlSmpnMVd2ekEyZnhrRW9aV0RlRkJWM1VnUkFKdFM1SGtnUTRzX1U?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T14:48:23+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊員による私的訓練後に死亡、事案の対応巡り、玉川徹さん「防衛大臣としての資格があるのか」疑問呈す - 中日新聞Web",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3WF9ORkI4ZjVzUHFQSDJJY2g0SUV6TTBsZE1jaVcwY2VaaUU5dGZUNGtUbGZ3bm1tcW9GZ2JLSE1jUENDQU01ME5iT2lMUFlwZTlrWg?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T14:40:51+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自「私的訓練」被害者は「指導役」に多額の金銭を支払っていた！「“講師料”としてPayPayで…」（文春オンライン） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OT3FnMU9JbzZ2SlNzX2tseFdSMkxyOVNGWVNBVDZuNVRiaDJCazk0Y01YSmp4TXc3X2JCZnJCMUxUdlRoQVU3YjBIcFZueVRmNnhIQVU3VGNrc3dQTVpPajE0cnhjb1U4emYtUHNlZURBclBjc3NnSWNTWF9LRTQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T14:30:34+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "中ア・木曽駒ヶ岳で遭難のインドネシア国籍の男性(27)死亡 登山道から約300メートル下の斜面で ...",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.ntv.co.jp/n/tsb/category/society/ts8348b2d8a321463ab0b2c7ef04447313&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw09O9fE7bcipnCtUsUEARBF",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-16T14:27:52+09:00",
-     "cat": "alert"
     }
    ]
   },
@@ -623,11 +623,25 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-16T18:22:49+09:00",
+   "updated_at": "2026-12-16T18:45:36+09:00",
    "items": [
+    {
+     "title": "米軍基地形成を学ぶ／広島・沖縄の共同学習 - QAB 琉球朝日放送",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50N18xbnFJcnBpS2JJN09IQm5pXzdxSmdneUFJSHk4N0JxU3Y3MlVSc0hKTks5SmZVeXRHempvdldrZUVWQTZiVmdvNzFaT0ZEZENfSWlCRlhoQQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T18:45:36+09:00",
+     "cat": "military"
+    },
     {
      "title": "米軍岩国基地の騒音区域縮小巡り市議会で説明 防衛省が12月21日 - 中国新聞デジタル",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3TkhOYXRDMDV0OG1hRkRoeXBNSk1IVXRvUXppS1pNek5VaUEwS3liTDRFUzJCR1JfTXpTMzhhT21MYXVoVHVGTEY4d3M3MGF5ZWgyZUd6amZQUQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T18:22:49+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍岩国基地の騒音区域縮小巡り市議会で説明 防衛省が12月21日 - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1iUGctMUQtY3E2NXNHdUEyRmhNZE1saXJXWWsyMzV6VmctaG1oYUF5elIyNDBOOUpDTTUwaXRXUlhiVm5mcTlFSTN3Zw?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-16T18:22:49+09:00",
      "cat": "military"
@@ -820,20 +834,6 @@
      "source": "GN:DoD Contracts",
      "dt": "2026-12-16T06:47:52+09:00",
      "cat": "contracts"
-    },
-    {
-     "title": "「もっと厳密な計画が必要」 イラン戦争開戦前に米軍トップがホワイトハウスに伝えた懸念とは #エキスパートトピ - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVWJja1hRaE4yWk5rMUxWZFFuWEF4eGJYWWRqV3hfb0hscFVBdVNQc0FTNWJqWjJ2azNsZTBMOFpYa2RHcnBkU2gtU3BzUXdCZmVKYVI4ZkRsREpFNllEbmR3dDUxQzNEbHU0cjc4Y2l5NG0yamxtWlJvLVFvWmFQaWhLZS03M2pi?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-16T06:33:31+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米兵がサングラス窃盗疑い 那覇署が逮捕 - 琉球新報デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01M0U3WnczbG1JWDU2Xzk2c1ZoQXNOYTJXd3dJcmNCRzNwSlRBRG1GVXpxRm1xMUxuYlo1WUZoUFZGWjVxd1BncWU5alk0eWhFanlJVUNHU2tIUDlrZXRrZQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-16T05:00:00+09:00",
-     "cat": "military"
     }
    ]
   },
@@ -908,12 +908,54 @@
   },
   "periphery": {
    "label": "周辺事態",
-   "updated_at": "2026-12-16T18:14:00+09:00",
+   "updated_at": "2026-12-16T18:45:00+09:00",
    "items": [
+    {
+     "title": "北朝鮮、黄海に弾道ミサイル＝韓国軍 - 時事通信ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14TnJqaC1ZLTJxOXp3YW1pdk52TXp0bHJWOUZFU1NHdzFoQXBFMTN0MUt2TmV2LTNhMU5KWG9BOUgzWGxjZlo0cUdCZkgxUFJVOTlobg?oc=5",
+     "source": "時事通信ニュース",
+     "dt": "2026-12-16T18:45:00+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮、黄海に短距離弾道ミサイル発射 韓国軍発表、関係国協議を牽制か - ｄメニューニュース",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRV90MzFqTnF3N0U5dzVCRlVSc0IxbEtiSTBLYVRLejB4MEwzVktRVHJiMTZadFZ1aFpZTW1RRF9NTGM5NnNiR2tIbW05Tnk3NTEtR1BLb2k2TF9DM0tjSkRfZFc1czRjdDRHbExyVWlSZFpNUHBadFJ0ejZtdVhJUGxfdVJud3M0VFBnOXVHWXE0T2g1NFpfbkN2bmx2d3dF0gGmAUFVX3lxTE02REU2cEVCeVFxXzhmR1ZNZmYxdDM0WktoY3RIbHpic1hRaU5XTXg1aUVZN2VDWmxzLWMwbVRsdkhqVlhRM1VKWmpucFlXeHYzMlU5WGxFUTdtazNpdkI2NmI3TVY0c1dRWFNDOG5EM1kzaGtHdEhqWGh4R001dGNrM0NGYVVGOVlGRzA2cDg1RmRlUEFrUnpuOWVULWtMemZMMkhDRnc?oc=5",
+     "source": "ｄメニューニュース",
+     "dt": "2026-12-16T18:45:00+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮、西岸沖へ短距離弾道ミサイル数発発射＝韓国軍 - ｄメニューニュース",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yVWd5Ul9ZUTYxWUpnZGhrRGpQamF0Yy0xUHI2WmxNa2MtUGc2NndMQnJSYm83RHRkSklKU29kUnVFbGRHNncycHZKanZnM1cwZ0FBTnluQ0NxS0tIMXpyX3U3LXVxWVBuZlNhUG1KeG5jNmZlMWpKbktFaENtUdIBgwFBVV95cUxQb3NKN2JlcEx2alZQZE1pd2VWc3BLTW5kNmtVV29sSjBoajl1UUhTQ0RKbWw2MVNKck1pX0M4UEVjLVBpNkRzTEZ0cjdrbWpsMTU2Vm9VMnF4Tjh0eWNVaEtnaEhZU1FBc3Z6TXVuYlEyVnlxVTBiaVRMSkl2YXoxemRHZw?oc=5",
+     "source": "ｄメニューニュース",
+     "dt": "2026-12-16T18:44:00+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮、短距離弾道ミサイル数発発射 韓国軍 - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FNGpGUkNkQXI3RG9FRmVmeFpRRlN4dVNia2k1SVg5ckNKdGNsS0VBcG5mTHdKMW4tV1doeHBQLWJLU21HNTdpSmJ0eUQ4QWx3WmFUSjFFXzhnNE80c0ttQjdWdVU3dHRtcHlBaDRtVWgyMVJyT1VFRXpR?oc=5",
+     "source": "テレ朝NEWS",
+     "dt": "2026-12-16T18:22:30+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮、短距離弾道ミサイル数発発射 韓国軍 – Quebee キュエビー - QAB 琉球朝日放送",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFbGkwemZwUkJpS05LbkJDOFQ5UVFkb3poZHpObW40dm5VNkwxVWNicnZUZFgycHExMFlkN3FxY1R6NF9Pd25FNTJER1JDNGtlaUNBdWxvako?oc=5",
+     "source": "QAB 琉球朝日放送",
+     "dt": "2026-12-16T18:22:30+09:00",
+     "cat": "nk"
+    },
     {
      "title": "北朝鮮、黄海に向け近距離弾道ミサイルなど数発発射 韓国軍（2026年12月16日掲載） - 日テレNEWS NNN",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaDVEV3Yxc1E0UVU0ZTV5WGdWWGJHSU55UlF1ZDcwSXNsbm1FY1BtTU80NGd0b1VmYUNZeVRsWk5RbElCb3VrMEpGRkFJRl9BNENIR2sybmZlQlZmRDc4VXFCMmVrb1ZqMTh4Yk9GSU9kSU9jZkVSVzlZNWt5c0Jkbm9pVTc?oc=5",
      "source": "日テレNEWS NNN",
+     "dt": "2026-12-16T18:14:00+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮、黄海に向け近距離弾道ミサイルなど数発発射 韓国軍（日テレNEWS NNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zV3pJMGlBTDNwcnd4TEhiSGJpcEJkekxkRVhKQ1lRSXNabG16cVk3bFlQVGhBUE45akJxUUtSVXZpZE5ubWdGS2ZSQWp2VkRFS3Fhd3ZCbURoRkZBWmhabDBkSUZmUG5nUUowY1FPNVF3WU0tT1BrV1VVd2ZXY2c?oc=5",
+     "source": "Yahoo!ニュース",
      "dt": "2026-12-16T18:14:00+09:00",
      "cat": "nk"
     },
@@ -936,6 +978,13 @@
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uVkVwMjdtWVEtTV83UWhwRUFyb01US0FvZTRjRkRiNkI3N2tvdVFCR1lrVUtXQm5odVF4TnZweWZkcy1GbThHamdmYjBoaXZpTm9aVTFB?oc=5",
      "source": "徳島新聞デジタル",
      "dt": "2026-12-16T18:09:02+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮が弾道ミサイルを発射、黄海に向け数発 韓国軍発表 - 日本経済新聞",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fVDdYWkFDRGkxdHdESFVRb1h0dE1jNzczSWtaUUNCSTJCRjdHOENPSUU2a0VEdGI4M0dsUUhtUjJMdTMybFZTS2gwaV9jb01LTmZNQXJvVEx0RmM5NXI1SjY0bkNUMkRZNGNTRA?oc=5",
+     "source": "日本経済新聞",
+     "dt": "2026-12-16T17:15:43+09:00",
      "cat": "nk"
     },
     {
@@ -1070,55 +1119,6 @@
      "source": "khb東日本放送",
      "dt": "2026-12-09T18:58:25+09:00",
      "cat": "nk"
-    },
-    {
-     "title": "北朝鮮 弾道ミサイル2発発射 いずれも日本のEEZ外に落下か 被害確認されず 防衛省｜Quebee キュエビー - QAB 琉球朝日放送",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ha0FGTUVHTGMtRGJzYW1CSEpQT1pHWWF6eENDcUxxdXZfYjR5RGZqR2NQeGdvSFNIaExFNDY1Y1lUZmhFTy14WWZDQU9STFl6S01pMWJ0R1M?oc=5",
-     "source": "QAB 琉球朝日放送",
-     "dt": "2026-12-09T18:47:06+09:00",
-     "cat": "nk"
-    },
-    {
-     "title": "北朝鮮が弾道ミサイル数発 日本海へ、EEZ外落下 - 47NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE15YlU2OU16cVVlWHJGOTNfWVFXcWZDNGI5ampqWS1OV3lPNFRHNC0xRHJJc3Y1V0tjQTB2dDdUOTJQbW5MNGN2RDdfcw?oc=5",
-     "source": "47NEWS",
-     "dt": "2026-12-09T18:04:07+09:00",
-     "cat": "nk"
-    },
-    {
-     "title": "北朝鮮が短距離弾数発発射＝日本海向け、ＥＥＺ外に落下 - 時事通信ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BOU5QeUZnOFNVb0hMbVMzNzZuM3oyOWN0ZUxJWUhUcm1XTGhMVkh4U3NHdXV1aGtLS3dVTVNFMzZBQ0hka3gwYmJwTWRsOWxlenZJUw?oc=5",
-     "source": "時事通信ニュース",
-     "dt": "2026-12-09T17:51:41+09:00",
-     "cat": "nk"
-    },
-    {
-     "title": "北朝鮮から弾道ミサイルの可能性のあるもの相次ぎ発射 すでに落下か - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UeGlpQnNfLWZKdndvdHBXVXE2c3dFNjJ1bFlQclNvaGF6MUplSDhENDBGMGVzVVp3RVFjbGpUci1VcHBfQkVaSHpKekxLeDZ5eEo3eUVKeUNZcmNIb1Q0TmhCeUJFY1E?oc=5",
-     "source": "朝日新聞",
-     "dt": "2026-12-09T16:45:00+09:00",
-     "cat": "nk"
-    },
-    {
-     "title": "防衛大臣記者会見 - 防衛省",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJNXcyRW5lZWdXNVZWRzR5aG5ReWFxNjdZT3otaXF1eU5fVDkzUlZFS29Ob0R6QmpqMl90TjR1eklfY2tSdkRuNWNjS20xMFAxRXJZWkRmbGlGX0hYekhlZA?oc=5",
-     "source": "防衛省",
-     "dt": "2026-12-08T05:40:23+09:00",
-     "cat": "russia"
-    },
-    {
-     "title": "中国軍の戦闘機、“停戦ライン”の「中間線」越え…防空識別圏へ進入も 台湾国防部が確認 周辺での軍事活動“常態化”か - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUNUtvMGozU3ZEVTNPNUFDazBKTm5tcTBJc2tveGJMa1ZxZzFSUFJNWXRJdTFwM201RXpNR0FVcndHcXVVV3hfUlppeFEyUEdWSEJ6Qm9IS3ZrZzNaVmRObllCZlV5UQ?oc=5",
-     "source": "TBS NEWS DIG",
-     "dt": "2026-12-03T17:00:00+09:00",
-     "cat": "taiwan"
-    },
-    {
-     "title": "中国海軍情報収集艦「開陽星」、奄美大島と横当島の間を南西進し東シナ海へ 海自「さみだれ」等が警戒監視 - Funeco",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1iNnZqV3FOT2QzaUNCOVF0eGkyaGtwQTdYcjktWThZLWd3QXFpSUVwTFVZOVFyRHhTSXdjWGtfTnlzcDU5bUkwdG1n?oc=5",
-     "source": "Funeco",
-     "dt": "2026-11-27T17:00:00+09:00",
-     "cat": "china"
     }
    ]
   },
