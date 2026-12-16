@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T16:00:03.418173+09:00",
+ "generated_at": "2026-12-16T16:10:02.075484+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,11 +219,53 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-16T15:00:00+09:00",
+   "updated_at": "2026-12-16T15:45:00+09:00",
    "items": [
+    {
+     "title": "小泉防衛大臣と上野厚労大臣が共同記者会見 自衛隊の衛生機能強化に関する協議（12月14日） - J ディフェンス ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00cklnUTBDLVg1YnVfcjl2YjdObk5hV1k5Y1d3QUhBZ19XX1FETXJrZDJtLUtWY0UyVU15dUFUelo0NnlWSnY4Z3FrLVZXTjlrNThaRHdYaWdsN2dG?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T15:45:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "同僚から現金5万5000円盗む 陸上自衛隊の陸士長を懲戒免職「金銭欲しさから」と認める 福岡駐屯地（TNCテレビ西日本） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RaWVlaU9icVdtSDM2cU1GSTJhelEzdC1JWS1rM0xiNmlPVjhBQWtwdm82cDI4U2NmTjFnREs4eEJRYTYxcjFnNnRWNGVoY1RWd20taGV6ZEJQcndzRUNmVVFzMVFUSDI4c2FvWEE3TkJ4X2NZTFJoQ0Q3c284LXc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T15:31:02+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "公正取引委員会からの改正前下請法に基づく勧告について",
+     "link": "https://www.mhi.com/jp/notice/notice_261216.html",
+     "source": "三菱重工",
+     "dt": "2026-12-16T15:30:00+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "陸自3尉死亡の一報、防衛省にも共有 首相「事実解明し厳正対処」 - 日本経済新聞",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UUGlkVUxPUkNfYnczT0FkS3NEWkFTMTFUQ2JkZF9XdlZzNnhmb3I4bzdmcFVaUEJmcks3c2dFbXJ5aDBkUmhmUm9vNWRZMnN0aWUtMEF1VWtlMGc3V25OMVB3TEl2RWVMVEJqVg?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T15:30:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "ブルーイノベ - 日本経済新聞",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4ybm1KTlN5UXI5bEJXUlBqd05sV1R6YktEZDZqRWV1SGZWRzlWRlhra2Y0UUYtekNNeHFEdXFfck9CWG9pOXRYMXZSSjNVY0ViX3ZlNnVTY2FTeWFWYmJsaEtlWUt4VEFLSmc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T15:30:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "いのち・伊勢崎氏「防衛省に委ねてならぬ。国会で調査を」 私的訓練（朝日新聞） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1bEdQbVJ0T050X2sxXzZmdGZCWnpIc2NFSE1xdUlJZDFZbS1VenBnMEx1ZVV0VFlsQ3dxZDlzSXpHM0ZGMTBQVjMzV0lCSG5sakF2UERSN0FSZE5HbFg5cWtyNTlHaG9VZ25sSmFGalZyYUlvMWNtWk02YjRiNjg?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T15:00:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸自隊員死亡は「小泉氏自身が検証対象。国会に委ねよ」参院で訴え [いのちの党（旧党名：れいわ新選組）] - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGZkN5TGY0bkZWbzVWRXF6NnA2UjhPSlF0YkFhQ1pENlZkTXc0SUVNemNoYjhvY3o3ZVBKSXZQNjRKZXhzUVQxUlpKTEx0NTN6OC14TGpYZ0lKZVdacU15TUN0SVYtUGM?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T15:00:00+09:00",
      "cat": "gov"
@@ -262,6 +304,13 @@
      "source": "GA:式/装備/防衛",
      "dt": "2026-12-16T13:21:31+09:00",
      "cat": "alert"
+    },
+    {
+     "title": "「格闘技イベント」と小泉防衛大臣に誤った報告 陸幕長「重く受け止める」（テレビ朝日系（ANN）） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mcF8tUzhkTFF6dlVWcmhUREpHSGxFMlVLM2tCbVZDaHE3OVJQald2OERhcEd3ekY0N3doTDhHS1BsOUNSOW13SHdfd3ZaNHd1WFJVUE9XaFI3VzJ1NmQ4LUlvenBsb0oyZzA2bkZaSWpXMjNyV2h2UWJHVXJpNjQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T13:12:15+09:00",
+     "cat": "gov"
     },
     {
      "title": "陸自隊員死亡事件、防衛省の「構造上の問題も一気に解決すべき」辛坊治郎が指摘 - ニッポン放送 NEWS ONLINE",
@@ -380,55 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4ybXZkSWY3WDBuMnIzT2pHNXZ5TmlJQXpTcGlXMF9lRE9md0xac0VPMDY5YTRyNEJZanlzaGhURmVXWlVjZFl2dXRGQjFCanROSXMxbTlEQQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T11:57:25+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "富士通、AI活用でSAP導入・運用期間を20〜40%短縮へ - ニュースメディアVOIX",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9va1dJcDEzQ2liZm00dDJUQzVMbjF1ZTJVc0Y1Sk1aUDdIYmRXUEpnSEU2R0xvaUdicUNDRlVyUjNpTnJnQWZqR3p3N1ZXMDZyTjJv?oc=5",
-     "source": "GN:富士通",
-     "dt": "2026-12-16T11:56:27+09:00",
-     "cat": "corp"
-    },
-    {
-     "title": "“私的な訓練”で陸自隊員死亡 高市総理が速やかな実態把握など要求 報告遅れめぐり「防衛省においてしっかり反省し改善するべき」（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yYkUtbzZCdS1tNWJBN1RfRVJkUDlEZ29GZkVHTWRIdTdVTW5MdkJwakltQmpkcXd1SWViZlRSSDJMczdsM21KeTh3cXZDdm9pYWpvbG1MRUVqWEZsdnYyYTYxV0ZqNDI5LVhaWjRxSy1IOWQtTGNnSGJqQUdBejQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T11:55:49+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「事件詳細を認識していたが、大臣に報告していなかった」陸自トップの荒井陸幕長が明らかに「大臣補佐という観点で重く受け止め」【私的訓練・陸上自衛隊員死亡事件】（ＳＢＣ信越放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nNzJoNjdoUEFHTzFFckhtSUQzS01PR2tsY3hIMWt0X3NPdzBfcS00OVBjcFJFazZTX0hLMzdSSEJmajZ4aEZmYlJiLWN0azlNWUMxZ2wtS0NHUnItcFFoLURfbUVqeDF3YndKQW9wUzI5SG1Qb2VlRE9rVUJiMlU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T11:52:14+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「両腕にタトゥーを入れたミリオタ」〈自衛隊リンチ事件〉主宰者（35）の素顔 「被災地支援に大きなナイフを持ち込む危険人物」「“あいつは頭がおかしいから何をされるか分からない”という機動隊員も」（デイリー新潮） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrNEpaTEF3NUVkQlBpbm5HYV8wTXBwTVRONW9UQUpOZVpwQWZrNjROblhOc00tdzNFOHlxbGRzUV9KdkhkWmhkdWp5YzdGb1V3NzRwa0o0TXFMaUI5TS05V0hHRlJnV0s4NVo2ZnJvc29pLWVjQThuSjVqeDhmQ0U?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T11:51:36+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「両腕にタトゥーを入れたミリオタ」 〈自衛隊リンチ事件〉主宰者（35）の素顔 「自衛隊歴が浅く、訓練の開催は止めていた」「拷問の訓練など必要なく、竹刀や鞭は論外」（デイリー新潮） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmemtUMThiMnE3Qnd0RzY4MWJvWDF4LTI3V1h5UFg2U2h0ZTY0QjNQVklIX2EydW9ZTWhoRlF6ZEhDTVNKbXpUdkxjd2RtenlfblpzZGx0ZHd1ZnlHN2dmVHdyYTVxdnpIVlZzYXhzYmF2ZjlRNHFlQWJoaDJXeE0?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T11:50:36+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【先出し全文公開】「匍匐前進をやらないのはタトゥーを傷つけたくないから」――25歳隊員死亡、陸自・私的訓練の指導役A氏“ほんとうの姿” - 新潮QUE",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zM0xnNnhGZDBIT2t3VGxuUnVwelREY0tldmFnYnpRY25ud0RmN19HTVpkRG4yc0F4UENuU0hySVhQeXBEUXg2dnk1eHJXYTho?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T11:34:40+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "防衛省の報告巡り首相「反省を」 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5paTZmSGd2WkxCNWExVU5rQ2xZenZxMl9VelNDTVhuS0phaVZJUS1CYzRMbzhCRk1acXlDclAycndrRlVfNXh4UWFPQWRWSDZH?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T11:19:45+09:00",
      "cat": "gov"
     }
    ]
@@ -623,8 +623,36 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-16T15:04:32+09:00",
+   "updated_at": "2026-12-16T15:50:00+09:00",
    "items": [
+    {
+     "title": "米軍岩国基地の騒音コンター〜21日に岩国市議会全員協議会開催へ　中国四国防衛局が説明 - ｄメニューニュース",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSld6Z0p1ZmZGbTIyaXB3cUlWQUpNZ05ZYlhGOTFEQmRaZmZxSFFQNWFqaEx4Nk1nWmNTQVIzTnp4YmlDMVl1RUNfbWw5X00wX1hXc2Z4RGFoOWxScGFRSWJZUERmTVZnd3AzdGJJVnU0cTlOMFc3Ql9YX2xaYzMxbFk4Zl9yc1ZWYnpYdHVB0gGAAUFVX3lxTE1aUW9FYnNOY19IVjBFVUVBcXN3c0tWanRabzc2RV81RWpmMTROa1JibWd1dDRiT1owS3liNy1Ncld2TjN1Zk9iODFCV292T010M1otN3o2dDRFdXZwRWxka1V5Y2xENlZ3MW5IWFdmMC1XSmRjc3RoRE8wV05aXy12?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T15:50:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米国防総省＝2022年3月（ロイター＝共同） - 米軍、グアンタナモで演習計画 キューバに圧力強化 - 写真・画像(1/1) - 西日本新聞me",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1obEd5bEZhRTdGTWowR0lDYTcwVWU5WmxTOGV6R01wLUt5YU1Zc1YyX01sdVBKbVIyZ0RfUGFhQTlGaks0dzgtUmZJNjYtbDFwUUdWeUtJSQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T15:35:38+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "岩国の米軍基地に「核が貯蔵される可能性も。市民生活への影響は甚大だ」 市民団体「瀬戸内海の静かな環境を守る住民ネットワーク」共同代表の久米慶典さん【非核三原則と日本】 - 中国新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VWHAtSEhNbHcxTU9KZVRtc1FtZm9rQ0ZIQkpia2FETWRFMUpwa2FPbS1pZ29wT0M4RzQtZV9FSWtIUzBaa3RIeGZQV1N6Ync5dUdEZzlzelA4QQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T15:34:28+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "岩国の米軍基地に「核が貯蔵される可能性も。市民生活への影響は甚大だ」 市民団体「瀬戸内海の静かな環境を守る住民ネットワーク」共同代表の久米慶典さん【非核三原則と日本】 - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9seVpwQmtZU1Q3a2ozeEVGZ09DOXV2Y3luNGlrNlRFai1tYTRneHlwYTNxNmd2UlZZYmNkS1RBbjFCU2RGREJSN2pOZw?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T15:34:28+09:00",
+     "cat": "military"
+    },
     {
      "title": "米軍、グアンタナモで演習計画 - 下野新聞社",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rTFlrdVRJdVg3NlJ4UXp4bDlXYTNUSm1CMEdWWG82enBPWnlhb201YllEclhhVGZnMVZNckNaenlCaU83SlVqNGN6TGNOaHYtSVEtMzFHa3ZyR28?oc=5",
@@ -806,34 +834,6 @@
      "source": "GN:DoD Contracts",
      "dt": "2026-12-15T19:52:40+09:00",
      "cat": "contracts"
-    },
-    {
-     "title": "米軍関係者の車で自動車税1.2億円減収 山口県で過去最高に（2026年12月15日掲載）｜KRY NEWS NNN - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQN2RWWWYzMm93QkZJellYUEJ2U2JaMlVucFpmSmFXd0czOHZHbGhYZU16M3BhQWN6R1ZEZVN6VGpRanBWTEM3M041RFU3V3pfUjc3alBsZ2hYU0Y1RVVqSUNyM1VJQVdUVzF2LXcwaGF6TVdYak1MOTlzbXY5QVoxTk80dW1pTUU?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-15T19:43:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "サムスン重工業も米海軍艦艇の整備資格を確保…韓国造船３社のＭＲＯ受注戦 : 経済 - ハンギョレ新聞",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnNEVpbjNER3JKSmR0bFBpZ2MzejJLNXFib1JaMkRPMkhMYUtGRi04OGdwZXRQSG9LVDJYR0hsdVlicHkyeDBlbnFzdGpGM0l3cVBMQmcyNXVHNDNW?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-15T18:07:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "内政の取引に在外米軍撤収持ち出すトランプ氏 日欧は「トランプ後」見据えた同盟強化を グローバルレビュー - 産経ニュース",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LR3Jrc05PR29pZlFvbkxKb2pzdG5aQzQ4Y0EyTGVFS3J3aHNzYVFQdWh0czFKdzRuMzBINVMtWnRuQVpyTWRfYVVZa2s4T0JUTHczeXhJb29MLUJvYjhaZEo2OTlvSjhTM09xSEk5bDh0c3ROVVE?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-15T18:00:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "ウクライナに学ぶ台湾防衛の4ポイント、 元米海軍トップが提言するグレーゾーン攻撃への対応策 - 風傳媒",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sNFZLRWNkRkQwVkJrS25CTnRNVTdnblhndUczVWJDY0wyd3pCTk42a1dYZ195SnpSUFpTOWVVem1UOEowVHVtOUdTcGFuV2hC?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-15T17:57:00+09:00",
-     "cat": "military"
     }
    ]
   },
@@ -1124,8 +1124,15 @@
   },
   "kokunai": {
    "label": "国内重大事件",
-   "updated_at": "2026-12-15T18:32:00+09:00",
+   "updated_at": "2026-12-15T19:27:00+09:00",
    "items": [
+    {
+     "title": "「煙が上がっている」京都市のショッピングセンターで客と従業員が一時避難 - au Webポータル",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXWVpDcXRCT2FuQ09YMm9HZmFOd1FjYmhkcFZLbllfVGp3MERPWWp6SnVpVWNjS1N0Tm9NU2xXaG9HS095UWowc2VSYTZ1MDlHQ2Z1dW54TVFTRHV5UG00b0Z4VGppckM2TWtrQ1lR?oc=5",
+     "source": "au Webポータル",
+     "dt": "2026-12-15T19:27:00+09:00",
+     "cat": "suspicious"
+    },
     {
      "title": "【速報】イオン京都洛南店で食品売り場の冷蔵庫の一部燃える 客ら施設外に避難 けが人なし - ABCテレビ",
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGZk1mRlBadFhzWFlmMlFkZUVvZ3FFU1c2RjVKd0tHczhuZE1UWFhWNmdZNk00VmxNa0dZTVFJTlZNdkI5T0N1NGFEV21JTVFSWmtrd2ZFVFAtTmF6b01teHlR?oc=5",
@@ -1328,13 +1335,6 @@
      "source": "福岡TNCニュース",
      "dt": "2026-10-25T16:00:00+09:00",
      "cat": "fleeing"
-    },
-    {
-     "title": "ひよっこ＞「豊子の乱」再放送 朝ドラ史に残る“立てこもり事件” “無名”時代の岡部たかしの名演も光る！（MANTANWEB） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00QmtnbGx5TFNYN3JZVEdxdlE4UmJfTEF6WWNOdmp0Wm5sQjhxMmJjV3Y5UnMzOWxCN0dPVVFmUUdPWmd1MTdxWk1oTkxjM1liaU5QWHN5RHdlTjhDRVllallhSnVFWXJobUhPMlhwSTF4NnV3TThUU3Y0QWxFZlE?oc=5",
-     "source": "Yahoo!ニュース",
-     "dt": "2026-10-21T16:00:00+09:00",
-     "cat": "barricade"
     }
    ]
   }
