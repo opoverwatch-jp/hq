@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T14:40:02.680267+09:00",
+ "generated_at": "2026-12-16T15:10:02.864129+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,22 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-16T13:12:12+09:00",
+   "updated_at": "2026-12-16T14:48:23+09:00",
    "items": [
+    {
+     "title": "陸上自衛隊「私的訓練」から小泉大臣・高市総理への報告、特別防衛監察までの3カ月 隊員死亡と経緯 時系列まとめ - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CLUtlV2NOSjFvamRBUWx2ZldXbzQxQXdJMXNxdFN0czVqY1RIUkxWdFQ3SEIwLUllbGlvQ0owNndPZ1YxTW1RTEM5WnhscVlDTmZhRFJlWDBlSmpnMVd2ekEyZnhrRW9aV0RlRkJWM1VnUkFKdFM1SGtnUTRzX1U?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T14:48:23+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "隊員死亡事件の報告遅れ 全自衛隊員対象に調査へ | スマートニュース - SmartNews",
+     "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxPcXRGVXQ4ZFhMNHlYUUtybWI2WllMc2VGbERiOEMxclI4aHhBanFsbXA4QU5obWZ4OWlWcGlkUFBPODlBYTkwV2RKX0YwRXdlQ3l0TGtwY0lET0o3bFRXOHhvdVFvNGx4NmQ4anh2dVZjaU9JTHNFUTBzT3ZFSGEtY3l1MjExQnhndVgtSXAyNkM5NHNwcWRERmFyX0FqQWxXLTFuR1ZndWtTVEdHQVhPT1JjbV84dFMzRDhJSU9aM1Z5eTNjc29HM3pfejN3LXJOVUxZdGhCSlg5aExyaE9SSDAyWkRLN09WUm5KZzNVMDlGeGJHOGRHbkR6Y1BVU1ZhazdmT2JySFZSaHhhRjM4ekNzSmJQVFNRaDExLWZCeEdWdEFqaFRWblJ0aUtXemZFd0Rvc3FVUGNoeDdSWGF2UjZTNTNvVnBjZHM2YzhpMGlSeGFnM3pGcDlRU1Vic0F0endpb3RNb2xNZ3dWQklqRzhCS05VMC02bGlSaW01OA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T13:58:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "陸自隊員死亡事件、防衛省の「構造上の問題も一気に解決すべき」辛坊治郎が指摘 - ニッポン放送 NEWS ONLINE",
      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vV2E1ZnJ6cGZSYlJweERkWGhtY0p3UnFxOG9xVGJZWVB4R1c5anpNY2FPMlNuTVVKa1d3c0NydXhaSXBuaUdGcjUxbEw?oc=5",
@@ -299,6 +313,13 @@
      "cat": "gov"
     },
     {
+     "title": "“私的訓練”で陸自隊員が死亡 指導役の「相部屋」に運ばれたか（テレビ朝日系（ANN）） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvQlFTdmlRNldjeHQwY1hyenRPVTdrYjZqTGFTRHJqU2x2ZHp2UVFfNTdwZDNaaFBjX01venM5Qk1XM2RybjNsZG9ZUW5reXNaZUtnalpYemthUVB5cHNFVWlsWGZwTVpsTDJ0Mnhac1oyMmJwQXN3NmZpdTVxNGM?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T12:16:38+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "さつま町弾薬庫整備で防衛省が住民説明「今後も丁寧な説明や適切な情報提供」 鹿児島（MBC南日本放送） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yUXVYYjhGY1ZFZjh5TThGVElqTFRDYm1aYkdaS29RbTRydW04WVpLNkI2Mm91M1NUUDNNMDR0amNRc3k2UnJUNVRhaEhuTFJ1UlJGMXZGVnRGRDB6VmhEeVhhSVBCVU9faFp3Q1NTX2VSNVpEVmtmTDhYdFhZLTQ?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -324,6 +345,13 @@
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yT2JWQlRpdWI3Q3dpaE1kS3RNMlNSc1FEVzVMWkNiOEVMdFY3ZTRBdUllMlE4NzAycGZxUU5wejFBVzVrdk1nOThHRVV6OWtHbnJ2ZXlVQ3h4OXFGSGp3?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T12:01:09+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "“私的な訓練”で「指導役」の隊員らからスマホ押収 警察が前後のやり取り調べる 訓練参加の陸自隊員が死亡 傷害致死などの疑いで捜査（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SSEMtMm1CdFRKMHVVRkpJeDEzUTdZYTRKb0ZlU19yRWk1VWZleXNjMUdEWDVqRXY5eDJSalZQWGVxaFYyQkxPRXQ5QzlTbDN5UWNjZG5xZXZPU1RYRGRVa1JsT3k0N2ZmOGxCUENPcm45ZUJqT0Q5cEF3MXhiVDQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T11:58:04+09:00",
      "cat": "gov"
     },
     {
@@ -402,34 +430,6 @@
      "source": "GN:新明和工業",
      "dt": "2026-12-16T11:05:00+09:00",
      "cat": "corp"
-    },
-    {
-     "title": "高市首相「防衛省で反省し、改善を」 私的「訓練」陸尉死亡受け（毎日新聞） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsUC1NUmlBVWNjVmRXaWxtZWwtQl95WEFiYkpFbEk1Y0YxUnpwSzI4T1d5Q0ZldzA1ZG9mbVliZ0JSOUwwQVMzb2hWVjlBM1l4V3pWQ2RUSTBySXRZY1hlNzk0cHJyUWNDSnZ2VkpZRG1fV0stdEdJcmJQd1BTcmc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T10:42:54+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "高市首相「防衛省で反省し、改善を」 私的「訓練」陸尉死亡受け - 毎日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81MkJjR3ZtNHFmLXJOZV9iR2JHNUI3a0NTSERuSEVDNXdBY3NJQTBVcGJZNGpiZGtxUy1SU0ZBbTU4Y3psVl81SklpQURPTzZNZ0R5YktKUnByWUpIa29rMFdwXzFSWFhp?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T10:42:39+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "多数の迎撃ドローンを「群れ」で自律運用 テラドローン、自衛隊向けにAI技術を開発へ - CNET Japan",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9lT1lIVjg1OVNfT0tNTzl3bjcteGlwaXpoUEw3WVlUQjlHLW5rN0RvcW5YNkhKcXBoYm9oczFweVpKOGg0dUhfM3VRbkFVUVRuSkE?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T10:42:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "高市首相\"防衛省は報告含め反省 改善すべき\" 陸自隊員死亡事件 - NHKニュース",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kZGNaSUprVjQ3MFpMMXFnZUlVazVfdUxDNEswWDk1TWhhcWdJdHJnMlJQOHJHc2gtcHA0eGxQb25CbDNVRGtReGRmZTJnUUFQenYwZlkySFQwZXMyQ3Jz?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T10:37:41+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -623,8 +623,22 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-16T12:58:03+09:00",
+   "updated_at": "2026-12-16T14:54:08+09:00",
    "items": [
+    {
+     "title": "米軍、グアンタナモで演習計画 キューバに圧力強化（共同通信） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TWWlSU3NMcEV4TkV1aUN6N05ma0xlSEFlb3RkQ0pfUEtldTRjYWY4T2g5ZE82TWdjY0NvaTVnU29HX1hEZnBuRXpnV2dVaVNSek1hZzdvZW5NM0g1UEpkUjdNNHVudVp5VU5wblZNOXlHbTFsdGZ5Ry1LNWxoLUE?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T14:54:08+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米兵による強盗殺人事件の県民大会、沖縄県議会は開催主体とならず 遺族のコメント受け慎重意見 - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CeUQxc2NJZjB5UnkwdGZpRFZYMnVwTUpnaVZ2TXlEMTJHWHVJeWZad2hncGU5czd4dmliWGhnaUcwZGdKSmFYNXE2a3ZIazZ5VU5sYWI5ZmJmOFZvX3c?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T13:22:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "General Atomics bets $600 million of its own money to restart Reaper fleet production",
      "link": "https://www.defenseone.com/business/2026/12/general-atomics-bets-600-million-its-own-money-restart-reaper-fleet-production/417816/",
@@ -817,20 +831,6 @@
     {
      "title": "名護市への米軍再編交付金、新制度で継続へ - 沖縄タイムス社",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DVHNZc1ZFSTE3VXBGbkxhTU5QYzdrR083NWxsM0hWdUNQT0xaMDZPaW9Zd0FXNm1jSkNQS1BNQ2tRZWxxQnlnYnkxQUxrbDE0amRpeFI4cl9ka2ZwWUE?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-15T17:17:44+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "【速報】名護市への米軍再編交付金、新制度で継続へ - 47NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Hcmh6SGM3cjdDRzAwTHR5YXV4R2kyMFBXNGtueWVKUmJWR3BNZUlLUWZ2cVJBTlkwWllsNE9YdFhmWVI5ak1KVkpKdw?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-15T17:17:44+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "名護市への米軍再編交付金、新制度で継続へ - 京都新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WME5VR2lMQjllSTBnUGZuUy1OS3BMd096ZXNyZTlYTUlTUXNBYXdGdXZVak5FVTBwMk03Tmh5Xy05UjlvdnBFdUFwdWJxUHBReTRhaWlDRVo?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-15T17:17:44+09:00",
      "cat": "military"
