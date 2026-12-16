@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T05:00:03.427575+09:00",
+ "generated_at": "2026-12-17T05:10:01.958282+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -229,6 +229,13 @@
      "cat": "alert"
     },
     {
+     "title": "首相、防衛省へ改善要求 私的訓練死亡 報告に2カ月半 - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wRzUtLThlRHdiVDY2M3dGOGNqQ3BoTmE4YUhKTENuMFNvLXdlZ3lKdDNoQkQ2cERZVGNRN0NrTmJ5SkdxNkRzZU1UOVFSeDA1aE9JQ1NUSldaS0QyT0E?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T03:57:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "｢そりゃムダ遣いにしかならんわ｣どんぶり勘定しかできない<b>防衛</b>省の調達方式が<b>防衛</b>費増額を ...",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://toyokeizai.net/articles/-/967500&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0TY6TUv1lchFYLaPfrsrQq",
      "source": "GA:式/装備/防衛",
@@ -422,13 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01Q09QbkNQMnR2dHhFYlZFZ3NkR1A3M3hTSVZITURBTzZibDdzb0p3LVVqdjRtUTZ0ekFJOVBiVFpsMzBGWnNCcW1oYl9GaWJSVGVTd2RjaU5QRzNoWm42M0szNmFBclprMDhzSXlqejA0bTZCeGR4Y244MHhRb0E?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T20:01:22+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "私的訓練を格闘イベントと報告。自衛隊員死亡事件が浮き彫りにした文民統制の危機 - TBSラジオ",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3MTU0T0NKMmJvR2w2YTNtN29PS1IxdUhHQWw3Qkpwc1NqUkNfZ3dOVFUxTUh5T1dULV8weG12NThNdmRkXzRXemQ4UVZ3WXpkemc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T19:55:00+09:00",
      "cat": "gov"
     }
    ]
@@ -682,6 +682,13 @@
      "cat": "military"
     },
     {
+     "title": "US Army receives single 300-kilowatt Valkyrie laser weapon - Interesting Engineering",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZTBDMmxBWWh1eTZqX0hLM0ZfN0hKMEJNWVVmbDhrODJuWkNEbzdWX00yRG5QX0VWMXpLcTIybTUtXzNnclJjMXF2NmZsVXVoNUtuNmZWaDkwWkh6eUpfQWVTQm9GYTB4bmpZVTdfVjd2dHpaZnlvbmpaNWNEbEhYdFppRUhXZ0Nz?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-16T22:31:00+09:00",
+     "cat": "contracts"
+    },
+    {
      "title": "宿泊客救助の米兵に感謝状、沖縄 8月のホテル火災で - au Webポータル",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81OW1KTXRYYlZlbUJtcEg5U2s3WHVRQkpDeVVGSWU2cFNzcWhsbWRXUmR1bF9qT3hJM1hiMnp0Wk5SYk14TWRoNU9pUDlkejZlVnlpb282WWtwVGQ4Zm1kU1NvZV93LUZLSVIwY2pB?oc=5",
      "source": "GN:米軍",
@@ -855,25 +862,18 @@
      "source": "GN:米軍",
      "dt": "2026-12-16T14:54:32+09:00",
      "cat": "military"
-    },
-    {
-     "title": "米軍、グアンタナモで演習計画 - 京都新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BakRlbTh1bWx5SzdhZkdoc0l2SmVYNkJhWU9pdXM3b2kxMVJ5OTF5b09kSERRZV8tTDBHdXQ2Wnl2ZjZPeTFIUnB3bGRibjZteE5Hc1UxbU4?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-16T14:54:32+09:00",
-     "cat": "military"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-17T02:00:00+09:00",
+   "updated_at": "2026-12-17T05:00:00+09:00",
    "items": [
     {
      "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261216170046_0_VFVO53_010000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261216200046_0_VFVO53_010000.xml",
      "source": "気象庁",
-     "dt": "2026-12-17T02:00:00+09:00",
+     "dt": "2026-12-17T05:00:00+09:00",
      "cat": "jma"
     },
     {
@@ -1292,11 +1292,6 @@
  },
  "taiwan": [
   {
-   "date": "2026-11-29",
-   "vessels": 13,
-   "aircraft": 0
-  },
-  {
    "date": "2026-11-30",
    "vessels": 10,
    "aircraft": 3
@@ -1325,6 +1320,11 @@
    "date": "2026-12-06",
    "aircraft": 2,
    "vessels": 8
+  },
+  {
+   "date": "2026-12-08",
+   "vessels": 10,
+   "aircraft": 3
   },
   {
    "date": "2026-12-10",
