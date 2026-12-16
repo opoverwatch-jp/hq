@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T05:30:02.678473+09:00",
+ "generated_at": "2026-12-17T05:40:02.197152+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,29 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-17T04:01:23+09:00",
+   "updated_at": "2026-12-17T05:01:47+09:00",
    "items": [
+    {
+     "title": "<b>防衛</b>費「ローン地獄」が待っている…新規<b>装備</b>契約の約半分、33兆円を将来へ先送り",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.tokyo-np.co.jp/article/535340%3Frct%3Dpolitics&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw347aHB1QoH1xzzObFCV1yZ",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-17T05:01:47+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "（社説）幹部自衛官の死 文民統制に重大な疑念 - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKalNNZm04ODc5Z3N1cnl3NVc4TjBET2liRWNESnllcnhKWHJodFlkRHlXMk9lTGFua09IZkdaMnVtMWIwUGhXV3l5RE82UjlfQ0hCRlJOOU5mTjZN?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T05:00:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "私的「訓練」に参加の陸自隊員ら5人を逮捕へ 傷害容疑 長野県警 - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwVnJ4X2htblVNVDVja3RzcnN2cGZxb091ZWdDSXZlZldaaFFJSEEwbUNnREhWWlNTdmFaM0RxeS1EdVk2d0d1eHJrNE9NTHZmVzBObmdESWpiU0IwMTcxaWpTTXBMZjg?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T04:50:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "IHI、不正で生産停止 福島の工場 航空エンジン製品 自衛隊向け<b>装備</b>品も | 沖縄タイムス＋プラス",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.okinawatimes.co.jp/articles/-/1990199&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2MfDUg7RA2Mwa_B55TYtRa",
@@ -229,11 +250,25 @@
      "cat": "alert"
     },
     {
+     "title": "IHI、不正で生産停止 福島の工場 航空エンジン製品 自衛隊向け装備品も - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95ZFRYcTNRUmVXQW5BRERmME80dXpRNWsySklQZGIyOUg0MlMzUWt1NVRQWEY2d0J2ckkzTG9wQS0weG5ZMF81VmNPbUNnbjlJZzk2V25mMUpRSXo1RUE?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T04:00:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "首相、防衛省へ改善要求 私的訓練死亡 報告に2カ月半 - 沖縄タイムス社",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wRzUtLThlRHdiVDY2M3dGOGNqQ3BoTmE4YUhKTENuMFNvLXdlZ3lKdDNoQkQ2cERZVGNRN0NrTmJ5SkdxNkRzZU1UOVFSeDA1aE9JQ1NUSldaS0QyT0E?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T03:57:00+09:00",
      "cat": "gov"
+    },
+    {
+     "title": "【独自】ＩＨＩ、品質不正で一時生産停止 福島の航空エンジン工場 - 沖縄タイムス＋プラス",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.okinawatimes.co.jp/articles/-/1989869&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw29dotj35tT8h5k4aGN5I3I",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-17T03:46:55+09:00",
+     "cat": "alert"
     },
     {
      "title": "｢そりゃムダ遣いにしかならんわ｣どんぶり勘定しかできない<b>防衛</b>省の調達方式が<b>防衛</b>費増額を ...",
@@ -394,41 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TWUhXTDhIZWl5LXBzbVhCbTg0QTUyNXBsZVFPV2c4WnJDSmxDSTV4ODFVa2NVS0lOZEFrZXROZ1pESmVjRVhpd01KSTdrUktCTDJOVnFhSQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T20:55:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "“私的訓練”主催者側から金銭「数百万円」要求 陸自隊員家族が防衛省側に伝える - テレ朝NEWS",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mOWNVQU5VblFsS2hhemk5cFZLMnRRMWlQOTFnZ3VqdGdxZGxUQ3h6dnkwRXNLd2ZGZ3gwejhrVVA3LXQ0NXhzTmJFaVpWaWdxbVpoaC1jenYxT1FVaFBtMDNjZEtPdlFjZnVOM1ZNTFVfdEk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T20:50:07+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "“私的な訓練”自衛官が死亡 受講者2人は「指導役」1人とサバゲー通じ交友関係 高市総理「防衛省がしっかり反省を」 荒井陸幕長「逐次情報が入ってきていた」…しかし、報道が出るまで小泉大臣に報告せず（NBS長野放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvY1BBMEM4cGtPSzFWMm5nZVZPQUNVbzdDUk9GTnVXcFlkcFdncmRqb3BmcGdpMF9yaVFXUEQxZ1BPdGdJbGR4NE5TdDBSaGRGS2p3dFZmbGdSS3dwNjZwbGwwTkE4bjYzOTNNc2cxZUxZeFJPODkxakNhNTdKNG8?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T20:23:01+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "高エネルギータンタルハイブリッドコンデンサの最新調査2026-2032：市場規模108百万米ドル",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://newscast.jp/smart/news/9769685&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1X3raX8JH6ca82W0Y46kKr",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-16T20:18:45+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "自衛官が死亡 “私的な訓練”受講者2人は「指導役1人」とサバゲー通じ交友 高市総理「防衛省がしっかり反省を」 荒井陸幕長「逐次情報が入ってきていた」…しかし、報道が出るまで小泉大臣に報告せず 最初は「格闘技含むイベント」 - au Webポータル",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUZnFYYlZKR0tNUmhURmh2a190R0JhNHkxR3Z0cUJyalFOdElNaTJKeVhjbHctWVFoZElaTTU4OGRyZjNDYnlxdzlGRjRUMmZKM1RwV0tXMEZrNDFORU9oVzl1UEstNktUNVRtd0l3?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T20:04:29+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛官が死亡 “私的な訓練”受講者2人は「指導役1人」とサバゲー通じ交友 高市総理「防衛省がしっかり反省を」 荒井陸幕長「逐次情報が入ってきていた」…しかし、報道が出るまで小泉大臣に報告せず 最初は「格闘技含むイベント」（FNNプライムオンライン） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01Q09QbkNQMnR2dHhFYlZFZ3NkR1A3M3hTSVZITURBTzZibDdzb0p3LVVqdjRtUTZ0ekFJOVBiVFpsMzBGWnNCcW1oYl9GaWJSVGVTd2RjaU5QRzNoWm42M0szNmFBclprMDhzSXlqejA0bTZCeGR4Y244MHhRb0E?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T20:01:22+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,29 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-17T00:40:51+09:00",
+   "updated_at": "2026-12-17T05:02:03+09:00",
    "items": [
+    {
+     "title": "米軍向け資材調達会社「ノーブル社」破産 三沢基地取引企業に未払い 県内１６社、総額13億８千万円 - デーリー東北",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BU3lmaG82UHM1V1ZqeHBkcnVpVGlQWFR6cmV1OTBYWXBNdkZzc2hWZGVEZ1RRQ3FLM0ZsTHBHM2tzVFgxQjZJQmx4VE04OERubTQ2QTR4V3FMYXlPWldzTVdMdUpjamc?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-17T05:02:03+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍幹部２００人に沖縄大使が講話 米兵強殺事件受け - 琉球新報デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tb2VLUW9qb1F3c3R2NmFKenI2YjItSDRkMi1kTVo0X2c2NkowajlKSHRfZjZsdElvRUtYUFlobGthVHloTTRMVUI3cHpOVUJJSkUzOEpvV0VRbk8wNS1OQg?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-17T05:00:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍規制中 刑法犯９件 日米合同巡回 県警拳銃所持せず - 琉球新報デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11TlNiaXlDTEJ3RkY3ZTBjSHF3NXE1VERsQnMyQnZtR29DVkhGbW1DMnJTODVubFVreVFVSl9xZ3Nsd0hyT2tYd1BrN0dCWGhOcW1nNlpuc3NmWWF4c0txQw?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-17T05:00:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "イラン当局は、封鎖が続く場合、米国の軍艦に対する先制攻撃を行うと警告した。 - Vietnam.vn",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa2ZmZXVFdEsxbFBXbDVNdGVwRWd0dTBGSXB4enJwQVk0dFllLS00cXFPODZLZlZ3MkxXWUxmYkNCWTdQVHdmWVlfQ0htSXRaZ3lvYWZSWmZiV09hUXltUEo3Q0xoR2pqTE5sNkxRQUVfM1N0TUhEcFhaQ2xPZlpYMXlGdXRsRWZGUGFuV1Z1ZXFtazU0VjVIMU5aY0NHX1VDQXc?oc=5",
@@ -840,27 +861,6 @@
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwMkdTeGFMcmloUktoa2RhWXhPeWVGR013dnN2M0tmS2lqWmNPRjlOYWRuNHFlS2k0MFM2V1JZalM2N2Y5SWJyeG82VQ?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-16T15:16:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍、グアンタナモで演習計画 - 下野新聞社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hdFplazJmNldpSzQ5Qm95ZlIyS2ttYjVXMWFZWW83SHVreWZCejM0MkhMazUwRGswTmxobGNWQ2N4eGJUdzFidkVVZDZDUnRQU1U2LTBsVmZhYW5YQ3c?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-16T15:05:39+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍、グアンタナモで演習計画 - デイリースポーツ",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxM002RGRzbGFvcFB5REpDTVVrQWs0UHZodjRlTTI1c18tOGI4Y2I3ZVpOMGlNNGJuQzlRMjN5cHdiY01ucXQ5YVUxRUh0Njd1TnJlLXF4NENpZHJ3azdXd0hNYWlqUk1WcmRtRDVQTXVMWEU?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-16T14:57:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍、グアンタナモで演習計画 キューバに圧力強化 - 日本海新聞",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBsSERRaHVoVG5mMS1FY2FyaTR6MGR5cmUzNHN6RkxoNGtWRDUxYWhnNUFIbkZ3S2xRN2RfM1MyVHpsVDM4aldGOXoxR1hKQVdw?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-16T14:54:32+09:00",
      "cat": "military"
     }
    ]
