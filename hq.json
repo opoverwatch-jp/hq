@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T02:20:02.358147+09:00",
+ "generated_at": "2026-12-17T02:30:03.121292+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -11,6 +11,20 @@
      "source": "Defense News",
      "dt": "2026-12-17T02:07:49+09:00",
      "cat": "defense"
+    },
+    {
+     "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+     "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-17T02:00:55+09:00",
+     "cat": "cyber"
+    },
+    {
+     "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+     "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-17T01:56:17+09:00",
+     "cat": "cyber"
     },
     {
      "title": "Erdogan says Turkey in talks with Indonesia, Russia over offloading S-400",
@@ -200,20 +214,6 @@
      "source": "Defense News",
      "dt": "2026-12-16T03:03:17+09:00",
      "cat": "defense"
-    },
-    {
-     "title": "M 4.8 - Bonin Islands, Japan region",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dl",
-     "source": "USGS",
-     "dt": "2026-12-16T02:52:06.042000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.5 - 48 km SE of Boyuibe, Bolivia",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dj",
-     "source": "USGS",
-     "dt": "2026-12-16T02:50:56.766000+09:00",
-     "cat": "quake"
     }
    ]
   },
