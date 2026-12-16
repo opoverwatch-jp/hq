@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T00:10:02.468781+09:00",
+ "generated_at": "2026-12-17T00:30:02.608000+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -39,6 +39,13 @@
      "source": "Defense News",
      "dt": "2026-12-16T19:37:40+09:00",
      "cat": "defense"
+    },
+    {
+     "title": "M 4.5 - 198 km SSW of Panguna, Papua New Guinea",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ih",
+     "source": "USGS",
+     "dt": "2026-12-16T19:30:51.788000+09:00",
+     "cat": "quake"
     },
     {
      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
@@ -207,13 +214,6 @@
      "source": "Defense News",
      "dt": "2026-12-16T01:12:29+09:00",
      "cat": "defense"
-    },
-    {
-     "title": "M 4.5 - 40 km W of Palaióchora, Greece",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ca",
-     "source": "USGS",
-     "dt": "2026-12-16T00:26:45.436000+09:00",
-     "cat": "quake"
     }
    ]
   },
