@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T09:10:02.271151+09:00",
+ "generated_at": "2026-12-16T09:40:02.390469+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,71 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-16T07:54:33+09:00",
+   "updated_at": "2026-12-16T09:27:15+09:00",
    "items": [
+    {
+     "title": "自衛隊員の公務外の活動における死亡事案ならびに報告遅延・不適切報告に関する声明 - 新・国民民主党",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fWnZxdHdaMTNER3B2TnVFekNiRUFTbHUySDE5ZEdBWVMyY0cyWkNNUWF5eWprV2RHb1RTU1F5b0lVT1E2eXNKUHNyS0s3bVVpc3N6RVQ1V1ZBQVhl?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T09:27:15+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "防衛省は速やかに実態把握をと首相 - 京都新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yM2tUcXlKSk1pY2gwanhvRzhGRDZtdjMtaktramhVd3FnV3lmRF9LVXNvMkRRUjZFSm15YjlfaDkzT3VuRS1fdTg4Y1pVYW5Sa0lPY01yTHM?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T09:11:29+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【速報】防衛省は速やかに実態把握をと首相 - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4RV9WQWhTeVlUc2RMaFpXOG1aNDN6elRTYlNNc3B3WWNSV0JVbXVVTm95UkVjd3dUbkhlemE4ZVZJN2NQSzl3TnoySQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T09:11:29+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【速報】自衛隊“私的な訓練”に高市総理「防衛省でしっかり反省し改善を」 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9lai1EUDdJc05BcmRBRkxpa3hsWll0Qml1NzNpcHJ1d3M1RjRXaXBVX2Q1M2NiR0M0NVVxWVdTVjZOTUpObi1Tbjd6c3FDSXFXMS1vTjRkaw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T09:10:33+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【速報】自衛隊“私的な訓練”に高市総理「防衛省でしっかり反省し改善を」（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LSm5qSVdJTHA3TnFBMzZadlg3SENQWE5QOW5VMXd6WWxpVk5YZDNKekRaYWs3V3ZwQVduN3Jxcy1FWXM3dzZNdUpvNmQ2YjhEaUd5UUtVaHJ2cUpCWUNfTi1aN2JCdWx0MWZWRGV4LU95STd0TDBmNUtBWFNWSWs?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T09:09:17+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "プラッツ、9月の航空祭で展示された航空自衛隊第303飛行隊の「F-35AライトニングII」特別塗装機をキット化。2027年2月発売 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MeHFETlFjU3Fud1JFSjl0U2F2Z0J3QnJqYjdwMGw0NXl5QThzYmxJSThQR2NwY094MElNX19zTGZHSnpfbUJsWVJ1U3ptbHd4dEJfWnREMU1CYnFiZjZMSXU1SU5tcDFoRlJpM3RBZkRuNkdYVDBFbjRtcHl3Wm8?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "防衛省は報告の在り方含め反省をと首相 - 京都新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aM2YwOWtnNV9SeXVoU0RZRUtzV3pvWEdmQnJfZzZXMW9zTGpxc20zeERBdC1lUm5DQ09sQ0NpQlFqMHcyWlJsSml4QWx0YVBxaEdqMTlNSng?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T09:02:28+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "防衛省は報告の在り方含め反省をと首相 - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YVnpwRFlkbkYzTW1md1JXQjZVaGUxZWxzeUt1QzNZZW5OOU5YRlFKdWo4cnQ5dnNNcy1CUUVZQmpSVUctMXpBenR5QlBjVHVxdXNrYjVlVm5oNVdNSXc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T09:02:28+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【速報】防衛省は報告の在り方含め反省をと首相 - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE53MW92NWI3VS16TnJvV2JTU2xHenhMbzVJXzdSWFlNQjBDV0hJT1hoMzJwLWtvTzQzbWVGU0VEdkR0WGlCLThBbEExdw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T09:02:28+09:00",
+     "cat": "gov"
+    },
     {
      "title": "一部自衛官の「私的訓練」常態化 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rREhPQjI0NVFhMUVSLTlVSGN0OXVqRlZIZzdNdGlMT21LSkZwcS1CMXBDRHp1UDEtV3RmeENIUHJlZk9SdWhGblM4ckxUMF8z?oc=5",
@@ -367,76 +430,181 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-15T23:42:00+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "Here are a few ways to translate this, depen - Pando",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://pando.life/article/4907828&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0JADqK0gGl862VaQIawarN",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-15T23:04:18+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "ユーリー・イフナト・ウクライナ空軍コミュニケーション局長 - ウクルインフォルム",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.ukrinform.jp/rubric-defense/4195493-yuriifunato-kong-junkomyunikeshon-ju-zhang.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1SK4QyKrSgKXI30Qo50Zdy",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-15T23:00:17+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "小泉<b>防衛</b>相､当初報告が｢報道されている内容であれば対応違った」 松本市での私的｢訓練｣",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.shinmai.co.jp/news/article/gf01dcga83sqj6e1ga88oa4g&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0-kiJR0aHQtBuEuhtDz0-P",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-15T22:11:40+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "ヤマモリが生ゴミ処理機寄贈 企業版ふるさと納税で長野県諏訪市から感謝状",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://biz.chunichi.co.jp/blog/81050ICVYKYOC/article/3181050000/10342/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw27V2vIy6J0XuEQTaAwl7-b",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-15T22:04:17+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "陸自報告を鵜呑み、後手に回った小泉氏 私的「訓練」の実態解明は - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwY1JTWmp3dU5wWndhb0VXcXc4VkxFTl9MMFNNckpZSnhIQUg4emZUeHN4VDZqSENHYi03bTNHZlltYl91VHVPcUhxcWFrMklxSEYxcmNDN3VQb2p2WklROHZPMm5VbTQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T22:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "現時点で「要領について何も情報はない」と弘前駐屯地を含む第9師団 “私的訓練”に参加の陸上自衛隊員が死亡の事件を受けて小泉防衛大臣が実態解明のための「特別防衛監察」を実施すると表明 （ＡＴＶ青森テレビ） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10VWZSc2dBWmduRWZpbVlTY0EybExESEFJVFY0NUgxYVlidVN1MUgzUDlUSk5yQ24zcElweEZudEo3WVhzMVBTNk1yMHN5S0ZjcU9jc0x3OU9XdGd3Z2d0OTdVLXRvQ0lDdmR4QTVoVGwwVzhwblY0NkxiRVpFSW8?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T21:37:11+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自隊員死亡、陸幕長「大臣への報告に課題」重く受け止める 服務指導も強化へ（高橋浩祐） - エキスパート - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONWhFV1pOMWRycnNYa2drdnRDYlVabDhQclU2WjFJX0J4MXFTZkZvcDJhSFh0cDZ3RjVHUTZFb2ZEamhuYmsyQlRhbjlLWWJJUW5PNFJobWhZX1FiQWRSTjBMNEkxU3dHcDR6cnpQbE1CMXRCck5wX1g3cVNkbnMyN19jSkhvaEhf?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T21:27:07+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自暴行死、虚偽報告なら「大臣の首飛ぶ」小泉氏対応に疑問の声 - 毎日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yUjZlVG9rdm1BRmpfUVVSUXNYSWxMZ2ZvVzUwemRTSHFBUWJHQVN2M0FveUMxM3BxdVdaNEZGTzl0RHZWYVB3STZPTjJDT3RTX203YjB4V0ZQM2dDbE5kNGRIMGZXaVZh?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T21:16:46+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【“私的な訓練” 男性自衛官死亡事件】小泉防衛相への報告「格闘技イベントで死亡」 “私的な訓練”で集団暴行を受けたことは報道で知る（2026年12月15日掲載） - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaGxicWlxeGlRN2hwczJFUWNNZDFXRlhUY1ZJVmRhdUdRa3RHc2QxUDB5bmY0YW80RGlYZmJpN0xISW5oRkhQSm9jMXQyMUh4RVJQc2w4YmZYMkphalc2Z25yUWFGSGZXVG01MHJ6VHVpNnV3WUJYblFsa0VsSUdWc2t3aW85czQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-15T21:15:00+09:00",
-     "cat": "gov"
     }
    ]
   },
   "cyber": {
    "label": "サイバー監視",
-   "updated_at": "2026-12-15T00:00:00+09:00",
+   "updated_at": "2026-12-16T09:09:00+09:00",
    "items": [
+    {
+     "title": "Weekly Report: Sambaに複数の脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#1",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: MongoDBに複数の脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#2",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: PaperCut NG/MFに複数の脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#3",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: Citrix NetScaler ADC、GatewayおよびSVMに複数の脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#4",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: Apache HTTP Serverに複数の脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#5",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: Unboundに複数の脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#6",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: 複数のFortinet製品に脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#7",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: Cisco Secure Email Gatewayに任意のOSコマンド実行につながる脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#8",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: 複数のAtlassian製品に脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#9",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: PowerCMSにOSコマンドインジェクションの脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#10",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: 複数のMozilla製品に脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#11",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: 複数のWatchGuard製品に脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#12",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: Google Chromeに複数の脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#13",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: 複数のIvanti製品に脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#14",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: 複数のSAP製品に脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#15",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: ManageEngine Applications Managerにリモートコマンド実行につながる脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#16",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: Shibboleth Service Providerにデジタル署名の不適切な検証の脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#17",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: F5 BIG-IP Access Policy Managerにリモートコード実行につながる脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#18",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: JPCERT/CCが「AI悪用攻撃インフラの追跡から見えた長期的対処の課題について」を公開",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#19",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: JPCERT/CCが「攻撃者によるAIリソースの悪用」を公開",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#20",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: .NET Frameworkにリモートコード実行につながる脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#21",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: 複数のアドビ製品に脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#22",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: 複数のマイクロソフト製品に脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#23",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: JPCERT/CCが「2026年に観測した攻撃グループKimsukyによる攻撃活動」を公開",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#24",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
     {
      "title": "CVE-2026-142119: ONLYOFFICE Workspace — ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -450,97 +618,27 @@
      "source": "CISA KEV",
      "dt": "2026-12-15T00:00:00+09:00",
      "cat": "kev"
-    },
-    {
-     "title": "CVE-2026-140097: Vite Vite — Vite Improper Encoding or Escaping of Output Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-11T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (公開)",
-     "link": "https://www.jpcert.or.jp/at/2026/at260039.html",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-10T15:56:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "CVE-2026-136858: JetBrains TeamCity — JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-10T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "CVE-2026-147577: Fortinet FortiAnalyzer and FortiManager — Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-10T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "CVE-2026-0342: Palo Alto Networks PAN-OS — Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-10T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "CVE-2026-105519: Microsoft Windows — Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-10T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "CVE-2026-142748: Microsoft .NET Framework — Microsoft .NET Framework Code Injection Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-09T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "CVE-2026-145717: F5 BIG-IP APM — F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-09T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "CVE-2026-144435: F5 AI Guardrails and Red Team — F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-09T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "CVE-2026-131530: Cisco Secure Email Gateway — Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-09T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "CVE-2026-23871: Meta Platforms WhatsApp — Meta Platforms WhatsApp Improper Input Validation Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-09T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "CVE-2026-52910: Linux Kernel — Linux Kernel BPF Reuseport Race Condition Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-09T00:00:00+09:00",
-     "cat": "kev"
     }
    ]
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-16T08:09:41+09:00",
+   "updated_at": "2026-12-16T09:23:00+09:00",
    "items": [
+    {
+     "title": "5万円相当のサングラスを盗んだ疑い 那覇署が21歳の米兵逮捕 米軍は「リバティー制度」の改定を発表したばかり - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PT3hNeGJTS25pVjBxajhtRTdBc2RqUnhZM1BLZ0ZLeEdTcF9wRnlMZ2s4Q1NHdnVHRjBrVkFEM2pGcGgzcXdIeEVZa1d5QkZrajg4RlRJMlBjN0o5eUE?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T09:23:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "イランは封鎖を破り、米軍艦艇への発砲をちらつかせている。 - Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUGw2bHM3clpBdkc3c3RuTjFlWjE0THFOT2JfdjVhekVFUEQzSTNQOGhEYzB4Q2FJSGpRTzNReG9EY0dJcWpERkZpYXBaTk1abjBLaTdrSlhnQ2lnYW9nVENNMzU4VVBiRnVMNjdLUnRsNFdXWjlLek1wM28zMzBlMGVRSERUYXRhcU1B?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T09:11:07+09:00",
+     "cat": "military"
+    },
     {
      "title": "イラン「米軍の海上封鎖を打破へ」 軍事当局に作戦命令 緊張高まるおそれ（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wbkVTXzY5d3BxNk9BTmkyamNUZE1Qbm03MG1nU1AzQUdvYUZYMkRkRmp0R0FKZFBQbE5kWEk5YW81dGFPcUxsY016RkhFZDN2YXB6Sm5uc2w0NUNVSkxYREg2UjRkNjlyQ2IzSjdXdGphZzBBSzdQZkdPcVd1SjQ?oc=5",
@@ -574,6 +672,13 @@
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVWJja1hRaE4yWk5rMUxWZFFuWEF4eGJYWWRqV3hfb0hscFVBdVNQc0FTNWJqWjJ2azNsZTBMOFpYa2RHcnBkU2gtU3BzUXdCZmVKYVI4ZkRsREpFNllEbmR3dDUxQzNEbHU0cjc4Y2l5NG0yamxtWlJvLVFvWmFQaWhLZS03M2pi?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-16T06:33:31+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米兵がサングラス窃盗疑い 那覇署が逮捕 - 琉球新報デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01M0U3WnczbG1JWDU2Xzk2c1ZoQXNOYTJXd3dJcmNCRzNwSlRBRG1GVXpxRm1xMUxuYlo1WUZoUFZGWjVxd1BncWU5alk0eWhFanlJVUNHU2tIUDlrZXRrZQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T05:00:00+09:00",
      "cat": "military"
     },
     {
@@ -728,27 +833,6 @@
      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51M3RPcGkzanN0RXJtdDNTQ3lQMklNVGFJNzRNR0NXeHNUVDhGd0laeEdnNUlsa1d0Tk5ZV1NFWDItMExaaF85OFEwOTEzaV9sM2lJ?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-15T15:25:41+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "【Infographie】欧州駐留米軍 (時事通信) - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQkZQY1lrTUJoVnQ4Y19XNkg4MVhrTnVOS3JULWVzOHhRdmlOV0p3Tld5SW92bWVCMUswQVQ5bDNVR3NSVHZLVmRpeTZ2cENnV0tPRlVrTElGSVh4ZEQwOUtSZ3JnOElVdzJINlVxcGU2N3dMdDA5TWF1RjFLRXlkOEQzMVVXaHQ3NkxWOGx3?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-15T14:00:30+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍男性がバックカントリー中に遭難 「友人がコース外に出て戻ってこない」北海道・黒岳 - TVer",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Qckt6bnAzMmxHZGhwTlVuQjlSVUhiVXNaTTFnQXAwNFdHNHdveWtUczU5OGtLV3o0RmVJT2QxVmhkNG81emRxa0JyRQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-15T13:29:56+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍関係者の現行犯逮捕相次ぐ 酒気帯びや窃盗 沖縄 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94MGdtSW0xaFlPYnRjWkdoSXFBSzJFQjRZV1JxV2UxVFBjazFpUTZzV3I2UmVMNVVyTlNtY3hPQ3AwNy1rWVZNTmZxRjd5S1FZdFpXd3R0MXJsUVUtdzZjcFV5TDlkcTlTUkVyTW1sdExmdkxDelpVMWJnaEV0MVE?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-15T13:01:46+09:00",
      "cat": "military"
     }
    ]
