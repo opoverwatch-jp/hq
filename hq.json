@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T06:50:02.051776+09:00",
+ "generated_at": "2026-12-17T07:10:02.063509+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -101,6 +101,13 @@
      "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
      "source": "The Hacker News",
      "dt": "2026-12-17T00:16:11+09:00",
+     "cat": "cyber"
+    },
+    {
+     "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+     "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+     "source": "CISA Advisories",
+     "dt": "2026-12-16T21:00:00+09:00",
      "cat": "cyber"
     },
     {
@@ -207,20 +214,27 @@
      "source": "USGS",
      "dt": "2026-12-16T11:03:39.769000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "M 5.7 - Bonin Islands, Japan region",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fx",
-     "source": "USGS",
-     "dt": "2026-12-16T10:00:47.281000+09:00",
-     "cat": "quake"
     }
    ]
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-17T06:01:35+09:00",
+   "updated_at": "2026-12-17T06:47:59+09:00",
    "items": [
+    {
+     "title": "【速報】「私的訓練」で陸上自衛隊の3等陸尉死亡 「指導役」5人を傷害の疑いで逮捕へ【陸上自衛隊員死亡事件】 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYmpFQUlLeWQ4Nmx2eEQzbDZFOHl1MTZYZFlpa1N0RHRMLU9seGlXSTdhaTUtS2s2RDF0eU4tSlM4VlhtQk9NTTBYRzdkNG83aVc3eWphM3dpNWtyZF9kMEczZFpZRmdvWDZtdkllSmVKNW9ibzlMSGdEREE5NUZQaXRkWk1hbjEwc2RRaGdB?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T06:47:59+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【速報】「私的訓練」で陸上自衛隊の3等陸尉死亡 「指導役」5人を傷害の疑いで逮捕へ【陸上自衛隊員死亡事件】 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zM2Nwbm5TakN3TE9HdWNQNlYyMUZoTTVybE5GeW5CQVBIUEt5d0tGMUI2X1BoN2N6cExDRWhqSkhZZjFtTzRaRmJ3VFJnUUV3X2xtMDN6Yw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T06:23:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "“私的訓練”死亡事件 元隊員と隊員ら５人を傷害容疑で逮捕へ - NHKニュース",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CbWhUUDdnWlV0UkprNDI1bGd3NTY5a0xCRTBkN2tRekc1OXM2ZzlhalpUeU53MkRsQTlMajZOSGR6VmItSEg4MVNmOXdrZHU1S1lOY1dBRWZURmtzUnhB?oc=5",
@@ -327,6 +341,13 @@
      "cat": "alert"
     },
     {
+     "title": "【陸自隊員“私的訓練”死亡】橋下徹氏「『格闘技イベントで死んだ』と聞いたら『どういうこと？』と普通は思う。小泉大臣や幹部は誰も質問しなかったのか？」危うさ指摘「まるで戦前。組織を根本的に変えて！」 - ktv.jp",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE93bGgwcWl5LWVzMHlVMVExeENrWV9KQVBQWkJkSU90Q1RUTHJsc2ZSbU5RSS1LRnRfY1VMby1rcUJZekl2UFVZR3dyREdfSWw2eTM2Qw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T00:14:59+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "【解説】「文民統制が形骸化している」専門家指摘 小泉防衛相の責任を指摘する声も “私的訓練”国会で質疑へ - 日テレNEWS NNN",
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoTGdYME9jc25odjJacHRBaVFJS05KbTBLbmdBUEhvamlCQzZHQmo0N0h0VDZJZ3RmZzBoXzdRakEzdjdsYUoyTFBXQUNwX1NMUkpQREItUFRpUjZ2LVByN3B0VmYydjZkd2FNYXo0cHBIR01MYzdveUF2bTJhUQ?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -409,27 +430,6 @@
      "source": "GA:式/装備/防衛",
      "dt": "2026-12-16T21:50:55+09:00",
      "cat": "alert"
-    },
-    {
-     "title": "IHI不正で一時生産停止 福島の航空エンジン工場 自衛隊向け<b>装備</b>品も - 中日BIZナビ",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://biz.chunichi.co.jp/news/article/10/135162/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw26cq9BA7G_y4zv_NNANIOw",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-16T21:42:46+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "軍民両用品市場、１３兆円に＝<b>防衛</b>産業戦略の概要判明 - 時事通信ニュース",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://sp.m.jiji.com/article/show/3933844&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3c_3cI0P1DqCCwVjbjJ3hl",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-16T21:40:55+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "「事実関係を一刻も早く解明して厳正に対処」“私的訓練”に参加の陸上自衛隊員が死亡の事件で高市総理が初めて言及 事件への対応で防衛省から総理への報告が遅れたことについては「防衛省においてしっかり反省し改善するべき」（ＡＴＶ青森テレビ） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oTEUyTXhEamxTRTVqVk9lTGlZMWxGY2VmRXUxU3RTc0Z4by1hZWJsTVNhWktoMEdtUjY5R3c3dXR0WUVsRmdpS3pjSjlabjl5QmZnaDFCbVFDcENUZWdDaGxKWUZOaHNwTW5JU3pybC1abXpwSUZtUDg2YXF2ZzA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T21:37:13+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -651,8 +651,22 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-17T05:02:03+09:00",
+   "updated_at": "2026-12-17T06:53:54+09:00",
    "items": [
+    {
+     "title": "CBP Eyes Sustainment Cliff After Border Funding Awards - ExecutiveGov",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNWRxN3lseFhVQWtKRHpvTGRWaWk0ZUZjTkFDQWJ1VHlIcHBiYmJ4N3pIVVU4QUREaHhOdWRqZDhUZUNzMThpMjZvaXFQNTMweGU3Nm1xSXV1aUdyNXNrckFtSHhhSUNDTGt0N190RWxlUjBBYjFSUmV1c29McHRpcVZfZXNEM0Jjd1JLSA?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-17T06:53:54+09:00",
+     "cat": "contracts"
+    },
+    {
+     "title": "Defense Contracts Top $8.6 Billion, Led by Army Integration Award - Clearance Jobs",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRkhaX2c4N0xob1NJU3BfMWo2bFI5YWdUaVR0NTJpbHgtU3E0TzRlV0hqNnAzZmkxZ1hkSFcxUzE5ZWlQV1BXRTdwbXpXbmtseHZLcWNUX1plTHFVeU44S2F2SmVUZTlMb3ZnUUxZUTlVQ0x1dXlPWEVhS1F1UE45Vnc5dkVfNHFhcXdGaWl5NnZyc2s3MUk0bUItemYwVVUzN1BRM1JCYjJuQQ?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-17T06:40:43+09:00",
+     "cat": "contracts"
+    },
     {
      "title": "米軍向け資材調達会社「ノーブル社」破産 三沢基地取引企業に未払い 県内１６社、総額13億８千万円 - デーリー東北",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BU3lmaG82UHM1V1ZqeHBkcnVpVGlQWFR6cmV1OTBYWXBNdkZzc2hWZGVEZ1RRQ3FLM0ZsTHBHM2tzVFgxQjZJQmx4VE04OERubTQ2QTR4V3FMYXlPWldzTVdMdUpjamc?oc=5",
@@ -847,20 +861,6 @@
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1obEd5bEZhRTdGTWowR0lDYTcwVWU5WmxTOGV6R01wLUt5YU1Zc1YyX01sdVBKbVIyZ0RfUGFhQTlGaks0dzgtUmZJNjYtbDFwUUdWeUtJSQ?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-16T15:35:38+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "岩国の米軍基地に「核が貯蔵される可能性も。市民生活への影響は甚大だ」 市民団体「瀬戸内海の静かな環境を守る住民ネットワーク」共同代表の久米慶典さん【非核三原則と日本】 - 中国新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VWHAtSEhNbHcxTU9KZVRtc1FtZm9rQ0ZIQkpia2FETWRFMUpwa2FPbS1pZ29wT0M4RzQtZV9FSWtIUzBaa3RIeGZQV1N6Ync5dUdEZzlzelA4QQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-16T15:34:28+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "岩国の米軍基地に「核が貯蔵される可能性も。市民生活への影響は甚大だ」 市民団体「瀬戸内海の静かな環境を守る住民ネットワーク」共同代表の久米慶典さん【非核三原則と日本】 - 47NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9seVpwQmtZU1Q3a2ozeEVGZ09DOXV2Y3luNGlrNlRFai1tYTRneHlwYTNxNmd2UlZZYmNkS1RBbjFCU2RGREJSN2pOZw?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-16T15:34:28+09:00",
      "cat": "military"
     }
    ]
