@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T19:50:01.651244+09:00",
+ "generated_at": "2026-12-16T20:00:03.456917+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -11,6 +11,13 @@
      "source": "Defense News",
      "dt": "2026-12-16T19:37:40+09:00",
      "cat": "defense"
+    },
+    {
+     "title": "M 5.0 - 277 km SSW of Severo-Kuril’sk, Russia",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ia",
+     "source": "USGS",
+     "dt": "2026-12-16T18:47:06.959000+09:00",
+     "cat": "quake"
     },
     {
      "title": "M 4.6 - 3 km E of Kimbe, Papua New Guinea",
@@ -204,13 +211,6 @@
     {
      "title": "CISA Malcolm",
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01",
-     "source": "CISA Advisories",
-     "dt": "2026-12-15T21:00:00+09:00",
-     "cat": "cyber"
-    },
-    {
-     "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-     "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
      "source": "CISA Advisories",
      "dt": "2026-12-15T21:00:00+09:00",
      "cat": "cyber"
