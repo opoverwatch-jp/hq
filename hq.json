@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T23:10:01.601210+09:00",
+ "generated_at": "2026-12-16T23:40:02.552536+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,13 +219,27 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-16T22:23:50+09:00",
+   "updated_at": "2026-12-16T22:51:27+09:00",
    "items": [
+    {
+     "title": "テラドローン、ドローン多数機制御のAI開発に向け印ニュースペース社と協業契約（12月15日）",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://j-defense.ikaros.jp/docs/mod/006490.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2hT2uq9XmKAf1i9ZvUlL1N",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-16T22:51:27+09:00",
+     "cat": "alert"
+    },
     {
      "title": "中谷前防衛相、防衛省と自衛隊の対応を批判 3等陸尉死亡巡り（毎日新聞） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GcW5XX0NWRnp0QXhNV1BlMmZROFdadGdjUTQ4Q2RLTVI2eEowdVM0eFNLa3JrZmNjeXZsZGFZTDRsYnd4ZmxfZ0diRXRnYUxiWmRsTUVoRXB4a2JCTHZSTnEwRDdhX1l3dUhmSkNpLTd6ZHdRU2hsaGN0M0Z2TWM?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T22:23:50+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "中谷前防衛相、防衛省と自衛隊の対応を批判 3等陸尉死亡巡り - 毎日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PM0p2U1JmbzVSeHVpQjJnUWF2SnhDdVlnVVUzb0VlMDhXT3FMZ2kwS2FhdUlQQkdoYWFMVHhaY0ZITUZ4eEFOcXpJM0ptRjAwQ0lVZUtINEZlX3hqWWQ3aTF2dTlobE9j?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T22:23:37+09:00",
      "cat": "gov"
     },
     {
@@ -254,6 +268,13 @@
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://biz.chunichi.co.jp/news/article/10/135162/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw26cq9BA7G_y4zv_NNANIOw",
      "source": "GA:式/装備/防衛",
      "dt": "2026-12-16T21:42:46+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "軍民両用品市場、１３兆円に＝<b>防衛</b>産業戦略の概要判明 - 時事通信ニュース",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://sp.m.jiji.com/article/show/3933844&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3c_3cI0P1DqCCwVjbjJ3hl",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-16T21:40:55+09:00",
      "cat": "alert"
     },
     {
@@ -408,27 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYk1QYUE1WlJSUWRvZi1VRGZqN3gwSFAzMVRUMG50c2JYYm1IZ2QwXzR2cVhqUUc5Wm9leDZWeTZtQWhucE1jTXFoS29rT0toRVA3TVVfb0UtT1FLcFo5bUNtMjRmdFY5eE5xY3docFd2eEZTWkROdkJENUxxMDF6anRhdk1RSnNu?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T18:39:16+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【自衛隊員死亡「私的訓練」】これまでの経緯 - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPRjNTWHl6WnpxN25lTG85ZkR5MjRDV2xJQTJiQXpFRTdwRVBCYmVlQk9FQ3MyRDhiZU5Tc0hQekZpYXRiejZINXd1aU5lTkFnaGRBYm5PUFgtb3NBVUZzR3Fpdk9CWjJqMEdPWEthSE9ERVRWdUV1MF9MY2lJd0h4Uld2OWZ6b1h1Smk1VTFuOHNYWE9fVGRocHF2RS1DQUF2NUtqRmMxdElkcWFJc3RfWFlzRjk2T05rZ2gwaUNNTU9nM3dOd1VXNkpDaFhRbXVTRHM4R0JxcmtGRWV4UE5CYlNWLURTU0E0bFdpenluamN4WGlaNkV5anhNd3piZFdFWW4wMTNKVUF0RVlocHM3YjJrZElDek50TzJ5Vk5R?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T18:26:46+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「私的な訓練」死亡の隊員に“数百万円要求”小泉大臣への報告は？（テレビ朝日系（ANN）） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nOHllNzhBMjJ4NFV0XzNraWVzZVA3Zk9QRXdsUldXWVNWZGtQVGdnVGtIR1FUQ0pueldOMTc0V3E0SVVYcTJTYjVlNC1nS1BDZjhDdERQNEVhYWNvX25NT0hvS29Eajl0UkxIYXZrakU1RjVUcndmSXl4MzdZLUk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T18:25:58+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "火薬庫整備計画で防衛省が住民説明会 住民の受け止め様々 鹿児島（KKB鹿児島放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vTmNvRFpER0thMTdqeUwzVVFFN0NndW9vNkRMWnVaSGFSa3l5RW9rTEJVZHBna2VnZXFIVmloQzlrNVBmSGc3SHJLTEtZbmNWLWJzZVRNVnctRnMyMGw3cy1faHJrVnU2SWIySFU5TWFENUhMazJJUlJEMUY4NGc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T18:23:10+09:00",
      "cat": "gov"
     }
    ]
@@ -974,6 +974,13 @@
      "cat": "nk"
     },
     {
+     "title": "北朝鮮、黄海に短距離弾道ミサイル発射 韓国軍発表、関係国協議を牽制か - 産経ニュース",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZGttR1dMSzdvcDMwb2JDYmRHd29TZDBraVMyblZsMlJpX0xaY1MzSnN2alFFM01nTVlqcDNLTEJnOVZtaHFtaU5OdWtxcEVURGtEeW1MWXZUQUxOTll4R1FsZmk0anFWRFRoN3hsOUhOXzNIak45d1l2R1VhUzZGVTIwWWFMYm1ZUmpiSA?oc=5",
+     "source": "産経ニュース",
+     "dt": "2026-12-16T18:45:52+09:00",
+     "cat": "nk"
+    },
+    {
      "title": "北朝鮮、黄海に弾道ミサイル＝韓国軍 - 時事通信ニュース",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14TnJqaC1ZLTJxOXp3YW1pdk52TXp0bHJWOUZFU1NHdzFoQXBFMTN0MUt2TmV2LTNhMU5KWG9BOUgzWGxjZlo0cUdCZkgxUFJVOTlobg?oc=5",
      "source": "時事通信ニュース",
@@ -1111,13 +1118,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EVXVmTUotYnRPU0JDUUdxWXJhcVlUcWtZcUlSWFhBSWhxYzdTRmNadWtLUTZsSURjNDl1UzhkWTZhOFJoZ2NyeHN6QmdZV1BSRVNMc19QVUhvTkdPX2F4UkRVcXJ3X1lBMGdSdTBJMExmZEZtWlh1UmlDYXZqVkU?oc=5",
      "source": "Yahoo!ニュース",
      "dt": "2026-12-16T17:04:37+09:00",
-     "cat": "nk"
-    },
-    {
-     "title": "【速報】北朝鮮が黄海に向け飛翔体を発射 韓国軍（2026年12月16日掲載） - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQXNCRkY5VmNmb2VWUFlZRXhhdDU5Mk1TeV9TbWRVbE91TmN0MTB2VE4wc3JyM2pVRXpzX1BWejJyMGk2Z3JiMEZXa3ZwM0RzcTFsVkJfTl9NbmlXYlp5Q1pleDBYOS1NeUFOSGo3NERRS3ZNbVJJQjJOT2Rnc2RXa3ZoZXg?oc=5",
-     "source": "日テレNEWS NNN",
-     "dt": "2026-12-16T17:04:00+09:00",
      "cat": "nk"
     }
    ]
