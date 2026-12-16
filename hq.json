@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-16T12:10:02.458050+09:00",
+ "generated_at": "2026-12-16T12:20:02.308268+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-16T11:03:39.769000+09:00",
+   "updated_at": "2026-12-16T11:43:53.043000+09:00",
    "items": [
+    {
+     "title": "M 4.5 - 120 km WSW of Santiago de Cao, Peru",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6gr",
+     "source": "USGS",
+     "dt": "2026-12-16T11:43:53.043000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 4.5 - south of the Fiji Islands",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6gh",
@@ -17,6 +24,13 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fx",
      "source": "USGS",
      "dt": "2026-12-16T10:00:47.281000+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "M 4.5 - 25 km E of Lata, Solomon Islands",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fb",
+     "source": "USGS",
+     "dt": "2026-12-16T07:23:24.798000+09:00",
      "cat": "quake"
     },
     {
@@ -199,20 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ac",
      "source": "USGS",
      "dt": "2026-12-15T17:08:11.754000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "Hope and anguish as Indian miners remain trapped since Sunday",
-     "link": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "dt": "2026-12-15T16:53:41+09:00",
-     "cat": "incident"
-    },
-    {
-     "title": "M 4.6 - 97 km WSW of Abra Pampa, Argentina",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a6",
-     "source": "USGS",
-     "dt": "2026-12-15T15:43:48.868000+09:00",
      "cat": "quake"
     }
    ]
