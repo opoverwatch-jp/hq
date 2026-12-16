@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-17T02:40:01.994596+09:00",
+ "generated_at": "2026-12-17T03:10:01.752414+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-17T02:07:49+09:00",
+   "updated_at": "2026-12-17T02:59:53+09:00",
    "items": [
+    {
+     "title": "GE Aerospace to invest nearly $350 million to boost US military engine production",
+     "link": "https://www.defensenews.com/industry/techwatch/2026/12/16/ge-aerospace-to-invest-nearly-350-million-to-boost-us-military-engine-production/",
+     "source": "Defense News",
+     "dt": "2026-12-17T02:59:53+09:00",
+     "cat": "defense"
+    },
     {
      "title": "General Atomics to spend around $600 million to resume Reaper drone production",
      "link": "https://www.defensenews.com/industry/techwatch/2026/12/16/general-atomics-to-spend-around-600-million-to-resume-reaper-drone-production/",
@@ -207,13 +214,6 @@
      "source": "USGS",
      "dt": "2026-12-16T03:54:11.818000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "Automatic draft registration set to begin",
-     "link": "https://www.defensenews.com/video/2026/12/15/automatic-draft-registration-set-to-begin/",
-     "source": "Defense News",
-     "dt": "2026-12-16T03:03:17+09:00",
-     "cat": "defense"
     }
    ]
   },
