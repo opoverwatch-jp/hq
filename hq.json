@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T17:50:02.055978+09:00",
+ "generated_at": "2026-12-16T18:10:01.956582+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,36 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-16T17:14:51+09:00",
+   "updated_at": "2026-12-16T17:30:00+09:00",
    "items": [
+    {
+     "title": "鹿児島・さつま町の弾薬庫「10棟可能」 防衛省が地元住民に説明（朝日新聞） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpTzg4aXgtbDJ5bVNwOEZOblNyMExZRGJWajQzV293NnFDLU85TFRIZ3pqbDdIUzdGa1pFd2hLVUlpVnktNTVjd0swU2pzdnZTUThILXhranY2dHhtSExaMHB5OWVpcWxRVlpZS3RkaF81VnZqQ2Y0aUVhSFRlY2M?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T17:30:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「私的な訓練」死亡当日 遺族が防衛省に伝える“訓練”口外で隊員に数百万円要求 - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tcWxTWXRJRFVMQ3VGUmtqZ3p3cFREVm1lNHpaZFdUNy1qM1Z1X1lPZS1PdU04Z2VnM0lsTzJOSUdENk5hekFBNjNDMUM5d2F6bmc0MXc3OEg2SUwxVjlfTi1kQVJIQk91UWgyRDNrRE1lNFE?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T17:29:12+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「私的な訓練」死亡当日 遺族が防衛省に伝える“訓練”口外で隊員に数百万円要求 - HOME広島ホームテレビ",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02RVVKZUU1ckFWcF82UXBnUmlfUjdnMDlKYWJadTdnQXdib1F0NGtsOXdKYzkzOS1OVUVYbWhob05wQmJyUXZqY3J2QldKVnExZThTV2FyazNJTXM4YzJLamM3ckdabkNQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T17:29:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「私的訓練」死亡事件、高市首相「事実関係を一刻も早く解明し厳正対処」…防衛省対応に問題との認識 - 読売新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hcFhFZHVjSVlUUk5yM0NGNWpqTkJpeDlxZTNZb08zZWpZNG5Od3prY0hFa0VEeHFvaFUycVlNN2xuT1F2cFhhTUlkVlJTRzUxT3oxcEx4UW9idXVrbm5WWWNISGZFdw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T17:23:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "【独自】IHI、品質不正で一時生産停止 福島の航空エンジン工場 - 47NEWS",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.47news.jp/15387334.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3a8GH_4lOedfQFzGTDP760",
@@ -390,46 +418,18 @@
      "cat": "gov"
     },
     {
+     "title": "「格闘技イベント」と小泉防衛大臣に誤った報告 陸幕長「重く受け止める」 - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WUHhXU0psT2lJM2xfZ1h1Z3E1S3FsRXJEdW5fWEt1Y05zQUxUX1hwSEktaTRfalRpOWItanhHQVlSak4wckM3MEFQLXpESk9NYkhxQzBEdkNrQW5GaDlUQlQ1YnB2T3B5NEkteXRsN2VDVWc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T13:11:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "テラドローン、インド企業とAI群制御の迎撃ドローン共同開発 少人数運用で自衛隊に提案へ - BigGo ファイナンス",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByRWhMY2VLcUtFN3pleUp0RGxsVmNPWG5IWEdNWTdRS3NUUVBQQ3didjZsMGtxNmVvTjA4VHFmTGFiSWFrRzlMYzJTVUhrUEdSaTdHbHhyejdhYTlvSjdpeHNKd2R3SGRnX2hQU21mMDN4Si1q?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T13:05:00+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "自衛隊の訓練向けホンダジェット、政府の納入打診をホンダが辞退 中国の反発を懸念か",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://novaist.jp/articles/honda-declines-defense-request/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw186jvD0KnHocPIG8IHQNoE",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-16T12:46:29+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "玉川徹氏「感度と能力の問題がある」小泉進次郎防衛相の資質に疑問 自衛隊員死亡めぐり（日刊スポーツ） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42eTVxeXRlMVFkU0dDSlRzblItY20wSjdqRVBpU241N3l1emFiSFFBV2RBMDJUb0Y3YXhwNkFuMzg1WVlvd1J2MU1lZVVFRENKQ0IwVDRrYTB3SFZ5ZThUNTdPNDNVLWl6WlpwNHlRMU9zbl9Ec1VTaWZuYjFqX2s?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T12:37:39+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「金銭ほしさにやった」31歳自衛官を懲戒免職処分 同僚隊員から現金5万5000円盗む 陸上自衛隊･福岡駐屯地（RKB毎日放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yZ1hHTDBOcUMwSi1SZ1FiTXJQQmhWQThPY0NCVjNNdFlQRGkwaGJEVGhaUk10R3Q4Mkh6b19wVndHZFBod2gxd2FheWlzcUpVTEV2VHdoSWNwWUUxZjlUaFVhSUU2d0dHNTUtTmdqTTRvYmlnaWhNZEZBajh0N28?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T12:34:14+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "｢金銭ほしさにやった｣31歳自衛官を懲戒免職処分 同僚隊員から現金5万5000円盗む 陸上自衛隊･福岡駐屯地 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XNHdKOGxsWndoOE84OWtfaXFySEVIb3FUcWxiM2lGSXRuVmN0V2gyeVFMX2lKbHR0QWtLZVN5bXRtUUFLWEpxM1FJY3BuLVd6ODZHNFRFdkhiUQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T12:34:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "さつま町弾薬庫整備で<b>防衛</b>省が住民説明「今後も丁寧な説明や適切な情報提供」 鹿児島",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.infoseek.co.jp/article/mbc_3160395/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw21gxctOpajYGypWf0w41Zd",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-16T12:32:26+09:00",
-     "cat": "alert"
     }
    ]
   },
@@ -623,8 +623,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-16T17:15:00+09:00",
+   "updated_at": "2026-12-16T17:45:00+09:00",
    "items": [
+    {
+     "title": "米軍、キューバの基地に数百人増派も - 時事通信ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZdURnRlhzMkFGR3E3eTdiTGZPZm1KZzBETjFaWUZXbFpSLW53OXh5RkxsVWVkcnVIX25QWE12U3lCVWcxc1hhdUtrdFZoVnMwbUZoYw?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T17:45:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "［国会答弁］沖縄県北部やんばる地域における米軍北部訓練場跡地の廃棄物等の調査及び回収に関する質問答弁 - J ディフェンス ニュース",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5UXZrMDQxN2tQb0JPSHFOVFJtWXMxM1hSbE5pRjFqWVBTcEV5VmtFX290ckI2ejNibkJXSm0zTzI2amhWRXhmM3BTMFVaWTZBWFUteGpBWElZMmJQ?oc=5",
@@ -827,13 +834,6 @@
      "source": "GN:米軍",
      "dt": "2026-12-16T05:00:00+09:00",
      "cat": "military"
-    },
-    {
-     "title": "宮森小墜落事故 芝居で語り継ぐ 構想10年 うるまで初上演 630会の久高会長が脚本 平和の尊さ訴える - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xZ0ZNcWZXWUYyWGNZNnFKRG5xLVY4czFzdUcweEhXV0hPeTRzbnBFTFpETkE3dnhoY19OS1ZJTlN0RGo2MDNYdmRGd2dYTEpjcGZyM3lLYWFyd1Q5VEE?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-16T04:00:00+09:00",
-     "cat": "military"
     }
    ]
   },
@@ -922,6 +922,20 @@
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBDOHBFMENVZlJtRllQRHhkZE1QUUZ2bDJ0aGtYZml4Z3dudWRHYzJDbkFINngxSFNiZGl1QkN0Wmpaa2tFQURxYk02Yld3NEFxTnhocExYbzlJWXlvUUxhd3BNakxUbkV4eHdFdkRpZG9UekZSa2l1TUN3?oc=5",
      "source": "テレ朝NEWS",
      "dt": "2026-12-16T17:13:18+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "合同参謀本部「北朝鮮、朝鮮半島西の黄海上に未確認飛翔体を発射」 - 매일경제",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wX3Z5eG1hQm56Sy1hQnBpeEx6X3pjRmlRTHluUF8xYUZmVXlpdEpaQUNpWkZYVm13N2xHVlhscDd4ekJ6aGczOUgzcjdFSlZzUmtV?oc=5",
+     "source": "매일경제",
+     "dt": "2026-12-16T17:09:39+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮 黄海上に未詳の飛翔体発射＝韓国軍 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EVXVmTUotYnRPU0JDUUdxWXJhcVlUcWtZcUlSWFhBSWhxYzdTRmNadWtLUTZsSURjNDl1UzhkWTZhOFJoZ2NyeHN6QmdZV1BSRVNMc19QVUhvTkdPX2F4UkRVcXJ3X1lBMGdSdTBJMExmZEZtWlh1UmlDYXZqVkU?oc=5",
+     "source": "Yahoo!ニュース",
+     "dt": "2026-12-16T17:04:37+09:00",
      "cat": "nk"
     },
     {
@@ -1044,6 +1058,13 @@
      "cat": "nk"
     },
     {
+     "title": "北朝鮮が短距離弾数発発射＝日本海向け、ＥＥＺ外に落下 - 時事通信ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BOU5QeUZnOFNVb0hMbVMzNzZuM3oyOWN0ZUxJWUhUcm1XTGhMVkh4U3NHdXV1aGtLS3dVTVNFMzZBQ0hka3gwYmJwTWRsOWxlenZJUw?oc=5",
+     "source": "時事通信ニュース",
+     "dt": "2026-12-09T17:51:41+09:00",
+     "cat": "nk"
+    },
+    {
      "title": "北朝鮮から弾道ミサイルの可能性のあるもの相次ぎ発射 すでに落下か - 朝日新聞",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UeGlpQnNfLWZKdndvdHBXVXE2c3dFNjJ1bFlQclNvaGF6MUplSDhENDBGMGVzVVp3RVFjbGpUci1VcHBfQkVaSHpKekxLeDZ5eEo3eUVKeUNZcmNIb1Q0TmhCeUJFY1E?oc=5",
      "source": "朝日新聞",
@@ -1098,27 +1119,6 @@
      "source": "FNNプライムオンライン",
      "dt": "2026-11-17T17:00:00+09:00",
      "cat": "russia"
-    },
-    {
-     "title": "Japan Scrambles Fighters as Taiwan Tracks 2 Russian Planes - Kyiv Post",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBtM1Q0ZkVTUm53YzhFMi1ibXRRZ2x2cC1zUkRLblBvaWJSS1FqV2VDa3ZuLW5sRC1KNEh1ZnhCbER6eDBISHcySkdQQQ?oc=5",
-     "source": "Kyiv Post",
-     "dt": "2026-11-17T17:00:00+09:00",
-     "cat": "taiwan"
-    },
-    {
-     "title": "ロシア軍とみられる航空機2機、福岡県沖で領空侵犯 空自が緊急発進 - 日本経済新聞",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HN0UtaVl5S3RMaGlydkNRamU5ZnBpeXpVd1duazBTX2xpR0hTa0JOYmRJS1o1SkRBR19lQnFHYnhCWmFPOXZHMDN0OUtqNmxVRXE2MWNUWk1wWEJ4Q2R0dDVmUERpMFZ2aVhBag?oc=5",
-     "source": "日本経済新聞",
-     "dt": "2026-11-17T17:00:00+09:00",
-     "cat": "russia"
-    },
-    {
-     "title": "推定ロシア機が領空侵犯、日本政府は抗議 19日に米中ロ首脳会談 - Reuters",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVEd2VWVCdVpVMEVDMnpOeHRoTXNvUVVpTXJ5ZjhydUdpbFBla2d0MFl2SE96MzJtelc0WFliaktvR0o0YjFLNmh2cjFIOGhqQXR3M3c1WGE4SVVRN3diRDVjZ3VKSURVMkJ2RGxaZW01R1hZTE1iR2MzVE5nM1M2SnNZR2p0SUU?oc=5",
-     "source": "Reuters",
-     "dt": "2026-11-16T17:00:00+09:00",
-     "cat": "airspace"
     }
    ]
   },
