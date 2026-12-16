@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-16T21:10:02.471900+09:00",
+ "generated_at": "2026-12-16T21:20:02.371437+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-16T20:24:34+09:00",
+   "updated_at": "2026-12-16T20:51:36.872000+09:00",
    "items": [
+    {
+     "title": "M 4.9 - 27 km E of Marihatag, Philippines",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6iq",
+     "source": "USGS",
+     "dt": "2026-12-16T20:51:36.872000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
      "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
@@ -206,13 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bw",
      "source": "USGS",
      "dt": "2026-12-15T23:11:57.536000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.9 - 271 km SSW of Pagar Alam, Indonesia",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bu",
-     "source": "USGS",
-     "dt": "2026-12-15T23:05:26.654000+09:00",
      "cat": "quake"
     }
    ]
