@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-17T03:10:01.752414+09:00",
+ "generated_at": "2026-12-17T03:20:01.951288+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-17T02:59:53+09:00",
+   "updated_at": "2026-12-17T03:09:47+09:00",
    "items": [
+    {
+     "title": "French lawmakers call to end tank program with Germany, push for domestic tank",
+     "link": "https://www.defensenews.com/global/europe/2026/12/16/french-lawmakers-call-to-end-tank-program-with-germany-push-for-domestic-tank/",
+     "source": "Defense News",
+     "dt": "2026-12-17T03:09:47+09:00",
+     "cat": "defense"
+    },
     {
      "title": "GE Aerospace to invest nearly $350 million to boost US military engine production",
      "link": "https://www.defensenews.com/industry/techwatch/2026/12/16/ge-aerospace-to-invest-nearly-350-million-to-boost-us-military-engine-production/",
@@ -206,13 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e1",
      "source": "USGS",
      "dt": "2026-12-16T04:12:27.705000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.7 - 92 km SE of Gul’cha, Kyrgyzstan",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dw",
-     "source": "USGS",
-     "dt": "2026-12-16T03:54:11.818000+09:00",
      "cat": "quake"
     }
    ]
