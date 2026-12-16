@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T16:30:02.798727+09:00",
+ "generated_at": "2026-12-16T16:40:02.361770+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,29 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-16T15:45:00+09:00",
+   "updated_at": "2026-12-16T16:00:00+09:00",
    "items": [
+    {
+     "title": "陸上自衛隊宇治駐屯地内で採取した液体等の分析結果を公開（12月15日） - J ディフェンス ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KSng0TGtNMDF3YVYyRG1xQS1kY2dlNTIzbVRRSUxrV25xU2J2OUxDS2JhUnFlTXNrazJpZEMtalhjb2huaTRSb2tKT0xUV01MNkJXajIzTklHd3Ix?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T16:00:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「今回は本気でいきますんで」制限時間20分で自衛隊18人を大人から子どもまで300人が探すかくれんぼ対決 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6RnUwMnczNTRTYU5JOElTR3JWQWJDaXRiejZLUnpzZC15T3I0aUo4Nk9FTHZMdHdMR05FQTVCbE5OZS0wdVNmNEtuM3g0QzdEWVByNFZHN1JnQQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T16:00:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "工作員との実戦想定「私的訓練」に密着、緊迫の２時間…参加の自衛隊員「有事に備え能力高めたかった」（読売新聞オンライン） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PVGtnbmhpeks1bUlIUEtQQWI2em1YcHFqdjZKREJ2YzJuaVVEX3N0QzMwMUh3UzZyMTZQOF92Z3dNSEEyM3NJNkRpQW9ZZUVnd3VoNldiNHM1ZHpLZksydnVtVURTZWw0N0oxQmxCeDBwVUlfSWxFZjhoaF9iWEE?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T15:49:34+09:00",
+     "cat": "gov"
+    },
     {
      "title": "小泉防衛大臣と上野厚労大臣が共同記者会見 自衛隊の衛生機能強化に関する協議（12月14日） - J ディフェンス ニュース",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00cklnUTBDLVg1YnVfcjl2YjdObk5hV1k5Y1d3QUhBZ19XX1FETXJrZDJtLUtWY0UyVU15dUFUelo0NnlWSnY4Z3FrLVZXTjlrNThaRHdYaWdsN2dG?oc=5",
@@ -271,10 +292,24 @@
      "cat": "gov"
     },
     {
+     "title": "隊員｢私的訓練｣死亡事件を起こした陸上自衛隊の不可解な実態､本業の国防よりも私的｢運動会｣を優先する陸自の言い訳 - 東洋経済オンライン",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFaEtaSERZZWlDUGRxc3Q2RkZKNW1TMFZzU0JuZ3FHb0RBMmNKQjEwbXBSeGtrMW5waENRTmg1Y3lHTVRvRWczdkFKdEp2MHN5MHN4WjVQM3NRZlVuN2Zv?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T15:00:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "陸上自衛隊「私的訓練」から小泉大臣・高市総理への報告、特別防衛監察までの3カ月 隊員死亡と経緯 時系列まとめ - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CLUtlV2NOSjFvamRBUWx2ZldXbzQxQXdJMXNxdFN0czVqY1RIUkxWdFQ3SEIwLUllbGlvQ0owNndPZ1YxTW1RTEM5WnhscVlDTmZhRFJlWDBlSmpnMVd2ekEyZnhrRW9aV0RlRkJWM1VnUkFKdFM1SGtnUTRzX1U?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T14:48:23+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "自衛隊員による私的訓練後に死亡、事案の対応巡り、玉川徹さん「防衛大臣としての資格があるのか」疑問呈す - 中日新聞Web",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3WF9ORkI4ZjVzUHFQSDJJY2g0SUV6TTBsZE1jaVcwY2VaaUU5dGZUNGtUbGZ3bm1tcW9GZ2JLSE1jUENDQU01ME5iT2lMUFlwZTlrWg?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T14:40:51+09:00",
      "cat": "gov"
     },
     {
@@ -394,41 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yUXVYYjhGY1ZFZjh5TThGVElqTFRDYm1aYkdaS29RbTRydW04WVpLNkI2Mm91M1NUUDNNMDR0amNRc3k2UnJUNVRhaEhuTFJ1UlJGMXZGVnRGRDB6VmhEeVhhSVBCVU9faFp3Q1NTX2VSNVpEVmtmTDhYdFhZLTQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T12:14:13+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "さつま町弾薬庫整備で防衛省が住民説明「今後も丁寧な説明や適切な情報提供」 鹿児島 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oM1lIVWRySlRyZjZORU1DZmlScFR4OGw5ZFFPYk93a1lkaWFtOVFBR1JseE1CZjllOWswTnA2TzR1QmJNbm42Sm5LWjZpeEhsOFpDRC14MA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T12:12:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "こんごう型イージス艦の代替計画延期を検討 <b>防衛</b>費の調整で既存4隻を延命へ - NOVAIST",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://novaist.jp/articles/japan-delays-warship-replacement/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1blNElR86M_mq0_7O6C0rX",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-16T12:11:26+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "「“訓練”参加を口外で隊員に金銭要求」遺族が防衛省に伝える - NHKニュース",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yT2JWQlRpdWI3Q3dpaE1kS3RNMlNSc1FEVzVMWkNiOEVMdFY3ZTRBdUllMlE4NzAycGZxUU5wejFBVzVrdk1nOThHRVV6OWtHbnJ2ZXlVQ3h4OXFGSGp3?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T12:01:09+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "“私的な訓練”で「指導役」の隊員らからスマホ押収 警察が前後のやり取り調べる 訓練参加の陸自隊員が死亡 傷害致死などの疑いで捜査（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SSEMtMm1CdFRKMHVVRkpJeDEzUTdZYTRKb0ZlU19yRWk1VWZleXNjMUdEWDVqRXY5eDJSalZQWGVxaFYyQkxPRXQ5QzlTbDN5UWNjZG5xZXZPU1RYRGRVa1JsT3k0N2ZmOGxCUENPcm45ZUJqT0Q5cEF3MXhiVDQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T11:58:04+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "“私的な訓練”で陸自隊員死亡 高市総理が速やかな実態把握など要求 報告遅れめぐり「防衛省においてしっかり反省し改善するべき」 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4ybXZkSWY3WDBuMnIzT2pHNXZ5TmlJQXpTcGlXMF9lRE9md0xac0VPMDY5YTRyNEJZanlzaGhURmVXWlVjZFl2dXRGQjFCanROSXMxbTlEQQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T11:57:25+09:00",
      "cat": "gov"
     }
    ]
@@ -623,11 +623,25 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-16T15:50:00+09:00",
+   "updated_at": "2026-12-16T16:06:24+09:00",
    "items": [
+    {
+     "title": "「米軍は受け入れない」「災害対応での米軍訓練の可能性はある」 佐賀駐屯地の“米軍”利用めぐり論戦 佐賀県知事選挙 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HQkFBY01tTExrRGZMNTktMVZ1cnpIMEZpajJ0akhkaHhBNVN3V081UDZFTFcwbEx5dVFSU2FidEtrelV5Q244ZjRXWGJCbzRPbHYwUFlWd3NrMU5QLXNpem5OZDAzUEx1bjhEc2YzeUFsSm5LMWgwaDA3bjFfTnc?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T16:06:24+09:00",
+     "cat": "military"
+    },
     {
      "title": "米軍岩国基地の騒音コンター〜21日に岩国市議会全員協議会開催へ　中国四国防衛局が説明 - ｄメニューニュース",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSld6Z0p1ZmZGbTIyaXB3cUlWQUpNZ05ZYlhGOTFEQmRaZmZxSFFQNWFqaEx4Nk1nWmNTQVIzTnp4YmlDMVl1RUNfbWw5X00wX1hXc2Z4RGFoOWxScGFRSWJZUERmTVZnd3AzdGJJVnU0cTlOMFc3Ql9YX2xaYzMxbFk4Zl9yc1ZWYnpYdHVB0gGAAUFVX3lxTE1aUW9FYnNOY19IVjBFVUVBcXN3c0tWanRabzc2RV81RWpmMTROa1JibWd1dDRiT1owS3liNy1Ncld2TjN1Zk9iODFCV292T010M1otN3o2dDRFdXZwRWxka1V5Y2xENlZ3MW5IWFdmMC1XSmRjc3RoRE8wV05aXy12?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T15:50:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍岩国基地の騒音コンター～21日に岩国市議会全員協議会開催へ 中国四国防衛局が説明（ＫＲＹ山口放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrenplTkR0bjMxX0pva3dJdmotOTVqMVVYaDdOVUpLVDdwU2IwcVhJZ0RBTnJ5OFNEa3R6bWY5Q2s4TG9Nci1sYlJ6dkNJcW1TQktNd052NURDTUt0RDlYZUdHaHgtMG1vVldXM0FwWEV0ZU1yd1NHNFdrNkZ2TzA?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-16T15:50:00+09:00",
      "cat": "military"
@@ -654,6 +668,13 @@
      "cat": "military"
     },
     {
+     "title": "米軍、グアンタナモで演習計画 キューバに圧力強化 - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwMkdTeGFMcmloUktoa2RhWXhPeWVGR013dnN2M0tmS2lqWmNPRjlOYWRuNHFlS2k0MFM2V1JZalM2N2Y5SWJyeG82VQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T15:16:00+09:00",
+     "cat": "military"
+    },
+    {
      "title": "米軍、グアンタナモで演習計画 - 下野新聞社",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rTFlrdVRJdVg3NlJ4UXp4bDlXYTNUSm1CMEdWWG82enBPWnlhb201YllEclhhVGZnMVZNckNaenlCaU83SlVqNGN6TGNOaHYtSVEtMzFHa3ZyR28?oc=5",
      "source": "GN:米軍",
@@ -663,6 +684,13 @@
     {
      "title": "米軍、グアンタナモで演習計画 - 京都新聞デジタル",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BakRlbTh1bWx5SzdhZkdoc0l2SmVYNkJhWU9pdXM3b2kxMVJ5OTF5b09kSERRZV8tTDBHdXQ2Wnl2ZjZPeTFIUnB3bGRibjZteE5Hc1UxbU4?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T14:54:32+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍、グアンタナモで演習計画 キューバに圧力強化 - 西日本新聞me",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WVEJFSDZwUDN1ZXRjUGtZeVRNQXFNMUlkNHNxeHM2ZzFWVzBuT201RVpMTmpPSHZIbkxuT3J4YzRqYkVVVnl6Rzd2V1hKUHhkUG52b2l3?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-16T14:54:32+09:00",
      "cat": "military"
@@ -806,53 +834,25 @@
      "source": "Defense One",
      "dt": "2026-12-16T01:00:00+09:00",
      "cat": "military"
-    },
-    {
-     "title": "米軍関係者の車で自動車税1.2億円減収 山口県で過去最高に - TVer",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fX2gydDBSRWo3dmJjTFZLbUtndEdQNXN4VHNobFVtXzVDOUhGTTljS29KenVONExnbUNrMDFDNXdTNG1Od0loSjF1aw?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-16T00:43:09+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "Anduril, Palantir, and SpaceX Win U.S. Contract to Orchestrate Mixed Unmanned Fleets - Naval News",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObWM1WVpKWldIMUlBdzVxY3VvT2tjX2xYeFIxQ2RtZ294czlrcGNleTNqM1hCSHI1NTVjT05mSTA1b3FvR2dlaUJFUmFLTXlmNkxHQ19fMEJvRk9zWlFObmlYdDl4RjdYVG9HRkg2d002OG01SFJ4Nndvd0ViaE5RMkdPbnhiNlpfLUR0WHNuY3RwYTlpNTVv?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-15T20:59:34+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "米軍関係者の車で自動車税1.2億円減収 山口県で過去最高に (2026年12月15日掲載) - ライブドアニュース",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05Q2g0QTZ0Z2VDYnloZ2RtbUpzeVgzbzNHZmNMZGZ6LXNib2VSanQxR1ZiRmpqWUVVY0tiQ081d0xWWnVjTFlLQVZDVkUtSTFGX1ZTQXh0OUtsdkdTUVE?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-15T20:46:27+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "Israeli drone defense firm wins $200M US military counter-UAS contract - The Jerusalem Post",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAyOWxfS2FabTRpblJPVm1MVjVxZVVxM2hmcFJMblNFRXVwbHhaZ2F2UVdmdWwxRS1QU2xSbDF1c3VWeWgxZTcwYmUybkxNU1ZhNkZXNWlsV2xLQmNlcDExWjhmUQ?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-15T19:52:40+09:00",
-     "cat": "contracts"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-16T14:00:00+09:00",
+   "updated_at": "2026-12-16T16:28:05+09:00",
    "items": [
+    {
+     "title": "震源・震度に関する情報",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261216072805_0_VXSE53_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-16T16:28:05+09:00",
+     "cat": "jma"
+    },
     {
      "title": "降灰予報（定時）",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261216050031_0_VFVO53_010000.xml",
      "source": "気象庁",
      "dt": "2026-12-16T14:00:00+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "震源・震度に関する情報",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261216043650_0_VXSE53_270000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-16T13:36:50+09:00",
      "cat": "jma"
     },
     {
