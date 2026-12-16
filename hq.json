@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-16T20:40:02.553543+09:00",
+ "generated_at": "2026-12-16T20:50:02.383740+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-16T19:53:59.428000+09:00",
+   "updated_at": "2026-12-16T20:24:34+09:00",
    "items": [
+    {
+     "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+     "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-16T20:24:34+09:00",
+     "cat": "cyber"
+    },
     {
      "title": "M 5.2 - southeast of Easter Island",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ik",
@@ -25,6 +32,13 @@
      "source": "Defense News",
      "dt": "2026-12-16T19:37:40+09:00",
      "cat": "defense"
+    },
+    {
+     "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-16T19:24:02+09:00",
+     "cat": "cyber"
     },
     {
      "title": "M 5.0 - 277 km SSW of Severo-Kuril’sk, Russia",
@@ -199,20 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bu",
      "source": "USGS",
      "dt": "2026-12-15T23:05:26.654000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.9 - 3 km WNW of Nuing, Philippines",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6br",
-     "source": "USGS",
-     "dt": "2026-12-15T22:11:51.274000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.7 - 6 km NW of Sarangani, Philippines",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bq",
-     "source": "USGS",
-     "dt": "2026-12-15T22:01:21.038000+09:00",
      "cat": "quake"
     }
    ]
