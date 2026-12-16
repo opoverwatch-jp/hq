@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-17T03:20:01.951288+09:00",
+ "generated_at": "2026-12-17T03:30:03.269033+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-17T03:09:47+09:00",
+   "updated_at": "2026-12-17T03:19:22+09:00",
    "items": [
+    {
+     "title": "Army sends crewless cargo ship on 90-day logistics trial",
+     "link": "https://www.defensenews.com/industry/techwatch/2026/12/16/army-sends-crewless-cargo-ship-on-90-day-logistics-trial/",
+     "source": "Defense News",
+     "dt": "2026-12-17T03:19:22+09:00",
+     "cat": "defense"
+    },
     {
      "title": "French lawmakers call to end tank program with Germany, push for domestic tank",
      "link": "https://www.defensenews.com/global/europe/2026/12/16/french-lawmakers-call-to-end-tank-program-with-germany-push-for-domestic-tank/",
@@ -206,13 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e5",
      "source": "USGS",
      "dt": "2026-12-16T04:23:08.421000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 5.3 - 24 km NW of Norsup, Vanuatu",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e1",
-     "source": "USGS",
-     "dt": "2026-12-16T04:12:27.705000+09:00",
      "cat": "quake"
     }
    ]
