@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T10:20:02.091791+09:00",
+ "generated_at": "2026-12-16T10:40:02.292223+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,22 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-16T09:44:02+09:00",
+   "updated_at": "2026-12-16T10:21:00+09:00",
    "items": [
+    {
+     "title": "３尉死亡事件「厳正に対処」 防衛省に「反省」要求―高市首相記者会見 - 時事ドットコム",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3NWtudlZzNkdiODZDN1BONVR1M3JIeXBpNXYtd1VHN1h5NW1Mc3pOY0Y4b1lPaEJlQnBaVzlIVXB6Q0NBOUdrTHNGMnNZSzlIbGlJbkdzU0hqWmttRnA1SWllYw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T10:21:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "高市首相「防衛省は反省し、改善すべき」 私的な「訓練」で報告遅れ - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZR2pqaUl1c3RFWUZJSVNLUzR4aGNBQkFrREQxcVdZY21aNWxJSDRRdmVFMkpGQXNPdGt6RHBpbFRobkxzNFZLcWxmM0FBdjZ5ZnYwS2l0QmNWTjdSNm10VTlldHBtX3NqX2pTU1dvQjNZQQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T10:13:29+09:00",
+     "cat": "gov"
+    },
     {
      "title": "高市首相「防衛省は報告体制の反省を」 陸自3尉死亡で厳正に対処 - 日本経済新聞",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KNTRRdjZKdnl4dl9UTGNmYkRLem5FaVZwU256ajRNSHVVOTlaTU13cE85Nk93LVlLM1h3MWl4LWx6UHFoOEptX0hIV1cteEVRR0QwZGtyWWxXUVJ1Ni1IaUlwVC1fOW11bUw3ZA?oc=5",
@@ -259,6 +273,13 @@
     {
      "title": "【速報】防衛省は速やかに実態把握をと首相 - 47NEWS",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4RV9WQWhTeVlUc2RMaFpXOG1aNDN6elRTYlNNc3B3WWNSV0JVbXVVTm95UkVjd3dUbkhlemE4ZVZJN2NQSzl3TnoySQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T09:11:29+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "防衛省は速やかに実態把握をと首相 - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oM285YUgxRzFnbWFZLVNNbGJ0Q1lBSHZpRm8yUWRNQlFiSXA0elJpNUFqVkgxbkxvZjJQelZ3cC1vdURpVDBWdXY2Z0RUNk9QQ0lBRVdLMUR3b2FEdkE?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T09:11:29+09:00",
      "cat": "gov"
@@ -408,27 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XNDlEb3RhTWRNalVVaVNSN2FiOWJwZUJIeHdmdDdTbmcyTm1uYUx3UEZuS2lEV25sZ1pGMkVZQmZXa3htQmxJXzRUc2lSbUszNkc1azJIUTQydGdCZ3c?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T03:58:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "テラドローン、迎撃ドローンの国内量産体制を強化、重要通信機器の国産化を実現 - PR TIMES",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://prtimes.jp/main/html/rd/p/000000472.000020194.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1m1uvG3eiX1R51TqTQ6D4F",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-16T01:34:09+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "画像 | なぜ陸自の戦闘車両はクーラーすら搭載できなかったのか､自衛隊のあまりにもお粗末な ...",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://toyokeizai.net/articles/photo/965733%3Fpn%3D4&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1CeOWwcLyMQCH0ekdXbCm0",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-16T01:11:49+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "小泉防衛大臣「知らないことを隠蔽するわけない」“私的訓練”参加の自衛隊員（25）死亡…なぜ「格闘技イベント」と報告？陸自トップの釈明【news23】 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9DVHg1ZE1jT2xoWE5UQnhqNG91V2tIdVE1b2JyZDc0RTdfMUdoODlRVm5fWnlQU0V5NzhCaEw5MmQ3bkVkbTFmeksxeGs4a2dseFJTdTZSRQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T01:10:34+09:00",
      "cat": "gov"
     }
    ]
