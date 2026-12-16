@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T13:10:02.836870+09:00",
+ "generated_at": "2026-12-16T13:40:02.236722+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,36 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-16T12:34:14+09:00",
+   "updated_at": "2026-12-16T13:12:12+09:00",
    "items": [
+    {
+     "title": "陸自隊員死亡事件、防衛省の「構造上の問題も一気に解決すべき」辛坊治郎が指摘 - ニッポン放送 NEWS ONLINE",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vV2E1ZnJ6cGZSYlJweERkWGhtY0p3UnFxOG9xVGJZWVB4R1c5anpNY2FPMlNuTVVKa1d3c0NydXhaSXBuaUdGcjUxbEw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T13:12:12+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "軍事用外骨格市場、2035年に8億1151万米ドル到達へ、CAGR16.8％で進む次世代兵士支援 ...",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.dreamnews.jp/press/0000372048&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3Q3oDcDg9M5mqAUnzcK7s6",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-16T13:01:33+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "自衛隊の訓練向けホンダジェット、政府の納入打診をホンダが辞退 中国の反発を懸念か",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://novaist.jp/articles/honda-declines-defense-request/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw186jvD0KnHocPIG8IHQNoE",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-16T12:46:29+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "玉川徹氏「感度と能力の問題がある」小泉進次郎防衛相の資質に疑問 自衛隊員死亡めぐり（日刊スポーツ） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42eTVxeXRlMVFkU0dDSlRzblItY20wSjdqRVBpU241N3l1emFiSFFBV2RBMDJUb0Y3YXhwNkFuMzg1WVlvd1J2MU1lZVVFRENKQ0IwVDRrYTB3SFZ5ZThUNTdPNDNVLWl6WlpwNHlRMU9zbl9Ec1VTaWZuYjFqX2s?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T12:37:39+09:00",
+     "cat": "gov"
+    },
     {
      "title": "「金銭ほしさにやった」31歳自衛官を懲戒免職処分 同僚隊員から現金5万5000円盗む 陸上自衛隊･福岡駐屯地（RKB毎日放送） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yZ1hHTDBOcUMwSi1SZ1FiTXJQQmhWQThPY0NCVjNNdFlQRGkwaGJEVGhaUk10R3Q4Mkh6b19wVndHZFBod2gxd2FheWlzcUpVTEV2VHdoSWNwWUUxZjlUaFVhSUU2d0dHNTUtTmdqTTRvYmlnaWhNZEZBajh0N28?oc=5",
@@ -234,6 +262,13 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T12:34:00+09:00",
      "cat": "gov"
+    },
+    {
+     "title": "さつま町弾薬庫整備で<b>防衛</b>省が住民説明「今後も丁寧な説明や適切な情報提供」 鹿児島",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.infoseek.co.jp/article/mbc_3160395/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw21gxctOpajYGypWf0w41Zd",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-16T12:32:26+09:00",
+     "cat": "alert"
     },
     {
      "title": "高市総理「防衛省で反省し改善すべき」 陸自「私的な訓練」隊員死亡 「報告のあり方」にも言及 - au Webポータル",
@@ -269,6 +304,13 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T12:12:00+09:00",
      "cat": "gov"
+    },
+    {
+     "title": "こんごう型イージス艦の代替計画延期を検討 <b>防衛</b>費の調整で既存4隻を延命へ - NOVAIST",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://novaist.jp/articles/japan-delays-warship-replacement/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1blNElR86M_mq0_7O6C0rX",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-16T12:11:26+09:00",
+     "cat": "alert"
     },
     {
      "title": "「“訓練”参加を口外で隊員に金銭要求」遺族が防衛省に伝える - NHKニュース",
@@ -320,6 +362,13 @@
      "cat": "gov"
     },
     {
+     "title": "【先出し全文公開】「匍匐前進をやらないのはタトゥーを傷つけたくないから」――25歳隊員死亡、陸自・私的訓練の指導役A氏“ほんとうの姿” - 新潮QUE",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zM0xnNnhGZDBIT2t3VGxuUnVwelREY0tldmFnYnpRY25ud0RmN19HTVpkRG4yc0F4UENuU0hySVhQeXBEUXg2dnk1eHJXYTho?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T11:34:40+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "防衛省の報告巡り首相「反省を」 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5paTZmSGd2WkxCNWExVU5rQ2xZenZxMl9VelNDTVhuS0phaVZJUS1CYzRMbzhCRk1acXlDclAycndrRlVfNXh4UWFPQWRWSDZH?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -331,6 +380,13 @@
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkMFMtcDNEcmprbWhtVFVhc3NWaTJianp1M2ZjRzUyT2RKWjJ4eF9MN3RLbkdtalJQNWlXNkxzbGp0cTJmS1JpS2dKSHdZVzc2dTUtNA?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T11:12:17+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【新着】防衛費「66.3兆円」政治決着の“勝者なき暗闘” 防衛省を制した「財務省・木原官房長官」タッグの苦渋 - 新潮QUE",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCcWlVMjJfZmZpdkhxOHlzNWF5eEYxQW5DUXVwX3pxVDB2RnJ3WXRRbUZtLTN4Nlp3SjVNRjRHMGhXOEhsVFFkNWg3ZWtXYzNY?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T11:09:39+09:00",
      "cat": "gov"
     },
     {
@@ -374,62 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T10:22:03+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "３尉死亡事件「厳正に対処」 防衛省に「反省」要求―高市首相記者会見 - 時事ドットコム",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3NWtudlZzNkdiODZDN1BONVR1M3JIeXBpNXYtd1VHN1h5NW1Mc3pOY0Y4b1lPaEJlQnBaVzlIVXB6Q0NBOUdrTHNGMnNZSzlIbGlJbkdzU0hqWmttRnA1SWllYw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T10:21:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "｢そりゃムダ遣いにしかならんわ｣どんぶり勘定しかできない<b>防衛</b>省の調達方式が<b>防衛</b>費増額を ...",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://toyokeizai.net/articles/-/967500%3Fpage%3D2&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2-X_LcFKstj04S-cDG5WoH",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-16T10:19:10+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "テラドローン、インド大手<b>防衛</b>企業向けに迎撃ドローンの飛行デモに成功 - エキサイトニュース",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=http://www.excite.co.jp/news/article/Prtimes_2026-12-16-20194-474/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2fKBsSjT-xkoSDoRLyAwOe",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-16T10:16:26+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "高市首相「防衛省は反省し、改善すべき」 私的な「訓練」で報告遅れ - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZR2pqaUl1c3RFWUZJSVNLUzR4aGNBQkFrREQxcVdZY21aNWxJSDRRdmVFMkpGQXNPdGt6RHBpbFRobkxzNFZLcWxmM0FBdjZ5ZnYwS2l0QmNWTjdSNm10VTlldHBtX3NqX2pTU1dvQjNZQQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T10:13:29+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "高市首相「防衛省は反省し、改善すべき」 私的な「訓練」で報告遅れ（朝日新聞） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tdEdUQ212QVBBNTYzWldqSHducFMycUhBUXBMV1hsbFFTN0JZdDJVUG51M0NRWEtWUjdTTmRTUjl0UXY0OGJJZXVKaHhHTGJGaFJ2R1MwQjRzNFhaVXN2SGRBRzVndW5UQnp0ZDFnaXJBOVktcDFsMFNQOTY3b1k?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T10:13:29+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "ホンダが日本政府のビジネスジェット軍用調達要請を拒否、SUBARUの前例が背景か＝中国ネット ...",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.infoseek.co.jp/article/recordchina_RC_1001238/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw24on9juYJWopDRKK54vd4u",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-16T10:11:49+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "高市首相「厳正対処、再発防止徹底が重要」 防衛省に実態把握要求 陸自3尉死亡事件 - 産経ニュース",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SUE9MemYzWU9ROFU4aXFRMDc5ckdhWDlvdGZ1QlREeWMwZEZUMWREQXpCWjRWUEhEcDZJRG9CZWRLaHNLLUhpVmFQMXdsYnMyN1EzcWd0YURmRlkwOS1lQ2llYmlSMXk5SV91ZFplQ2sta2k5d2c?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T10:02:42+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "欧州「国によって<b>装備</b>を変えられる次世代コルベット」が本格始動！ フランス・イタリア ...",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://article.auone.jp/51674a38-c0e9-4338-a8ba-94999400ed6b&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2uBJqxNMslEPu3fL-p25DN",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-16T09:48:12+09:00",
-     "cat": "alert"
     }
    ]
   },
@@ -623,8 +623,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-16T09:38:11+09:00",
+   "updated_at": "2026-12-16T12:58:03+09:00",
    "items": [
+    {
+     "title": "General Atomics bets $600 million of its own money to restart Reaper fleet production",
+     "link": "https://www.defenseone.com/business/2026/12/general-atomics-bets-600-million-its-own-money-restart-reaper-fleet-production/417816/",
+     "source": "Defense One",
+     "dt": "2026-12-16T12:58:03+09:00",
+     "cat": "military"
+    },
     {
      "title": "強殺事件を受け 米軍幹部に講話 沖縄大使 - 沖縄タイムス社",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91OF9JNmhFN0d2MkQ5MHFaVUdwYUkyT0ptcnBFUVJCQkFNakoxR3BJRUtQcE1iWndmV0tfVkV6OGY2MlJDTnJ3MkI4aExtZWJDanV2Rzc1eXcwSmRyT2c?oc=5",
@@ -700,6 +707,13 @@
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBWWszLWhQLVc2MEgwam1NWWExejhibjFDMGhERmJwX3c4SnA1dFdFbm5iOGw0RlJDR0lJTVo4US1HY1FYdUtBNVVzLUNteE9pWE9CWWNuZlNUWFkxdndYTQ?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-16T05:00:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "宮森小墜落事故 芝居で語り継ぐ 構想10年 うるまで初上演 630会の久高会長が脚本 平和の尊さ訴える - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xZ0ZNcWZXWUYyWGNZNnFKRG5xLVY4czFzdUcweEhXV0hPeTRzbnBFTFpETkE3dnhoY19OS1ZJTlN0RGo2MDNYdmRGd2dYTEpjcGZyM3lLYWFyd1Q5VEE?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T04:00:00+09:00",
      "cat": "military"
     },
     {
@@ -820,32 +834,18 @@
      "source": "GN:米軍",
      "dt": "2026-12-15T17:17:44+09:00",
      "cat": "military"
-    },
-    {
-     "title": "名護市への米軍再編交付金、新制度で継続へ - ｄメニューニュース",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS2UwNGtYbWhVelV1Q0dnU1BRaXNDQzBONWk1SHV5NlFCbDJpQXlremRaVjZXOEJjRmtodERYMFYxamdiS0lRMHFNN1A4MldaSWlBNHQ1WFFfcHJKa1V6MmdkUzZVZ2Q2RkpscERXRlpiMnNzaTNRSUY3TUN5RVpTQWw0MU9hTUZjTkFUOHhn0gGTAUFVX3lxTE9CQ2lQcmpQeHkzTnAyTHZsdzdKYkhWUlQzU1llUHBhTC1Oa3g3eHN2aEFGY1F2ZjFqeTRFM2U0Tm9lZzBOX0ZwMVJ3TUxRSEY2QU1ybU1sU2hhb3RiRzNyREh5SzNTRnBBeGZsYzUyWE5FUTJiSzBCcVBjdGZad3p3NEJJdUVGeWlBdkNzRGJ1Zlk4dw?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-15T17:17:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "NATO awards €2.42 billion contract for Patriot interceptor missiles - Yahoo",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUWF0ZkdFcWZhTXpZeWhrZ2RvQ3FDN280ZEh1WXF3QkQ1WWRFWTgxN05lSDBoUmN5RDU1SXJHbDBNMGZWcjltWmlra3BHVk0xb2VrMWlVakNOcWRKZml2S3dWUEs4UG5EbWZRb3pYMmYwSGpBLTJhSnBtS1lXdEZ5cTd2N01vLVpE?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-15T16:48:00+09:00",
-     "cat": "contracts"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-16T11:07:19+09:00",
+   "updated_at": "2026-12-16T13:36:50+09:00",
    "items": [
     {
      "title": "震源・震度に関する情報",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261216020719_0_VXSE53_270000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261216043650_0_VXSE53_270000.xml",
      "source": "気象庁",
-     "dt": "2026-12-16T11:07:19+09:00",
+     "dt": "2026-12-16T13:36:50+09:00",
      "cat": "jma"
     },
     {
