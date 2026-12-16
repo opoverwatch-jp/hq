@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T05:40:02.197152+09:00",
+ "generated_at": "2026-12-17T06:10:01.698287+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-17T05:01:47+09:00",
+   "updated_at": "2026-12-17T05:22:00+09:00",
    "items": [
+    {
+     "title": "\"私的な訓練\" 自衛官ら5人を傷害の疑いで逮捕へ（2026年12月16日掲載） - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SbEsxYWVkcENiYmZTNDhaTnpubVFrMFRZZ2duWnJOSkUwRThOa054dlNSZTgxWkQ5dm5LeVF6a2J5N1dXMFVjVlZPbWRndS1ObWRsNlZ2eTVJSGwzOUplc0l0VkpoMzRmc3NDekJGUHJUcVVRdFhVNlBRT1c?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T05:22:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "<b>防衛</b>費「ローン地獄」が待っている…新規<b>装備</b>契約の約半分、33兆円を将来へ先送り",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.tokyo-np.co.jp/article/535340%3Frct%3Dpolitics&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw347aHB1QoH1xzzObFCV1yZ",
@@ -422,13 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00V0RrREtCeWE4aVExWmZLcnVON24yUG9RRXdma3ZETGhMeVQybnhqQVVqYUNyZ1djd0Q1eXA4SXJrbVJITVhKYmplTlZEZUV0SWVJTTNZc0IyYUltVEUwejJscklVdDI2RVVvcjd2elg4NlpFRk5wMkNvZjAxTkk?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T21:24:17+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自内部文書に「報道以外は認知せず」と通知…“私的訓練”で自衛官死亡も2か月半報告されず、高市総理が防衛省に苦言【Nスタ解説】 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TWUhXTDhIZWl5LXBzbVhCbTg0QTUyNXBsZVFPV2c4WnJDSmxDSTV4ODFVa2NVS0lOZEFrZXROZ1pESmVjRVhpd01KSTdrUktCTDJOVnFhSQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T20:55:00+09:00",
      "cat": "gov"
     }
    ]
@@ -675,6 +675,13 @@
      "cat": "military"
     },
     {
+     "title": "US breaks cover with Elite 8 defence revolution - Army Technology",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM19GdjREaWVaMUxLWDRhRzVjTDM4ZFQtT00xdDNSbXY3MFRaaWdCU0c2Y2VpcTYyeDk4SVZTNElQbXB1eDlrMFNtVmQ1bVZ2cTVhZzV2ZHlybG1Oc0h6VWNYdmlCdkRReUhrZVRZVzQzNEVrVW0wUFZ0NUQ3NW5Eb01RdlJybzEtYlJuVngzTkRBN0k?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-17T04:07:39+09:00",
+     "cat": "contracts"
+    },
+    {
      "title": "イラン当局は、封鎖が続く場合、米国の軍艦に対する先制攻撃を行うと警告した。 - Vietnam.vn",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa2ZmZXVFdEsxbFBXbDVNdGVwRWd0dTBGSXB4enJwQVk0dFllLS00cXFPODZLZlZ3MkxXWUxmYkNCWTdQVHdmWVlfQ0htSXRaZ3lvYWZSWmZiV09hUXltUEo3Q0xoR2pqTE5sNkxRQUVfM1N0TUhEcFhaQ2xPZlpYMXlGdXRsRWZGUGFuV1Z1ZXFtazU0VjVIMU5aY0NHX1VDQXc?oc=5",
      "source": "GN:米軍",
@@ -854,13 +861,6 @@
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9seVpwQmtZU1Q3a2ozeEVGZ09DOXV2Y3luNGlrNlRFai1tYTRneHlwYTNxNmd2UlZZYmNkS1RBbjFCU2RGREJSN2pOZw?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-16T15:34:28+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍、グアンタナモで演習計画 キューバに圧力強化 - 47NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwMkdTeGFMcmloUktoa2RhWXhPeWVGR013dnN2M0tmS2lqWmNPRjlOYWRuNHFlS2k0MFM2V1JZalM2N2Y5SWJyeG82VQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-16T15:16:00+09:00",
      "cat": "military"
     }
    ]
