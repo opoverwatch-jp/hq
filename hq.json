@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T01:40:01.751331+09:00",
+ "generated_at": "2026-12-17T01:50:02.389720+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -11,6 +11,13 @@
      "source": "Defense News",
      "dt": "2026-12-17T00:52:53+09:00",
      "cat": "defense"
+    },
+    {
+     "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+     "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-17T00:16:11+09:00",
+     "cat": "cyber"
     },
     {
      "title": "M 4.9 - 27 km E of Marihatag, Philippines",
@@ -207,13 +214,6 @@
      "source": "Defense News",
      "dt": "2026-12-16T01:43:53+09:00",
      "cat": "defense"
-    },
-    {
-     "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-     "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-     "source": "The Hacker News",
-     "dt": "2026-12-16T01:22:43+09:00",
-     "cat": "cyber"
     }
    ]
   },
