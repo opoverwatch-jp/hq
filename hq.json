@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T03:30:03.269033+09:00",
+ "generated_at": "2026-12-17T03:40:02.295361+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -25,6 +25,13 @@
      "source": "Defense News",
      "dt": "2026-12-17T02:59:53+09:00",
      "cat": "defense"
+    },
+    {
+     "title": "M 4.8 - 268 km SSW of Severo-Kuril’sk, Russia",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6k3",
+     "source": "USGS",
+     "dt": "2026-12-17T02:27:26.219000+09:00",
+     "cat": "quake"
     },
     {
      "title": "General Atomics to spend around $600 million to resume Reaper drone production",
@@ -207,25 +214,32 @@
      "source": "Defense News",
      "dt": "2026-12-16T04:57:25+09:00",
      "cat": "defense"
-    },
-    {
-     "title": "M 4.6 - 140 km NW of Tobelo, Indonesia",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e5",
-     "source": "USGS",
-     "dt": "2026-12-16T04:23:08.421000+09:00",
-     "cat": "quake"
     }
    ]
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-17T01:40:36+09:00",
+   "updated_at": "2026-12-17T02:48:42+09:00",
    "items": [
+    {
+     "title": "F-35のエンジン製造に携わるIHI相馬工場で不正、<b>防衛</b>分野の認証を停止 - 航空万能論GF",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://grandfleet.info/japan-related/misconduct-uncovered-at-ihis-soma-plant-involved-in-f-35-engine-production-leads-to-suspension-of-defense-sector-certification/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw01iNJ2iA8Zz-j793tLuPvt",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-17T02:48:42+09:00",
+     "cat": "alert"
+    },
     {
      "title": "<b>防衛</b>費圧縮で海自はP-1やSH-60L、空自は有人戦闘機の取得数を削減",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://grandfleet.info/japan-related/defense-budget-squeeze-hits-jmsdf-p-1-sh-60l-and-jasdf-manned-fighter-procurement/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2nSYNkx6QkneiKzHIP9fdz",
      "source": "GA:式/装備/防衛",
      "dt": "2026-12-17T01:40:36+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "【独自】ＩＨＩ、品質不正で一時生産停止 - 大分のニュースなら 大分合同新聞プレミアム ...",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.oita-press.co.jp/1002000000/2026/12/16/NP2026121601001231&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1wYZXye6jM5a9Ht4FU8nvR",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-17T00:23:37+09:00",
      "cat": "alert"
     },
     {
@@ -416,20 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T19:27:22+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "防衛省が進めるさつま町弾薬庫整備――｢国防のために必要｣｢もし何かあったら｣約230人参加の説明会で賛否 - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObXNHeDBTMkZ2dDNNTkRPRk5pay1iZU50VW0xUGF5QVpMRUxON251Z0s5NEY0Y0tlX3czN3RBcDNtUzdsN1pHZm9CS2xodXpiNXZsa3h4dm1WVWtfT0t0bUl0clk3TVRaWHRERVJCV1Y4Y2Zoelk2MlM4eEtESXFoUlMtR2JuWVU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T19:27:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "隊員｢私的訓練｣死亡事件を起こした陸上自衛隊の不可解な実態､本業の国防よりも私的｢運動会｣を優先する陸自の言い訳 - 東洋経済オンライン",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50OGFTUlJRSmVSNUdSQmIyQWMtTlhOc1VwOFlITTd0TFZYYmVVM1RSVmNMNkZKQWZZWGxDaHhlRjhQLTJ6WTBjNkJndUJ1ZHh2cDgwLTFyTjl1eFU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T19:13:37+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -606,17 +606,45 @@
      "cat": "jpcert"
     },
     {
-     "title": "CVE-2026-142119: ONLYOFFICE Workspace — ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+     "title": "CVE-2022-32793: Apple Multiple Products — Apple Multiple Products Out-of-Bounds Write Vulnerability",
      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
      "source": "CISA KEV",
-     "dt": "2026-12-15T00:00:00+09:00",
+     "dt": "2026-12-16T00:00:00+09:00",
      "cat": "kev"
     },
     {
-     "title": "CVE-2026-123903: Broadcom VMware vCenter Server — Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+     "title": "CVE-2022-26771: Apple Multiple Products — Apple Multiple Products Out-of-Bounds Write Vulnerability",
      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
      "source": "CISA KEV",
-     "dt": "2026-12-15T00:00:00+09:00",
+     "dt": "2026-12-16T00:00:00+09:00",
+     "cat": "kev"
+    },
+    {
+     "title": "CVE-2024-3157: Google Chromium — Google Chromium Out-of-Bounds Write Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-16T00:00:00+09:00",
+     "cat": "kev"
+    },
+    {
+     "title": "CVE-2026-120017: SAP NetWeaver AS ABAP and ABAP Platform — SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-16T00:00:00+09:00",
+     "cat": "kev"
+    },
+    {
+     "title": "CVE-2025-29927: Vercel Next.js — Vercel Next.js Improper Authorization Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-16T00:00:00+09:00",
+     "cat": "kev"
+    },
+    {
+     "title": "CVE-2026-86934: Claris FileMaker Server — Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-16T00:00:00+09:00",
      "cat": "kev"
     }
    ]
@@ -815,6 +843,13 @@
      "cat": "military"
     },
     {
+     "title": "米軍、グアンタナモで演習計画 キューバに圧力強化 - 日本海新聞",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBsSERRaHVoVG5mMS1FY2FyaTR6MGR5cmUzNHN6RkxoNGtWRDUxYWhnNUFIbkZ3S2xRN2RfM1MyVHpsVDM4aldGOXoxR1hKQVdw?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T14:54:32+09:00",
+     "cat": "military"
+    },
+    {
      "title": "米軍、グアンタナモで演習計画 - 京都新聞デジタル",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BakRlbTh1bWx5SzdhZkdoc0l2SmVYNkJhWU9pdXM3b2kxMVJ5OTF5b09kSERRZV8tTDBHdXQ2Wnl2ZjZPeTFIUnB3bGRibjZteE5Hc1UxbU4?oc=5",
      "source": "GN:米軍",
@@ -826,13 +861,6 @@
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WVEJFSDZwUDN1ZXRjUGtZeVRNQXFNMUlkNHNxeHM2ZzFWVzBuT201RVpMTmpPSHZIbkxuT3J4YzRqYkVVVnl6Rzd2V1hKUHhkUG52b2l3?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-16T14:54:32+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍、グアンタナモで演習計画 キューバに圧力強化（共同通信） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TWWlSU3NMcEV4TkV1aUN6N05ma0xlSEFlb3RkQ0pfUEtldTRjYWY4T2g5ZE82TWdjY0NvaTVnU29HX1hEZnBuRXpnV2dVaVNSek1hZzdvZW5NM0g1UEpkUjdNNHVudVp5VU5wblZNOXlHbTFsdGZ5Ry1LNWxoLUE?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-16T14:54:08+09:00",
      "cat": "military"
     }
    ]
@@ -1264,11 +1292,6 @@
  },
  "taiwan": [
   {
-   "date": "2026-11-28",
-   "aircraft": 33,
-   "vessels": 12
-  },
-  {
    "date": "2026-11-29",
    "vessels": 13,
    "aircraft": 0
@@ -1277,6 +1300,11 @@
    "date": "2026-11-30",
    "vessels": 10,
    "aircraft": 3
+  },
+  {
+   "date": "2026-12-02",
+   "vessels": 9,
+   "aircraft": 7
   },
   {
    "date": "2026-12-03",
