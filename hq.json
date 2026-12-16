@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T22:40:02.081185+09:00",
+ "generated_at": "2026-12-16T23:00:02.532811+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -62,6 +62,13 @@
      "cat": "quake"
     },
     {
+     "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
+     "link": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "dt": "2026-12-16T15:09:13+09:00",
+     "cat": "incident"
+    },
+    {
      "title": "M 5.4 - 91 km SW of El Palmarcito, Mexico",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hb",
      "source": "USGS",
@@ -102,6 +109,13 @@
      "source": "USGS",
      "dt": "2026-12-16T10:00:47.281000+09:00",
      "cat": "quake"
+    },
+    {
+     "title": "US immigration agent charged with murder over Alex Pretti shooting",
+     "link": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "dt": "2026-12-16T09:07:01+09:00",
+     "cat": "incident"
     },
     {
      "title": "M 4.5 - 25 km E of Lata, Solomon Islands",
@@ -199,20 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ca",
      "source": "USGS",
      "dt": "2026-12-16T00:26:45.436000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-     "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-     "source": "The Hacker News",
-     "dt": "2026-12-15T23:27:17+09:00",
-     "cat": "cyber"
-    },
-    {
-     "title": "M 5.2 - South Sandwich Islands region",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bw",
-     "source": "USGS",
-     "dt": "2026-12-15T23:11:57.536000+09:00",
      "cat": "quake"
     }
    ]
