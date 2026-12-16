@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T11:50:02.637923+09:00",
+ "generated_at": "2026-12-16T12:10:02.458050+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,36 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-16T11:19:45+09:00",
+   "updated_at": "2026-12-16T11:56:27+09:00",
    "items": [
+    {
+     "title": "富士通、AI活用でSAP導入・運用期間を20〜40%短縮へ - ニュースメディアVOIX",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9va1dJcDEzQ2liZm00dDJUQzVMbjF1ZTJVc0Y1Sk1aUDdIYmRXUEpnSEU2R0xvaUdicUNDRlVyUjNpTnJnQWZqR3p3N1ZXMDZyTjJv?oc=5",
+     "source": "GN:富士通",
+     "dt": "2026-12-16T11:56:27+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "“私的な訓練”で陸自隊員死亡 高市総理が速やかな実態把握など要求 報告遅れめぐり「防衛省においてしっかり反省し改善するべき」（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yYkUtbzZCdS1tNWJBN1RfRVJkUDlEZ29GZkVHTWRIdTdVTW5MdkJwakltQmpkcXd1SWViZlRSSDJMczdsM21KeTh3cXZDdm9pYWpvbG1MRUVqWEZsdnYyYTYxV0ZqNDI5LVhaWjRxSy1IOWQtTGNnSGJqQUdBejQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T11:55:49+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「両腕にタトゥーを入れたミリオタ」〈自衛隊リンチ事件〉主宰者（35）の素顔 「被災地支援に大きなナイフを持ち込む危険人物」「“あいつは頭がおかしいから何をされるか分からない”という機動隊員も」（デイリー新潮） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrNEpaTEF3NUVkQlBpbm5HYV8wTXBwTVRONW9UQUpOZVpwQWZrNjROblhOc00tdzNFOHlxbGRzUV9KdkhkWmhkdWp5YzdGb1V3NzRwa0o0TXFMaUI5TS05V0hHRlJnV0s4NVo2ZnJvc29pLWVjQThuSjVqeDhmQ0U?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T11:51:36+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「両腕にタトゥーを入れたミリオタ」 〈自衛隊リンチ事件〉主宰者（35）の素顔 「自衛隊歴が浅く、訓練の開催は止めていた」「拷問の訓練など必要なく、竹刀や鞭は論外」（デイリー新潮） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmemtUMThiMnE3Qnd0RzY4MWJvWDF4LTI3V1h5UFg2U2h0ZTY0QjNQVklIX2EydW9ZTWhoRlF6ZEhDTVNKbXpUdkxjd2RtenlfblpzZGx0ZHd1ZnlHN2dmVHdyYTVxdnpIVlZzYXhzYmF2ZjlRNHFlQWJoaDJXeE0?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T11:50:36+09:00",
+     "cat": "gov"
+    },
     {
      "title": "防衛省の報告巡り首相「反省を」 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5paTZmSGd2WkxCNWExVU5rQ2xZenZxMl9VelNDTVhuS0phaVZJUS1CYzRMbzhCRk1acXlDclAycndrRlVfNXh4UWFPQWRWSDZH?oc=5",
@@ -401,34 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MeHFETlFjU3Fud1JFSjl0U2F2Z0J3QnJqYjdwMGw0NXl5QThzYmxJSThQR2NwY094MElNX19zTGZHSnpfbUJsWVJ1U3ptbHd4dEJfWnREMU1CYnFiZjZMSXU1SU5tcDFoRlJpM3RBZkRuNkdYVDBFbjRtcHl3Wm8?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "防衛省は報告の在り方含め反省をと首相 - 京都新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aM2YwOWtnNV9SeXVoU0RZRUtzV3pvWEdmQnJfZzZXMW9zTGpxc20zeERBdC1lUm5DQ09sQ0NpQlFqMHcyWlJsSml4QWx0YVBxaEdqMTlNSng?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T09:02:28+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "防衛省は報告の在り方含め反省をと首相 - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YVnpwRFlkbkYzTW1md1JXQjZVaGUxZWxzeUt1QzNZZW5OOU5YRlFKdWo4cnQ5dnNNcy1CUUVZQmpSVUctMXpBenR5QlBjVHVxdXNrYjVlVm5oNVdNSXc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T09:02:28+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【速報】防衛省は報告の在り方含め反省をと首相 - 47NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE53MW92NWI3VS16TnJvV2JTU2xHenhMbzVJXzdSWFlNQjBDV0hJT1hoMzJwLWtvTzQzbWVGU0VEdkR0WGlCLThBbEExdw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T09:02:28+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "一部自衛官の「私的訓練」常態化 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rREhPQjI0NVFhMUVSLTlVSGN0OXVqRlZIZzdNdGlMT21LSkZwcS1CMXBDRHp1UDEtV3RmeENIUHJlZk9SdWhGblM4ckxUMF8z?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T07:54:33+09:00",
      "cat": "gov"
     }
    ]
