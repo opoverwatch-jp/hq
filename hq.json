@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T17:10:02.168070+09:00",
+ "generated_at": "2026-12-16T17:40:01.973600+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,14 +219,28 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-16T17:00:26.498106+09:00",
+   "updated_at": "2026-12-16T17:14:51+09:00",
    "items": [
+    {
+     "title": "【独自】IHI、品質不正で一時生産停止 福島の航空エンジン工場 - 47NEWS",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.47news.jp/15387334.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3a8GH_4lOedfQFzGTDP760",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-16T17:14:51+09:00",
+     "cat": "alert"
+    },
     {
      "title": "品質マネジメントシステム認証の一時停止について",
      "link": "https://www.ihi.co.jp/all_news/2026/aeroengine_space_defense/1202307_13805.html",
      "source": "IHI",
      "dt": "2026-12-16T17:00:26.498106+09:00",
      "cat": "corp"
+    },
+    {
+     "title": "「理解できないことがたくさんありすぎて…」安住紳一郎アナ、自衛隊員による私的訓練後に死亡事案巡り、問題点を指摘 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPcHZHUUt3dWoyb1BIeERscV9CVHBxLXpWbmtJRDJuU0RhY0VLOENuTi1VRFlwVWZlZTBRNng0MElyUkxUWlFPM2lUZUxvOEFhNzFCRTh3WTJOZW55aHdKazU0eVJLV0tpNkE2RXN1VXNyNmE0V09VOFVLMkJMZ0U?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T16:45:52+09:00",
+     "cat": "gov"
     },
     {
      "title": "陸上自衛隊宇治駐屯地内で採取した液体等の分析結果を公開（12月15日） - J ディフェンス ニュース",
@@ -310,6 +324,13 @@
      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5FQ3lzVjNWdWRkcHFhbFh6d1ZwdHk4OXJ6SVZILW5jcWhUT2ZjWHJ5OHZfOFlsT0JUNEh0bVRrOFAwMWJxaVZSN3BjOXg?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T15:00:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "別の「私的訓練」の様子 密着取材 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE83OEhNVVl0aFhwS3kzQVlhNTJzX01tX0l1NXBkVGM0UHkzQWZmejFYeVhydFBOcGh0WGc1ZGU5RDNOemtycWZXczN1dUlUTFM4?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T14:49:34+09:00",
      "cat": "gov"
     },
     {
@@ -409,27 +430,6 @@
      "source": "GA:式/装備/防衛",
      "dt": "2026-12-16T12:32:26+09:00",
      "cat": "alert"
-    },
-    {
-     "title": "高市総理「防衛省で反省し改善すべき」 陸自「私的な訓練」隊員死亡 「報告のあり方」にも言及 - au Webポータル",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mZmYtNUFncDItQU1sVkVwSlVSdlFVT29MaHIzeXdkU0lUdU5mUVJMMUxMMlZ0V2R6aW9TYmJER3RSR3F6bUg3YVJKX0Y1eGZodWRoOEdELUFjSUVweWZ2THFzcjFvVkwzOVRrdm93?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T12:21:47+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊“私的訓練”審議の参院外交防衛委員会を17日に開催へ 小泉防衛大臣出席 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5keVpDaTVlMlJQOGVUVEhFX3JTTWo2RUZUNTJBTDN6SENLN3ZsOTBHTWpGaHMxU2VWQ2QzWGhFR0lSNnVmaC1iOHhodFNpcVdFcGtqbHZ4QQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T12:17:21+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "高市総理「防衛省で反省し改善すべき」 陸自「私的な訓練」隊員死亡 「報告のあり方」にも言及 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5YS1SOW1CbXc3d1Q5UFp1dno1U1l0ZC1NMkxXcnB6WHVWUkM0WmFqQ3ZlY1lab3FXMmp5ODJiSFdDb1Z4STBzU1NaSmwtZnFtYkFlTW5YZEV3ZUh4T2xNNjI1bkgwamIzQ0Q3dGtWTS1aQktCNHJPd0JpQzlfT2s?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T12:17:20+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -623,8 +623,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-16T16:06:24+09:00",
+   "updated_at": "2026-12-16T17:15:00+09:00",
    "items": [
+    {
+     "title": "［国会答弁］沖縄県北部やんばる地域における米軍北部訓練場跡地の廃棄物等の調査及び回収に関する質問答弁 - J ディフェンス ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5UXZrMDQxN2tQb0JPSHFOVFJtWXMxM1hSbE5pRjFqWVBTcEV5VmtFX290ckI2ejNibkJXSm0zTzI2amhWRXhmM3BTMFVaWTZBWFUteGpBWElZMmJQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T17:15:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "「米軍は受け入れない」「災害対応での米軍訓練の可能性はある」 佐賀駐屯地の“米軍”利用めぐり論戦 佐賀県知事選挙 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HQkFBY01tTExrRGZMNTktMVZ1cnpIMEZpajJ0akhkaHhBNVN3V081UDZFTFcwbEx5dVFSU2FidEtrelV5Q244ZjRXWGJCbzRPbHYwUFlWd3NrMU5QLXNpem5OZDAzUEx1bjhEc2YzeUFsSm5LMWgwaDA3bjFfTnc?oc=5",
@@ -815,25 +822,18 @@
      "cat": "military"
     },
     {
+     "title": "米軍再編交付金、継続へ 名護市へ15億円維持想定 政府 - 琉球新報デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DcGtuOWpSb1lxeFVfSnQ4QUJranpGNjF4Mm8xb0dmWDZCTk9pRmQ0RUVuLVVrMVdGLUtQaFUtR2JkUjhwRUlWMEUwRUxvbFJpeTRQUEY1R29PcHFwMDU1NA?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T05:00:00+09:00",
+     "cat": "military"
+    },
+    {
      "title": "宮森小墜落事故 芝居で語り継ぐ 構想10年 うるまで初上演 630会の久高会長が脚本 平和の尊さ訴える - 沖縄タイムス社",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xZ0ZNcWZXWUYyWGNZNnFKRG5xLVY4czFzdUcweEhXV0hPeTRzbnBFTFpETkE3dnhoY19OS1ZJTlN0RGo2MDNYdmRGd2dYTEpjcGZyM3lLYWFyd1Q5VEE?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-16T04:00:00+09:00",
      "cat": "military"
-    },
-    {
-     "title": "［不安消えぬ空 オスプレイ名護墜落10年］（下） 米軍優先 市長も排除 状況把握できず 不信募る 稲嶺進さん（81） - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05ay10NmVRandhcS10bmZ3aWNsMXhqNWM1em85bjloc2RvZ1ZtM2hUM193X0QtaGpIUXd2TDBkZWU0ekZIQ0JBMVlnUEJYbEg1T0lvZG5XcHUtRUNWWVE?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-16T03:59:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "DIU awards Hermeus $921 million for high-speed aircraft work - Breaking Defense",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZlBFMTltWndDblVZNENfZ0VRQ0FacU9NOTRlZjBYMzhJMm1HU0piaWhPRGdOMU9veDgxMGo1WHFnWDVWVkt5dG0tS0ZWTEk1ZTdiWnF1bGRHMGxJREI1cUFJbFRUUmNIdTFRR08xRjZsYUV2a2tnUFhsMWZkRWl1WnBsMWRETzBVajdpN3g1amVScnRuWVZtMVR2WEI?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-16T03:48:12+09:00",
-     "cat": "contracts"
     }
    ]
   },
@@ -908,8 +908,29 @@
   },
   "periphery": {
    "label": "周辺事態",
-   "updated_at": "2026-12-15T12:49:34+09:00",
+   "updated_at": "2026-12-16T17:13:18+09:00",
    "items": [
+    {
+     "title": "【速報】北朝鮮が黄海へ向け飛翔体を発射 韓国軍 - KSBニュース",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QUEhTdV9zQ1l2aWxhbXF5d2p3ekcxSVVxbzFHVzJEY1VTZUwtLUhrd0xUazAtb0dHM0JRQTdfR2JDMk5JWlMyNUV6OE5Ec0pSOVBoeVZ3?oc=5",
+     "source": "KSBニュース",
+     "dt": "2026-12-16T17:13:18+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "【速報】北朝鮮が黄海へ向け飛翔体を発射 韓国軍 - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBDOHBFMENVZlJtRllQRHhkZE1QUUZ2bDJ0aGtYZml4Z3dudWRHYzJDbkFINngxSFNiZGl1QkN0Wmpaa2tFQURxYk02Yld3NEFxTnhocExYbzlJWXlvUUxhd3BNakxUbkV4eHdFdkRpZG9UekZSa2l1TUN3?oc=5",
+     "source": "テレ朝NEWS",
+     "dt": "2026-12-16T17:13:18+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "【速報】北朝鮮が黄海に向け飛翔体を発射 韓国軍（2026年12月16日掲載） - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQXNCRkY5VmNmb2VWUFlZRXhhdDU5Mk1TeV9TbWRVbE91TmN0MTB2VE4wc3JyM2pVRXpzX1BWejJyMGk2Z3JiMEZXa3ZwM0RzcTFsVkJfTl9NbmlXYlp5Q1pleDBYOS1NeUFOSGo3NERRS3ZNbVJJQjJOT2Rnc2RXa3ZoZXg?oc=5",
+     "source": "日テレNEWS NNN",
+     "dt": "2026-12-16T17:04:00+09:00",
+     "cat": "nk"
+    },
     {
      "title": "長射程ミサイル配備「抑止力を高める」 木原官房長官 - テレ朝NEWS",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrYVhXMmJpQmttWUFMM1RFcFloRTh0RFEwSGdhc214Zi1UWWtjRlNzWUR2WXR0SGFYYXRzejVzelZhWTZTS0VpenBXY1FFdGczWGZ2Yi1xMm5MQ01BSU9pOXFwSjNHV2U1WUppaVRDYWU5Q3c?oc=5",
@@ -1098,27 +1119,6 @@
      "source": "Reuters",
      "dt": "2026-11-16T17:00:00+09:00",
      "cat": "airspace"
-    },
-    {
-     "title": "中国海軍ミサイル駆逐艦「斉斉哈爾」と高速戦闘支援艦「呼倫湖」、宮古海峡を南東進し太平洋へ 海自P-1、P-3Cが警戒監視 - フネコ - Funeco",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE93ZGFFZlJzdElvQ0xSNGVBQlJydTNQbnFoNHJyQzM4SXI3MmEtYk5CY0drczhWXzZ1dWVFUFJxR1NocWZYQnBaN1Fn?oc=5",
-     "source": "フネコ - Funeco",
-     "dt": "2026-11-14T17:00:00+09:00",
-     "cat": "china"
-    },
-    {
-     "title": "中国海軍ミサイル駆逐艦「斉斉哈爾」、宮古海峡を往来 高速戦闘支援艦「呼倫湖」や補給艦「巣湖」と航行 海自P-1、P-3Cが警戒監視 - フネコ - Funeco",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBhZ09yc3NJcW44Q3piQWNvUnVBbDJucHpmMWlKR1l4YXpmZHRiUjMzNEhudE1iQThaak16dVlzSmlPb0JYQ2ZiRXhB?oc=5",
-     "source": "フネコ - Funeco",
-     "dt": "2026-11-04T17:00:00+09:00",
-     "cat": "china"
-    },
-    {
-     "title": "Taiwan tracks 10 Chinese ships around nation - Taiwan News",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xX0YtWldxeUdaQlI2bGUyZVNBV2xENWkwRURwaXZ2dC16WEgwV3c2WF9ubDBjalQ3WklPSDk4b0hGM084aFNuR00xNnBPLW9udm9mNA?oc=5",
-     "source": "Taiwan News",
-     "dt": "2026-10-23T16:00:00+09:00",
-     "cat": "taiwan"
     }
    ]
   },
