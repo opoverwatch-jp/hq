@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T12:20:02.308268+09:00",
+ "generated_at": "2026-12-16T12:40:03.105424+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,43 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-16T11:56:27+09:00",
+   "updated_at": "2026-12-16T12:21:47+09:00",
    "items": [
+    {
+     "title": "高市総理「防衛省で反省し改善すべき」 陸自「私的な訓練」隊員死亡 「報告のあり方」にも言及 - au Webポータル",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mZmYtNUFncDItQU1sVkVwSlVSdlFVT29MaHIzeXdkU0lUdU5mUVJMMUxMMlZ0V2R6aW9TYmJER3RSR3F6bUg3YVJKX0Y1eGZodWRoOEdELUFjSUVweWZ2THFzcjFvVkwzOVRrdm93?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T12:21:47+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "自衛隊“私的訓練”審議の参院外交防衛委員会を17日に開催へ 小泉防衛大臣出席 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5keVpDaTVlMlJQOGVUVEhFX3JTTWo2RUZUNTJBTDN6SENLN3ZsOTBHTWpGaHMxU2VWQ2QzWGhFR0lSNnVmaC1iOHhodFNpcVdFcGtqbHZ4QQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T12:17:21+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "さつま町弾薬庫整備で防衛省が住民説明「今後も丁寧な説明や適切な情報提供」 鹿児島（MBC南日本放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yUXVYYjhGY1ZFZjh5TThGVElqTFRDYm1aYkdaS29RbTRydW04WVpLNkI2Mm91M1NUUDNNMDR0amNRc3k2UnJUNVRhaEhuTFJ1UlJGMXZGVnRGRDB6VmhEeVhhSVBCVU9faFp3Q1NTX2VSNVpEVmtmTDhYdFhZLTQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T12:14:13+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "さつま町弾薬庫整備で防衛省が住民説明「今後も丁寧な説明や適切な情報提供」 鹿児島 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oM1lIVWRySlRyZjZORU1DZmlScFR4OGw5ZFFPYk93a1lkaWFtOVFBR1JseE1CZjllOWswTnA2TzR1QmJNbm42Sm5LWjZpeEhsOFpDRC14MA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T12:12:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「“訓練”参加を口外で隊員に金銭要求」遺族が防衛省に伝える - NHKニュース",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yT2JWQlRpdWI3Q3dpaE1kS3RNMlNSc1FEVzVMWkNiOEVMdFY3ZTRBdUllMlE4NzAycGZxUU5wejFBVzVrdk1nOThHRVV6OWtHbnJ2ZXlVQ3h4OXFGSGp3?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T12:01:09+09:00",
+     "cat": "gov"
+    },
     {
      "title": "富士通、AI活用でSAP導入・運用期間を20〜40%短縮へ - ニュースメディアVOIX",
      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9va1dJcDEzQ2liZm00dDJUQzVMbjF1ZTJVc0Y1Sk1aUDdIYmRXUEpnSEU2R0xvaUdicUNDRlVyUjNpTnJnQWZqR3p3N1ZXMDZyTjJv?oc=5",
@@ -233,6 +268,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yYkUtbzZCdS1tNWJBN1RfRVJkUDlEZ29GZkVHTWRIdTdVTW5MdkJwakltQmpkcXd1SWViZlRSSDJMczdsM21KeTh3cXZDdm9pYWpvbG1MRUVqWEZsdnYyYTYxV0ZqNDI5LVhaWjRxSy1IOWQtTGNnSGJqQUdBejQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T11:55:49+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「事件詳細を認識していたが、大臣に報告していなかった」陸自トップの荒井陸幕長が明らかに「大臣補佐という観点で重く受け止め」【私的訓練・陸上自衛隊員死亡事件】（ＳＢＣ信越放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nNzJoNjdoUEFHTzFFckhtSUQzS01PR2tsY3hIMWt0X3NPdzBfcS00OVBjcFJFazZTX0hLMzdSSEJmajZ4aEZmYlJiLWN0azlNWUMxZ2wtS0NHUnItcFFoLURfbUVqeDF3YndKQW9wUzI5SG1Qb2VlRE9rVUJiMlU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T11:52:14+09:00",
      "cat": "gov"
     },
     {
@@ -341,6 +383,13 @@
      "cat": "gov"
     },
     {
+     "title": "ホンダが日本政府のビジネスジェット軍用調達要請を拒否、SUBARUの前例が背景か＝中国ネット ...",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.infoseek.co.jp/article/recordchina_RC_1001238/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw24on9juYJWopDRKK54vd4u",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-16T10:11:49+09:00",
+     "cat": "alert"
+    },
+    {
      "title": "高市首相「厳正対処、再発防止徹底が重要」 防衛省に実態把握要求 陸自3尉死亡事件 - 産経ニュース",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SUE9MemYzWU9ROFU4aXFRMDc5ckdhWDlvdGZ1QlREeWMwZEZUMWREQXpCWjRWUEhEcDZJRG9CZWRLaHNLLUhpVmFQMXdsYnMyN1EzcWd0YURmRlkwOS1lQ2llYmlSMXk5SV91ZFplQ2sta2k5d2c?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -369,66 +418,17 @@
      "cat": "gov"
     },
     {
+     "title": "「そりゃムダ遣いにしかならんわ」どんぶり勘定しかできない<b>防衛</b>省の調達方式が<b>防衛</b>費増額を ...",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.yahoo.co.jp/articles/57ec6346d0c25432f9b1e92c1bbbceafcbc8f513%3Fpage%3D6&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0W3crvxjV5m3CcyGHfAMcN",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-16T09:35:40+09:00",
+     "cat": "alert"
+    },
+    {
      "title": "自衛隊員の公務外の活動における死亡事案ならびに報告遅延・不適切報告に関する声明 - 新・国民民主党",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fWnZxdHdaMTNER3B2TnVFekNiRUFTbHUySDE5ZEdBWVMyY0cyWkNNUWF5eWprV2RHb1RTU1F5b0lVT1E2eXNKUHNyS0s3bVVpc3N6RVQ1V1ZBQVhl?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T09:27:15+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "ホンダ、<b>防衛装備</b>品として小型ジェット納入を辞退［新聞ウォッチ］ - carview! - Yahoo! JAPAN",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://carview.yahoo.co.jp/news/detail/f54f3905368dbf1e46d252ea7bffd736ff8fa9ba/%3Fmode%3Dshort&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1omZhVKrdnFpx-8hSPPKKK",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-16T09:18:27+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "高市首相、陸自「私的訓練」事件は「あってはならない」「私への報告のあり方も防衛省でしっかり反省を」 - 読売新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sZGMtTDZKdVB1ZjRNaXFBUVMzYm9qYldPV1VmMHIzLXZ3RVlBU0kxMDZZTlZNdXRlU3lpbkdpR1pPZ0NtbHA0bFM2ZUZnSVZjUWV2M3ZENFhIcFNhRzVuN3ZQT1dyQQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T09:18:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "防衛省は速やかに実態把握をと首相 - 京都新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yM2tUcXlKSk1pY2gwanhvRzhGRDZtdjMtaktramhVd3FnV3lmRF9LVXNvMkRRUjZFSm15YjlfaDkzT3VuRS1fdTg4Y1pVYW5Sa0lPY01yTHM?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T09:11:29+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【速報】防衛省は速やかに実態把握をと首相 - 47NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4RV9WQWhTeVlUc2RMaFpXOG1aNDN6elRTYlNNc3B3WWNSV0JVbXVVTm95UkVjd3dUbkhlemE4ZVZJN2NQSzl3TnoySQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T09:11:29+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "防衛省は速やかに実態把握をと首相 - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oM285YUgxRzFnbWFZLVNNbGJ0Q1lBSHZpRm8yUWRNQlFiSXA0elJpNUFqVkgxbkxvZjJQelZ3cC1vdURpVDBWdXY2Z0RUNk9QQ0lBRVdLMUR3b2FEdkE?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T09:11:29+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【速報】自衛隊“私的な訓練”に高市総理「防衛省でしっかり反省し改善を」 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9lai1EUDdJc05BcmRBRkxpa3hsWll0Qml1NzNpcHJ1d3M1RjRXaXBVX2Q1M2NiR0M0NVVxWVdTVjZOTUpObi1Tbjd6c3FDSXFXMS1vTjRkaw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T09:10:33+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【速報】自衛隊“私的な訓練”に高市総理「防衛省でしっかり反省し改善を」（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LSm5qSVdJTHA3TnFBMzZadlg3SENQWE5QOW5VMXd6WWxpVk5YZDNKekRaYWs3V3ZwQVduN3Jxcy1FWXM3dzZNdUpvNmQ2YjhEaUd5UUtVaHJ2cUpCWUNfTi1aN2JCdWx0MWZWRGV4LU95STd0TDBmNUtBWFNWSWs?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T09:09:17+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "プラッツ、9月の航空祭で展示された航空自衛隊第303飛行隊の「F-35AライトニングII」特別塗装機をキット化。2027年2月発売 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MeHFETlFjU3Fud1JFSjl0U2F2Z0J3QnJqYjdwMGw0NXl5QThzYmxJSThQR2NwY094MElNX19zTGZHSnpfbUJsWVJ1U3ptbHd4dEJfWnREMU1CYnFiZjZMSXU1SU5tcDFoRlJpM3RBZkRuNkdYVDBFbjRtcHl3Wm8?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T09:09:00+09:00",
      "cat": "gov"
     }
    ]
