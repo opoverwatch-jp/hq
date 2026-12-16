@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T02:30:03.121292+09:00",
+ "generated_at": "2026-12-17T02:40:01.994596+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,22 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-17T00:09:28+09:00",
+   "updated_at": "2026-12-17T01:40:36+09:00",
    "items": [
+    {
+     "title": "<b>防衛</b>費圧縮で海自はP-1やSH-60L、空自は有人戦闘機の取得数を削減",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://grandfleet.info/japan-related/defense-budget-squeeze-hits-jmsdf-p-1-sh-60l-and-jasdf-manned-fighter-procurement/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2nSYNkx6QkneiKzHIP9fdz",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-17T01:40:36+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "【解説】「文民統制が形骸化している」専門家指摘 小泉防衛相の責任を指摘する声も “私的訓練”国会で質疑へ - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoTGdYME9jc25odjJacHRBaVFJS05KbTBLbmdBUEhvamlCQzZHQmo0N0h0VDZJZ3RmZzBoXzdRakEzdjdsYUoyTFBXQUNwX1NMUkpQREItUFRpUjZ2LVByN3B0VmYydjZkd2FNYXo0cHBIR01MYzdveUF2bTJhUQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T00:10:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "【陸自私的訓練】首相、防衛省に改善要求 詳細報告に２カ月半／監察、部署間の連携検証へ - デーリー東北",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CNzdYRWhOWFVzQ0tzaFNfWmM5QWNOTHFfS3VJVEZoREJlRV9vbUVOVzk2TS15cDJRc1ktWlp4aXZxQ3Y2ZGNMX1NsSFVQU09DckZNN2lKWFN2QXJ5YmRjcTBRU0NLSGM?oc=5",
@@ -334,6 +348,13 @@
      "cat": "gov"
     },
     {
+     "title": "陸自内部文書に「報道以外は認知せず」と通知…“私的訓練”で自衛官死亡も2か月半報告されず、高市総理が防衛省に苦言【Nスタ解説】 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TWUhXTDhIZWl5LXBzbVhCbTg0QTUyNXBsZVFPV2c4WnJDSmxDSTV4ODFVa2NVS0lOZEFrZXROZ1pESmVjRVhpd01KSTdrUktCTDJOVnFhSQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T20:55:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "“私的訓練”主催者側から金銭「数百万円」要求 陸自隊員家族が防衛省側に伝える - テレ朝NEWS",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mOWNVQU5VblFsS2hhemk5cFZLMnRRMWlQOTFnZ3VqdGdxZGxUQ3h6dnkwRXNLd2ZGZ3gwejhrVVA3LXQ0NXhzTmJFaVpWaWdxbVpoaC1jenYxT1FVaFBtMDNjZEtPdlFjZnVOM1ZNTFVfdEk?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -408,27 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50OGFTUlJRSmVSNUdSQmIyQWMtTlhOc1VwOFlITTd0TFZYYmVVM1RSVmNMNkZKQWZZWGxDaHhlRjhQLTJ6WTBjNkJndUJ1ZHh2cDgwLTFyTjl1eFU?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T19:13:37+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊の陸士長 現金を盗んだか - テレ朝NEWS",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE12NXJWeGRJbC1CUU1hZmRlaWg2R19UTkt5UUlvb3JaQ2hsa3VscU5JYWdyRVJKbjExT2lfZkYxNlJod2RHLUlmSUw5LTkzMjZYZllvU3lIaDd0VlA4UXJpellMN1VaQjRyOWx1WmcwVFNKQQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T19:11:56+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊の陸士長 現金を盗んだか – Quebee キュエビー - QAB 琉球朝日放送",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuSFRNc0xwdjJNTVNtYlhnZGlvd0Q5emg0d0xNYUR1c1ljNXpEUGwtMy1SZDJlRzZOZlhXaFNHM0xLaktudDZVOFJKVXUybDdtWml5dlNxZ2w?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T19:11:56+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "“私的な訓練” 報告体制のずさんさに高市総理が苦言「防衛省で反省し改善を」陸自の一部部隊では「格闘技イベで死亡」と回答するよう通知する内部文書も - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5GYlNfcEpTZEtZQ01lLUJsU3pUWVByWS1tVzFLMG9ZZGdjYkZwdWp0Wjl3LWJzdHNIclhla2p5N3lVVjJ4V0JOTFM2UHl6alpwS29BSkVlT2Zxa05tczFmaklCRndVWEdQanc3bGx2UUxjZFpj?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T19:04:21+09:00",
      "cat": "gov"
     }
    ]
@@ -623,8 +623,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-16T23:57:53+09:00",
+   "updated_at": "2026-12-17T00:40:51+09:00",
    "items": [
+    {
+     "title": "イラン当局は、封鎖が続く場合、米国の軍艦に対する先制攻撃を行うと警告した。 - Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa2ZmZXVFdEsxbFBXbDVNdGVwRWd0dTBGSXB4enJwQVk0dFllLS00cXFPODZLZlZ3MkxXWUxmYkNCWTdQVHdmWVlfQ0htSXRaZ3lvYWZSWmZiV09hUXltUEo3Q0xoR2pqTE5sNkxRQUVfM1N0TUhEcFhaQ2xPZlpYMXlGdXRsRWZGUGFuV1Z1ZXFtazU0VjVIMU5aY0NHX1VDQXc?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-17T00:40:51+09:00",
+     "cat": "military"
+    },
     {
      "title": "ホテル火災 客救助の米兵に感謝状 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05dTNzMTdsMWtTM2tnNUNqYVkxaHctLWhZMURsSDVSOHRsRkVFa3pMUXRRRjFyV2hUcmNkN2RZOXlEVVlGdTYtcEdGUXJyNHhL?oc=5",
@@ -694,6 +701,13 @@
      "source": "GN:米軍",
      "dt": "2026-12-16T18:45:36+09:00",
      "cat": "military"
+    },
+    {
+     "title": "Lockheed and three rivals win contracts after drone laser tests - The Defence Blog",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOXFIRHZ3UG1xSkNBZnZ4dzZ2bmFNUmZiVzdja0lTdTNNMVVLVkV4SFNLazdBTG1uT1UzS29KemRMM0hOQVRHbjVxQmpPSnhtTW5jYm5wMDBfT0dXdTBFLUJFY2pMS0hPOFlWd0pPaUxpVTQwQ216eXNWYnNjWHdXTzhoLW5ta2lPSW9JeEZaTmRIVjDSAZgBQVVfeXFMT3lrWkFhWVQ3YThtSm1HaHBKNTdTUGgwUHRvTGpCaUVpa09rQmphRFhVV01OWXV1Mmdqa1B0Uy1UNVd2MGFGdGp0U3RVNVJNd0tfZ2RfT3NsbTA2b3NubXNXTWR1Y0YtYzhRa29ZZ0x2RTl3SmRIcVFCVWZhS3UxYjM2Qm4welNLOWJfUE5uT294RF9IWGpGVW0?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-16T18:29:33+09:00",
+     "cat": "contracts"
     },
     {
      "title": "米軍岩国基地の騒音区域縮小巡り市議会で説明 防衛省が12月21日 - 中国新聞デジタル",
@@ -817,20 +831,6 @@
     {
      "title": "米軍、グアンタナモで演習計画 キューバに圧力強化（共同通信） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TWWlSU3NMcEV4TkV1aUN6N05ma0xlSEFlb3RkQ0pfUEtldTRjYWY4T2g5ZE82TWdjY0NvaTVnU29HX1hEZnBuRXpnV2dVaVNSek1hZzdvZW5NM0g1UEpkUjdNNHVudVp5VU5wblZNOXlHbTFsdGZ5Ry1LNWxoLUE?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-16T14:54:08+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍、グアンタナモで演習計画 - 中国新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ES2JiZFp3dklDVkRtZGw0N1JXVFpnSWxPbzl1M0lONkcyZmFEbk4zbVRlMy1kT05ESGNsQjUtY28wSkFaSkhHempveV9YZnZ1bUpwcEMxWHd4QQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-16T14:54:08+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "【写真】米軍、グアンタナモで演習計画 キューバに圧力強化 - 南日本新聞",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzSDc2Wnh1Qk9Ka2s4MmRrckZWUUlONElDSTZ2MnMyY2p6WWo0QWZVbktBTnVZSnBKaUNzV0dUdFVGM3NWMEZMaGMwOU5uRzVEU2t3MDloNURobldwRU5fZ2V4eExoU2JY?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-16T14:54:08+09:00",
      "cat": "military"
