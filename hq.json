@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-16T19:40:02.287272+09:00",
+ "generated_at": "2026-12-16T19:50:01.651244+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-16T17:09:02.169000+09:00",
+   "updated_at": "2026-12-16T19:37:40+09:00",
    "items": [
+    {
+     "title": "Zelenskyy says he would be willing to step down if Russia ends the war",
+     "link": "https://www.defensenews.com/global/europe/2026/12/16/zelenskyy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war/",
+     "source": "Defense News",
+     "dt": "2026-12-16T19:37:40+09:00",
+     "cat": "defense"
+    },
     {
      "title": "M 4.6 - 3 km E of Kimbe, Papua New Guinea",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hu",
@@ -207,13 +214,6 @@
      "source": "CISA Advisories",
      "dt": "2026-12-15T21:00:00+09:00",
      "cat": "cyber"
-    },
-    {
-     "title": "Massive search operation after mine explosion in West Bengal",
-     "link": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "dt": "2026-12-15T20:15:07+09:00",
-     "cat": "incident"
     }
    ]
   },
@@ -1124,8 +1124,15 @@
   },
   "kokunai": {
    "label": "国内重大事件",
-   "updated_at": "2026-12-15T19:27:00+09:00",
+   "updated_at": "2026-12-16T19:24:00+09:00",
    "items": [
+    {
+     "title": "山口市の空き家に放火し全焼させた疑いで無職の女（75）を逮捕～女は容疑を認める - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdzIxbjV2VXp6NlNQNXE2QlZGM1dzWFlUMGZoU09TeHgxZ0prc25tVzUzRXhTVHYwNEh2N0dwX1VpZnprdFdHMW43b2h4NlhUbW53ZV9QdTlseHU5anNGSWFMb0ZieXNwTzJ0Wml2Q2dqU2FXY3BFUm5lZjZCa3BhbUtpd20wUjQ?oc=5",
+     "source": "日テレNEWS NNN",
+     "dt": "2026-12-16T19:24:00+09:00",
+     "cat": "arson"
+    },
     {
      "title": "「煙が上がっている」京都市のショッピングセンターで客と従業員が一時避難 - au Webポータル",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXWVpDcXRCT2FuQ09YMm9HZmFOd1FjYmhkcFZLbllfVGp3MERPWWp6SnVpVWNjS1N0Tm9NU2xXaG9HS095UWowc2VSYTZ1MDlHQ2Z1dW54TVFTRHV5UG00b0Z4VGppckM2TWtrQ1lR?oc=5",
@@ -1328,13 +1335,6 @@
      "source": "選挙ドットコム",
      "dt": "2026-10-31T16:00:00+09:00",
      "cat": "station"
-    },
-    {
-     "title": "路上で２０代女性刺される 刺した男は逃走中 北九州市小倉北区旦過駅近く 殺人未遂事件として警察が逃げた男の行方を捜査 福岡 - 福岡TNCニュース",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBNcnhBYVdyTGFMVml5SHpvUnlhN3F3QVNTS2JwSk1hVjBjbnMyd3VGZUpFay1McWlBZVAxQ0Y2VGxyRG8yTUFvSW8tODBxVS1yVTdxTzZ0Z01HYWlaWFpqNlktaw?oc=5",
-     "source": "福岡TNCニュース",
-     "dt": "2026-10-25T16:00:00+09:00",
-     "cat": "fleeing"
     }
    ]
   }
