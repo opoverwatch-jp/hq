@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-17T00:40:01.758586+09:00",
+ "generated_at": "2026-12-17T01:10:02.267514+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-16T20:51:36.872000+09:00",
+   "updated_at": "2026-12-17T00:52:53+09:00",
    "items": [
+    {
+     "title": "Erdogan says Turkey in talks with Indonesia, Russia over offloading S-400",
+     "link": "https://www.defensenews.com/pentagon/2026/12/16/erdogan-says-turkey-in-talks-with-indonesia-russia-over-offloading-s-400/",
+     "source": "Defense News",
+     "dt": "2026-12-17T00:52:53+09:00",
+     "cat": "defense"
+    },
     {
      "title": "M 4.9 - 27 km E of Marihatag, Philippines",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6iq",
@@ -207,20 +214,20 @@
      "source": "The Hacker News",
      "dt": "2026-12-16T01:22:43+09:00",
      "cat": "cyber"
-    },
-    {
-     "title": "South Korea considers new military command amid wartime control talks with US",
-     "link": "https://www.defensenews.com/pentagon/2026/12/15/south-korea-considers-new-military-command-amid-wartime-control-talks-with-us/",
-     "source": "Defense News",
-     "dt": "2026-12-16T01:12:29+09:00",
-     "cat": "defense"
     }
    ]
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-16T22:55:00+09:00",
+   "updated_at": "2026-12-16T23:54:55+09:00",
    "items": [
+    {
+     "title": "「訓練参加を漏らした」と死亡3尉に金銭要求 企画したOBら 防衛省、経緯調査 - 産経ニュース",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94N3NXN3UwVjFaVm56Wmc2S3otaU56RjU3NW1fUVZIVmlyOE82YzUwdkZkUi1Nc0drcFdjQ05SOWdKajFGT0tOVE9CVkpsTEo4RDlvNWVpdTU4cVZZamFoTnNUZkRkVlhfV3BXbzBuU0dyeWtsQ3c?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T23:54:55+09:00",
+     "cat": "gov"
+    },
     {
      "title": "「けがは自己責任」指導役が同意書求めたか “私的な訓練”で男性自衛官死亡事件 訓練の後に歩けなくなり車で松本駐屯地まで運ばれた可能性【長野】（2026年12月16日掲載） - 日テレNEWS NNN",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV2JRMGxTbTF6cWhtLUdkN2N5VUVFUjhNSzlTWTRSR1I0NWhOaDBEdkhuQlpZMVFQMkFSeWl2QjBUSkdzbHBoU2g0eUh3ZUx1a1RJTEdDejFBZGt5UWc5UTNnLXlqbC12VDBITXBnVlFfa25SMl9wd1Q1RlpVYzdxenhqQ0JEVG8?oc=5",
@@ -404,6 +411,13 @@
      "cat": "gov"
     },
     {
+     "title": "防衛省と自衛隊、真剣に向き合わずと中谷氏 - 下野新聞社",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81anNPZUZFZmxyckFGbDRiUTlUZkhmcmdEZ0FiWXpTRUFQMXhUaGh4N3Jvay1YX3BsYmNRZVpmRnRKamE5ZnZ3eFVJS18yNUVZbFRMUm5YcTAzc3M?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-16T18:47:42+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "防衛省と自衛隊、真剣に向き合わずと中谷氏 - 沖縄タイムス社",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHc1Q2ekZjNFBRc3V0UklEMWVpVW4wSUFacHZ5bFRVYXRDdG0zajZTZTJSZ24yblhWLV9OQWpGR01SZDNCdUx2V3ZkZG1BcmU3d0EtRVJVQ1lrdVFMaGc?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -415,20 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xNjFiWGhtY253NTF4WTVXREttVEJ1NWlWMnJ6M21tNG5yeWQxTXlTUkpzalJXRG1TQndvZEViVUlIM0ZrODV6V2Exbw?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-16T18:47:42+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "防衛省と自衛隊、真剣に向き合わずと中谷氏 - 京都新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5aZ0t3bW00RThlZHViT25XUERoTVR5M0xYLTY0U2tvcDMyNUNRcFlxb3RVekdVUW14MUZwUTVDdjdRZHhLbW05dnVIQld3d0ZrQnc1QnlRYmY?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T18:47:42+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "鹿児島・さつま町の弾薬庫整備で防衛省が住民説明会 約230人が参加も質疑応答は非公開 町長は「完全に不安が払拭されたかはなかなか難しい」 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92ME9Zd0VESUExa3FnVWE1bEl3eS1qSG9kV0sxc1VEWVNrR2R4MU0tVHZNRlJPTktTQkRfaHZ1bjdGZ3dEcDhhalJvaE1BZ2FFOEpXTWljZUJrNHBPWE8tZ2JRbVJwUDZmUVJYd1FWUlFrR2dvRlN2R1Nfd3lJaU0?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-16T18:41:01+09:00",
      "cat": "gov"
     }
    ]
@@ -703,6 +703,13 @@
      "cat": "military"
     },
     {
+     "title": "米軍、キューバの基地に数百人増派も - Excite エキサイト",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hZlFRM2NrRXBVY21QTTYzZFVGZl9lWmExZVhXYW1MTHlKbWc1ZjhMc0lQQmZFMF8xc2V6YUFQTDZZSmRub1VqNUxMeTNpdHV6TTZ1MXpSY1ZfM0RsajFj?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T17:45:00+09:00",
+     "cat": "military"
+    },
+    {
      "title": "米軍、キューバの基地に数百人増派も - 時事通信ニュース",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZdURnRlhzMkFGR3E3eTdiTGZPZm1KZzBETjFaWUZXbFpSLW53OXh5RkxsVWVkcnVIX25QWE12U3lCVWcxc1hhdUtrdFZoVnMwbUZoYw?oc=5",
      "source": "GN:米軍",
@@ -827,32 +834,25 @@
      "source": "GN:米軍",
      "dt": "2026-12-16T13:22:00+09:00",
      "cat": "military"
-    },
-    {
-     "title": "General Atomics bets $600 million of its own money to restart Reaper fleet production",
-     "link": "https://www.defenseone.com/business/2026/12/general-atomics-bets-600-million-its-own-money-restart-reaper-fleet-production/417816/",
-     "source": "Defense One",
-     "dt": "2026-12-16T12:58:03+09:00",
-     "cat": "military"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-16T23:00:00+09:00",
+   "updated_at": "2026-12-17T01:04:08+09:00",
    "items": [
+    {
+     "title": "震源・震度に関する情報",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261216160408_0_VXSE53_270000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-17T01:04:08+09:00",
+     "cat": "jma"
+    },
     {
      "title": "降灰予報（定時）",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261216140031_0_VFVO53_010000.xml",
      "source": "気象庁",
      "dt": "2026-12-16T23:00:00+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "震源・震度に関する情報",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261216091745_0_VXSE53_010000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-16T18:17:45+09:00",
      "cat": "jma"
     },
     {
