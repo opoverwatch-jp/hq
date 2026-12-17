@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-18T02:30:03.105238+09:00",
+ "generated_at": "2026-12-18T03:00:03.205458+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-18T01:59:43+09:00",
+   "updated_at": "2026-12-18T02:40:31+09:00",
    "items": [
+    {
+     "title": "Congress passes sweeping veterans benefits bill",
+     "link": "https://www.defensenews.com/video/2026/12/17/congress-passes-sweeping-veterans-benefits-bill/",
+     "source": "Defense News",
+     "dt": "2026-12-18T02:40:31+09:00",
+     "cat": "defense"
+    },
     {
      "title": "US House rejects defense policy bill, raising concern it may fail for the first time",
      "link": "https://www.defensenews.com/news/pentagon-congress/2026/12/17/us-house-rejects-defense-policy-bill-raising-concern-it-may-fail-for-the-first-time/",
@@ -207,13 +214,6 @@
      "source": "The Hacker News",
      "dt": "2026-12-17T03:49:03+09:00",
      "cat": "cyber"
-    },
-    {
-     "title": "Army sends crewless cargo ship on 90-day logistics trial",
-     "link": "https://www.defensenews.com/industry/techwatch/2026/12/16/army-sends-crewless-cargo-ship-on-90-day-logistics-trial/",
-     "source": "Defense News",
-     "dt": "2026-12-17T03:19:22+09:00",
-     "cat": "defense"
     }
    ]
   },
