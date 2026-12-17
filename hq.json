@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T20:40:01.968415+09:00",
+ "generated_at": "2026-12-17T21:10:01.914516+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,22 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-17T20:00:00+09:00",
+   "updated_at": "2026-12-17T20:52:24+09:00",
    "items": [
+    {
+     "title": "自衛隊スパイ事件（ボガチョンコフ事件） …：防衛省・自衛隊の不祥事 写真特集：時事ドットコム - 時事ドットコム",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoV3J6enlVUW5tS3gyODlWQ2JnRzdLcnphTDdMOFpFd2RBZ08zZGZWX0RlQWFxay1uSmM3ejk2cDFDMVc5cnJfRGlBbXBoR1o4bUlyQ29MYkpWai1Qdnk5bE8zNWlpeEFDWFpGbm1n?oc=5",
+     "source": "GN:防衛研究所",
+     "dt": "2026-12-17T20:52:24+09:00",
+     "cat": "rd"
+    },
+    {
+     "title": "自衛隊「私的訓練」で３尉死亡 長野県の山…：防衛省・自衛隊の不祥事 写真特集：時事ドットコム - 時事ドットコム",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95b3E1cHkzdldtNmE1OGJNbHJRMzc4TTRTZ1NYektEQjYzX1JwcDZHRFc2ZmZwUzZmNzNKVVFsSDg1QTNqbzk2WVhjSkJuZ29SVDQ5WV9hNGVLVjJzQjhrdExiNkpZeG1POXZudl9n?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T20:51:40+09:00",
+     "cat": "gov"
+    },
     {
      "title": "【社説】自衛官ら5人逮捕 警察、防衛監察、国会で重層的な解明を - 朝日新聞",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KUTRScTVWMUJzeVIzdlZVbTQyeGpKRWJKWVRyXzN0cG5EaEsyNWhCNEVqSGhrSHV2dHoxLVZZOFVRWFpzSFlZZmRXcmxZZVRUbXo0dFlfRGlrMnJPR1pXQ0VDWENTbnM?oc=5",
@@ -275,6 +289,13 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObm9GQUdROV82QXdUT2lTSS1NQkV5eEp5Nk1SLWJ1N2FvYzFNbTZ3Ynp3U2JMYUwybzVmblY0aWVLVVBaS1RhQWxsZVZYVHFta2JTWEwwVWppSFJ1SWF4bjJoOWFSQ3NJVmJuTmYtYkhYNGF0U0U2VWpWMHVvMWxvbjlncTNZaG5QM3F2aUJB?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T19:03:16+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸上自衛隊3尉死亡事件 5人逮捕 傷害容疑 OB・現役 集団暴行疑い - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBoVmtKeW5TQ0ZJU3NCbTBWanQ1WHJzdlIwNjNHNkZyZDRGX0NnUENwQVFlQVJscVJBRlR0LVlUbHVCazRyWEF3S2Y5Yw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T18:42:40+09:00",
      "cat": "gov"
     },
     {
@@ -408,27 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ud2tWS1lib1FDb1NyTE1vQmkzQUs5V3NyWDNtSzhCNVBiamJqWDV1UWk2TzhEbWZEd3pITm1vbktmZTIxalNhdHBraTFXUTF2cjU3ZDVRMk8yRWtRS0lsM3VINGFJWDVBNHRnME9qV0s3QWxjSnRfYm1xVjVEU28?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T16:49:13+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「罪は罪として受けなければ」私的訓練・現役自衛隊員など5人逮捕…新井比呂司容疑者（34）の母親「よく自衛隊の施設ではない埼玉県東松山市で訓練していた…」 | SBC NEWS | 長野のニュース | SBC信越放送 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Wd04xUjk1X09OdDJ2YlZVeFI2NU5Db05fSl94aFplVnpfOE9MNXFRb3F1RzQyWjJ6MFhud18tR2lWc2xMMXJDM3c5bHp5d3I3a0ZHUVBjUnNGZw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T16:48:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「罪は罪として受けなければ」私的訓練・現役自衛隊員など5人逮捕…新井比呂司容疑者（34）の母親「よく自衛隊の施設ではない埼玉県東松山市で訓練していた…」 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1SMWJUOTB3STdTZldrLUpadjZPeEYwR2M4M0RNcXRhOUxlUEhZMGk4UDhfYlpfN2VDaElJSGk2bDFRWXptdV8tUUJCZUQ2ZkRTY0ZHSEZSdw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T16:48:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "容疑者2人の顔写真入手》「不義理で危ないやつ」「あいつはやばい人です」知人が証言する“私的訓練”の阿部亮容疑者（35）の素性、“裏切り”で作った“訓練チーム”とは（NEWSポストセブン - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaellFX25qelZ4YmlrMWRJaXVnZTBVVGNMenV4TC11Zk9wR3N6NW40cnhBMFBXVkJ2T1hQSm9ENXpGTTVObkJsdXNwTXZ3REJhcVF1S08tNHlKcjhDa3dsQzFSM1dQZTZSdlBUY2hNYzdWQkk5QVJXZXk4SGlycU0?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T16:45:00+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,29 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-17T20:00:00+09:00",
+   "updated_at": "2026-12-17T20:25:00+09:00",
    "items": [
+    {
+     "title": "14億円弱回収困難に 米軍関係取引の青森県内業者｜経済・産業｜青森ニュース｜Web東奥 - 東奥日報社",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tNlE2Vk1sM2w5dDItZEEwVmJFbVRMaHZEb25sRGwyWUhUQXAzbHFzQmY1NnZrbFYzTFNuaWlNTlVqNHoyUzNSN1h4dm0tWWtDQ1NOVkNwczI?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-17T20:25:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "14億円弱回収困難に 米軍関係取引の青森県内業者 - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBNT2hMOTdJclZDWDQ5UHJoc1JIZFZqM3VwT0lxWllQQy02RDRQNkZyZDJKUTBJS2dSOFI1SzNPOUVCZnBVQzB0bHFMNA?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-17T20:25:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "14億円弱回収困難に　米軍関係取引の青森県内業者 - ｄメニューニュース",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAyZzg1ajNUSi0tcG1HMXJvRWExenlReUVDUFBEVWZzYk9RSENtSjNqdDFUMHFSdFJOQXBYM0pISHRRbnVMM1JCNWpBYXBqNUJlRGRYN19yeVRkS0Ytd0xzbE05VVJleHFDWTB6LVlOeklqYXh0THZCZS1Ib9IBgAFBVV95cUxOVEVhRFgzSUV2bmFvRmd2RE1MLVBHeThuSkpkSkR3OER5Q1VOOU80dEp1dWwxME0wTTUwMlZtTWhqblV0MU51S3pzX1lURUIxWWhoUVladHJtbVllN055RFpQZ1F4djN4REhnb3doOThXelNMck04NUl5SjJqNHZReQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-17T20:25:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "F22戦闘機が緊急着陸 米軍嘉手納基地 滑走路一時閉鎖 岩国所属のF35B戦闘機4機も飛来 - 沖縄タイムス社",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ydlBDNV9rXzJ0Q0M5SXZEbndSbXlwRDJuTURmMnV3UDBHbkctTHJlMTlEZjFodVdkSVFUUDdqUlRRcldLd2NKOFNkdG9CVmkzeE5YbmttOENWemwxRkE?oc=5",
@@ -840,27 +861,6 @@
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVzhtUWhMbU8yMHJrMjdJZDhMVy1SOTRZd2dsejdiaG1ZVHNmWHRkRERkeVdCX0VCWUdocHc2eTlRVjBtemJxWlBMR2t1ZlVtMF8tWVJPbWpKQjhFNV9UWFRGXzhEZVNHZTczTUd4eTZybWtRVW5FRHNZWk12bHF1VWZobE1ieVdxZW0tYzJfcmZneGY4NHBGcnI2Y0pscDRHSHZaRC1YOA?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-16T23:46:37+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "イラン、米軍基地への報復を警告―「遠近を問わずどの国でも」 - 財経新聞",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44V2tMMlNEUU5aSVZnSmUzRWM4aEotdXhqUzhFMFA1V0gybmJJSFlCeUY2a0xUWFh3UUM2bHFoTTlJVTNsbEZMX0F3MDRKQzhMcGQxdGVKMTcydE9xREl4OWoyc9IBaEFVX3lxTE9HY0VjV1lRRmJIUUdVbWZxZG5BMTdlQVRMeDBxSWJfdE9aZDVKNjFRaEo5ZDFScHVZUWVYbjN1dUh1eGdIZ0poeG9TWDhDeWk3TjlHVHhxUzdZaWdCaE1oOVNGRl9QelhU?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-16T23:43:20+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "US Army receives single 300-kilowatt Valkyrie laser weapon - Interesting Engineering",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZTBDMmxBWWh1eTZqX0hLM0ZfN0hKMEJNWVVmbDhrODJuWkNEbzdWX00yRG5QX0VWMXpLcTIybTUtXzNnclJjMXF2NmZsVXVoNUtuNmZWaDkwWkh6eUpfQWVTQm9GYTB4bmpZVTdfVjd2dHpaZnlvbmpaNWNEbEhYdFppRUhXZ0Nz?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-16T22:31:00+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "宿泊客救助の米兵に感謝状、沖縄 8月のホテル火災で - au Webポータル",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81OW1KTXRYYlZlbUJtcEg5U2s3WHVRQkpDeVVGSWU2cFNzcWhsbWRXUmR1bF9qT3hJM1hiMnp0Wk5SYk14TWRoNU9pUDlkejZlVnlpb282WWtwVGQ4Zm1kU1NvZV93LUZLSVIwY2pB?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-16T21:25:57+09:00",
      "cat": "military"
     }
    ]
