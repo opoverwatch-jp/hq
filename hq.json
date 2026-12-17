@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T16:40:02.381030+09:00",
+ "generated_at": "2026-12-17T16:50:01.985501+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -867,13 +867,13 @@
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-17T14:48:54+09:00",
+   "updated_at": "2026-12-17T16:38:11+09:00",
    "items": [
     {
      "title": "震源・震度に関する情報",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261217054855_0_VXSE53_010000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261217073811_0_VXSE53_270000.xml",
      "source": "気象庁",
-     "dt": "2026-12-17T14:48:54+09:00",
+     "dt": "2026-12-17T16:38:11+09:00",
      "cat": "jma"
     },
     {
