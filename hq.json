@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-18T07:40:02.098675+09:00",
+ "generated_at": "2026-12-18T08:00:03.063472+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-18T05:45:09+09:00",
+   "updated_at": "2026-12-18T07:49:09+09:00",
    "items": [
+    {
+     "title": "GOP senator slams Kushner, Witkoff for refusing to say Russia invaded Ukraine",
+     "link": "https://www.defensenews.com/news/pentagon-congress/2026/12/17/gop-senator-slams-kushner-witkoff-for-refusing-to-say-russia-invaded-ukraine/",
+     "source": "Defense News",
+     "dt": "2026-12-18T07:49:09+09:00",
+     "cat": "defense"
+    },
     {
      "title": "Senator says Army chief’s nomination held due to lack of confidence in Hegseth",
      "link": "https://www.defensenews.com/video/2026/12/17/senator-says-army-chiefs-nomination-held-due-to-lack-of-confidence-in-hegseth/",
@@ -207,13 +214,6 @@
      "source": "Defense News",
      "dt": "2026-12-17T10:20:54+09:00",
      "cat": "defense"
-    },
-    {
-     "title": "M 4.9 - 55 km ENE of Ossora, Russia",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6nv",
-     "source": "USGS",
-     "dt": "2026-12-17T08:36:59.391000+09:00",
-     "cat": "quake"
     }
    ]
   },
