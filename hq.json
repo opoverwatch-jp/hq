@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T22:50:02.405381+09:00",
+ "generated_at": "2026-12-17T23:10:02.350382+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-17T21:39:42+09:00",
+   "updated_at": "2026-12-17T21:42:17+09:00",
    "items": [
+    {
+     "title": "死亡の隊員は会話ができない状態で弘前市内の病院に その日のうちに死亡確認 青森県警が病院到着時には阿部容疑者が同行 “私的訓練”に参加の陸上自衛隊員が死亡の事件で現役隊員ら5人逮捕 合同捜査班は傷害致死の疑い視野に調べ進める（ＡＴＶ青森テレビ） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPWnU5bzdqVm00TzZBdHVpUExBZjdpbXFEZEh3VDVTd253dlV4T2c2UTlFcEJ4RGRUZGpfaHhkZU5lZHZfd0oySmpBdXpkalQ5SVR5RnRPWGI1eElHRnZqcGlvZGZ4T091RnNaZ2JTa2cxSTJmZHJTZWw4Q2F0UlU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T21:42:17+09:00",
+     "cat": "gov"
+    },
     {
      "title": "原潜導入の可否は来年に結論、日本が欲しいのは抑止力なのか原潜なのか - 航空万能論GF",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://grandfleet.info/japan-related/decision-on-nuclear-powered-submarines-due-next-year-does-japan-want-deterrence-or-nuclear-subs/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0cJCj8kTLKjALC9Xi0WoPL",
@@ -422,13 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jR2hKY1RERFh1X0JKSk9Qd0lhcFVJN0lCMjE1bTRDNTRGRHdYdnBQaC13UUJiYWZCeVJMMkJfUlZwV3ExV3JNa2xmU1VkNUE0bk1hX1gtT2JEUGlpSHRnMVR3NG9aNzR4RzJ1NGVySWwxVGxfOGNlYUZLUlVPcE0?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T18:35:28+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛官“リンチ死”５人逮捕〉「タトゥーもしていた」「訓練で“強くなる”とうたっていたなら詐欺」特殊部隊元トップが知る主犯格の35歳元自衛官…被害者を脅し数百万円を要求か（集英社オンライン - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JSl9sanRSWndDWlJZOTc5a1RzWkZQRVZsSjI5akJYM2JseXVCckJXZk1KNURDckI0TVB5djJwRUxtMGd1dGNpQTNoVHplV2Uyd1F0S2pWY3p6eUF2SU9nWENmdXQxVlpRQ1FqR0NQQ2ZBd2laUXdOQjVMQW1QYmc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T18:30:30+09:00",
      "cat": "gov"
     }
    ]
@@ -857,23 +857,23 @@
      "cat": "military"
     },
     {
-     "title": "US breaks cover with Elite 8 defence revolution - Army Technology",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM19GdjREaWVaMUxLWDRhRzVjTDM4ZFQtT00xdDNSbXY3MFRaaWdCU0c2Y2VpcTYyeDk4SVZTNElQbXB1eDlrMFNtVmQ1bVZ2cTVhZzV2ZHlybG1Oc0h6VWNYdmlCdkRReUhrZVRZVzQzNEVrVW0wUFZ0NUQ3NW5Eb01RdlJybzEtYlJuVngzTkRBN0k?oc=5",
+     "title": "Army Announces Contract Award to Support Next Generation Command and Control Deployment and Scaling - Army.mil",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XWG9BNHhtSnNFUFFsRW80Qy1FSTRSamdDenhRNGdSZVIyRnhNM3Q1MlRQWGZKcXU2WjNXeGdWRTNoSjFzeTZjbG5oZ9IB1gFBVV95cUxQWm1kd2M4OTRmREhXS0FoaXdHc1IxQ0RvRW9XalZOaWRKdGZERjV4Rnpwb1VXdGJaZ2I1YlZJSEprRFZ2RG9sWDdqbGxNdjJVSnl3V0N3RWRIOXgtaDktZlhhazdCTFNnaERDQU5SMzFZTE9lN1pkMmI5RmNpN1ZwazlVclk2UEUxdkotS0htaEV1dURsRm5qSFp1SjFNM2Z3aU5ZV3dKdWJUOG5STlgza2I2a2M4a3lQY2c0bFJoTUxNSFFQSXJLOTZrQ2ZYNTE3TkxmMVh3?oc=5",
      "source": "GN:DoD Contracts",
-     "dt": "2026-12-17T04:07:39+09:00",
+     "dt": "2026-12-17T04:37:49+09:00",
      "cat": "contracts"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-17T20:00:00+09:00",
+   "updated_at": "2026-12-17T23:00:00+09:00",
    "items": [
     {
      "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261217110030_0_VFVO53_010000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261217140031_0_VFVO53_010000.xml",
      "source": "気象庁",
-     "dt": "2026-12-17T20:00:00+09:00",
+     "dt": "2026-12-17T23:00:00+09:00",
      "cat": "jma"
     },
     {
