@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T09:40:01.804242+09:00",
+ "generated_at": "2026-12-17T10:10:01.665075+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,29 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-17T09:00:00+09:00",
+   "updated_at": "2026-12-17T09:25:49+09:00",
    "items": [
+    {
+     "title": "【速報】自衛官ら5人を傷害の疑いで逮捕 \"私的な訓練\"で20代男性自衛官死亡事件 関係先への捜索や関係者への聴取を重ねる【長野】（テレビ信州） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VbDdCUnlPcktRcVp0QUV1THB0Rmx2aFM5c3FnZ05lUVZ5RWs3czRYSHo4RW1ub0psS1N4dGtRM1FvZUFPMndKdnZEdVF2aF8xM19PZzRtYS1RcFdVbFlJOHVobkloblVlSnRNWG51UjF4cVJpX0J4aVAxemhRZVU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T09:25:49+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【ライブ】私的な訓練めぐり25歳自衛官死亡 陸上自衛隊OBと現役隊員の計5人を逮捕 長野県警が会見 傷害の疑い 集団暴行でけがをさせたか（2026年12月17日午前10時～LIVE配信） - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sSXVsWXg5QzVZelZ2OVJlMGg1MEYzMU9feTVsQ0xpa1Jla2xWMmh3RG96ck1LOWNXZnU1SThKOWZ6cmFVelp0QmtwUzd3V3hOLUQyV0kwUQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T09:13:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【ついに“逆ギレ”会見】陸自隊員死亡はなぜ小泉防衛相への報告が遅れたのか…“情報の目詰まり”招いた組織文化とは - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oTjNmZ2xhNU1hMm1BRVVqa2hCSXB5WTlXUUZUZ0w3bUF4Y2lqU055YUxQLUs4cnhzNXRuY283a3paejZIUVNiemNDb0xaRk5aeU1YZmloa0I4cllwa2dXVEJ3V2tzVTVZNXp5b2FLQl9TaWRobE5JU2dDM3hkWG8?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T09:00:33+09:00",
+     "cat": "gov"
+    },
     {
      "title": "陸自隊員死亡を「私的訓練」で済ませたら納税者への裏切りだ！自衛隊が破った“最重要な原則”とは？ - ダイヤモンド・オンライン",
      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9RNFNQNGpyWjRWUFlhSnNpNUNMS3ViTTB0eGxiUURiLXYxOUZ5N3lidDBVVmxiOVpNU2E5ZWFvdDB2YVhWNVZOU01jZmw?oc=5",
@@ -408,27 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13MXM2cmVGdzhsb1RBUkJkeGtrVWkzOGJpRkxPQ2Zqa0hSc29ZUk03RGhYRHFxSFNqT212TWFaZEI5UUJkNExESmJyMlRublAw?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T06:28:42+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【速報】自衛官ら5人を傷害の疑いで逮捕 \"私的な訓練\"で20代男性自衛官死亡事件 関係先への捜索や関係者への聴取を重ねる【長野】（2026年12月16日掲載） - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb3F0d1YyRTlSS2ZyY2hiUHRBZzQzN1Jlek1xR3RoV0VxMThQalQ1UkdQOHhvSGJUU1M4cDNYUnpiX3N3b1dyWmRya2YxSFJhVFM0a2RZSWJKSmpzdlZOTVBBVkw0Qm9JMzdIX09nZmk2ZlhYdVR5ekxYR19nYmRSdzB1eHVzazA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T06:25:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【速報】「私的訓練」で陸上自衛隊の3等陸尉死亡 「指導役」5人を傷害の疑いで逮捕へ【陸上自衛隊員死亡事件】 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zM2Nwbm5TakN3TE9HdWNQNlYyMUZoTTVybE5GeW5CQVBIUEt5d0tGMUI2X1BoN2N6cExDRWhqSkhZZjFtTzRaRmJ3VFJnUUV3X2xtMDN6Yw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T06:23:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【速報】陸自隊員が「私的な訓練」後に死亡 OBと現役隊員ら5人を逮捕へ 長野県警 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1hQXdpcU1GTmlIaUdULTRfbHFxTERROFRrVU9LeVRSVERVZGROUi11Yi00WjVzYWFKa1Fpb2ZOcmh6RWdsRTk0cVQ2dVhQblZpbHFZUHdxdw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T06:19:22+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-17T08:03:15+09:00",
+   "updated_at": "2026-12-17T09:40:48+09:00",
    "items": [
+    {
+     "title": "イランが米軍艦艇への攻撃を承認。ペルシャ湾で石油タンカー3隻が炎上。 - Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcE4yWDE5SldXSTV4azZWN0R0NEN0OWJXRDhGZmphSmd0LXlSQ0ZGOGJTQ1JQd2FiWmZxUkpTZ2doVTFlTFljanZUdGFubVVOZkVEaWNpeTNuUjdSc0hVbXRuYU1ObDlDT3g5QWd4OTd5bWRxYzNocmZ2ZDNMTXF2Njg1TFAxUDVKZW11dmZIRTE5ekQ0NHdHaQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-17T09:40:48+09:00",
+     "cat": "military"
+    },
     {
      "title": "Pentagon Awards Gentex a $145.8 Million Helmet Contract Without Competition - Howl.Link",
      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9Pd1VpWlViSEV2MHlvMW1Ga0hhQi0wdC1UR3JpTVVlamNrV1pPVFFUYWJXeHQxS2FSa1c4?oc=5",
@@ -855,13 +862,6 @@
      "source": "GN:米軍",
      "dt": "2026-12-16T17:45:00+09:00",
      "cat": "military"
-    },
-    {
-     "title": "［国会答弁］沖縄県北部やんばる地域における米軍北部訓練場跡地の廃棄物等の調査及び回収に関する質問答弁 - J ディフェンス ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5UXZrMDQxN2tQb0JPSHFOVFJtWXMxM1hSbE5pRjFqWVBTcEV5VmtFX290ckI2ejNibkJXSm0zTzI2amhWRXhmM3BTMFVaWTZBWFUteGpBWElZMmJQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-16T17:15:00+09:00",
-     "cat": "military"
     }
    ]
   },
@@ -1051,6 +1051,13 @@
      "cat": "nk"
     },
     {
+     "title": "北朝鮮、西岸沖へ短距離弾道ミサイル数発発射＝韓国軍 - Reuters",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMUExUDB4dDFuZDZqU0J6VF9rVHgtX3VGSWZtVGUzWEh4TEVvWUlIZ1pxSzhHWGVkazkyTFVHX3B0UTc3bEpGVnNBQzdxZ19GMXF4LUVBYmZWbjd0WW1iM0pBcUNJcDhEUzlCR0ozQVZmdm4zX0JUQnVfMnRkbk1PRXVMYk5JMTQ?oc=5",
+     "source": "Reuters",
+     "dt": "2026-12-16T18:44:52+09:00",
+     "cat": "nk"
+    },
+    {
      "title": "北朝鮮、西岸沖へ短距離弾道ミサイル数発発射＝韓国軍 - ｄメニューニュース",
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yVWd5Ul9ZUTYxWUpnZGhrRGpQamF0Yy0xUHI2WmxNa2MtUGc2NndMQnJSYm83RHRkSklKU29kUnVFbGRHNncycHZKanZnM1cwZ0FBTnluQ0NxS0tIMXpyX3U3LXVxWVBuZlNhUG1KeG5jNmZlMWpKbktFaENtUdIBgwFBVV95cUxQb3NKN2JlcEx2alZQZE1pd2VWc3BLTW5kNmtVV29sSjBoajl1UUhTQ0RKbWw2MVNKck1pX0M4UEVjLVBpNkRzTEZ0cjdrbWpsMTU2Vm9VMnF4Tjh0eWNVaEtnaEhZU1FBc3Z6TXVuYlEyVnlxVTBiaVRMSkl2YXoxemRHZw?oc=5",
      "source": "ｄメニューニュース",
@@ -1138,13 +1145,6 @@
      "title": "北朝鮮が弾道ミサイル発射 - 山陰中央新報デジタル",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zdEFRSnFORkVkSUdvUHR4UVg4RkZSdFlVOVpKbF9UMUdDU1dnNjdZWDFOUF9TcF9BUnh1SVBqa0phTjhtcHl0dllrRjF2Rkh3aDI2ckx4OEQzdXc?oc=5",
      "source": "山陰中央新報デジタル",
-     "dt": "2026-12-16T18:08:45+09:00",
-     "cat": "nk"
-    },
-    {
-     "title": "北朝鮮が弾道ミサイル発射 北西部・定州から黄海に - 日本海新聞",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtTWNXLWVKWG9SNnNOVnJOWmdQcURLdnpIMTJoYWQ4UFJTMnlrUUlXaHowWGFCbVdXdERqazk0Qlp6dk9rOXpVNHgxSkNocDl5?oc=5",
-     "source": "日本海新聞",
      "dt": "2026-12-16T18:08:45+09:00",
      "cat": "nk"
     }
