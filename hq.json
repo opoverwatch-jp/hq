@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-17T23:10:02.350382+09:00",
+ "generated_at": "2026-12-17T23:20:01.695669+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-17T22:00:30+09:00",
+   "updated_at": "2026-12-17T23:01:39+09:00",
    "items": [
+    {
+     "title": "Leonardo teams with Babcock to propose M-346 jet trainer for Britain",
+     "link": "https://www.defensenews.com/global/europe/2026/12/17/leonardo-teams-with-babcock-to-propose-m-346-jet-trainer-for-britain/",
+     "source": "Defense News",
+     "dt": "2026-12-17T23:01:39+09:00",
+     "cat": "defense"
+    },
     {
      "title": "Germany goes on year-end €20 billion military shopping spree: new Taurus missile and more Leopard tanks",
      "link": "https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks/",
@@ -206,13 +213,6 @@
      "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
      "source": "The Hacker News",
      "dt": "2026-12-17T00:16:11+09:00",
-     "cat": "cyber"
-    },
-    {
-     "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
-     "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
-     "source": "CISA Advisories",
-     "dt": "2026-12-16T21:00:00+09:00",
      "cat": "cyber"
     }
    ]
@@ -1288,6 +1288,13 @@
      "cat": "barricade"
     },
     {
+     "title": "【女性用トイレに侵入】“自分が勤務する中学校”のトイレから出てきたところを学校関係者が目撃し通報…アメリカ国籍の28歳職員の男を建造物侵入の現行犯で逮捕〈北海道士幌町〉 - UHB 北海道文化放送",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBDU29GVG1LZlJ1ZTE4Z3NFUUlha3dhZS1Wcml2R25QYV9rN01BcDUyajhteWpyaXQ2Y0w0VW5XekRwOU14Slhpbk9QTWJqLURKLUJHQWRSdw?oc=5",
+     "source": "UHB 北海道文化放送",
+     "dt": "2026-11-21T17:18:26+09:00",
+     "cat": "school"
+    },
+    {
      "title": "男女３人刺傷事件があった福岡市総合図書館、無差別襲撃を想定した初動対処訓練…職員が避難を呼びかけ - 読売新聞",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BN2YxZVRLTHN3NnR6MWdFM09Tc2d1dUZLMEE0WlJYeVpRTGQ0ZHZaY1JLMWxRSUFLdUhHZDBva2F5MW9EazBmX19FNkxMekU4LUlQTUxzZkdXcjBSS2RMWUFuQmdsVHRHNVk2SFlyTFBDQQ?oc=5",
      "source": "読売新聞",
@@ -1355,13 +1362,6 @@
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZdWI2aEhkMlVPSXBvTzBLSmxLWVlWVks1T2lIREkxTWVhTGNXNHZpbFhFdEFIb0ZUS1VVaW16MEgwQ0NnT2xrdTVxcUQxOVdINXUxMzlTZFBNcEdnd042dGZnUQ?oc=5",
      "source": "All About ニュース",
      "dt": "2026-07-14T16:00:00+09:00",
-     "cat": "attack"
-    },
-    {
-     "title": "駅で通り魔、トランプ氏来訪で大暴動21人逮捕…W杯の決勝を控えたニューヨークで急拡大する「治安崩壊」 - 日刊SPA!",
-     "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5UNkpEZXlQWTViSjVaR2RydUozSi1nc3dzY1Btdm9QNFBwSi1QbGV2Qnd5YmJKcFVxaHhVaVJXZTQxOVk?oc=5",
-     "source": "日刊SPA!",
-     "dt": "2026-06-13T16:00:00+09:00",
      "cat": "attack"
     }
    ]
