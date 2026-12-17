@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T09:20:02.199266+09:00",
+ "generated_at": "2026-12-17T09:40:01.804242+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-17T08:11:00+09:00",
+   "updated_at": "2026-12-17T09:00:00+09:00",
    "items": [
+    {
+     "title": "陸自隊員死亡を「私的訓練」で済ませたら納税者への裏切りだ！自衛隊が破った“最重要な原則”とは？ - ダイヤモンド・オンライン",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9RNFNQNGpyWjRWUFlhSnNpNUNMS3ViTTB0eGxiUURiLXYxOUZ5N3lidDBVVmxiOVpNU2E5ZWFvdDB2YVhWNVZOU01jZmw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T09:00:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "【中継】“私的な訓練”自衛官ら5人を傷害の疑いで逮捕 長野・松本市（2026年12月16日掲載） - 日テレNEWS NNN",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CYUV5YkJ2Z2hERXhIWlFxdklIQ1hvTFFxUGcxSmJyQXNuX2kxeml2WmZ5WFpsb25teVVFMzVlN3NZOTFxMWdsU2hXMmpOV2tIbHY5aGRtdUt4SjljbVVRY1NzemEzaGkwdFg0YXc5RE1Iejg1WWVFRVpsa1M?oc=5",
@@ -240,6 +247,27 @@
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FaFd5RmI3dEktVnVhaE1MRURibWxrMUZocHFmVFhydnlvaHI4MTFMMF9fdlR5ZEphRU5IaXppbXRKZkJ6V1lCVkp1bXd6MkNLOVFrenJpYjU?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T08:00:42+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「私的な訓練」陸自隊員死亡 現役自衛官とOBの5人を逮捕 集団で暴行か 隊員にむちや竹刀による多数の傷 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05U1RqV2NWWjA1ZXNXVG9RcjBsNjdLU1lnYWdlYjU3Q25lV0l2MGc3cXlkSkg1Mk1VeVR4VnpQdkF1TFFQdGh4SVNta0pKSnpwZWpIQlJFdGJwaEg3djNhaER6SFVYMGlnaC03RHZrVlh3VDdqQU5jNFZlb2NEb2s?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T07:52:23+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【速報】自衛隊私的訓練で、長野県警は傷害容疑で陸自ＯＢと現役隊員４人を逮捕した - 時事ドットコム",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQcUpXbENWNjlqQk1TZjZEYnNoNHZ4Rm1KcEtGVF9pMkFTYlZpVE01MkxjMUlaekJXMGdRUUZDdkkwQThkd1B0ZnZyRXpQckIyQXNYRlQyQnF4ekQ4NDBZWndCSjZOZw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T07:42:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「私的な訓練」陸上自衛隊の30代OBと30代の現役隊員2人、20代の現役隊員2人を逮捕（テレビ朝日系（ANN）） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94TndseHltY29zTXhkWWNFdTRFZ0JwbWgwb3plY3hDc1pTYy1rMlUzRm54YVd2b3lvdWlaamZLMXdoam5zVEstSWYyek5hWnVxU0dVV3NoZHpRMHNiTlpuM3ZjXzNwd3RiWWxqRWpYcGRZX1l0dTNnSXFhTDZPY0k?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T07:29:40+09:00",
      "cat": "gov"
     },
     {
@@ -397,38 +425,10 @@
      "cat": "gov"
     },
     {
-     "title": "陸自OBや隊員5人逮捕へ 松本市での「訓練」で自衛官死亡 - 信濃毎日新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WR2dJMFFSVkFjM2lveEVjaDVLUGxHOGs3NmNFM21CTFlRRm9PZ184aHlyQkFwTFdfZEpSU1R4WDR1Y3didnhDaFgyRGRNdm1KclA5R0c0OFFpZkxhLW9Gc3dtbmU4REcxS2hLMVJRaXU?oc=5",
+     "title": "【速報】陸自隊員が「私的な訓練」後に死亡 OBと現役隊員ら5人を逮捕へ 長野県警 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1hQXdpcU1GTmlIaUdULTRfbHFxTERROFRrVU9LeVRSVERVZGROUi11Yi00WjVzYWFKa1Fpb2ZOcmh6RWdsRTk0cVQ2dVhQblZpbHFZUHdxdw?oc=5",
      "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T06:14:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "F1とホンダジェットの技術を「eVTOL」投入 400km飛行を狙う異色の勝算 - Merkmal",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://merkmal-biz.jp/post/128408&ct=ga&cd=CAIyHjljMjc2OGQxODcyOGQ4ZWE6Y28uanA6amE6SlA6Ug&usg=AOvVaw1Dg19TMDUY93Naw_spKj_x",
-     "source": "GA:防衛装備庁/試作",
-     "dt": "2026-12-17T06:08:25+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "陸自3尉死亡、OBや隊員5人逮捕へ（共同通信） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CSktIcVk0d3dFQjc0VDVsMnNvUUZBVXlwNEUtNGwzLVNmSzBTME5jTmh0MWZLT1dHaWZJYU5fOTlkNko3NDFBYmRNM1d6UWcwS2loeXhjRDJmM0pjV2xfUWVPU3JNY1YtOHB0dW82dXBHaEdmRHZVN2J0MWdaTTQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T06:07:41+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "“私的訓練”死亡事件 元隊員と隊員ら５人を傷害容疑で逮捕へ - NHKニュース",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CbWhUUDdnWlV0UkprNDI1bGd3NTY5a0xCRTBkN2tRekc1OXM2ZzlhalpUeU53MkRsQTlMajZOSGR6VmItSEg4MVNmOXdrZHU1S1lOY1dBRWZURmtzUnhB?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T06:01:35+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "“口外で数百万円要求”…報告は 小泉防衛相「隠ぺいではない」野党側が国会で追及へ “逐一の情報共有されず”高市首相も苦言 “私的訓練”で自衛隊員死亡（2026年12月16日掲載） - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4SjQ5SXpyYms3ZWptZjcyNEMxT1lNWWZvZWV1VERVM082NnF3b2ZVZDNucGJmVzJOczZjakg1TjBpY1VQNE1GNFRKQnZXSGVSdG9UdzBac2tsUTYtcW15LXJiVXM3b3FTNTdiNEFKOExMSU5LQnphTWRPb3ladw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T05:55:00+09:00",
+     "dt": "2026-12-17T06:19:22+09:00",
      "cat": "gov"
     }
    ]
@@ -766,6 +766,13 @@
      "cat": "military"
     },
     {
+     "title": "宿泊客救助の米兵に感謝状、沖縄 8月のホテル火災で - NEWSjp",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13amROUll0aE5iSEdYNTFvTks1d2NodUd6RTBzd0QtNU5VYXZuOTMzckVnMEY2ak1xUkRyeVc5M1ZUTHVlbjFicnFuMWZ5Zw?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-16T21:25:57+09:00",
+     "cat": "military"
+    },
+    {
      "title": "宿泊客救助の米兵に感謝状、沖縄　8月のホテル火災で - Infoseek",
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNR2tlNFJZNVc2TGczMTFsamVjbzN0LWhWY211YWwydnNEa3FKcXp2Ni1PTWVNMkEtS0d5REEwNEhreldkOFNEYzR0VHMwWUtudS14cXNpRDJNdVVnTHBaVV9LbVJKNnM5aWI3X1VHMNIBdEFVX3lxTE0tTmYzS2xjUVIyMmhQQzdPZjBmQm42YzVNN0ItZjRGU0c4NlpqMkF0X3VrNExMSWx6cUtrZmlTemVzbU5WbEUzOWFKTmZsa0RYcEh3UTE0cWJ5TmZCcDdTR25sbFFMQXA3NHl2dG0zSlNwQWx6?oc=5",
      "source": "GN:米軍",
@@ -854,13 +861,6 @@
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5UXZrMDQxN2tQb0JPSHFOVFJtWXMxM1hSbE5pRjFqWVBTcEV5VmtFX290ckI2ejNibkJXSm0zTzI2amhWRXhmM3BTMFVaWTZBWFUteGpBWElZMmJQ?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-16T17:15:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "「米軍は受け入れない」「災害対応での米軍訓練の可能性はある」 佐賀駐屯地の“米軍”利用めぐり論戦 佐賀県知事選挙 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HQkFBY01tTExrRGZMNTktMVZ1cnpIMEZpajJ0akhkaHhBNVN3V081UDZFTFcwbEx5dVFSU2FidEtrelV5Q244ZjRXWGJCbzRPbHYwUFlWd3NrMU5QLXNpem5OZDAzUEx1bjhEc2YzeUFsSm5LMWgwaDA3bjFfTnc?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-16T16:06:24+09:00",
      "cat": "military"
     }
    ]
