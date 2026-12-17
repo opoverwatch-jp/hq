@@ -1,15 +1,29 @@
 {
- "generated_at": "2026-12-17T09:10:02.164946+09:00",
+ "generated_at": "2026-12-17T09:20:02.199266+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-17T06:13:03.171000+09:00",
+   "updated_at": "2026-12-17T08:36:59.391000+09:00",
    "items": [
+    {
+     "title": "M 4.9 - 55 km ENE of Ossora, Russia",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6nv",
+     "source": "USGS",
+     "dt": "2026-12-17T08:36:59.391000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 5.7 - Rat Islands, Aleutian Islands, Alaska",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6me",
      "source": "USGS",
      "dt": "2026-12-17T06:13:03.171000+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "M 4.6 - 58 km ENE of Ossora, Russia",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6md",
+     "source": "USGS",
+     "dt": "2026-12-17T06:05:28.205000+09:00",
      "cat": "quake"
     },
     {
@@ -199,20 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6h6",
      "source": "USGS",
      "dt": "2026-12-16T13:53:17.389000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.5 - 120 km WSW of Santiago de Cao, Peru",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6gr",
-     "source": "USGS",
-     "dt": "2026-12-16T11:43:53.043000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.5 - south of the Fiji Islands",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6gh",
-     "source": "USGS",
-     "dt": "2026-12-16T11:03:39.769000+09:00",
      "cat": "quake"
     }
    ]
