@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-17T17:40:02.196666+09:00",
+ "generated_at": "2026-12-17T17:50:02.553456+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-17T17:01:26+09:00",
+   "updated_at": "2026-12-17T17:18:47.039000+09:00",
    "items": [
+    {
+     "title": "M 5.0 - south of Africa",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rk",
+     "source": "USGS",
+     "dt": "2026-12-17T17:18:47.039000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
      "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
@@ -207,13 +214,6 @@
      "source": "The Hacker News",
      "dt": "2026-12-16T19:24:02+09:00",
      "cat": "cyber"
-    },
-    {
-     "title": "M 5.0 - 277 km SSW of Severo-Kuril’sk, Russia",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ia",
-     "source": "USGS",
-     "dt": "2026-12-16T18:47:06.959000+09:00",
-     "cat": "quake"
     }
    ]
   },
