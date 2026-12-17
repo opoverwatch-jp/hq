@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T14:10:02.382912+09:00",
+ "generated_at": "2026-12-17T14:20:02.433624+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -867,20 +867,20 @@
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-17T14:00:00+09:00",
+   "updated_at": "2026-12-17T14:14:29+09:00",
    "items": [
+    {
+     "title": "震源・震度に関する情報",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261217051429_0_VXSE53_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-17T14:14:29+09:00",
+     "cat": "jma"
+    },
     {
      "title": "降灰予報（定時）",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261217050034_0_VFVO53_010000.xml",
      "source": "気象庁",
      "dt": "2026-12-17T14:00:00+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "震源・震度に関する情報",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261217023420_0_VXSE53_270000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-17T11:34:20+09:00",
      "cat": "jma"
     },
     {
@@ -1152,8 +1152,15 @@
   },
   "kokunai": {
    "label": "国内重大事件",
-   "updated_at": "2026-12-17T09:14:00+09:00",
+   "updated_at": "2026-12-17T14:01:38+09:00",
    "items": [
+    {
+     "title": "山口市の空き家に放火し全焼させた疑いで無職の女（75）を逮捕～女は容疑を認める - TVer",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxV1RKMWc4ejNhSThxbnB2TGhjbmN0dmdyVFdWM2E0X0ZSUk9kLVlUU29SS3BLd1hWR0FYQUpCWmZuU2s0N0Vka2NjWQ?oc=5",
+     "source": "TVer",
+     "dt": "2026-12-17T14:01:38+09:00",
+     "cat": "arson"
+    },
     {
      "title": "列車内で刃物男想定、ＪＲ東海が訓練 緊急時の連携を確認 - 静岡新聞DIGITAL",
      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE42VkFCMGl1cDBWbUVmNmY5Tk0ySmZrN3lZY1kwVGVGZDkteVdvVXRuMEs0eGVWRjlxd0VWVWdubHV3aXZOY21RbDhHbjBzQQ?oc=5",
@@ -1320,6 +1327,13 @@
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZdWI2aEhkMlVPSXBvTzBLSmxLWVlWVks1T2lIREkxTWVhTGNXNHZpbFhFdEFIb0ZUS1VVaW16MEgwQ0NnT2xrdTVxcUQxOVdINXUxMzlTZFBNcEdnd042dGZnUQ?oc=5",
      "source": "All About ニュース",
      "dt": "2026-07-14T16:00:00+09:00",
+     "cat": "attack"
+    },
+    {
+     "title": "駅で通り魔、トランプ氏来訪で大暴動21人逮捕…W杯の決勝を控えたニューヨークで急拡大する「治安崩壊」 - 日刊SPA!",
+     "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5UNkpEZXlQWTViSjVaR2RydUozSi1nc3dzY1Btdm9QNFBwSi1QbGV2Qnd5YmJKcFVxaHhVaVJXZTQxOVk?oc=5",
+     "source": "日刊SPA!",
+     "dt": "2026-06-13T16:00:00+09:00",
      "cat": "attack"
     },
     {
