@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-17T15:10:02.489665+09:00",
+ "generated_at": "2026-12-17T15:20:02.107738+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-17T11:29:45+09:00",
+   "updated_at": "2026-12-17T14:16:22+09:00",
    "items": [
+    {
+     "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-17T14:16:22+09:00",
+     "cat": "cyber"
+    },
     {
      "title": "Sen. Thom Tillis says he expects defense bill debate ‘through the weekend’",
      "link": "https://www.defensenews.com/video/2026/12/16/sen-thom-tillis-says-he-expects-defense-bill-debate-through-the-weekend/",
@@ -207,13 +214,6 @@
      "source": "BBC World",
      "dt": "2026-12-16T15:09:13+09:00",
      "cat": "incident"
-    },
-    {
-     "title": "M 5.4 - 91 km SW of El Palmarcito, Mexico",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hb",
-     "source": "USGS",
-     "dt": "2026-12-16T14:59:49.675000+09:00",
-     "cat": "quake"
     }
    ]
   },
