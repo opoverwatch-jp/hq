@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T14:50:01.798370+09:00",
+ "generated_at": "2026-12-17T15:00:02.950507+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -867,13 +867,13 @@
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-17T14:37:54+09:00",
+   "updated_at": "2026-12-17T14:48:54+09:00",
    "items": [
     {
      "title": "震源・震度に関する情報",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261217053755_0_VXSE53_010000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261217054855_0_VXSE53_010000.xml",
      "source": "気象庁",
-     "dt": "2026-12-17T14:37:54+09:00",
+     "dt": "2026-12-17T14:48:54+09:00",
      "cat": "jma"
     },
     {
@@ -1159,6 +1159,13 @@
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxV1RKMWc4ejNhSThxbnB2TGhjbmN0dmdyVFdWM2E0X0ZSUk9kLVlUU29SS3BLd1hWR0FYQUpCWmZuU2s0N0Vka2NjWQ?oc=5",
      "source": "TVer",
      "dt": "2026-12-17T14:01:38+09:00",
+     "cat": "arson"
+    },
+    {
+     "title": "26人犠牲の北新地ビル放火5年 遺族ら手を合わせ「安らかに」 - 信濃毎日新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzUWZHOGwtV1RpbGxIUmQ2TEgzRDIyaUx0OVdMM2pXbW11dHU4ZHBLbUVwLXZ6eW5OU3M4bmhMeXlDU0RmQzMwTUlYNkRCV3N0c0pkRDVoa2lMcDBZdXZ1cTV5LW1CMU9wQmtJ?oc=5",
+     "source": "信濃毎日新聞デジタル",
+     "dt": "2026-12-17T10:09:46+09:00",
      "cat": "arson"
     },
     {
