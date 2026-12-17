@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-18T04:00:03.386974+09:00",
+ "generated_at": "2026-12-18T04:40:02.399891+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-18T03:45:00+09:00",
+   "updated_at": "2026-12-18T03:57:20.125000+09:00",
    "items": [
+    {
+     "title": "M 4.8 - South Sandwich Islands region",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/usd001616m",
+     "source": "USGS",
+     "dt": "2026-12-18T03:57:20.125000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "EU defense R&D fund to cover railgun, lasers and drone swarms in 2027",
      "link": "https://www.defensenews.com/global/europe/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027/",
@@ -207,13 +214,6 @@
      "source": "USGS",
      "dt": "2026-12-17T05:49:27.493000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "Hegseth’s ‘Elite 8’ to expand Pentagon ‘Drone Dominance’ program",
-     "link": "https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
-     "source": "Defense News",
-     "dt": "2026-12-17T05:10:17+09:00",
-     "cat": "defense"
     }
    ]
   },
@@ -616,8 +616,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-17T23:13:00+09:00",
+   "updated_at": "2026-12-18T04:19:46+09:00",
    "items": [
+    {
+     "title": "Defense firms can use Chinese AI for now, but new rules may loom ahead",
+     "link": "https://www.defenseone.com/business/2026/12/defense-firms-can-use-chinese-ai-now-new-rules-may-loom-ahead/417870/",
+     "source": "Defense One",
+     "dt": "2026-12-18T04:19:46+09:00",
+     "cat": "military"
+    },
     {
      "title": "プラネット・ラボス、太平洋海洋データで米海軍と契約を獲得 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fR21WMS1MVVl3cDdMZkhjSVRFUGlmeHJTVENmNzhWZzVnZG82Wndrb0FINkEwc2V4VGhxdE1iOFFya2VMeGZCUWd5QXdmaG9Tc3B3NVg0RDB0Z1FZQ3lIbzE2NkY1c3ktT1RBb3R1SXM?oc=5",
@@ -819,13 +826,6 @@
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tVFRTeHRON2ZJV1hUeXRIZWlmUEhPTnVKbTQxVHBCbUJGdE5FZFZCVGtfMVlMNmtwdFlxSFhSbUx1R0VkTHQ5OGV3ZVFkWS03MlBOc0Fn?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-17T06:00:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍向け資材調達会社「ノーブル社」破産 三沢基地取引企業に未払い 県内１６社、総額13億８千万円 - デーリー東北",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BU3lmaG82UHM1V1ZqeHBkcnVpVGlQWFR6cmV1OTBYWXBNdkZzc2hWZGVEZ1RRQ3FLM0ZsTHBHM2tzVFgxQjZJQmx4VE04OERubTQ2QTR4V3FMYXlPWldzTVdMdUpjamc?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-17T05:02:03+09:00",
      "cat": "military"
     }
    ]
