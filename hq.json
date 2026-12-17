@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T06:00:03.072685+09:00",
+ "generated_at": "2026-12-18T06:10:02.560029+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -623,8 +623,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-18T04:19:46+09:00",
+   "updated_at": "2026-12-18T05:32:11+09:00",
    "items": [
+    {
+     "title": "Inside a deceptive, global, AI-powered Russian recruiting campaign",
+     "link": "https://www.defenseone.com/threats/2026/12/inside-deceptive-global-ai-powered-russian-recruiting-campaign/417874/",
+     "source": "Defense One",
+     "dt": "2026-12-18T05:32:11+09:00",
+     "cat": "military"
+    },
     {
      "title": "Defense firms can use Chinese AI for now, but new rules may loom ahead",
      "link": "https://www.defenseone.com/business/2026/12/defense-firms-can-use-chinese-ai-now-new-rules-may-loom-ahead/417870/",
@@ -826,13 +833,6 @@
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcHVYQkdOUnhZdlZQM2ZQTl9oUF9USndJRW9qYXl0T3pUR1RYVnptbUtQLXZvTkY3ZTlGQkNsam5YRVdxRWYwdkJuWWtuY0NWbVo0bmpkZ3J1Y1RPTzlybW95VTNPWTdERFZra09BX0FzS09Wc291OUJBdm1ZczFRWWVPandaWWhZeEJzbm9iWXVSbGpjQ2J3MV9OWUdLMGlXQUJWQWtSeHBkUUNYZlNRMlNaMVptLXZFTHlXbENqRVRCY0s5d01N?oc=5",
      "source": "GN:DoD Contracts",
      "dt": "2026-12-17T06:11:21+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "Oshkosh Defense Secures $152M Marine Corps JLTV Contract - ExecutiveGov",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcmpJOWxtSkJIWm9zZ2x1WUZfcE1QamJRX0p0Y2tlbTVCSGk5S2pyZFg1TTQ2MzhBOElvQlZkcEdaVGdtb2NtNFphaW1qRHZkUkdWYXFhZ0kzQVk1S2NBY1h4WDhTR2kwckZVM0pJWEF0M01ON2ZWei1yOFJRZGdvZ3Z3NnVTeldDdmhSVkVLSXdkZw?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-17T06:09:51+09:00",
      "cat": "contracts"
     }
    ]
