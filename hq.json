@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T15:40:02.321557+09:00",
+ "generated_at": "2026-12-17T16:10:02.498267+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-17T15:17:00+09:00",
+   "updated_at": "2026-12-17T15:41:24+09:00",
    "items": [
+    {
+     "title": "自衛隊員が私的な訓練で亡くなった事件で5人が逮捕されました - やさしい朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wWk1QRlJ4QVZ6U3d0Uk5KRnZMeUFjd1luRnE2dnpaT25ZZUNhRmlQWWhCWFpyU2I2UHZRT1pVX1hqd0NKZ0FoVng0VzFrdmNVMUUtRVNjbjhaOUJhdDlnZ040RHZ0N28?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T15:41:24+09:00",
+     "cat": "gov"
+    },
     {
      "title": "【現場報告】「5人は確保された際、素直に応じていた」“私的訓練”で陸自隊員死亡 自衛隊員ら5人傷害容疑で逮捕 県警が“異例”会見「事案の重大性など勘案」 捜査の最新情報 - www.ktv.jp",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrWU5QRmZRU3ZET0NRSWVMYUljQk40ai1NZml5Yzhqbklyczl3Zl8xTlh0WEdnZEltVkQyNEx1eWRFT29LYThVNi1SWWk2R3NvUGdsZg?oc=5",
@@ -236,6 +243,13 @@
      "cat": "gov"
     },
     {
+     "title": "陸自3尉死亡「異状死と連絡」「容疑者らは知人」 警察の説明詳報 [長野県] - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PWUNaOFpleGhQTDhjOFQ5REtWbFJRRnc4STlkeFFFakhGdEFHSEVSRU9fSHhSbEhVdV9oZGNGdlpSTXpQSDJGTnlzblAxUGRvYXcyXzFSNkRhVUFQMXZ2bnpKbUk0aW8?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T15:10:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "陸上自衛隊員の死亡事件、自民党内から政府の対応に批判の声 小林政調会長「厳正に対処を」 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiSVdNNklha0t5dnQ5MzJXdU9STzNwNU9NZjZfRXNNMUkzY0tSV3FGQ2czeWdlQUhDaVlsX3loeGdNZDZ4OVJvUEdBVXFJSjY2Tl9JTEh4ZWIxRWVHUDBDWUNRSHZUTlRLY2pPZ1V0ZUxhZFhaLWpMa21TUVVCZnc?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -248,6 +262,20 @@
      "source": "GN:SUBARU",
      "dt": "2026-12-17T15:00:00+09:00",
      "cat": "corp"
+    },
+    {
+     "title": "「責任を逃れるつもりはない」 国会で小泉防衛大臣 現役自衛官の逮捕を受け - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yanVVdEotcm9jb2hvWmdtYnpUN3ZkUUVleFFneFoyMmpJRE82RHdUZFIwMGpJWno0TEdYVWtIOC1hdXZGOTdZWWtJY1hWenFCM2I4UXV3dXNCUl8zcEhQZkNoRXZpTTBWcFN0M2xoYlBTY1U?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T14:55:19+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸自3尉の私的訓練後の死亡事件、OBと現役隊員5人逮捕 <b>防衛</b>省は特別<b>防衛</b>監察へ - NOVAIST",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://novaist.jp/articles/japan-military-assault-arrests/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1mJsqEvWp_uyhTEnDHIbDi",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-17T14:53:53+09:00",
+     "cat": "alert"
     },
     {
      "title": "NEC、ホクタテ・金岡造園・明治大学と共同で単色の光と水面の反射が夜の都市公園の魅力を高める効果について研究 - PR TIMES",
@@ -282,6 +310,13 @@
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PMkRiV3lJMDg5ZUFBSlFRalM3MmIwd0lHSFRjcTRYVW03bzk1S0Etam44Xy04QWxxeFZVdWF5Q09QZ1JRSWdWd21mMWFqdHRuMWlIWHRPMUVqZm1TdGhZNHJsRXExQ1V2?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T13:14:09+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "遺族「おびただしい傷」「息子が殺されたと思っている」 スタンガンを体に押し当て、鞭と竹刀で殴打か “私的な訓練”20代の自衛官が死亡 陸自OBと現役隊員4人を傷害容疑で逮捕 死因確定せず 傷害致死容疑も視野に捜査【遺族のコメント全文】（FNNプライムオンライン） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vREh3ZzI3OVBBRHVOR0FWWEp0RzREc004VDZRY2xtSnREZVhuMTBJNS1rSS13ZDlpZDl5QTNOZjVEcnpXMFQ5M29jWmFCU1NnRjdWSndIUExROXpDSlpUdEdHa05RX2psdWMxZUtZVTdod3BvOGZtbEVzU0tid0k?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T13:01:21+09:00",
      "cat": "gov"
     },
     {
@@ -376,6 +411,13 @@
      "cat": "gov"
     },
     {
+     "title": "スウェーデン軍に「74km/hでかっ飛ばす新型戦闘艇」納入 無人でも運用できる最新型 対艦 ...",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/amp/article/trafficnews/trend/trafficnews-737613&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1JTj4kmILDTkhJiitSGGaS",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-17T12:03:37+09:00",
+     "cat": "alert"
+    },
+    {
      "title": "「スタンガンを押し当て感電」鞭や竹刀で多数回、背中を殴打か 「私的な訓練」自衛官が死亡 陸自OBと現役隊員4人を逮捕 「死因が確定していない」傷害容疑で逮捕 傷害致死容疑も視野に捜査 - NBS 長野放送",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpWndCR0lWZGdwRmhuZXM0TEQ4VFdrZjlXUVJ0UjgtcTV0ZjNQQUJXMjFjYmN3TWI1TURBSFRXQ0FPcGhEWmcxdFdaeTZfM1RNNFNPSXZMX0pPdUVkY1E?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -387,48 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pX3BOLVlmNWMydHlfMlJXUnA2OWlSREFIbF96OGVVdFFwSzA1UUowZnc1VndscU44aTltMGlUSHNiRjMyLWhwVHRsTWU0SEJXOXMwMEMzdw?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T11:54:26+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「息子の死について加害者にはきちんと責任を」現役の自衛隊員ら5人を逮捕うけ “私的訓練”で死亡した自衛隊員の遺族がコメントを発表【コメント全文】（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PbXc2TnloOXVXakIzT2VfQ2ZMeDZYRHhzOTgxc2pXUV9paUppWUdhc2JhdGRpYV94VHNpSTNIcXM2ZkloM2UwMWlQV0lqRW9zMWd4SlBDRlphSGUwRDdQWlFwUjVyeHU3bjh2OWM0LVJ6ZTRkeXAxLTJlaUQ4bGM?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T11:53:45+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "長野県の山中で陸上自衛隊の自衛官が私的な訓練に参加し死亡した事件 静岡・御殿場市の板妻駐屯地の自衛官など５人が逮捕（静岡朝日テレビ） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43QlUxRU9DTHBnTHhncHRHSTgxR2M3R3NMeXVCNG16WWZLT2lqWXNVSTFVemowbjdkVEJXZ01LNHZPY3hicEd4emhmSzVpOFE0OTJlR3JuODhBOVBmajNvWjJYaTFPcTlsT2h6Umg1Qkl3OF9saVFsUmVNRExfbG8?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T11:51:50+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "遺族「なぜ死ななければならなかたったのか」 “私的な訓練”20代の自衛官が死亡 5人の逮捕を受け…「加害者にはきちんと責任をとってもらいたい」【コメント全文】（NBS長野放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ORHlzVTRFMTllMlVGTm9hQy1WVElHTDZCQ1AyRFcxZjR0bHExN0NJdklwSXd5NUtJSkZ4ZkFacVItS2llajROa09zRjRPOERCVDdFM3BlNlpLbWlFV1ZTMUxaMnBZUmdiWVlQTEhXZjBRcXQwZHRCbWhRdHhROFE?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T11:46:01+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自･弘前駐屯地の自衛官死亡 現役自衛官ら5人を傷害の疑いで逮捕 - ABA青森朝日放送",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oR3BEel9WZ0pBNS0waTFCQ3JBazhSQkVqemJMeGVIdU5MdGRKU3hzdlhDRHVRcTNJMk1kaVFvUWRFUmd1b2Z0ZnJxcTNJT2pKQ3RLalpteGQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T11:45:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【中継】“私的な訓練”現役自衛官ら傷害容疑で5人逮捕 スタンガンも使用か（2026年12月16日掲載） - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GTFgyV0lac3dIOVRLTkNXWUhRNHVKM3lvakF1cXVKR21Ua2RISTQ3UlY3b0Y5Um5ZYUZUdjFDNXR2YkE5OHFkVGRVTXk0WENOWlBKT2JjeUp1RzNYS1k5MWJ4WGdBZE1ZSXZrdUdqVzZaSGxSeF9kYWU4X3I?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T11:43:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "スタンガン押し当てむちや竹刀で殴打か “私的訓練”死亡で現役自衛官ら5人を傷害容疑で逮捕 傷害致死も視野に捜査 長野県警 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVeXlHaFFmMXhvRXJTM1hHMGV0S3hPdDNFcDJHc09ia3J1RGlIR3B2a2k2MG9ZS0hoZWlfUWFmNmlOMXEwa0xSTmhOR0xtTE9sX3M0dkFjcm9QbU5DWjAtVV9OaUtBdGxSNVhrNUJGbkVfQnZsUW1uaVpqN1FsdGM?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T11:39:46+09:00",
      "cat": "gov"
     }
    ]
