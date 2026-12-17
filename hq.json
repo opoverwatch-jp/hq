@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T14:20:02.433624+09:00",
+ "generated_at": "2026-12-17T14:40:01.904186+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-17T13:35:12+09:00",
+   "updated_at": "2026-12-17T14:00:00+09:00",
    "items": [
+    {
+     "title": "三菱重工サーマルシステムズ、帯水層蓄熱システムで2026年度「新エネ大賞」の新エネルギー財団会長賞を受賞",
+     "link": "https://www.mhi.com/jp/news/26121702.html",
+     "source": "三菱重工",
+     "dt": "2026-12-17T14:00:00+09:00",
+     "cat": "corp"
+    },
     {
      "title": "山岳「訓練」中に幹部自衛官が死亡、自衛隊員ら逮捕 - アラブニュース",
      "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNRFcxMVZRUlJob1VGV0dBVFhjMkV0bDdidmlvMjZyVzlsMXNvd2NEM3lmMWliOXVvblNCTDh4dmRnT3pQT3BzOUtoVHF4TFlZSFNteXpSQlFsQkFDMk9oM21NOFM2b1ZDMXl1VG5YT3lHZlJYb2JGcUNWQ2d0Z3NpMUtvU2lqQnBrZWY5TWNmVE9FYmk3ckdLRHluOW82MU5lYnZFdm5acXBXTHN5Tk1zc0lnVkJrQXdqeVNCN2JtME9aNWIwNWtpZ0FQQjJpeHEtVUoyNWhRanNlUDVrZnc0UjdzTVdvZFp2VGpQeXoxYzBLMGNhUGJKSlFmZ2RiR1ZrZTdXVmxwRjFFZDFlU3hrRUljS3phRzlYQW1TWDJYWmhTYUlCdjJ5SnlSaEdNQWNoMW9Kd0hReG5XUUtybjkyUkxJMDhqTG9YU0JB?oc=5",
@@ -254,6 +261,13 @@
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pSE5QQm5FNmVQb2pwcXJVUHRGNHEydkM5amQ1UzJ5ZEVDWE9May1NMlNROGwxcUpBR0I0SXhCbWgwSHpfQ0t3VFdnZ0lYZS0xR2NwV0hBSy1QQWVZTmlPS3dZTURKUVpzM0o3RlpwWEhZUQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T12:32:39+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸自が「格闘イベントで死亡」と説明するよう求める内部文書…陸幕が作成し「参考資料として共有」を認める “私的な訓練”自衛隊内での報告の経緯は?【news23】（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oRGdIaktEd29kMGR1UFlmU1VmNklIcUFQY3l2dUVhcVNsNk1XeVVlQVNOcmFZd0Z2amhyRVo4ZkFZY1NfclhFSW13eGZIcC0wWEdSN3JUSnk0NXFIT0VqTHVxeXJOdHBZTEl4M29XYkFRVlhWb0JUZkdBOUdLU0E?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T12:28:13+09:00",
      "cat": "gov"
     },
     {
@@ -299,6 +313,13 @@
      "cat": "gov"
     },
     {
+     "title": "むちと竹刀、スタンガンで暴行か 陸自\"私的訓練\"で隊員死亡 板妻駐屯地の自衛官ら5人逮捕（静岡放送（SBS）） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14d3JQX1poT1F5c0hDUTVUODNPYTUzbnZmSzVOcUxDelk2a21FYUYxNWNaZVV1a3N4V0xEd2NUMW1SaTI3d08yUDl3THFDWnllSDdnaHkzald6N2cyb1Y3VEhrM2plcUZnN1kwMVMtVkdGWG9qNlo1MjJISTlkUnc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T12:13:13+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "「スタンガンを押し当て感電」鞭や竹刀で多数回、背中を殴打か 「私的な訓練」自衛官が死亡 陸自OBと現役隊員4人を逮捕 「死因が確定していない」傷害容疑で逮捕 傷害致死容疑も視野に捜査 - NBS 長野放送",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpWndCR0lWZGdwRmhuZXM0TEQ4VFdrZjlXUVJ0UjgtcTV0ZjNQQUJXMjFjYmN3TWI1TURBSFRXQ0FPcGhEWmcxdFdaeTZfM1RNNFNPSXZMX0pPdUVkY1E?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -324,6 +345,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43QlUxRU9DTHBnTHhncHRHSTgxR2M3R3NMeXVCNG16WWZLT2lqWXNVSTFVemowbjdkVEJXZ01LNHZPY3hicEd4emhmSzVpOFE0OTJlR3JuODhBOVBmajNvWjJYaTFPcTlsT2h6Umg1Qkl3OF9saVFsUmVNRExfbG8?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T11:51:50+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "遺族「なぜ死ななければならなかたったのか」 “私的な訓練”20代の自衛官が死亡 5人の逮捕を受け…「加害者にはきちんと責任をとってもらいたい」【コメント全文】（NBS長野放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ORHlzVTRFMTllMlVGTm9hQy1WVElHTDZCQ1AyRFcxZjR0bHExN0NJdklwSXd5NUtJSkZ4ZkFacVItS2llajROa09zRjRPOERCVDdFM3BlNlpLbWlFV1ZTMUxaMnBZUmdiWVlQTEhXZjBRcXQwZHRCbWhRdHhROFE?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T11:46:01+09:00",
      "cat": "gov"
     },
     {
@@ -401,34 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uRDVoWm5kUWdRTlVSR2dyLUJKS2w5UFpFcjVXWWRxbXZzclVFX0lOaXB6UHM1RVVIakJ0VldZRmRPRENDSHBPSWVINGhsMW4yZWVJcmdRb0JCTDJaQ2dBc3p3ZmNrRllPY2V1RHZsS0I1Zw?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T10:53:13+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "小泉防衛相「自衛官逮捕 最大の危機感 責任免れるつもりない」 - NHKニュース",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYR3NiVVJ3ZkJVbXF5Y3AwYVVnWThVVWd5a0tPTDl6enc1S25fb1pRWXBiUmxkeWJEZEZqVHNpaDZsOEtYZC04eG9kNV9OcXJSY0pzT2VtelF2S1lRcE5Z?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T10:52:15+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "逮捕された5人のうち4人が自衛官、「訓練」企画は陸自OB（毎日新聞） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15NG5QaHdKRmpKbHNxZkR5dWlrYnRPLThsYmVOVXVYQmloTFFpelJETGtYQXJfUnFJR0VacVdnUExtaGRaY1FUZXJObmJ5R1Z4VENpX2VQbEl1RmRDWTNpZkJDMFRLQWVWNHFYWXNJR1RWTnBfcVA3N2p6SW00R1E?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T10:51:28+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "玉川徹氏 陸自3尉死亡事件巡る防衛省の“情報伝達”に言及「早い段階でトップ…幹部が関係している問題」（スポニチアネックス） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NQ1F5aEFOVmhaSmQtVzYyNkhqbGFURGxEODJiOEdYTkZrSG4zVnlDZGF4Ty0wdjc0RkFNbTFURVVjZy1TQzV3VkpnMXkzNzdqLS1EVjgzdVNDeHZZWHQ5TkRJSkQ5YWRLREZMcGxmNllKWnRvRnk5NUt6TkxWR1E?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T10:48:59+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【速報】小泉防衛大臣 辞任覚悟問われ「防衛省の長である私が責任は逃れることない」 当初の報告は自衛隊OBから聴取 陸自“私的な訓練”死亡 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nd0ZucHUxT1JNSG5lYVhOWExIZDFicHJzOWpaREx2aTVPZHl3dmZnTF9OWklSUEJoSkZXOFBFakJVNTBhWjlmekZjV3pVcEdPSkNSRmpZNA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T10:44:34+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-17T12:26:24+09:00",
+   "updated_at": "2026-12-17T14:00:11+09:00",
    "items": [
+    {
+     "title": "Oshkosh Defense Secures $152M JLTV Contract for the US Marine Corps - Israel Defense",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jN3hpT1VZc3BrTlo2S1F6X250TjhFeUtCN0twalR5SDdSdmlrS0hDRWFQc3pqUFQ1QXYtRjVweFo3RVZzSXBnMzdWVVNEOFhiM0tsN0cyTUs?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-17T14:00:11+09:00",
+     "cat": "contracts"
+    },
     {
      "title": "Army’s new munitions tracker uses AI to forecast usage, solve problems",
      "link": "https://www.defenseone.com/technology/2026/12/armys-new-munitions-tracker-uses-ai-forecast-usage-solve-problems/417852/",
@@ -854,13 +861,6 @@
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRk9EeGxoZ0FfQmp1S0tXSWE5RGRJNGhuLXk4UTlCRjJNTUR4Y1poaHUwSlgzNE00aGhKZHNOVDlOdVhPZXNpQjRJRnhkWWdZekxrN1dwZ2dvTDNaWi1IQ0FybngwNmYtemhXTVcwQkhSelFaaHMwMGJZclViQTBuX1ZDcjE?oc=5",
      "source": "GN:DoD Contracts",
      "dt": "2026-12-16T19:35:56+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "CBP has awarded most contracts needed to spend reconciliation funds - Federal News Network",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNFg5OW5FVFk1REx0ZHNTSVRhT3lGRjVXMjJjY1ctdGxDVnpyakRaRlM2VnhWVGo3UkZNZ1lMUjZIQXVVNzE0c1ozTWFuaDR3M09uNGdkRnBYbDRNc3BnVWphdGR0RUw5czM4Uy13SnQwT3ZwMmFVcWppcTZSdEdrYzRfSDR1RmtaYllnelFSMTlyOTdjVWlkNkRpNUg2SkZXZGhPbWtsbTlKbTFHd3F5WlNpU3dyTUFBR2xzcjVvakM?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-16T19:24:20+09:00",
      "cat": "contracts"
     }
    ]
