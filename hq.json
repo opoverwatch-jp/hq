@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T06:30:03.166008+09:00",
+ "generated_at": "2026-12-18T07:10:02.182121+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,29 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-18T01:25:18+09:00",
+   "updated_at": "2026-12-18T06:55:22+09:00",
    "items": [
+    {
+     "title": "日本の「継戦能力」、供給体制が焦点に 元防衛装備庁長官・土本氏 - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fb0xyQnU2aWhhMi1qUjVBTUlvMFRqX2pzVEZNZjJrOUhMSXFrTmVQSlFnQ0dTT0hmUGd2QkU5MEZfRXV1azNzdGlrb194ejQtWUg4dUtmeldWbEc5?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T06:55:22+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸幕長「改善できることは直ちに」、防衛省幹部は「陸自の体質を根本的に変える必要がある事件」 - 読売新聞",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4ydjktV3RFX3UwRFloczM5OFljUHVya1YwRG40YnJ6NDFicXBEdUhzc3Q2QUV2QUJnRlRla1dFQ2l1dVFQNk9IbVdBNGFDWG8xZDR0ejZzeFB1WVk1NzE4ZkJNZjgweVJqLVczMzQ0Yk9wUQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T06:30:47+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "背景に「階級を飛び越え逆転した人間関係できていたのでは」と専門家 陸上自衛隊員が“私的な訓練”参加し死亡事件 逮捕の現役自衛官は被害者より「下の階級」 真相解明には「防衛省から独立した調査を」提言 - FNNプライムオンライン",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE50Vm9MM05zbkVlX2pOWEdnXzljX2hqX3hYQUtGMWxIdmFFUkdJTmRUNGFtUDFJQ0o2UC03NFBsd3pIUVgwY0Fyd0Y0cUg1dw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T05:00:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "ガザ情勢への懸念から抗議者ら防衛省にPalantirのAI採用見送りを要求 - アラブニュース",
      "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxOZFM5cjM4Z1YtRzJNeWx1THp2VGQ2WXd1RlJLZU5JOFVTR1FGQ0ZJaTNvWi1ZcEZoMkdENDJKSkhzampiOFQ3bXRjajlNcUtsd1RGY0pRSGRpV1ExYU1razd3STN1N1hDajkwZWhuTUh0THNjUDk5NExtUUk4bktLbzh4SVlnZ1NYSnkyaVJhV3lDd3ZRcGlvWkZTdDhDbE5VOUJxSVFVcnZGalByYkU0ZzlvdDJLS25KWHVjSmhmZ3VfbEFEYTNvb095Q1Z1U2l3OHZHbmlleTd0S3dlUkpzRVQ1Q2F0X3M1UGlLMnMxTDh3OTBEZUNvcC1yZ0E4czZ5QW5qUFFPWjJEcE5ReEx4TWtmQ3FmeWVCZVNQcV9xTHY5Q3lQWkJIUS1HYmN1UC1Va24xT2N2OVRLM200Vkg1MW4xZ0VmRk1oekVybFo2UG51RXkxVW5pcl9WZDlTM2tJTVFYaEFnNkg5R2J0MVdzSmhsd3BXYV9yNmUzVXdNUjNSbUZpV1ZFRjJSNWlST0wwb3gwb1ZOM1NMS2c1S1BHXw?oc=5",
@@ -240,6 +261,20 @@
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YcTliazZFVEJmcG1rRWpTODM1SHdpdGtvbnB6WEotbnZBOHJHMU1fdmhDVm1zeThZZ2dJRWJmMXpGN2dyV2pRYndQTWdtc0NXT2tLZ1RCcEtsLWQ3eUZVVkt3ZldjeDhkX252eWlDdnlYRXc?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T00:23:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "自衛隊員死亡の「訓練」で5人逮捕 - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kOG5Pc0VmTGVUWXR3TEY2RDVfWkc2WDBTeHpvTWNhYXQzc2dpaVlKY2hRX1N1WWxZMmFlaUZCcWwyTS14d2UzRTRqRld4S0ZlYmNHb1pIT1hhcUltY2dhRFRKUU1DREU1?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T00:00:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "逮捕の自衛官、母親に「闇に包まれているところはあの世に持っていく」 “私的訓練”死亡事件（日テレNEWS NNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUX3UwYkF1cFBBNG9aVHdzRnduZVhnSVJwTC1PZzhoLWJsdXFIdjFXTkZfNkZHaEM1eFlheU94TXdiQ3g3ektrTFNPaDZ2ZHk3M01Xd09PVzlBQkYxRWRVblhQSkJiMUl1U0ppSW1EeEdPamtlNEx0V2xaVWdRems?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T23:46:00+09:00",
      "cat": "gov"
     },
     {
@@ -394,41 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBmTTM4MGNGa2hDT0lEekRZcl9jUWpnOTNnVjZJQTNhVjg5ZzRTUkF4a0dKX05sVHRibUNfV09LbllVdk9yWVdEVnZfTDhoV0tWb3JwN09hSTBsWlhrN2Q2TXBDcEtLeGdtSlEwZGN3bUZoRUx5MGVfaFktQlo?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T20:10:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自“私的訓練”死亡事件で逮捕「会社役員・阿部亮」とは何者か 自衛隊を退職後に尼崎市でミリタリーショップ経営、会社には旭日旗をモチーフとした看板が… - au Webポータル",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVbFFzNkdzNWM2cnozNURvbUtYWkdOSUNYTkY4dkYyRjIwMXpLWksxQ0N1MVlyTTlwVVA0NkdWNExVckN0ZVNQOWR0TDlEd25GQ3ZyMkE5Y3Q1dVNBcFhoSVBEQmJSWUVxSkRiVEFR?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T20:10:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【社説】自衛官ら5人逮捕 警察、防衛監察、国会で重層的な解明を - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KUTRScTVWMUJzeVIzdlZVbTQyeGpKRWJKWVRyXzN0cG5EaEsyNWhCNEVqSGhrSHV2dHoxLVZZOFVRWFpzSFlZZmRXcmxZZVRUbXo0dFlfRGlrMnJPR1pXQ0VDWENTbnM?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T20:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "小泉防衛大臣に「辞任の覚悟」問う声…報道までに「報告3回」表現二転三転の理由とは 現役自衛官ら5人逮捕【Nスタ解説】 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVZkQ3MVhMX2VlZGRhakdQRUt2VnBINWR0NXBsUUthYU11NGR5Tm9YMEtPYU1Gc2tpc3pEN0I3REExY1ozMWktay1SSkdmUERFWktBNEFKOVd0cnJEYVQtQXpWTU5UbGlxTlJ6aTM3VTdGb1lJamZpS1l6NTNhYWs?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T19:35:24+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「私的訓練」でスタンガンやムチ…3等陸尉死亡で陸自OBら5人逮捕 なぜ傷害容疑?遺族「息子が殺された」【Nスタ解説】 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtcE41cjJyZjJLbEgxLURlQ2lhQWdHX2N0Vmg0cmVwMFF2RG1VTUYzdFVIdE1yUGJMM2tnbTBKT1VvMnlvTVZWTkt4MFJHaEs5QlhtRTdNZ1MxX3RYOVdKNDV4V0ZsWEgwN2R1RjVzWlozSTctQ2tCcHpwT1BxZmM?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T19:32:13+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「変な人だなと思った」 元陸上自衛官逮捕に兵庫・尼崎の近隣住民ら（産経新聞） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xcVVTajVuOEtGdkZzWmlNblVQQ1FETy1xUGkzOG1kdExMLTNCUjFfTTJYUFdSdlp4dEwxbkhMQnl5alZ3Z0sySFctakZLZ2NhMnpSaGZlMzNPUkdjVmtLOElHZHVZX0VDOGY1eE9LVFpjRWRjaHlEV3lXVGo3c1k?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T19:31:45+09:00",
      "cat": "gov"
     }
    ]
@@ -647,6 +647,13 @@
      "cat": "military"
     },
     {
+     "title": "Pentagon Awarded Fuel Contract to Businessman Implicated in Alleged Fuel Bribery Scheme in Kurdistan - Organized Crime and Corruption Reporting Project | OCCRP",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPenJQNEQ5eGlnZlZNaWlPSHpuWmlIVlJvZXZmS3RlSlVTd1NhOWc5ZUVmVDlMVW5YWFFNODR6TUtROWthbHQxVkRJUkR4Q0NOVmpKeXMtVUNrTG1DQm9qajJVM0NiWGdzTFlKaTlsRGZMOWVDRXJiNVBJX0hCZlExTC1jWWJSZ3ByWFFqc0Z2YnlOZE5YREw1UHVHek1CS3l3dU5ZYVQ0dWJOeHVpLUM3akc5YW81M2h3c2VkejdWemlHZkJHRHlFemVoRFpFa2VrV2lvWndR?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-18T03:03:26+09:00",
+     "cat": "contracts"
+    },
+    {
      "title": "プラネット・ラボス、太平洋海洋データで米海軍と契約を獲得 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fR21WMS1MVVl3cDdMZkhjSVRFUGlmeHJTVENmNzhWZzVnZG82Wndrb0FINkEwc2V4VGhxdE1iOFFya2VMeGZCUWd5QXdmaG9Tc3B3NVg0RDB0Z1FZQ3lIbzE2NkY1c3ktT1RBb3R1SXM?oc=5",
      "source": "GN:米軍",
@@ -826,13 +833,6 @@
      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZlNvNDRxTzhlZ0lLNXNQbDRVbFBMUEo3ZEZxWlRwSHlHV0wxMDEyQ3ZXX0E0N0xjbk11MkJPWThHWlNMT0FSZnBPeEhKSFVjMFJHT0hVLVVGZUwyYTlIbHJ2bUVrNm5Ja0hiZmdRRlFyajhoaGlNUmJQdWdFSlRCSlVmN0t5QkRnY3BwZkFnUzJ2VHJI?oc=5",
      "source": "GN:DoD Contracts",
      "dt": "2026-12-17T06:35:42+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "Hegseth says Pentagon has ordered 30,000 drones under $1 billion bet, plans Autonomous Warfare Command - Defence Industry Europe",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcHVYQkdOUnhZdlZQM2ZQTl9oUF9USndJRW9qYXl0T3pUR1RYVnptbUtQLXZvTkY3ZTlGQkNsam5YRVdxRWYwdkJuWWtuY0NWbVo0bmpkZ3J1Y1RPTzlybW95VTNPWTdERFZra09BX0FzS09Wc291OUJBdm1ZczFRWWVPandaWWhZeEJzbm9iWXVSbGpjQ2J3MV9OWUdLMGlXQUJWQWtSeHBkUUNYZlNRMlNaMVptLXZFTHlXbENqRVRCY0s5d01N?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-17T06:11:21+09:00",
      "cat": "contracts"
     }
    ]
