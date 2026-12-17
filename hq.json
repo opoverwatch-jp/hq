@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T19:10:01.716733+09:00",
+ "generated_at": "2026-12-17T19:40:02.091898+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,43 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-17T18:36:23+09:00",
+   "updated_at": "2026-12-17T19:25:01+09:00",
    "items": [
+    {
+     "title": "運転手不足の救世主に 新常磐交通と自衛隊が連携 いわき市で自衛隊員向けのバス運転体験会 福島 （福島テレビ） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1aUp2RlpVRzBURmU0VGFOcHVsSTRJUUV3VlRDdmhNeUxKSWtSUmtXbU5QUDhvbWIyUGZDUzVISmJCRDlkblNaRFc2ZjVvbmNTeFV5NFFSLWg3eHBDUlhEdk1KcFdIU1hUSHJteG9rRi11NHp4RFBfSTdBeFdiNms?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T19:25:01+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "運転手不足の救世主に 新常磐交通と自衛隊が連携 いわき市で自衛隊員向けのバス運転体験会 福島 ：ニュース - FTV 福島テレビ",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80QnhWOVk2N0xyaUNsYnd5cHlybTVZVExRS2E4WWE0VEJWaUtUU0JpMGJWVnItS3p1R055Ul9HWGxpRmMyaWtmeWlLb1pLdXZxaEJuM3Rfa2w1UXl3UHZTdzRIMlpSRVBsMnpHb2E1S1libjBpZUtSSGpR?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T19:25:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【陸自隊員“私的訓練”死亡】橋下徹氏「『格闘技イベントで死んだ』と聞いたら『どういうこと？』と普通は思う。小泉大臣や幹部は誰も質問しなかったのか？」危うさ指摘「まるで戦前。組織を根本的に変えて！」（関西テレビ） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmVm9SXzhieW8tYUlacHYtSkYxTHB4dTVWNk9aUU9oOVFITVVlOEJ6MTFCYW5JV3VlMUU2MzRmZ1gzeHY4QUZpVjZ5aHhZNnV5RU5LVHU2YnNlOW5tYmVZV1pEZEdwUWlnOGFJa053WC1BMUpCUy0xakJTRlV3NDg?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T19:12:47+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「スタンガン押し付け感電させるなどの暴行も」 “私的訓練”で死亡した自衛隊員 指導役は百万円単位で金銭要求か 兵庫・尼崎市で会社経営する自衛隊OBが企画 傷害容疑で自衛隊員ら5人逮捕 - ktv.jp",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBTUF2WGhoRWZBSGdZejlVSHFDNmxDeGJMNlB3a0NsNkNsVDRiOVBHRktteXpNdk44a01SQUljUHQ1YnI2SVpSdjJBckVBbDRCV3p2Vg?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T19:08:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「罪は罪として受けなければ」私的訓練・現役自衛隊員など5人逮捕…新井比呂司容疑者（34）の母親「よく自衛隊の施設ではない埼玉県東松山市で訓練していた…」 (ＳＢＣ信越放送) - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObm9GQUdROV82QXdUT2lTSS1NQkV5eEp5Nk1SLWJ1N2FvYzFNbTZ3Ynp3U2JMYUwybzVmblY0aWVLVVBaS1RhQWxsZVZYVHFta2JTWEwwVWppSFJ1SWF4bjJoOWFSQ3NJVmJuTmYtYkhYNGF0U0U2VWpWMHVvMWxvbjlncTNZaG5QM3F2aUJB?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T19:03:16+09:00",
+     "cat": "gov"
+    },
     {
      "title": "海上自衛隊と海上保安庁が高知沖で共同訓練を実施（12月15日） - J ディフェンス ニュース",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lZUJSa3ZMblNRRjI5UExSMXdaNUhfdVNiZThOcFJMYkVfRHJqSzcwZWJuaHRhOEdnY3lDUXlndElFZzl1Z3FwSVIzbjYxZEVHRDlKN20xdUVWZ0cz?oc=5",
@@ -229,10 +264,24 @@
      "cat": "gov"
     },
     {
+     "title": "臨床支援AI「MedGen Japan」、NECとの連携を開始。電子カルテ端末からの利用を可能にし、医療機関における安全なAI活用を推進 - ライブドアニュース",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HV0FOUG9feFR2TVBNUnVMcWNIWkJVVWVxQnhZcUU1Y0M4RjdiTTJueDBnN3dqTXp1VER0N1ZjV3BmUmVWT2JRby02UXFOSDhrM0tPc1JWbWFsd3dVYnRSQ0ZkZw?oc=5",
+     "source": "GN:NEC",
+     "dt": "2026-12-17T18:23:24+09:00",
+     "cat": "corp"
+    },
+    {
      "title": "なぜ自衛官ら5人の逮捕容疑は傷害だったのか 事件表面化で「口裏合わせ」「逃亡」を警戒か 死因特定されず因果関係不明 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuYW50VXVodUJUQWF3YjJqcG9kVF9yVWQ5SVdXN0tSOTZSeWFfYm1OMXRjWlpDdlpvcFlfc3hwbWxwNzJZbFFQUjFqZTV0WHdSaVRUQ0JiSl9wWXlRNHh5Sy1jR0hTX2dSQnFPOVRFWmw4U1BEOFBkckVLQ01RMEE?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T17:32:20+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「私たちは息子が殺されたと思っています」【私的訓練・自衛官など5人逮捕】遺族コメント「なぜ死ななければならなかったのか…」長野・松本市の山中で一体何が…「いじめのようだった」陸上自衛隊員死亡事件の詳細経緯（ＳＢＣ信越放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZeWM5UWgtd3JyQUtnSkdIOXktUUh5bVdybk5rRllvbmlrZFhiNHhEQWtIckNrR3BqdXFLUVpZRXJlZnBzUVV2Yk5XQU9xd3lBNW0tSmcxMVU3ekQ4T3Mzc09mY29lSGVrODJoQ0lZVTc5MzA1YzRMeERMM2JWTk0?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T17:19:13+09:00",
      "cat": "gov"
     },
     {
@@ -380,55 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55V1JtRlVyVkJ1UHJuWjljUjJOVTNjdG4zXzgyUjk1elEteFAya3RqUTVMR0JxSjZUQ2tWTzVOamk3LWZvNlZVYUJhc1dsRzJZdGU0R0hMaE43NERpbFZ6Nmpab1JhRE1CWTIyNQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T16:09:58+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "“私的訓練”死亡事件 傷害の疑いで現役の自衛官ら男5人逮捕 死亡隊員にスタンガンで“感電”も【中継】（2026年12月16日掲載） - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3REF6bFhweklMXy1FdHE0RWhNNTRIeWlkRTRGNmN0NGZrTm9FQTVoUlZQc2Z4NFNCSGRSYTh1cVczN3RQWDdJRTFTbFN6VnpucE01SC1scmNGQVFXaFYtX0ZJeVZoeGRnUFFjU0ZrYVBSR0FMYUVVVmltM3A?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T16:07:01+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "ナイフ携行、腕にタトゥー「異常な軍事オタク」逮捕の陸自OB素顔知人は「経験浅い」（産経新聞） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YSHNxX3dFbEpxRElwYy1GUk9zWTBRc2NtLVJWTkhXc1lreFM3aWtaLVVWV1BSVGV3Yk9fS3Vjd25RcVBYS3Y5ZmNjX09jZXE5enFmR0xUWXR2TnBjRTFDYllxNV9OajRKV2FPSUk0Q2g5WnQ5ekNjR3FxQXM2aXM?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T16:02:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "“ヒゲの隊長” 陸自3尉の死亡事件、防衛省は「情報がどこかで止まっていたという部分も今後明らかに」（スポニチアネックス） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCazJtSjhFQWNDOXRncVlxRnI0ZEJ6V2hhd0ZyU0gta3BaSkRfa1FDM3pCNnhzclRfeklRc2dGRW5CTnFTa2l0bUY4LXJGQ3p0ZWpKZ2NuQ3d1bzF0SnprZGpWVmpZdlFtWHQwWVF5dEdqTXlxdndyVkhwTG5CTUE?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T15:52:23+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊員が私的な訓練で亡くなった事件で5人が逮捕されました - やさしい朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wWk1QRlJ4QVZ6U3d0Uk5KRnZMeUFjd1luRnE2dnpaT25ZZUNhRmlQWWhCWFpyU2I2UHZRT1pVX1hqd0NKZ0FoVng0VzFrdmNVMUUtRVNjbjhaOUJhdDlnZ040RHZ0N28?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T15:41:24+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自OBの阿部亮容疑者（35）と現役隊員4人を傷害容疑で逮捕 20代の自衛官が死亡 「私的訓練」は阿部容疑者が企画か スタンガン・鞭・竹刀を使い暴行か 傷害致死容疑も視野に捜査（NBS長野放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5VW5WaGNyU0ZjbEJlcXEwbjQxNHpvMmJyVFplM01hd2hjaUtqcmk0Vk83WThpZEtmYWpoVWZMaGxjVHRhUEVlczZmZDBkOUlvQ3UtM2pwV1RWR1BRbUloTW5rTzVpQ3padnJXZm1nVW8xbjkzdnk1bThZTV9LOHc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T15:31:02+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "米下院、「ヤマアラシ法案」可決 台湾への<b>防衛装備</b>品移転手続きを迅速化へ - エキサイトニュース",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.excite.co.jp/news/article/Jpcna_CNA_20261217_202612170003/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2SiYy2RfizWFgTKajFRQ8W",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-17T15:22:37+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "【現場報告】「5人は確保された際、素直に応じていた」“私的訓練”で陸自隊員死亡 自衛隊員ら5人傷害容疑で逮捕 県警が“異例”会見「事案の重大性など勘案」 捜査の最新情報（関西テレビ） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrdWx2UjFVbGRjTGJPSUs4UGF2S3MySXF1WEN5OE9yQ05HcVZXdmcyc0hwNjQyTldCNVAtcXhlU1lYbWprUmo4Z1VCbFowUXRxdmtYM2FyWGpLWVo0RXZyNUJ6a0FXbEhLTXRSTUotNnViRGtGSV9iZXVwbWg0WVU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T15:22:01+09:00",
      "cat": "gov"
     }
    ]
