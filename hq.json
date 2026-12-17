@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T13:10:01.890723+09:00",
+ "generated_at": "2026-12-17T13:40:01.863276+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-17T12:34:39+09:00",
+   "updated_at": "2026-12-17T13:14:09+09:00",
    "items": [
+    {
+     "title": "【速報中】私的「訓練」参加の陸自3尉死亡、自衛隊OBと隊員の計5人を傷害容疑で逮捕 長野県警が会見 - 毎日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PMkRiV3lJMDg5ZUFBSlFRalM3MmIwd0lHSFRjcTRYVW03bzk1S0Etam44Xy04QWxxeFZVdWF5Q09QZ1JRSWdWd21mMWFqdHRuMWlIWHRPMUVqZm1TdGhZNHJsRXExQ1V2?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T13:14:09+09:00",
+     "cat": "gov"
+    },
     {
      "title": "【速報】防衛省「特別防衛監察」来週に初期報告を実施 小泉防衛大臣が明らかに “私的訓練”自衛隊員死亡 - TBS NEWS DIG",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBmWEpuQWdqUUZkbk9vb05wOUtldHFseHZEeXhaaGt5eFgwNVNVQkw5NXNIaV9lSzBIRFU4Z3JzZnZ2MUh4WXl4RzlhSGw2ZkU2cjRKcFAwMA?oc=5",
@@ -233,6 +240,13 @@
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtQkp5RkFJSW9YdWl6LVgwUmU3LVVDNVE3R1lZVHhSYXhhN3FvM3dCaHJPamxldjlFajVtb29oTVFYSFJKVS1NelZmQzRxbUtGSGgwUk9sdw?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T12:34:29+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "“私的訓練”で陸上自衛官死亡 現役自衛官ら5人逮捕 - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pSE5QQm5FNmVQb2pwcXJVUHRGNHEydkM5amQ1UzJ5ZEVDWE9May1NMlNROGwxcUpBR0I0SXhCbWgwSHpfQ0t3VFdnZ0lYZS0xR2NwV0hBSy1QQWVZTmlPS3dZTURKUVpzM0o3RlpwWEhZUQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T12:32:39+09:00",
      "cat": "gov"
     },
     {
@@ -250,6 +264,13 @@
      "cat": "gov"
     },
     {
+     "title": "「私的訓練」陸尉死亡、死因確定せず傷害容疑で逮捕…長野県警はＯＢら「指導役」５人の認否明かさず - 読売新聞",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UcTZHdDZ1U3VwZnFVNDBoYVkwQ1ZwTWlQMGRXR2NJelVhek9ZaTFkRVBYM3VKX01GZzlCVjlVcXd4a0hWaDRBOXpiV0lteE5oMTZiWVZ3Qm5ZMDkwdVNic1pRR2ViT05yWW1nNHJwYndBUQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T12:20:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "陸上自衛隊男性死亡 尼崎市の会社代表ら男5人を逮捕 - サンテレビ",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TZlJLSUZtM3ZjeTZSdjRaMHBycW01eWt4Wkt5SjBqTzdCRHNlMHI1ZGFiRTBQZl9WM0ZuWlpJZVYwNmV1NzhESnVON2VxTGtmbkE1OHh2VGZiRUpYMUNaSzVpUWxwUFRL?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -264,10 +285,24 @@
      "cat": "gov"
     },
     {
+     "title": "「スタンガンを押し当て感電」鞭や竹刀で多数回、背中を殴打か 「私的な訓練」自衛官が死亡 陸自OBと現役隊員4人を逮捕 「死因が確定していない」傷害容疑で逮捕 傷害致死容疑も視野に捜査 - NBS 長野放送",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpWndCR0lWZGdwRmhuZXM0TEQ4VFdrZjlXUVJ0UjgtcTV0ZjNQQUJXMjFjYmN3TWI1TURBSFRXQ0FPcGhEWmcxdFdaeTZfM1RNNFNPSXZMX0pPdUVkY1E?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T12:01:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "「息子の死について加害者にはきちんと責任を」現役の自衛隊員ら5人を逮捕うけ “私的訓練”で死亡した自衛隊員の遺族がコメントを発表【コメント全文】 - TBS NEWS DIG",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pX3BOLVlmNWMydHlfMlJXUnA2OWlSREFIbF96OGVVdFFwSzA1UUowZnc1VndscU44aTltMGlUSHNiRjMyLWhwVHRsTWU0SEJXOXMwMEMzdw?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T11:54:26+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「息子の死について加害者にはきちんと責任を」現役の自衛隊員ら5人を逮捕うけ “私的訓練”で死亡した自衛隊員の遺族がコメントを発表【コメント全文】（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PbXc2TnloOXVXakIzT2VfQ2ZMeDZYRHhzOTgxc2pXUV9paUppWUdhc2JhdGRpYV94VHNpSTNIcXM2ZkloM2UwMWlQV0lqRW9zMWd4SlBDRlphSGUwRDdQWlFwUjVyeHU3bjh2OWM0LVJ6ZTRkeXAxLTJlaUQ4bGM?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T11:53:45+09:00",
      "cat": "gov"
     },
     {
@@ -394,41 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPUjNXU1hBUngyTWJHbHJZOHhLVVJtUU1TUE5PVkh1SjVfVVU4cGpPWE9tazRNSno1QlRCT05JSFJRYmkzaWxINUswdDJXYVVVNmpJc2JreE5ub08tVlh2eXUxaS1Fc2c?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T10:44:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自元指揮官「主催者の見識疑う」と批判、現役自衛官も「犯罪だ」と憤り 私的訓練は以前からあり“問題視されない”が…若手幹部死亡の背景 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LcWczbGlyeWVScFhOT2VXTUhqRGNTVUd0SUswUGs3ZWJGdEVvMU42UmFXTFFCc0xvUnRjMDdVbmM3QTNEMmIxc0ZneFJkQUU3akxGY1RwdFNvUzFDTHVWWW5Sb3VuV1p6dDlmRzZvWW9pLW16N1RHLVF3dWZYRU0?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T10:40:01+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自3尉死亡 ムチと竹刀の暴行に加えスタンガンで感電も 長野県警が逮捕会見で発表 - 産経ニュース",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IMGJWVzlYc1otaTlCNFQ3X2hvNWZJc1VDMC1GWWE1bC1PX2xYVWpfRGlpaUlRdGdldmg1aTdGVkQ0Y2s3d0ZFZktUZzhNZXVkSEJ6bFU3WXFsbXFTRHpQb1pPR1VPSDFZUTZuUlRQMl91a3dLTFE?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T10:35:57+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「私的訓練」で現役自衛官ら逮捕 「私の責任は間違いない」小泉防衛大臣「極めて深刻に最大の危機感もって受け止めている」 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02aEo5bGVpLWhYeUliR3RtLUp5ZUFEc2taZGdtQnlvUk9nNnNTeFhnejdiZ24za19oTzR5ODl3dGMtWGhORUxlb28yYUNkUDhjdi1DUWpuLTJkQnBpUXMwcG05WXpYb1FqczFabkd6WXlnZ2ViS2d3bnBRNGtkSms?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T10:32:19+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「私的訓練」陸尉死亡、陸自ＯＢや現役隊員ら５人を傷害容疑で逮捕…スタンガンで感電させるなど集団暴行 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FdkFnb1lWN2RtdTNERVJMTVZCYUNBTmhuWnRWZlV2aWtmUXZlbWJ0dE1PWVNFa0pGOUxUamJGVDc2dG1aazk5bU8zNEVfTE1kQnlJOXhlRTFjTWRvLVpxU3ByQlBHY1hINE5qdTlScHlnSWd3c0VubkpLYXJLdTg?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T10:31:59+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "長野県警「総力挙げて逮捕に至った」 陸自隊員死亡で5人逮捕（毎日新聞） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhSmo1Wmw4SDJaQVNVNEdTaE9kLVhJcW9yUXFCcThpWThVN085RTlPRzNuZXdsdDhUV1lOdjBrTEpHb2hHMmtXWVNzeGYtM1Z6Q3Jzb2RhV044M3lTM1A4dml4eFR1YlQ1VXExM2I5Z01qd1d3X1RxZndqUU92dHM?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T10:28:57+09:00",
      "cat": "gov"
     }
    ]
@@ -936,8 +936,15 @@
   },
   "periphery": {
    "label": "周辺事態",
-   "updated_at": "2026-12-17T08:00:41+09:00",
+   "updated_at": "2026-12-17T11:30:00+09:00",
    "items": [
+    {
+     "title": "北朝鮮キム・ジョンウン総書記 軍需工場を視察し生産拡大指示 - NHKニュース",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FUVBEQTNLUHQ5RUp4UlVmc0lZdmZfOUZaSU05a01xcnlFdnBsS1RtMkpBRk85YnJlX3FvYzgzbXp3amU2bk1tb0RjX0JFclV4QkdOa29CZ3FQR0lMb0ZZ?oc=5",
+     "source": "NHKニュース",
+     "dt": "2026-12-17T11:30:00+09:00",
+     "cat": "nk"
+    },
     {
      "title": "北朝鮮、6日ぶり西海に弾道ミサイル発射…米中の韓半島問題協議に存在感誇示（中央日報日本語版） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54RlB3SFBkQUNSQ19pZDlJSk9EMkFodnhVb2ZqQWJZTFhRZk83NmpiT2VxejFaN01PN1hMdjJsNFFkV1BpeDZyT2pTNU12cThqOThQMW0zcjljNzFuRXdRU2VRWGs1d2VCbFlHaDdBZ1BYSFJhTEFuU0RtWlNxM2c?oc=5",
@@ -1140,20 +1147,20 @@
      "source": "47NEWS",
      "dt": "2026-12-16T18:09:02+09:00",
      "cat": "nk"
-    },
-    {
-     "title": "北朝鮮が弾道ミサイル発射 - 山陰中央新報デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zdEFRSnFORkVkSUdvUHR4UVg4RkZSdFlVOVpKbF9UMUdDU1dnNjdZWDFOUF9TcF9BUnh1SVBqa0phTjhtcHl0dllrRjF2Rkh3aDI2ckx4OEQzdXc?oc=5",
-     "source": "山陰中央新報デジタル",
-     "dt": "2026-12-16T18:08:45+09:00",
-     "cat": "nk"
     }
    ]
   },
   "kokunai": {
    "label": "国内重大事件",
-   "updated_at": "2026-12-16T19:24:00+09:00",
+   "updated_at": "2026-12-17T09:14:00+09:00",
    "items": [
+    {
+     "title": "列車内で刃物男想定、ＪＲ東海が訓練 緊急時の連携を確認 - 静岡新聞DIGITAL",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE42VkFCMGl1cDBWbUVmNmY5Tk0ySmZrN3lZY1kwVGVGZDkteVdvVXRuMEs0eGVWRjlxd0VWVWdubHV3aXZOY21RbDhHbjBzQQ?oc=5",
+     "source": "静岡新聞DIGITAL",
+     "dt": "2026-12-17T09:14:00+09:00",
+     "cat": "station"
+    },
     {
      "title": "山口市の空き家に放火し全焼させた疑いで無職の女（75）を逮捕～女は容疑を認める - 日テレNEWS NNN",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdzIxbjV2VXp6NlNQNXE2QlZGM1dzWFlUMGZoU09TeHgxZ0prc25tVzUzRXhTVHYwNEh2N0dwX1VpZnprdFdHMW43b2h4NlhUbW53ZV9QdTlseHU5anNGSWFMb0ZieXNwTzJ0Wml2Q2dqU2FXY3BFUm5lZjZCa3BhbUtpd20wUjQ?oc=5",
