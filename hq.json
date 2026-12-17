@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-18T03:10:02.068673+09:00",
+ "generated_at": "2026-12-18T03:20:01.985425+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-18T02:40:31+09:00",
+   "updated_at": "2026-12-18T03:08:54+09:00",
    "items": [
+    {
+     "title": "First squadron to shoot down Japanese plane in WWII resurrected for F-35 training",
+     "link": "https://www.defensenews.com/air/2026/12/17/first-squadron-to-shoot-down-japanese-plane-in-wwii-resurrected-for-f-35-training/",
+     "source": "Defense News",
+     "dt": "2026-12-18T03:08:54+09:00",
+     "cat": "defense"
+    },
     {
      "title": "Congress passes sweeping veterans benefits bill",
      "link": "https://www.defensenews.com/video/2026/12/17/congress-passes-sweeping-veterans-benefits-bill/",
@@ -206,13 +213,6 @@
      "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
      "source": "The Hacker News",
      "dt": "2026-12-17T04:26:51+09:00",
-     "cat": "cyber"
-    },
-    {
-     "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-     "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-     "source": "The Hacker News",
-     "dt": "2026-12-17T03:49:03+09:00",
      "cat": "cyber"
     }
    ]
