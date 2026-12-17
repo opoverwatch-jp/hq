@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-17T18:10:01.781893+09:00",
+ "generated_at": "2026-12-17T18:40:02.487167+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-17T17:18:47.039000+09:00",
+   "updated_at": "2026-12-17T17:36:28+09:00",
    "items": [
+    {
+     "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-17T17:36:28+09:00",
+     "cat": "cyber"
+    },
     {
      "title": "M 5.0 - south of Africa",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rk",
@@ -207,13 +214,6 @@
      "source": "USGS",
      "dt": "2026-12-16T19:30:51.788000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-     "source": "The Hacker News",
-     "dt": "2026-12-16T19:24:02+09:00",
-     "cat": "cyber"
     }
    ]
   },
@@ -264,6 +264,13 @@
      "cat": "gov"
     },
     {
+     "title": "【“私的訓練”指導役逮捕】静岡･板妻駐屯地所属自衛官ら5人逮捕…事件現場にいた隊員｢リンチのよう｣ 問われる報告体制と防衛相対応（Daiichi-TV（静岡第一テレビ）） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVVXY3Vk5vQlRhWldMVjJIWms0WmJMWWRKcng5VllMWW5Sck1rWEd4ZUV0UjJNaWNZOUR4TDV0RHBBMGxNQW9LcV90QUNTVlpUUkl3akpsQS1IRjdHOU9meGwwcnVQNHB2T292MTZqWUhOX0RJWDVyOGgyalhpV3c?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T17:00:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "「罪は罪として受けなければ」私的訓練・現役自衛隊員など5人逮捕…新井比呂司容疑者（34）の母親「よく自衛隊の施設ではない埼玉県東松山市で訓練していた…」（ＳＢＣ信越放送） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ud2tWS1lib1FDb1NyTE1vQmkzQUs5V3NyWDNtSzhCNVBiamJqWDV1UWk2TzhEbWZEd3pITm1vbktmZTIxalNhdHBraTFXUTF2cjU3ZDVRMk8yRWtRS0lsM3VINGFJWDVBNHRnME9qV0s3QWxjSnRfYm1xVjVEU28?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -289,6 +296,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaellFX25qelZ4YmlrMWRJaXVnZTBVVGNMenV4TC11Zk9wR3N6NW40cnhBMFBXVkJ2T1hQSm9ENXpGTTVObkJsdXNwTXZ3REJhcVF1S08tNHlKcjhDa3dsQzFSM1dQZTZSdlBUY2hNYzdWQkk5QVJXZXk4SGlycU0?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T16:45:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【松本駐屯地前から中継】「私的訓練」現役自衛官ら5人を逮捕 容疑者2人が所属 住民は「非常に衝撃大きい」 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1VDBiZ3c4cXpnSm9qYmxoZkNSYWNoOXlKendwczZkc1RFeFFaWHI1S1pYaDVJMW1xWkFoN2hDdk83VkxINlBSMGJna0hTSUVIdl90UU5JVFpKNTJSdllNUDZYdHhaT1hzdGp0WmJwemdjZGYtYUtkMkxESnFtOG8?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T16:33:23+09:00",
      "cat": "gov"
     },
     {
@@ -324,6 +338,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVallEYl9QQmREcmY5WkFISE4tNGp1VS1yS0JiYXhYZ010TEI1TldhdDYtYklIUTVncTJFNEVzMkNidmpqdVhWeER2LV9TdzQ5MXV6Q1B6VWpPVnVHU05NVW5haktpbDJaNU1STTVvakJGeVZJVFB4X0pKMnNfa2M?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T16:16:21+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「他人事すぎる」高市首相 自衛官死亡事件へのコメントが物議…大物政治家は「自分が最高指揮官ということを忘れている」と苦言（女性自身） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GNmhsWFcxLU1vUEpKM0xnbkxPbzZPbFJXQXhHWTJRMHdPWXAyN1NQYUkzeTV0VWg0dHVqOWIzSkN5TzRPRzVpR3ptSVE0MmYxNFRsYUlmblVTMTR5WmR6RU9aZ0g5VHAxUUJiSEJ1VzR1a3prcGdJdVl3Sm85S0k?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T16:10:29+09:00",
      "cat": "gov"
     },
     {
@@ -409,27 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T15:05:35+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "東京オートサロン2027 出展概要 - 株式会社SUBARU",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qQ00ybWJGVzJQdGNmMXNfNXZpNk9DZ2ZDNFAtTFk3NUp2NzNEakNBSG01VXhMZjViSzZtMG9XVnd6YzZfNFU2TmxvMzllaEE2WlZBZHFKSW43ZlF0?oc=5",
-     "source": "GN:SUBARU",
-     "dt": "2026-12-17T15:00:00+09:00",
-     "cat": "corp"
-    },
-    {
-     "title": "「責任を逃れるつもりはない」 国会で小泉防衛大臣 現役自衛官の逮捕を受け - テレ朝NEWS",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yanVVdEotcm9jb2hvWmdtYnpUN3ZkUUVleFFneFoyMmpJRE82RHdUZFIwMGpJWno0TEdYVWtIOC1hdXZGOTdZWWtJY1hWenFCM2I4UXV3dXNCUl8zcEhQZkNoRXZpTTBWcFN0M2xoYlBTY1U?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T14:55:19+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自3尉の私的訓練後の死亡事件、OBと現役隊員5人逮捕 <b>防衛</b>省は特別<b>防衛</b>監察へ - NOVAIST",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://novaist.jp/articles/japan-military-assault-arrests/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1mJsqEvWp_uyhTEnDHIbDi",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-17T14:53:53+09:00",
-     "cat": "alert"
     }
    ]
   },
@@ -651,8 +651,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-17T16:05:32+09:00",
+   "updated_at": "2026-12-17T18:05:59+09:00",
    "items": [
+    {
+     "title": "5 Companies Win Spots on $2.1B Army D3I II Domain 2 Vehicle - GovCon Wire",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMkhwMm83STRlR0VpOXlUWG43YXlXQjBGSTVGZHNkQnkxM0xhb0xCcGU3RHd0RTdJWVVwcU9WeEdfR3JyZVNSWkd5MzYtTlVCUU0zSlJHeE5lSXNRNF95SGFLRmdEOHNvRHBVcnRPVS1YY0djUWhPWHlnQTJWSzVkTmZ0RThtbDVUQUhsY3dQYUU4aXZGdjF0SVZCMGZVN2pSSmdzNklPb0g5WGs?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-17T18:05:59+09:00",
+     "cat": "contracts"
+    },
     {
      "title": "Defense Business Brief: 1:1 with the Army’s chief weapons buyer",
      "link": "https://www.defenseone.com/business/2026/12/defense-business-brief-11-armys-chief-weapons-buyer/417855/",
@@ -854,13 +861,6 @@
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNR2tlNFJZNVc2TGczMTFsamVjbzN0LWhWY211YWwydnNEa3FKcXp2Ni1PTWVNMkEtS0d5REEwNEhreldkOFNEYzR0VHMwWUtudS14cXNpRDJNdVVnTHBaVV9LbVJKNnM5aWI3X1VHMNIBdEFVX3lxTE0tTmYzS2xjUVIyMmhQQzdPZjBmQm42YzVNN0ItZjRGU0c4NlpqMkF0X3VrNExMSWx6cUtrZmlTemVzbU5WbEUzOWFKTmZsa0RYcEh3UTE0cWJ5TmZCcDdTR25sbFFMQXA3NHl2dG0zSlNwQWx6?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-16T21:25:57+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "サムスン重工業も米海軍艦艇の整備資格を確保…韓国造船３社のＭＲＯ受注戦（ハンギョレ新聞） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82aTQyUHpEOWItSnZQNmdNVDlGTXowTnlicmpUVmdVVjVrM1JGNjhnUHNZcmdzNlV5MG1VSUg5ZF80dGRrY0tuUVJtcGZXWWZFSjNNanJkMk9iQVJObG5SdVNkZ0l0RG5LTG5aa2VmTnNQUnE4QXgzZzRJRlZQNDg?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-16T19:54:45+09:00",
      "cat": "military"
     }
    ]
