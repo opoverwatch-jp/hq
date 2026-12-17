@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-18T03:20:01.985425+09:00",
+ "generated_at": "2026-12-18T04:00:03.386974+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-18T03:08:54+09:00",
+   "updated_at": "2026-12-18T03:45:00+09:00",
    "items": [
+    {
+     "title": "EU defense R&D fund to cover railgun, lasers and drone swarms in 2027",
+     "link": "https://www.defensenews.com/global/europe/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027/",
+     "source": "Defense News",
+     "dt": "2026-12-18T03:45:00+09:00",
+     "cat": "defense"
+    },
     {
      "title": "First squadron to shoot down Japanese plane in WWII resurrected for F-35 training",
      "link": "https://www.defensenews.com/air/2026/12/17/first-squadron-to-shoot-down-japanese-plane-in-wwii-resurrected-for-f-35-training/",
@@ -207,13 +214,6 @@
      "source": "Defense News",
      "dt": "2026-12-17T05:10:17+09:00",
      "cat": "defense"
-    },
-    {
-     "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-     "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-     "source": "The Hacker News",
-     "dt": "2026-12-17T04:26:51+09:00",
-     "cat": "cyber"
     }
    ]
   },
