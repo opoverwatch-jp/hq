@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T02:10:01.982308+09:00",
+ "generated_at": "2026-12-18T02:30:03.105238+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -11,6 +11,13 @@
      "source": "Defense News",
      "dt": "2026-12-18T01:59:43+09:00",
      "cat": "defense"
+    },
+    {
+     "title": "M 4.5 - Bonin Islands, Japan region",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6uf",
+     "source": "USGS",
+     "dt": "2026-12-18T01:53:14.201000+09:00",
+     "cat": "quake"
     },
     {
      "title": "Hegseth announces expansion of Drone Dominance program to 8 categories",
@@ -206,13 +213,6 @@
      "link": "https://www.defensenews.com/industry/techwatch/2026/12/16/army-sends-crewless-cargo-ship-on-90-day-logistics-trial/",
      "source": "Defense News",
      "dt": "2026-12-17T03:19:22+09:00",
-     "cat": "defense"
-    },
-    {
-     "title": "French lawmakers call to end tank program with Germany, push for domestic tank",
-     "link": "https://www.defensenews.com/global/europe/2026/12/16/french-lawmakers-call-to-end-tank-program-with-germany-push-for-domestic-tank/",
-     "source": "Defense News",
-     "dt": "2026-12-17T03:09:47+09:00",
      "cat": "defense"
     }
    ]
