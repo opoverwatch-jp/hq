@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T15:20:02.107738+09:00",
+ "generated_at": "2026-12-17T15:40:02.321557+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,36 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-17T14:00:02+09:00",
+   "updated_at": "2026-12-17T15:17:00+09:00",
    "items": [
+    {
+     "title": "【現場報告】「5人は確保された際、素直に応じていた」“私的訓練”で陸自隊員死亡 自衛隊員ら5人傷害容疑で逮捕 県警が“異例”会見「事案の重大性など勘案」 捜査の最新情報 - www.ktv.jp",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrWU5QRmZRU3ZET0NRSWVMYUljQk40ai1NZml5Yzhqbklyczl3Zl8xTlh0WEdnZEltVkQyNEx1eWRFT29LYThVNi1SWWk2R3NvUGdsZg?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T15:17:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "鹿児島県さつま町に陸上自衛隊の火薬庫整備、２０２８年度以降の着工見込み…住民説明会で安全性に懸念の声 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82SEJvQUFkQ0E2V2tMX2VMNWhxbDAzMENtd3JYazZISnRDWkgwTXpzZ2c0MWFoQThMZEluSGtwdFRGREFxZTBvZkhsX0t3dkpmR0x5N3hHVGNKaWxWclYtV0xpUFFBZ0lwVkdZaWVlSllSb2gwX2JMdmZmQW10TzQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T15:13:46+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸上自衛隊員の死亡事件、自民党内から政府の対応に批判の声 小林政調会長「厳正に対処を」 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiSVdNNklha0t5dnQ5MzJXdU9STzNwNU9NZjZfRXNNMUkzY0tSV3FGQ2czeWdlQUhDaVlsX3loeGdNZDZ4OVJvUEdBVXFJSjY2Tl9JTEh4ZWIxRWVHUDBDWUNRSHZUTlRLY2pPZ1V0ZUxhZFhaLWpMa21TUVVCZnc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T15:05:35+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "東京オートサロン2027 出展概要 - 株式会社SUBARU",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qQ00ybWJGVzJQdGNmMXNfNXZpNk9DZ2ZDNFAtTFk3NUp2NzNEakNBSG01VXhMZjViSzZtMG9XVnd6YzZfNFU2TmxvMzllaEE2WlZBZHFKSW43ZlF0?oc=5",
+     "source": "GN:SUBARU",
+     "dt": "2026-12-17T15:00:00+09:00",
+     "cat": "corp"
+    },
     {
      "title": "NEC、ホクタテ・金岡造園・明治大学と共同で単色の光と水面の反射が夜の都市公園の魅力を高める効果について研究 - PR TIMES",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wTldwNHBGQi1pT1BtSG4tbGc4QVJXeW5WRHBvREt6bDY4dlRJX0VuT21fNW82SGlqdFZDdnBPT0JMUFA0VnE3WE04R0N5OS1tS1RxRzJlWk9HQllIa1ZGM0dlWnlhdWludnc?oc=5",
@@ -401,34 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVeXlHaFFmMXhvRXJTM1hHMGV0S3hPdDNFcDJHc09ia3J1RGlIR3B2a2k2MG9ZS0hoZWlfUWFmNmlOMXEwa0xSTmhOR0xtTE9sX3M0dkFjcm9QbU5DWjAtVV9OaUtBdGxSNVhrNUJGbkVfQnZsUW1uaVpqN1FsdGM?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T11:39:46+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「罪は罪として受けなければ…」逮捕された陸自・新井比呂司容疑者(34)の母 “私的訓練”ここ数年行っていたか JNN取材に応じる - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXYm93YWZ0MlVydFNXSENfeVZ1Q1hIQjMyTm1rQkJiaVpJZ0xoZFowYXA0S25KeVI2S3htMm5fcEhEYWhiY1RvX0JVeUFuaTIzZTB0WGgwRi1YdWpyN0cyYXpnNlg1TXNLTnluM3NiWXNnMnRWN3VwOTdMalFXbEU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T11:36:15+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸上自衛隊員、福岡駐屯地で同僚の小物入れから５万５０００円盗んで懲戒免職…「金がほしかった」（読売新聞オンライン） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CcndjdmJkUkxtYlJ3QnhCODczaDNyWUU1dFFxdWNOYXZXTWZLU0dPMDd2THp3NFJZc1M3YzJfdGtCVUhkb2xFaFZzemlja0tiazdzbExhRUpIdS1BZGdMZWU4X0pYZ2dKdmhLZm1Rak1xSVY3enRzVjJCUk93bkU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T11:23:35+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "スウェーデン軍に「74km/hでかっ飛ばす新型戦闘艇」納入 無人でも運用できる最新型 対艦 ...",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://trafficnews.jp/post/737613&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0nySqnV7BpER9DGt8gstnD",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-17T11:18:03+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "《私的訓練で5名逮捕》“主犯格”自衛官は死亡の3等陸尉に多額の金銭を要求していた “拷問訓練”だけではない凄惨な実態 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWC1SQmx0T1pha2dwZDUxbC1zQTViVjRadFVrLVdRUGU0c0VjR3JaM184N0J0bHFCcjNPanRwbzYyZTgxZk9vVkpmaWdhSWlxMU53dzNqMEtZOS1veFZGeHhzY1RQUHBVNnNfWlcydzl6YjBTYzJteTRpelRzLUQ4amdPSVNtNXpoR29GYXNR?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T11:12:16+09:00",
      "cat": "gov"
     }
    ]
@@ -936,8 +936,15 @@
   },
   "periphery": {
    "label": "周辺事態",
-   "updated_at": "2026-12-17T11:30:00+09:00",
+   "updated_at": "2026-12-17T15:11:14+09:00",
    "items": [
+    {
+     "title": "北朝鮮が西海（黄海）に向けて複数の近距離ミサイルを発射：韓国政府 - NK News",
+     "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQem9VVkw3c0g3YV9UeXhiaS1fUjhXUzZxT18yWUhWb09rTE9STmVWZ0FiVmJzbk5mREtqSjBKQWtFY1pYX1hWb1Y2cDNaU2VDS092M284Mlphc2xQQ0o5UzJiUnEwdzhraWQzU1pCTkFmcE95bmRHQkFYVS1WZi0wY2JsZm4wV1kxUGZsX1d5TkhqTGNJQkZCQjM1dW5qVzRTQ19oUExNcjFQTjZXQUhpbDlyR0JsTkNuR0ZNdlhENTdRcFoxcS1VdVdXVjZiQWFRQksxdWRvWU9sVkhNaGF3WUxnR1J0VjlxSXh0clo4NllXQUg4Y3NIV0draVl4YkxCaDhFUk1pZUVxX0x3VmdYMHVYa2NsaUJXazJJWHE2WnQ3ajFKbzVNQm5xaVd2eWQ5NDdvSVlyNzFaVEstWDdwRkE5UEt3NmpWQ19uUmZpc2ppZlU?oc=5",
+     "source": "NK News",
+     "dt": "2026-12-17T15:11:14+09:00",
+     "cat": "nk"
+    },
     {
      "title": "北朝鮮キム・ジョンウン総書記 軍需工場を視察し生産拡大指示 - NHKニュース",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FUVBEQTNLUHQ5RUp4UlVmc0lZdmZfOUZaSU05a01xcnlFdnBsS1RtMkpBRk85YnJlX3FvYzgzbXp3amU2bk1tb0RjX0JFclV4QkdOa29CZ3FQR0lMb0ZZ?oc=5",
@@ -1138,13 +1145,6 @@
      "title": "北朝鮮が発射したのは短距離弾道ミサイル - 徳島新聞デジタル",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uVkVwMjdtWVEtTV83UWhwRUFyb01US0FvZTRjRkRiNkI3N2tvdVFCR1lrVUtXQm5odVF4TnZweWZkcy1GbThHamdmYjBoaXZpTm9aVTFB?oc=5",
      "source": "徳島新聞デジタル",
-     "dt": "2026-12-16T18:09:02+09:00",
-     "cat": "nk"
-    },
-    {
-     "title": "【速報】北朝鮮が発射したのは短距離弾道ミサイル - 47NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5CSnFEeHRvR19WNzVEZ1VFb1FQNWpvaXRqRjBSRVU3VmRiSmR3QkNKN2I2Q1dESlk1ZTROMkFWbnlLT3lLcU1WeUxGbw?oc=5",
-     "source": "47NEWS",
      "dt": "2026-12-16T18:09:02+09:00",
      "cat": "nk"
     }
