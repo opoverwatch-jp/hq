@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T01:20:02.398929+09:00",
+ "generated_at": "2026-12-18T01:40:01.868598+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,22 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-17T21:42:17+09:00",
+   "updated_at": "2026-12-18T01:09:59+09:00",
    "items": [
+    {
+     "title": "石破茂前首相「自衛隊には最高の規律と最高の栄誉がなければいけない」 - 文化放送",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zVHJtM2xvNmp0NW9ZcS1QclVHOUpVTVpBVXhpdmtoTl9uUDZoTHhBaXVnaFQzVlQ1WGJ1b0diY2JmOC1taUw0NnNZcS1DUzUyRzI4MWRB?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T01:09:59+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「逮捕されるわけない」“私的訓練”陸自OBら5人逮捕 今後の捜査の“焦点”は - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YcTliazZFVEJmcG1rRWpTODM1SHdpdGtvbnB6WEotbnZBOHJHMU1fdmhDVm1zeThZZ2dJRWJmMXpGN2dyV2pRYndQTWdtc0NXT2tLZ1RCcEtsLWQ3eUZVVkt3ZldjeDhkX252eWlDdnlYRXc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T00:23:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "死亡の隊員は会話ができない状態で弘前市内の病院に その日のうちに死亡確認 青森県警が病院到着時には阿部容疑者が同行 “私的訓練”に参加の陸上自衛隊員が死亡の事件で現役隊員ら5人逮捕 合同捜査班は傷害致死の疑い視野に調べ進める（ＡＴＶ青森テレビ） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPWnU5bzdqVm00TzZBdHVpUExBZjdpbXFEZEh3VDVTd253dlV4T2c2UTlFcEJ4RGRUZGpfaHhkZU5lZHZfd0oySmpBdXpkalQ5SVR5RnRPWGI1eElHRnZqcGlvZGZ4T091RnNaZ2JTa2cxSTJmZHJTZWw4Q2F0UlU?oc=5",
@@ -416,20 +430,6 @@
      "source": "GA:式/装備/防衛",
      "dt": "2026-12-17T19:22:08+09:00",
      "cat": "alert"
-    },
-    {
-     "title": "3等陸尉の遺族「殺されたと思っている」 加害者には「責任取って」（時事通信） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SbVhpcnRZSVg0ZDMxaFVhX3Y4UjJaMEo5ZVFIR0ZJak9pR1pISmFhUjBncHBuS0s3QmhyVWpWWmF6dnVFUW9wQmFPQXpwTUNYWFAtdlktOWFDTnBwbkFoWmlEMlVyUXNjSHJLQVpGWG5mNU1fUll4QXBndi1Manc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T19:17:01+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【陸自隊員“私的訓練”死亡】橋下徹氏「『格闘技イベントで死んだ』と聞いたら『どういうこと？』と普通は思う。小泉大臣や幹部は誰も質問しなかったのか？」危うさ指摘「まるで戦前。組織を根本的に変えて！」（関西テレビ） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmVm9SXzhieW8tYUlacHYtSkYxTHB4dTVWNk9aUU9oOVFITVVlOEJ6MTFCYW5JV3VlMUU2MzRmZ1gzeHY4QUZpVjZ5aHhZNnV5RU5LVHU2YnNlOW5tYmVZV1pEZEdwUWlnOGFJa053WC1BMUpCUy0xakJTRlV3NDg?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T19:12:47+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -609,6 +609,13 @@
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fR21WMS1MVVl3cDdMZkhjSVRFUGlmeHJTVENmNzhWZzVnZG82Wndrb0FINkEwc2V4VGhxdE1iOFFya2VMeGZCUWd5QXdmaG9Tc3B3NVg0RDB0Z1FZQ3lIbzE2NkY1c3ktT1RBb3R1SXM?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-17T23:13:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "認定NPO法人とちぎボランティアネットワーク ｜ 未来を創る。よりそう。仲間とともに。 - 認定NPO法人とちぎボランティアネットワーク",
+     "link": "https://news.google.com/rss/articles/CBMipAVBVV95cUxPRlIyM01fc0c2X21WREd6WWVFcklZc05KQ194Y2daNUh3eHhoY0llNlV3ODJNa0RuZXZZNjV4SG1PQmZ4WVhLUTQxbkZCSjRMdXpZZ01ZZkpnNlRwZmc2bjV0OXhNMVZNa05hX1YyclpQQ0xlRnQweTNsek1kM1RKQmZFYkNYdTQ2UzYzOWpYeFZsUjlLRG5QT2ttRjdjY2lweTdkQTR4bnpraTloNDdnV09rSHlXd1U5RXdlMk1fRkQ2bmE3bVAzeHZ0N1JOSDhfaE5naTZCODlkTWhuWlByNjc0Q1A1b2F4MWpRWVpsZzNnSXctaHJwQV95Q2FMaTdEb2dYUGJUbF9vWHMtd3N4c2k3SlJVY3pQZmlUZ2xnV3k1NEd1WDF0M1dRengwd09SME1pY1ZyMTFyenBzTnZuNDRyMWkyeHU2dEIyTjFWNXgyV1JpZEJ2MmxQUFl0LWFEeng1MWNqVlFaUFlKSk5PcTdEV0k4QW5nRmNWSGVYdEZacm1XOEI1U3labjRRNnotYTdTakVsd0VoeW5OOGk3NUI4Nm9zUGJJbnlXcEVLaUtaU2h2eFE4NXM5UWFnS1BldWZld1Zyc3FaTHRVTjBhUG0yWnFYV0lTdmVhbklodXdTVkFXbjJZOTdiV2xZMUMtXzM1Mlg1VWxmVkl0aDduMjdva1BXenprcHVTcjJzdW9PXzZfZk8xb3lVSUF6VDhMNDF0M05IQUV5bV82X0t6bE9LajJkVjhTeVdPRWUtVVRQZWJNeUlmek40MlhRYURKdV95RXphLUdsS1Z1LXhCSTYyUHJNVFRXRWRUVkJ5SFlsaHBuaF94cE9JUGx1TWVyUlVyOExMMTlYVVpuTUxMM3Rmc0pMTVpITTNqeHk2OV9jVlEy?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-17T21:48:49+09:00",
      "cat": "military"
     },
     {
@@ -803,13 +810,6 @@
     {
      "title": "米軍幹部２００人に沖縄大使が講話 米兵強殺事件受け - 琉球新報デジタル",
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tb2VLUW9qb1F3c3R2NmFKenI2YjItSDRkMi1kTVo0X2c2NkowajlKSHRfZjZsdElvRUtYUFlobGthVHloTTRMVUI3cHpOVUJJSkUzOEpvV0VRbk8wNS1OQg?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-17T05:00:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍規制中 刑法犯９件 日米合同巡回 県警拳銃所持せず - 琉球新報デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11TlNiaXlDTEJ3RkY3ZTBjSHF3NXE1VERsQnMyQnZtR29DVkhGbW1DMnJTODVubFVreVFVSl9xZ3Nsd0hyT2tYd1BrN0dCWGhOcW1nNlpuc3NmWWF4c0txQw?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-17T05:00:00+09:00",
      "cat": "military"
