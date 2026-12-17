@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T06:10:02.560029+09:00",
+ "generated_at": "2026-12-18T06:30:03.166008+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -139,6 +139,13 @@
      "cat": "cyber"
     },
     {
+     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+     "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+     "source": "CISA Advisories",
+     "dt": "2026-12-17T21:00:00+09:00",
+     "cat": "cyber"
+    },
+    {
      "title": "M 4.8 - 167 km SSE of King Cove, Alaska",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6s0",
      "source": "USGS",
@@ -206,13 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6nv",
      "source": "USGS",
      "dt": "2026-12-17T08:36:59.391000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 5.7 - Rat Islands, Aleutian Islands, Alaska",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6me",
-     "source": "USGS",
-     "dt": "2026-12-17T06:13:03.171000+09:00",
      "cat": "quake"
     }
    ]
