@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T19:00:04.651989+09:00",
+ "generated_at": "2026-12-17T19:10:01.716733+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,29 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-17T17:13:19+09:00",
+   "updated_at": "2026-12-17T18:36:23+09:00",
    "items": [
+    {
+     "title": "海上自衛隊と海上保安庁が高知沖で共同訓練を実施（12月15日） - J ディフェンス ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lZUJSa3ZMblNRRjI5UExSMXdaNUhfdVNiZThOcFJMYkVfRHJqSzcwZWJuaHRhOEdnY3lDUXlndElFZzl1Z3FwSVIzbjYxZEVHRDlKN20xdUVWZ0cz?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T18:36:23+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "なぜ自衛官ら5人の逮捕容疑は傷害だったのか 事件表面化で「口裏合わせ」「逃亡」を警戒か 死因特定されず因果関係不明 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuYW50VXVodUJUQWF3YjJqcG9kVF9yVWQ5SVdXN0tSOTZSeWFfYm1OMXRjWlpDdlpvcFlfc3hwbWxwNzJZbFFQUjFqZTV0WHdSaVRUQ0JiSl9wWXlRNHh5Sy1jR0hTX2dSQnFPOVRFWmw4U1BEOFBkckVLQ01RMEE?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T17:32:20+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「私的訓練」指導役が被害者家族への加害を示唆か 100万円単位で金銭要求も 訓練企画は自衛隊OBで逮捕の5人は知人関係 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Ib0tWU0ZTTGV5LXY4TjgxN1VxQjh3YnRnMGRmNWJqV1piNXdNOGw0ZGc5LTd3ek5oc1czOGZHNmR5WE9YNzVCckFMSXV2ZVBZYUhWYU8xWUN6MlBVWklSSzdhcFFHWVVMbW1jV005QklLbzRwZC1ONFR3MVp0ZjA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T17:14:25+09:00",
+     "cat": "gov"
+    },
     {
      "title": "「私的な訓練」20代の自衛官が死亡 傷害容疑で5人逮捕 陸自OBと現役隊員4人 多数回、鞭と竹刀で背中など殴打、スタンガンを体に押し当て感電させたか OBが「訓練」を企画か 傷害致死容疑も視野に捜査（FNNプライムオンライン） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pWmVMbW5jd2Fxb2FWdDBDMDlTM19GbGM3ZXJEY1JIdlY4aGFpOW1iSnVWNWpuTWNUNi1oWjA3S19ieTdldFZzVHMtcnVHbmVCdW9wdlg2V1VKX05sRFVRcWpLaTh2MENxYW1FQWxHYlFJZmNwTWh1djZMUjBjOU0?oc=5",
@@ -362,6 +383,13 @@
      "cat": "gov"
     },
     {
+     "title": "“私的訓練”死亡事件 傷害の疑いで現役の自衛官ら男5人逮捕 死亡隊員にスタンガンで“感電”も【中継】（2026年12月16日掲載） - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3REF6bFhweklMXy1FdHE0RWhNNTRIeWlkRTRGNmN0NGZrTm9FQTVoUlZQc2Z4NFNCSGRSYTh1cVczN3RQWDdJRTFTbFN6VnpucE01SC1scmNGQVFXaFYtX0ZJeVZoeGRnUFFjU0ZrYVBSR0FMYUVVVmltM3A?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T16:07:01+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "ナイフ携行、腕にタトゥー「異常な軍事オタク」逮捕の陸自OB素顔知人は「経験浅い」（産経新聞） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YSHNxX3dFbEpxRElwYy1GUk9zWTBRc2NtLVJWTkhXc1lreFM3aWtaLVVWV1BSVGV3Yk9fS3Vjd25RcVBYS3Y5ZmNjX09jZXE5enFmR0xUWXR2TnBjRTFDYllxNV9OajRKV2FPSUk0Q2g5WnQ5ekNjR3FxQXM2aXM?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -383,6 +411,13 @@
      "cat": "gov"
     },
     {
+     "title": "陸自OBの阿部亮容疑者（35）と現役隊員4人を傷害容疑で逮捕 20代の自衛官が死亡 「私的訓練」は阿部容疑者が企画か スタンガン・鞭・竹刀を使い暴行か 傷害致死容疑も視野に捜査（NBS長野放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5VW5WaGNyU0ZjbEJlcXEwbjQxNHpvMmJyVFplM01hd2hjaUtqcmk0Vk83WThpZEtmYWpoVWZMaGxjVHRhUEVlczZmZDBkOUlvQ3UtM2pwV1RWR1BRbUloTW5rTzVpQ3padnJXZm1nVW8xbjkzdnk1bThZTV9LOHc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T15:31:02+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "米下院、「ヤマアラシ法案」可決 台湾への<b>防衛装備</b>品移転手続きを迅速化へ - エキサイトニュース",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.excite.co.jp/news/article/Jpcna_CNA_20261217_202612170003/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2SiYy2RfizWFgTKajFRQ8W",
      "source": "GA:式/装備/防衛",
@@ -390,45 +425,10 @@
      "cat": "alert"
     },
     {
-     "title": "3等陸尉遺族のコメント全文 自衛隊私的訓練（時事通信） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HQjd5WUwyYXdIcVRQdTRiUXZNaXEwelp0NGhMd2tma25CVXVfdUhJV3pmN0Q3TUV0YldNNHdLbG9MV2VhOUpiZXJoRXNaUjZHeHF2eU1sWF9QVjl4OS1raTJYQ2VrSmNlOEdYQWwwOG9qLUtxbGptQ0czMnZfVkk?oc=5",
+     "title": "【現場報告】「5人は確保された際、素直に応じていた」“私的訓練”で陸自隊員死亡 自衛隊員ら5人傷害容疑で逮捕 県警が“異例”会見「事案の重大性など勘案」 捜査の最新情報（関西テレビ） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrdWx2UjFVbGRjTGJPSUs4UGF2S3MySXF1WEN5OE9yQ05HcVZXdmcyc0hwNjQyTldCNVAtcXhlU1lYbWprUmo4Z1VCbFowUXRxdmtYM2FyWGpLWVo0RXZyNUJ6a0FXbEhLTXRSTUotNnViRGtGSV9iZXVwbWg0WVU?oc=5",
      "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T15:19:41+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【現場報告】「5人は確保された際、素直に応じていた」“私的訓練”で陸自隊員死亡 自衛隊員ら5人傷害容疑で逮捕 県警が“異例”会見「事案の重大性など勘案」 捜査の最新情報 - www.ktv.jp",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrWU5QRmZRU3ZET0NRSWVMYUljQk40ai1NZml5Yzhqbklyczl3Zl8xTlh0WEdnZEltVkQyNEx1eWRFT29LYThVNi1SWWk2R3NvUGdsZg?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T15:17:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "鹿児島県さつま町に陸上自衛隊の火薬庫整備、２０２８年度以降の着工見込み…住民説明会で安全性に懸念の声 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82SEJvQUFkQ0E2V2tMX2VMNWhxbDAzMENtd3JYazZISnRDWkgwTXpzZ2c0MWFoQThMZEluSGtwdFRGREFxZTBvZkhsX0t3dkpmR0x5N3hHVGNKaWxWclYtV0xpUFFBZ0lwVkdZaWVlSllSb2gwX2JMdmZmQW10TzQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T15:13:46+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自3尉死亡「異状死と連絡」「容疑者らは知人」 警察の説明詳報 [長野県] - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PWUNaOFpleGhQTDhjOFQ5REtWbFJRRnc4STlkeFFFakhGdEFHSEVSRU9fSHhSbEhVdV9oZGNGdlpSTXpQSDJGTnlzblAxUGRvYXcyXzFSNkRhVUFQMXZ2bnpKbUk0aW8?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T15:10:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸上自衛隊員の死亡事件、自民党内から政府の対応に批判の声 小林政調会長「厳正に対処を」 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03RENYbGZtdUhjazNGbVRKczQzVjlUTU5WdlR2SG04bDVjcTgzSVptNVltWU9WcFRfWW9pNUFCOGxtcnRYS3Z2LWVqN3dLeUFPck9PQ3Jmdw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T15:06:27+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸上自衛隊員の死亡事件、自民党内から政府の対応に批判の声 小林政調会長「厳正に対処を」 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiSVdNNklha0t5dnQ5MzJXdU9STzNwNU9NZjZfRXNNMUkzY0tSV3FGQ2czeWdlQUhDaVlsX3loeGdNZDZ4OVJvUEdBVXFJSjY2Tl9JTEh4ZWIxRWVHUDBDWUNRSHZUTlRLY2pPZ1V0ZUxhZFhaLWpMa21TUVVCZnc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T15:05:35+09:00",
+     "dt": "2026-12-17T15:22:01+09:00",
      "cat": "gov"
     }
    ]
@@ -936,8 +936,15 @@
   },
   "periphery": {
    "label": "周辺事態",
-   "updated_at": "2026-12-17T16:24:08+09:00",
+   "updated_at": "2026-12-17T18:33:23+09:00",
    "items": [
+    {
+     "title": "金正恩氏 軍需工場を視察 兵器の量産指示 ミサイル発射当日に - KSBニュース",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44bktEM29aNmxTd3VJRVBVQ3JLdEJMbXMwNUxhYVNWRlZhV2dhcnI1TXV1bS1FMHlVRWk2NXg0ZHBKT2FZcFloVnREbmgwT29sRHd0UDNB?oc=5",
+     "source": "KSBニュース",
+     "dt": "2026-12-17T18:33:23+09:00",
+     "cat": "nk"
+    },
     {
      "title": "北朝鮮・金正恩総書記、近距離弾道ミサイル発射当日に軍需工場を視察…生産実績を称賛 - AFPBB News",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPREo3MXFNdEVQWWxYTGh2dW4zdXFSOFhQYmFYMVotTWgzdjkzMFNKSTlHaHctMHNTSThRTFNHLXFfVjFjMWJnN29QYXluTzg0NGlHYS1lWG1TbF9GYVIwcDFfMkVIeFIySmNERGZPbGx2QnNyOTN4T1VuWUEwSFJBatIBVEFVX3lxTE9HQlZQdk5xZG04ZUp6NFd3aXJfSTBvYlFxTW5NM284YWFBMzVOdEN5TXNEUldTQjVMTVA2Z0RJdGE1UVdUSG56NlFTTnZ1dTg1eV9iNA?oc=5",
@@ -1138,13 +1145,6 @@
      "title": "北朝鮮、黄海に向け近距離弾道ミサイルなど数発発射 韓国軍（2026年12月16日掲載） - 日テレNEWS NNN",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaDVEV3Yxc1E0UVU0ZTV5WGdWWGJHSU55UlF1ZDcwSXNsbm1FY1BtTU80NGd0b1VmYUNZeVRsWk5RbElCb3VrMEpGRkFJRl9BNENIR2sybmZlQlZmRDc4VXFCMmVrb1ZqMTh4Yk9GSU9kSU9jZkVSVzlZNWt5c0Jkbm9pVTc?oc=5",
      "source": "日テレNEWS NNN",
-     "dt": "2026-12-16T18:14:00+09:00",
-     "cat": "nk"
-    },
-    {
-     "title": "北朝鮮、黄海に向け近距離弾道ミサイルなど数発発射 韓国軍（日テレNEWS NNN） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zV3pJMGlBTDNwcnd4TEhiSGJpcEJkekxkRVhKQ1lRSXNabG16cVk3bFlQVGhBUE45akJxUUtSVXZpZE5ubWdGS2ZSQWp2VkRFS3Fhd3ZCbURoRkZBWmhabDBkSUZmUG5nUUowY1FPNVF3WU0tT1BrV1VVd2ZXY2c?oc=5",
-     "source": "Yahoo!ニュース",
      "dt": "2026-12-16T18:14:00+09:00",
      "cat": "nk"
     }
