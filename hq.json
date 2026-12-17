@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T12:50:02.564843+09:00",
+ "generated_at": "2026-12-17T13:00:02.971376+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -1307,6 +1307,13 @@
      "source": "Yahoo!ニュース",
      "dt": "2026-07-24T16:00:00+09:00",
      "cat": "suspicious"
+    },
+    {
+     "title": "「どういうこと？」朝霞市、“事件性がない”通り魔発生を報告。「持ってたのがほうれん草とか小松菜だったとか？」 - All About ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZdWI2aEhkMlVPSXBvTzBLSmxLWVlWVks1T2lIREkxTWVhTGNXNHZpbFhFdEFIb0ZUS1VVaW16MEgwQ0NnT2xrdTVxcUQxOVdINXUxMzlTZFBNcEdnd042dGZnUQ?oc=5",
+     "source": "All About ニュース",
+     "dt": "2026-07-14T16:00:00+09:00",
+     "cat": "attack"
     },
     {
      "title": "無差別の通り魔事件か シドニー西郊で1人死亡、2人重体 - NICHIGO PRESS",
