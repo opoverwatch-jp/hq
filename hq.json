@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-17T10:10:01.665075+09:00",
+ "generated_at": "2026-12-17T10:40:02.181369+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-17T08:36:59.391000+09:00",
+   "updated_at": "2026-12-17T10:20:54+09:00",
    "items": [
+    {
+     "title": "Senators prepared to work through weekend as NDAA remains unresolved",
+     "link": "https://www.defensenews.com/pentagon/2026/12/16/senators-prepared-to-work-through-weekend-as-ndaa-remains-unresolved/",
+     "source": "Defense News",
+     "dt": "2026-12-17T10:20:54+09:00",
+     "cat": "defense"
+    },
     {
      "title": "M 4.9 - 55 km ENE of Ossora, Russia",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6nv",
@@ -207,25 +214,39 @@
      "source": "The Hacker News",
      "dt": "2026-12-16T14:46:48+09:00",
      "cat": "cyber"
-    },
-    {
-     "title": "M 5.0 - 150 km ENE of Santa Cruz das Flores, Portugal",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6h6",
-     "source": "USGS",
-     "dt": "2026-12-16T13:53:17.389000+09:00",
-     "cat": "quake"
     }
    ]
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-17T09:25:49+09:00",
+   "updated_at": "2026-12-17T10:05:31+09:00",
    "items": [
+    {
+     "title": "「私的訓練」陸自隊員死亡事件で長野県警が会見 兵庫・尼崎市の会社役員ら5人逮捕（FNNプライムオンライン（フジテレビ系）） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90YTRzNmM0RTBPb3pQOFNJUndyeVJnQktqRFZpS21yeWJ0MWF3OEFFY2pBTXgxczFqVFJmaW1tU1dyNGlDLUlDT2FGQU5aeC1IY2FCTFgwelBmTWVhekFIQUFlTHE2bEhkRmpnXzN3VGJmM212a0d0YVJ6VHM2bms?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T10:05:31+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "三菱造船、今治造船向けLNG燃料ガス供給システム（FGSS）受注累計が30基に",
+     "link": "https://www.mhi.com/jp/news/26121701.html",
+     "source": "三菱重工",
+     "dt": "2026-12-17T10:00:00+09:00",
+     "cat": "corp"
+    },
     {
      "title": "【速報】自衛官ら5人を傷害の疑いで逮捕 \"私的な訓練\"で20代男性自衛官死亡事件 関係先への捜索や関係者への聴取を重ねる【長野】（テレビ信州） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VbDdCUnlPcktRcVp0QUV1THB0Rmx2aFM5c3FnZ05lUVZ5RWs3czRYSHo4RW1ub0psS1N4dGtRM1FvZUFPMndKdnZEdVF2aF8xM19PZzRtYS1RcFdVbFlJOHVobkloblVlSnRNWG51UjF4cVJpX0J4aVAxemhRZVU?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T09:25:49+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "＜支局記者が見つめる佐賀県知事選＞自衛隊と暮らすまち、地域に溶け込む隊員たち 神埼市、吉野ヶ里町 - 佐賀新聞",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52QWhibGpyazlmR0dORnA0Y0tyQVljb1BCaFFLVFh3QjdmVUI0bUlxdGE5bzc5Z3NwSUVzOXVEREZrbWJQdWVmN3U2cVJ5NmtCVTMxWm9n?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T09:15:00+09:00",
      "cat": "gov"
     },
     {
@@ -282,6 +303,13 @@
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQcUpXbENWNjlqQk1TZjZEYnNoNHZ4Rm1KcEtGVF9pMkFTYlZpVE01MkxjMUlaekJXMGdRUUZDdkkwQThkd1B0ZnZyRXpQckIyQXNYRlQyQnF4ekQ4NDBZWndCSjZOZw?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T07:42:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "数百万円の支払いも要求か 私的「訓練」参加の隊員ら5人逮捕（毎日新聞） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CWDNVOTk3Nl8xakM2UGR1TjRFT1o0V3ZISUdLS1hDU0lBZ08xX2Q0OHZ0NzNtMXp4WDl5NmtLUVIwTTU4clFtNTlZVl9yY19LQlNpSFhPV05nTGVPTUxybGt4VTNoemR5eUNqQm4ydlFYR0NjUDhISTBRX2JJQ0U?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T07:33:54+09:00",
      "cat": "gov"
     },
     {
@@ -369,6 +397,13 @@
      "cat": "gov"
     },
     {
+     "title": "陸自3尉死亡事件 傷害容疑で私的訓練企画のOBや現役隊員ら5人逮捕 長野県警 - 産経ニュース",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByRzkwYVZ0bmVIQWRqTUI0WUR5US1tOTdEVXRUcUxfZXFQQl9WNlJUUjl5RVV6R2tGVTBPMjBMc0R4dkd3MUtSSzlFTTRlLVB3VXdURHhUeUNCVE4td05HMzNiOHRnNmk2NG1jWmt5aGdHbU1fdVE?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T06:57:54+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "私的「訓練」に参加の陸自隊員ら5人を逮捕 傷害容疑 長野県警 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OaEZTd3FEWktNa3dCcVYzNVRmdG9vYWNzc3dyMnNqd2puMkJPSTFOZVZzT19sa0ZYVEI2TzZERXZ2YlFRXzZPcldtNk1NMDFj?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -394,41 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtVUFGd1hRMGl2VXpZbHBZTG5FQkF2eTM1c1dnNGJfT1dQQTJodmhJOEVhbkhXcU1nMDQ1OWp4NWo0cGRucm4wMTZtOTFoLXNMSVJmT1BFbEl2dUN5ZWxyUURTTzU3MFkyTHhRZV9oa0c?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T06:45:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【逮捕】\"私的な訓練\" 自衛官らを傷害の疑いで逮捕 （2026年12月16日掲載） - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5tcWlqblAxLWVGbDN2b0hUUW5mSjFvNEhSUmVxaUJ4UkNoMDFaOFF4bXZEY2QzVTRDbWZFWW9CYnNyVE1hMFh0eXQ0Tl8tTVozQV9xNTBEblRwd0NvZVMxR2xkY0dtTTNaU2VUZERzOS0wcFRydVpNWU5OdG4?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T06:38:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "<b>防衛</b>費「ローン地獄」が待っている…新規<b>装備</b>契約の約半分、33兆円を将来へ先送り",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.tokyo-np.co.jp/article/535340&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0iOh84trW1sU7uFwTbsEx9",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-17T06:36:07+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "ホンダが「<b>防衛</b>案件」を辞退 中国のレアアースに揺さぶられる日本の製造業 - carview!",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://carview.yahoo.co.jp/news/detail/6c88461c1558dd4a9f992431bee1fe3a1410cf6a/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3gqmyAil16Fhmh4isVMrQv",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-17T06:35:46+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "ホンダが「<b>防衛</b>案件」を辞退 中国のレアアースに揺さぶられる日本の製造業（Merkmal）",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/article/merkmalbiz/business/merkmalbiz-128408&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2vRv9mVJcSKWBLXi3XySbC",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-17T06:32:28+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "私的「訓練」に参加の陸自隊員ら5人を逮捕へ 傷害容疑 長野県警 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13MXM2cmVGdzhsb1RBUkJkeGtrVWkzOGJpRkxPQ2Zqa0hSc29ZUk03RGhYRHFxSFNqT212TWFaZEI5UUJkNExESmJyMlRublAw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T06:28:42+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-17T09:40:48+09:00",
+   "updated_at": "2026-12-17T10:05:58+09:00",
    "items": [
+    {
+     "title": "松型駆逐艦「槇（まき）」、南極観測船 宗谷 第一次南極観測隊、米海軍 戦艦 ノースカロライナ BB-55……艦船模型の新作を紹介！ – Hobby JAPAN Web - Hobby JAPAN Web",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xdDZWSDc1UVloOXZhT3lEOUpPT3pYLWN2WG9rdGN1N0JLTlZHZFZpTnhKOWx0c1huMEhfYWk3SUJwSzJkVmtQWA?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-17T10:05:58+09:00",
+     "cat": "military"
+    },
     {
      "title": "イランが米軍艦艇への攻撃を承認。ペルシャ湾で石油タンカー3隻が炎上。 - Vietnam.vn",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcE4yWDE5SldXSTV4azZWN0R0NEN0OWJXRDhGZmphSmd0LXlSQ0ZGOGJTQ1JQd2FiWmZxUkpTZ2doVTFlTFljanZUdGFubVVOZkVEaWNpeTNuUjdSc0hVbXRuYU1ObDlDT3g5QWd4OTd5bWRxYzNocmZ2ZDNMTXF2Njg1TFAxUDVKZW11dmZIRTE5ekQ0NHdHaQ?oc=5",
@@ -852,13 +859,6 @@
     {
      "title": "米軍、キューバの基地に数百人増派も - Excite エキサイト",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hZlFRM2NrRXBVY21QTTYzZFVGZl9lWmExZVhXYW1MTHlKbWc1ZjhMc0lQQmZFMF8xc2V6YUFQTDZZSmRub1VqNUxMeTNpdHV6TTZ1MXpSY1ZfM0RsajFj?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-16T17:45:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍、キューバの基地に数百人増派も - 時事通信ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZdURnRlhzMkFGR3E3eTdiTGZPZm1KZzBETjFaWUZXbFpSLW53OXh5RkxsVWVkcnVIX25QWE12U3lCVWcxc1hhdUtrdFZoVnMwbUZoYw?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-16T17:45:00+09:00",
      "cat": "military"
@@ -1306,11 +1306,6 @@
  },
  "taiwan": [
   {
-   "date": "2026-11-30",
-   "vessels": 10,
-   "aircraft": 3
-  },
-  {
    "date": "2026-12-02",
    "vessels": 9,
    "aircraft": 7
@@ -1374,6 +1369,11 @@
    "date": "2026-12-16",
    "vessels": 8,
    "aircraft": 2
+  },
+  {
+   "date": "2026-12-17",
+   "vessels": 8,
+   "aircraft": 3
   }
  ]
 }
