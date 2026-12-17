@@ -1,10 +1,24 @@
 {
- "generated_at": "2026-12-18T01:10:02.196987+09:00",
+ "generated_at": "2026-12-18T01:20:02.398929+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-17T23:49:49+09:00",
+   "updated_at": "2026-12-18T01:00:02+09:00",
    "items": [
+    {
+     "title": "Hegseth announces expansion of Drone Dominance program to 8 categories",
+     "link": "https://www.defensenews.com/video/2026/12/17/hegseth-announces-expansion-of-drone-dominance-program-to-8-categories/",
+     "source": "Defense News",
+     "dt": "2026-12-18T01:00:02+09:00",
+     "cat": "defense"
+    },
+    {
+     "title": "M 4.8 - 94 km N of Ruteng, Indonesia",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6td",
+     "source": "USGS",
+     "dt": "2026-12-18T00:42:26.109000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "77% of US military aircraft types have flunked mission-readiness goal, GAO finds",
      "link": "https://www.defensenews.com/pentagon/2026/12/17/77-of-us-military-aircraft-types-have-flunked-mission-readiness-goal-gao-finds/",
@@ -199,20 +213,6 @@
      "link": "https://www.defensenews.com/industry/techwatch/2026/12/16/ge-aerospace-to-invest-nearly-350-million-to-boost-us-military-engine-production/",
      "source": "Defense News",
      "dt": "2026-12-17T02:59:53+09:00",
-     "cat": "defense"
-    },
-    {
-     "title": "M 4.8 - 268 km SSW of Severo-Kuril’sk, Russia",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6k3",
-     "source": "USGS",
-     "dt": "2026-12-17T02:27:26.219000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "General Atomics to spend around $600 million to resume Reaper drone production",
-     "link": "https://www.defensenews.com/industry/techwatch/2026/12/16/general-atomics-to-spend-around-600-million-to-resume-reaper-drone-production/",
-     "source": "Defense News",
-     "dt": "2026-12-17T02:07:49+09:00",
      "cat": "defense"
     }
    ]
