@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T19:40:02.091898+09:00",
+ "generated_at": "2026-12-17T20:00:03.181974+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -1176,6 +1176,13 @@
      "cat": "arson"
     },
     {
+     "title": "２６人犠牲の北新地ビル放火５年 - 山陰中央新報デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JdmRpYVE1OE9XYl9ZaVRKUW54ZFNTOWtNTXNJVHZNVDNuaU1MVWg4V2pXTU5rc19mb3VKRXRHUTBraWJldEhpTW16R1hYWVNMdS1YSS1yN0pRcFE?oc=5",
+     "source": "山陰中央新報デジタル",
+     "dt": "2026-12-17T10:09:45+09:00",
+     "cat": "arson"
+    },
+    {
      "title": "列車内で刃物男想定、ＪＲ東海が訓練 緊急時の連携を確認 - 静岡新聞DIGITAL",
      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE42VkFCMGl1cDBWbUVmNmY5Tk0ySmZrN3lZY1kwVGVGZDkteVdvVXRuMEs0eGVWRjlxd0VWVWdubHV3aXZOY21RbDhHbjBzQQ?oc=5",
      "source": "静岡新聞DIGITAL",
@@ -1356,13 +1363,6 @@
      "source": "NICHIGO PRESS",
      "dt": "2026-02-17T17:40:30+09:00",
      "cat": "attack"
-    },
-    {
-     "title": "論説 京アニ放火殺人初公判 惨劇は防げなかったか - 山陰中央新報デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xQUlOX3luNkM2VDJTTk04WGZEdDZxOEpsRGplNHhaSmp2MW9aOG4xYWhERjVjME9md1BnZUptNWxpblNFZmpWU2JZbG5tNjVIMXJSTk1JckNfQQ?oc=5",
-     "source": "山陰中央新報デジタル",
-     "dt": "2023-09-06T16:00:00+09:00",
-     "cat": "arson"
     }
    ]
   }
