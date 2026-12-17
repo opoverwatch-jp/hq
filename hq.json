@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T22:40:01.965941+09:00",
+ "generated_at": "2026-12-17T22:50:02.405381+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -18,6 +18,20 @@
      "source": "Defense News",
      "dt": "2026-12-17T22:00:00+09:00",
      "cat": "defense"
+    },
+    {
+     "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+     "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-17T21:57:41+09:00",
+     "cat": "cyber"
+    },
+    {
+     "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+     "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-17T21:40:00+09:00",
+     "cat": "cyber"
     },
     {
      "title": "M 4.8 - 167 km SSE of King Cove, Alaska",
@@ -199,20 +213,6 @@
      "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
      "source": "CISA Advisories",
      "dt": "2026-12-16T21:00:00+09:00",
-     "cat": "cyber"
-    },
-    {
-     "title": "M 4.9 - 27 km E of Marihatag, Philippines",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6iq",
-     "source": "USGS",
-     "dt": "2026-12-16T20:51:36.872000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-     "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-     "source": "The Hacker News",
-     "dt": "2026-12-16T20:24:34+09:00",
      "cat": "cyber"
     }
    ]
