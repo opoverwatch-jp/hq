@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T10:40:02.181369+09:00",
+ "generated_at": "2026-12-17T11:10:01.783177+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,36 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-17T10:05:31+09:00",
+   "updated_at": "2026-12-17T10:44:34+09:00",
    "items": [
+    {
+     "title": "【速報】小泉防衛大臣 辞任覚悟問われ「防衛省の長である私が責任は逃れることない」 当初の報告は自衛隊OBから聴取 陸自“私的な訓練”死亡 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nd0ZucHUxT1JNSG5lYVhOWExIZDFicHJzOWpaREx2aTVPZHl3dmZnTF9OWklSUEJoSkZXOFBFakJVNTBhWjlmekZjV3pVcEdPSkNSRmpZNA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T10:44:34+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【動画】自衛隊“私的訓練”死亡事件 自衛官ら5人を傷害容疑で逮捕 長野県警が会見（2026年12月16日掲載） - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zOUFGOFRqM3JkY2tpOUYtQzVzbG1RaGxvakJtWUxmekhWdVVEOFYxbHVIN1ZxbWFNZDR5WUNHZHBva1laUTZqaE16MjkxQmlhTHZpYW5OSndLWXFOMFlFMHBuYi04YUlDeUUybnNCWU1BMEhhMk82X09zQ1Q?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T10:28:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「鞭・竹刀・スタンガンで暴行」陸自隊員「私的訓練」死亡事件で長野県警が会見 兵庫・尼崎市の会社役員ら5人逮捕 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vUUFxQ3ZTYlotUm8xbnU1VEJnT0JfR0JZWGw5d2FlOUZXQy1fb2lxZkc0ZXZPb1ZaN1BDdmNsQzRfUWI4UVp5REhfN01laHJlSWRwX3EzZUQ2dlVkYkJZMlpBbXhKTmV6dGpjamVSdmw0V0JpUURoa0Zybndjc0k?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T10:15:36+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【速報】「私的な訓練」自衛官が死亡 傷害容疑で5人逮捕 陸自OBと現役隊員4人 多数回、鞭と竹刀で背中など殴打、スタンガンを体に押し当て放電し感電させるなどの暴行を加えたか OBが「訓練」を企画か（NBS長野放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yV3R6YTRHb052SHJtTUg0V1lEczJuRHdUamsyNVpMQUd3S09qYlN3NWZOUm1QUFROc0lyVWRXTGdTcnI3ZDVQMUx4LXE2LXc1X1E5WFdXQ1NkZGFaUWw3QnozNlVxZmxtQ09Ld2lzMTR6a1FQZ3hET0VQQW5NX3c?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T10:09:02+09:00",
+     "cat": "gov"
+    },
     {
      "title": "「私的訓練」陸自隊員死亡事件で長野県警が会見 兵庫・尼崎市の会社役員ら5人逮捕（FNNプライムオンライン（フジテレビ系）） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90YTRzNmM0RTBPb3pQOFNJUndyeVJnQktqRFZpS21yeWJ0MWF3OEFFY2pBTXgxczFqVFJmaW1tU1dyNGlDLUlDT2FGQU5aeC1IY2FCTFgwelBmTWVhekFIQUFlTHE2bEhkRmpnXzN3VGJmM212a0d0YVJ6VHM2bms?oc=5",
@@ -234,6 +262,13 @@
      "source": "三菱重工",
      "dt": "2026-12-17T10:00:00+09:00",
      "cat": "corp"
+    },
+    {
+     "title": "私的訓練で３尉死亡、陸自ＯＢら逮捕 傷害容疑、現役４人も―長野県警 - 時事ドットコム",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vTW5tR3NfUVZVOVNRWlA5bUtfTmV3Q3ZRLVY5OVp0QnNFVnozRnBXX3A2TXZhOXV3VHQ0Q1ptdmxNZEFqNWJCaXcwSTdsVjlDRTNVY0cyU2RzeFJSNG1UTVhEWQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T09:41:00+09:00",
+     "cat": "gov"
     },
     {
      "title": "【速報】自衛官ら5人を傷害の疑いで逮捕 \"私的な訓練\"で20代男性自衛官死亡事件 関係先への捜索や関係者への聴取を重ねる【長野】（テレビ信州） - Yahoo!ニュース",
@@ -268,6 +303,13 @@
      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9RNFNQNGpyWjRWUFlhSnNpNUNMS3ViTTB0eGxiUURiLXYxOUZ5N3lidDBVVmxiOVpNU2E5ZWFvdDB2YVhWNVZOU01jZmw?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T09:00:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "自衛官ら5人を傷害の疑いで逮捕 警察は傷害致死の疑いも視野に捜査を進める方針 \"私的な訓練\"で20代男性自衛官死亡事件【長野】（テレビ信州） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wZVphbHF6c29KZmVLWkwxcjdSai00bGM2WmhWVGp4VGNaX1oxelM0VHFVQ285TjVHa05TN3dQNm0zLVdjR3J1UWpEdktxYkp3M05oUWhJT2NzZ3FHREtBUmRybWN1bGFWODhiX0M3ZmtvYWJ1eEJhTG5Bc1c5YUk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T08:20:00+09:00",
      "cat": "gov"
     },
     {
@@ -387,48 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FUUZjRjRhekF3NmdpWVRULXpDT0xpMXEyUnd5MGtIX0J3elNUT3k2bXlSWG9SSHpRcWh1QmF3NEUtSy1HM0w1bUItOFJZMUpKNU9QUDhUaVhER0lpYXNuZ2xhZ1o?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T07:00:45+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【速報】「私的な訓練」自衛官が死亡 傷害の疑いで陸上自衛隊OBと現役自衛官4人逮捕 5人から集団で暴行を受けたか 体には鞭や竹刀によるものとみられる多数の傷 - NBS 長野放送",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xc0dHYXJjYTJwUUFMeV9rM05SeWxrblNvblFZM1gzVE1BR29FZjhPa0hRb2NSendQSFU5TnlrYnNmdi1YempoYzNWWkVEMFpHdld2UEljOXB4SlhXRUE?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T07:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自3尉死亡事件 傷害容疑で私的訓練企画のOBや現役隊員ら5人逮捕 長野県警 - 産経ニュース",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByRzkwYVZ0bmVIQWRqTUI0WUR5US1tOTdEVXRUcUxfZXFQQl9WNlJUUjl5RVV6R2tGVTBPMjBMc0R4dkd3MUtSSzlFTTRlLVB3VXdURHhUeUNCVE4td05HMzNiOHRnNmk2NG1jWmt5aGdHbU1fdVE?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T06:57:54+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "私的「訓練」に参加の陸自隊員ら5人を逮捕 傷害容疑 長野県警 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OaEZTd3FEWktNa3dCcVYzNVRmdG9vYWNzc3dyMnNqd2puMkJPSTFOZVZzT19sa0ZYVEI2TzZERXZ2YlFRXzZPcldtNk1NMDFj?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T06:54:42+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「私的な訓練」での自衛隊員暴行死が重大な政治問題・社会問題にもなり得る理由 #エキスパートトピ（西山守） - エキスパート - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMUJUSGJCZW80ZEd6V2VVSnYxbHdrZm12c05OTVZIdHpOZEt3OTgwN1BFT0x3WUVyTjJDN1V1b1JadV9VaHg2akR2TGIwcWg3SUFmTXlHXzJnMmlWcXNlbHRHbG5KMHRBazZPSjA2dm9oWVZ3eXVWdU1jY0dmSzVfNExqOTNJMEZ3?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T06:48:31+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【速報】「私的訓練」で陸上自衛隊の3等陸尉死亡 「指導役」5人を傷害の疑いで逮捕へ【陸上自衛隊員死亡事件】 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rU3dmcFZJcDBuTTZZaE5rN01Db2RlVzk2WnVWdFl4a3NsSnhIQWpzaTNtb3ZlU0d6aHFwNU5qVjRSR3JaSXJIb1dIWmZLOXZTTFNkR1BIVkNIUjc5RlBfUnl3cEdhRVVSRzRCaGtsLTRHcUxHcjNlRXRkeDVpRW8?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T06:48:31+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自OBや松本駐屯地の隊員ら計5人を傷害の疑いで逮捕 松本市での「訓練」で自衛官死亡 - 信濃毎日新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtVUFGd1hRMGl2VXpZbHBZTG5FQkF2eTM1c1dnNGJfT1dQQTJodmhJOEVhbkhXcU1nMDQ1OWp4NWo0cGRucm4wMTZtOTFoLXNMSVJmT1BFbEl2dUN5ZWxyUURTTzU3MFkyTHhRZV9oa0c?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T06:45:00+09:00",
      "cat": "gov"
     }
    ]
@@ -867,13 +867,13 @@
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-17T08:00:00+09:00",
+   "updated_at": "2026-12-17T11:00:00+09:00",
    "items": [
     {
      "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261216230031_0_VFVO53_010000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261217020043_0_VFVO53_010000.xml",
      "source": "気象庁",
-     "dt": "2026-12-17T08:00:00+09:00",
+     "dt": "2026-12-17T11:00:00+09:00",
      "cat": "jma"
     },
     {
