@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-18T01:40:01.868598+09:00",
+ "generated_at": "2026-12-18T02:10:01.982308+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-18T01:00:02+09:00",
+   "updated_at": "2026-12-18T01:59:43+09:00",
    "items": [
+    {
+     "title": "US House rejects defense policy bill, raising concern it may fail for the first time",
+     "link": "https://www.defensenews.com/news/pentagon-congress/2026/12/17/us-house-rejects-defense-policy-bill-raising-concern-it-may-fail-for-the-first-time/",
+     "source": "Defense News",
+     "dt": "2026-12-18T01:59:43+09:00",
+     "cat": "defense"
+    },
     {
      "title": "Hegseth announces expansion of Drone Dominance program to 8 categories",
      "link": "https://www.defensenews.com/video/2026/12/17/hegseth-announces-expansion-of-drone-dominance-program-to-8-categories/",
@@ -207,13 +214,6 @@
      "source": "Defense News",
      "dt": "2026-12-17T03:09:47+09:00",
      "cat": "defense"
-    },
-    {
-     "title": "GE Aerospace to invest nearly $350 million to boost US military engine production",
-     "link": "https://www.defensenews.com/industry/techwatch/2026/12/16/ge-aerospace-to-invest-nearly-350-million-to-boost-us-military-engine-production/",
-     "source": "Defense News",
-     "dt": "2026-12-17T02:59:53+09:00",
-     "cat": "defense"
     }
    ]
   },
@@ -233,6 +233,20 @@
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YcTliazZFVEJmcG1rRWpTODM1SHdpdGtvbnB6WEotbnZBOHJHMU1fdmhDVm1zeThZZ2dJRWJmMXpGN2dyV2pRYndQTWdtc0NXT2tLZ1RCcEtsLWQ3eUZVVkt3ZldjeDhkX252eWlDdnlYRXc?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T00:23:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "自衛隊“私的訓練”隊員死亡事件 周辺住人が語る“訓練”企画の容疑者とは･･･「バイクの音がすごい」「迷彩服着てる」 長野県警が５人を逮捕 - ABCテレビ",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1oOXM1TTR5XzhkdVY5UkJpaU5HdldQVzFJXzc2RzIwamV4RHVDY1NfUTZBb0NxaTVqWVlGZGNpZDJ2M25rb3JQckpPMGF5SWhVbjVwY3VRRVpReE4zLVJwTzF3?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T22:04:03+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「コミュニケーションの一環で許されるであろうと…」同僚隊員に複数回の“セクハラ” 陸上自衛隊の隊員2人を停職6か月の懲戒処分に 性的発言や身体接触など繰り返す 2人は依願退職の意向示す 陸上自衛隊八戸駐屯地（ＡＴＶ青森テレビ） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NSmZiRkhkNHNLWlJYd0FXTmU1SjBYYVRCaVI2U2pud3JraVE5TXg4T1lKQ0NYWEpGbjZKUmxYSHNPbHB6N1NnWGwtM051WU9La0NFWVM5SmpPUk92RkJrUzJpSlhlNW83SlZLcVY3WlBYZlRqRWZyR0tuTTNKVDQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T21:47:13+09:00",
      "cat": "gov"
     },
     {
@@ -416,20 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T19:25:00+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "読む政治：問われる小泉氏の対応 過去の自衛隊不祥事ではトップ辞任も - 毎日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qUFBHNnpIaXdKdHZaYlVkRnoyWHI2Y0UtbURZWU5yV2JfX2JKM0otMlBIdjFvRkZhaG9DUEtDSHhkZ0pmN3BVaFVhbldlQm5NRmt0T0JhcFVqSjdWeGxidEdaVkxPTFFM?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T19:24:16+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "IHI 航空エンジンの試験で不正発覚 一部製品の生産・出荷を停止 - KSBニュース",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.ksb.co.jp/ann/article/17140541&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3t85yDlRMuQmN1MjqMcrvb",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-17T19:22:08+09:00",
-     "cat": "alert"
     }
    ]
   },
@@ -668,6 +668,13 @@
      "cat": "contracts"
     },
     {
+     "title": "BAE Systems wins $156 million Navy C5ISR integration contract - Military Aerospace",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV3VpeENidGk5OFBVVXo3REx5VDB2Y2tsSDM3V3ViR1EtUjBfUjcxc1piMlBIQ2pSYkdRVnl1X1FuSXB2dHROOFEzSEFOdEgyclM5aDd3LTBpRXhjY3lqWF9fUVhiaGcwQ1lxTFFvckZiU0dwRkRSWE1kczVpd0RkZlMxSlpKYzJnR2k5YUFfVVJXbnJ2dlRPVWt3a0lpZy1raGp2ZktIOXJLWGdUVnlXdXdjTEFQTFFsRUhBd096NEQyNndP?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-17T18:39:37+09:00",
+     "cat": "contracts"
+    },
+    {
      "title": "5 Companies Win Spots on $2.1B Army D3I II Domain 2 Vehicle - GovCon Wire",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMkhwMm83STRlR0VpOXlUWG43YXlXQjBGSTVGZHNkQnkxM0xhb0xCcGU3RHd0RTdJWVVwcU9WeEdfR3JyZVNSWkd5MzYtTlVCUU0zSlJHeE5lSXNRNF95SGFLRmdEOHNvRHBVcnRPVS1YY0djUWhPWHlnQTJWSzVkTmZ0RThtbDVUQUhsY3dQYUU4aXZGdjF0SVZCMGZVN2pSSmdzNklPb0g5WGs?oc=5",
      "source": "GN:DoD Contracts",
@@ -806,25 +813,18 @@
      "source": "GN:米軍",
      "dt": "2026-12-17T05:02:03+09:00",
      "cat": "military"
-    },
-    {
-     "title": "米軍幹部２００人に沖縄大使が講話 米兵強殺事件受け - 琉球新報デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tb2VLUW9qb1F3c3R2NmFKenI2YjItSDRkMi1kTVo0X2c2NkowajlKSHRfZjZsdElvRUtYUFlobGthVHloTTRMVUI3cHpOVUJJSkUzOEpvV0VRbk8wNS1OQg?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-17T05:00:00+09:00",
-     "cat": "military"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-17T23:00:00+09:00",
+   "updated_at": "2026-12-18T02:00:00+09:00",
    "items": [
     {
      "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261217140031_0_VFVO53_010000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261217170030_0_VFVO53_010000.xml",
      "source": "気象庁",
-     "dt": "2026-12-17T23:00:00+09:00",
+     "dt": "2026-12-18T02:00:00+09:00",
      "cat": "jma"
     },
     {
@@ -1037,6 +1037,20 @@
      "cat": "taiwan"
     },
     {
+     "title": "Chinese research ships map Taiwan’s undersea infrastructure - Taiwan News",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tUkhQeVpvM3hIMHljQ3BPMWx3N0E3WlBiNXI5YTRGSW1LcHFscERGZ1hka19XZ0txMGZGN25zeVJwMjA2MDIwaGRWMWxUZ3otcU92aA?oc=5",
+     "source": "Taiwan News",
+     "dt": "2026-11-01T16:00:00+09:00",
+     "cat": "taiwan"
+    },
+    {
+     "title": "異色の中国艦隊が日本に接近！「白い船」の姿も 自衛隊機が上空から捉える - 乗りものニュース",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBnNHd1TUV4NmZIelc0QWZTbDhzQ3ViRUY4R0dPOUpyMUdPaEdHcU5INTJ3cGN2c1o1cGdpbVNzMjJnR1RUZl81LU5R?oc=5",
+     "source": "乗りものニュース",
+     "dt": "2026-10-30T16:00:00+09:00",
+     "cat": "china"
+    },
+    {
      "title": "中国海警船、海軍艦艇と同行＝防衛省が初公表―鹿児島県沖 - 時事通信ニュース",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NQmZWRWZyUHBDWU5wNEt0ZExKcEJaZF9aZFJ4TkVhMGdyTXFtTVE1T1QtRDZZVWJOdmxxMFBHc1ZpZjRON3BPdkpSZUNkQng1TmJUVQ?oc=5",
      "source": "時事通信ニュース",
@@ -1058,31 +1072,17 @@
      "cat": "china"
     },
     {
+     "title": "FBI says alleged Chinese spy tracked Taiwanese 'anti-CCP' official - Taiwan News",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1iaUVCZU5KR3ZOZXJKMkhFdU8xZzEyMHlEU3hzd2xDNjJ1Z3V1bEd3UFVRQndJM2ZzOWY0akY2WnA2aVNoOVp2WDZrcHg5TkdUYVpvTQ?oc=5",
+     "source": "Taiwan News",
+     "dt": "2026-10-07T16:00:00+09:00",
+     "cat": "taiwan"
+    },
+    {
      "title": "Taiwan tracks 7 Chinese ships and 5 military aircraft - Taiwan News",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16R3Q2WTlXVnUzSUFscVJaSjNVckh3U2VNZk9mVWNJdDlvazlRV25mNVpsZVkxM0xORDJQemF0MURpMmVUbGljTG94MUVSVDFqc0ZoWQ?oc=5",
      "source": "Taiwan News",
      "dt": "2026-09-13T16:00:00+09:00",
-     "cat": "taiwan"
-    },
-    {
-     "title": "Taiwan tracks 3 Chinese military aircraft and 15 ships - Taiwan News",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96SDVFNFRWY1NvU1FSQzhOUlVLOW50Z0tJNzNMMGZnSWdoeTVyejdHNlZzNGtyRWdMMEc5Mm5zb0pDRDNvc3BBZlpidDZ0REdmWmhfSA?oc=5",
-     "source": "Taiwan News",
-     "dt": "2026-08-22T16:00:00+09:00",
-     "cat": "taiwan"
-    },
-    {
-     "title": "Taiwan tracks 11 Chinese military aircraft and 10 ships - Taiwan News",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UVWdteFVJTEU1Sm1vb3IxbFdGQzJRN1JocEpGdUVZYmJMNEc3WXJVMTRuNHp6bW95dkhacWVBWGFaUkE5MDM4VkR3N1RtQ3k2eTRBcw?oc=5",
-     "source": "Taiwan News",
-     "dt": "2026-08-16T16:00:00+09:00",
-     "cat": "taiwan"
-    },
-    {
-     "title": "Taiwan slams record number of Chinese vessels along first island chain - Taiwan News",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XNXlpUDJWTkFsd2hwX1h0QnZtOV8xSVZDYjRhZVJlbmR5VmNpNFIzMjhNTG1wNklBLTlxenhVcUo1ODZueHZ0MWtyN1BSU3FlLTNSNA?oc=5",
-     "source": "Taiwan News",
-     "dt": "2026-07-04T16:00:00+09:00",
      "cat": "taiwan"
     }
    ]
