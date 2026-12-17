@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-17T18:40:02.487167+09:00",
+ "generated_at": "2026-12-17T19:00:04.651989+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-17T17:36:28+09:00",
+   "updated_at": "2026-12-17T18:27:56.952000+09:00",
    "items": [
+    {
+     "title": "M 4.7 - 174 km SSE of Alo, Wallis and Futuna",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rt",
+     "source": "USGS",
+     "dt": "2026-12-17T18:27:56.952000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
@@ -207,13 +214,6 @@
      "source": "Defense News",
      "dt": "2026-12-16T19:37:40+09:00",
      "cat": "defense"
-    },
-    {
-     "title": "M 4.5 - 198 km SSW of Panguna, Papua New Guinea",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ih",
-     "source": "USGS",
-     "dt": "2026-12-16T19:30:51.788000+09:00",
-     "cat": "quake"
     }
    ]
   },
@@ -867,20 +867,20 @@
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-17T17:00:00+09:00",
+   "updated_at": "2026-12-17T18:49:24+09:00",
    "items": [
+    {
+     "title": "震源・震度に関する情報",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261217094924_0_VXSE53_270000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-17T18:49:24+09:00",
+     "cat": "jma"
+    },
     {
      "title": "降灰予報（定時）",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261217080030_0_VFVO53_010000.xml",
      "source": "気象庁",
      "dt": "2026-12-17T17:00:00+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "震源・震度に関する情報",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261217073811_0_VXSE53_270000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-17T16:38:11+09:00",
      "cat": "jma"
     },
     {
@@ -1165,6 +1165,13 @@
      "title": "26人犠牲の北新地ビル放火5年 遺族ら手を合わせ「安らかに」 - 信濃毎日新聞デジタル",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzUWZHOGwtV1RpbGxIUmQ2TEgzRDIyaUx0OVdMM2pXbW11dHU4ZHBLbUVwLXZ6eW5OU3M4bmhMeXlDU0RmQzMwTUlYNkRCV3N0c0pkRDVoa2lMcDBZdXZ1cTV5LW1CMU9wQmtJ?oc=5",
      "source": "信濃毎日新聞デジタル",
+     "dt": "2026-12-17T10:09:46+09:00",
+     "cat": "arson"
+    },
+    {
+     "title": "２６人犠牲の北新地ビル放火５年 - 京都新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtMllmdjJJcHo0UU5GaUdMQkVWek9fQ1VMR2xjWEFqbnZ1SGEzSnhGMEZ5aFIyY2FiVXB2VS02ME1IX0FpUVVnTzdVaW1QNXlvdkprVVRpVU8?oc=5",
+     "source": "京都新聞デジタル",
      "dt": "2026-12-17T10:09:46+09:00",
      "cat": "arson"
     },
