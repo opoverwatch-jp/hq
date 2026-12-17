@@ -1,10 +1,24 @@
 {
- "generated_at": "2026-12-17T22:10:02.301661+09:00",
+ "generated_at": "2026-12-17T22:20:02.371215+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-17T19:25:11.042000+09:00",
+   "updated_at": "2026-12-17T22:00:30+09:00",
    "items": [
+    {
+     "title": "Germany goes on year-end €20 billion military shopping spree: new Taurus missile and more Leopard tanks",
+     "link": "https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks/",
+     "source": "Defense News",
+     "dt": "2026-12-17T22:00:30+09:00",
+     "cat": "defense"
+    },
+    {
+     "title": "Pentagon seeks ‘elite engineers’ for new weapons development group",
+     "link": "https://www.defensenews.com/industry/techwatch/2026/12/17/pentagon-seeks-elite-engineers-for-new-weapons-development-group/",
+     "source": "Defense News",
+     "dt": "2026-12-17T22:00:00+09:00",
+     "cat": "defense"
+    },
     {
      "title": "M 4.8 - 167 km SSE of King Cove, Alaska",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6s0",
@@ -200,20 +214,6 @@
      "source": "The Hacker News",
      "dt": "2026-12-16T20:24:34+09:00",
      "cat": "cyber"
-    },
-    {
-     "title": "M 5.2 - southeast of Easter Island",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ik",
-     "source": "USGS",
-     "dt": "2026-12-16T19:53:59.428000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.5 - 22 km NNE of Sincik, Turkey",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ij",
-     "source": "USGS",
-     "dt": "2026-12-16T19:45:38.117000+09:00",
-     "cat": "quake"
     }
    ]
   },
