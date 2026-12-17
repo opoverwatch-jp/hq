@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-17T16:10:02.498267+09:00",
+ "generated_at": "2026-12-17T16:30:02.601169+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-17T14:16:22+09:00",
+   "updated_at": "2026-12-17T16:14:15+09:00",
    "items": [
+    {
+     "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+     "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-17T16:14:15+09:00",
+     "cat": "cyber"
+    },
     {
      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
@@ -207,13 +214,6 @@
      "source": "USGS",
      "dt": "2026-12-16T17:09:02.169000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
-     "link": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "dt": "2026-12-16T15:09:13+09:00",
-     "cat": "incident"
     }
    ]
   },
