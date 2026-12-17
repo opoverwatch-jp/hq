@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T20:20:01.710293+09:00",
+ "generated_at": "2026-12-17T20:40:01.968415+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,22 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-17T19:25:01+09:00",
+   "updated_at": "2026-12-17T20:00:00+09:00",
    "items": [
+    {
+     "title": "【社説】自衛官ら5人逮捕 警察、防衛監察、国会で重層的な解明を - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KUTRScTVWMUJzeVIzdlZVbTQyeGpKRWJKWVRyXzN0cG5EaEsyNWhCNEVqSGhrSHV2dHoxLVZZOFVRWFpzSFlZZmRXcmxZZVRUbXo0dFlfRGlrMnJPR1pXQ0VDWENTbnM?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T20:00:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "自衛官リンチ死５人逮捕〉「いま息子に会ったら『バカだな』と…」タトゥーの“主犯格”とともに逮捕された34歳陸曹の父が明かす息子の素顔「真面目なやつなんで信じられない」（集英社オンライン - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqUmlpelYxaWk3QlFReVdiWXZpWlVNQUtuWG94RVIxRE4xLTdjQWl3blQ4UHBDanY0QXpWXzZBdGRJMml6bi12YWlodmNRUUpDMVFZV2ZfNkYtSmxqUHVTaXRTRkk1alJLWVNhcjNqUWhMLXUybG56WGNVdXVCN2M?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T19:27:15+09:00",
+     "cat": "gov"
+    },
     {
      "title": "運転手不足の救世主に 新常磐交通と自衛隊が連携 いわき市で自衛隊員向けのバス運転体験会 福島 （福島テレビ） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1aUp2RlpVRzBURmU0VGFOcHVsSTRJUUV3VlRDdmhNeUxKSWtSUmtXbU5QUDhvbWIyUGZDUzVISmJCRDlkblNaRFc2ZjVvbmNTeFV5NFFSLWg3eHBDUlhEdk1KcFdIU1hUSHJteG9rRi11NHp4RFBfSTdBeFdiNms?oc=5",
@@ -304,6 +318,20 @@
      "source": "GA:式/装備/防衛",
      "dt": "2026-12-17T18:08:56+09:00",
      "cat": "alert"
+    },
+    {
+     "title": "【衝撃】“私的訓練”男性自衛官死亡で現役自衛官ら5人を傷害容疑で逮捕 亡くなった隊員に暴行が集中か 野党は小泉大臣の責任を追及 （読売テレビ） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBocGQ5RzYtU3ltVTJmUXFkTU5YZVpheFBncDY5NEN3UTM5aGpESlFTZEI1NDBjaVNESkptQ1R1aDNidXhQay1oMFpEOTBSdDB4cmJ4dW96ZTZPMGluNUp0cVc3TXp4ZHZsTlhOWERHZzRubmMwN2p2a2Y1RjBBLXM?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T17:53:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "現役隊員ら5人逮捕 “私的な訓練”で陸自隊員死亡 竹刀やスタンガンなどで暴行か 遺族「どうして亡くなることになったのか」 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zcWNUNXVsemQzOG42VUNTNV9fdmxhd2ZFZl96U1I4Z1htb3JxR0VudGY3MGVSNFdEU2xmU0JPRkJMVkdPaU95cV9pQTFKbG9ySC1zMF95QWRPazlGNWhuLU1PeHhGdTVabWQ2c08wX1BiY1RwS3NNMXEwUFRabTA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T17:46:37+09:00",
+     "cat": "gov"
     },
     {
      "title": "なぜ自衛官ら5人の逮捕容疑は傷害だったのか 事件表面化で「口裏合わせ」「逃亡」を警戒か 死因特定されず因果関係不明 - Yahoo!ニュース",
@@ -401,34 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaellFX25qelZ4YmlrMWRJaXVnZTBVVGNMenV4TC11Zk9wR3N6NW40cnhBMFBXVkJ2T1hQSm9ENXpGTTVObkJsdXNwTXZ3REJhcVF1S08tNHlKcjhDa3dsQzFSM1dQZTZSdlBUY2hNYzdWQkk5QVJXZXk4SGlycU0?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T16:45:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【松本駐屯地前から中継】「私的訓練」現役自衛官ら5人を逮捕 容疑者2人が所属 住民は「非常に衝撃大きい」 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1VDBiZ3c4cXpnSm9qYmxoZkNSYWNoOXlKendwczZkc1RFeFFaWHI1S1pYaDVJMW1xWkFoN2hDdk83VkxINlBSMGJna0hTSUVIdl90UU5JVFpKNTJSdllNUDZYdHhaT1hzdGp0WmJwemdjZGYtYUtkMkxESnFtOG8?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T16:33:23+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自OBの阿部亮容疑者（35）が「私的訓練」を企画か 現役隊員4人と阿部容疑者を傷害容疑で逮捕 20代自衛官が死亡 スタンガン、鞭、竹刀を使い暴行か 遺族「息子は殺された」 傷害致死容疑も視野に捜査（NBS長野放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41ak1MMmZaMUZHaHljaWNVVjRSNktYY3BoRUtVZ2xvTUFCRHhEb3ByMXdUMjY2UjZmdTM0c3F0NnpCcnBJUnJIVjlRbzg0d2RsZG9QUjBMWnVhY2d4aW11Q1BtTmNacEtJME5DYjNkQWpaUzU0UjVVS3BTTmtBQ0E?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T16:31:01+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "ガザ情勢への懸念から抗議者らが防衛省にPalantirのAI採用見送りを要求 - アラブニュース",
-     "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxPbG1oQ2s5Z0VSZXQ3RXRhUW11N2pkNVVMT29seEYtbnViRWdIRmVEaGpiOVpTZ3RERUlNWVYzWm5ac3lKRXZ5WndxdEoxQXdMX3hqazFVWGs4QTdycjlrRHlRbVdfLXppNmtnYWVIaENCOXNMVENNbmNTM2NaZ0Qwd2VWQUJqdUJFdmRPTHZkRkV0ZE5lbUlSRi13Mk9NWWE3c0lZTkk1a2M5MzM4YXU4UEJkLTNpS3VVMmJaQ3BQMkNKSVhHeWtTeW8xeHJTMUJ3SDhWRzlQWWFueVRodTNEMW1vMDlodnJQUnhMR0pNX3AxemVOcXVpaUZFeGxiZEQ0NVptZlhlWDZLYWFrMEY1RWJURFR5M1NsN2ZkeDR4OS1NZ2FERm1OUTJNODBUYjVkMDlndE5USGwzR3B6YnluY0ZRdE1QbjJ3Y2M4Ti1JYUY1aDQydjVHYzRzUERKdkEyT0ZicTRJQlpIYzVadHlyblZ0Zmlma2lkSTh1UUdBaGNWTUJzNW9mQ3VDRGtxc21pOGxSbS1sU2hzclJqVXlDUENZSTVLMndEVXJYMw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T16:27:06+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "むちやスタンガンで集団暴行か 陸自弘前駐屯地の隊員死亡事件、OBら男5人を傷害容疑で逮捕（青森放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xdHAwR1FuRHRPbGJOLVpYTFRubUs4Nl9TQTBtNGN0VHEwaHhydy05MDE3QkZBOUpQdGhrbUF5dXdyckoxa3F0NER0RjFEZDJiZjNDTkRwLVMwS1BHRUxtc2VQcy1ZSUdTWTBCUXVOVnhRZDhBcUZsNDZNejV0NWM?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T16:27:00+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,22 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-17T18:05:59+09:00",
+   "updated_at": "2026-12-17T20:00:00+09:00",
    "items": [
+    {
+     "title": "F22戦闘機が緊急着陸 米軍嘉手納基地 滑走路一時閉鎖 岩国所属のF35B戦闘機4機も飛来 - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ydlBDNV9rXzJ0Q0M5SXZEbndSbXlwRDJuTURmMnV3UDBHbkctTHJlMTlEZjFodVdkSVFUUDdqUlRRcldLd2NKOFNkdG9CVmkzeE5YbmttOENWemwxRkE?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-17T20:00:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "Empower AI Wins New Deal to Maintain US Air Force Depot Software - The Defense Post",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeW9iUkFQdWVpY3d5S3FLZGFjdklpQ2haTkxvdW91X0lsVkpYYklUQlI3UTU1RUhlRkdETVdLd0I0MHJkRnZrVHNLdHRZVlkzNER2bE9XWG9GVTlVaXowTm1kY0ZTSjBIQkF6VUdaTkl0V1luV2lpeHRld3ZJeUlfUFBiTQ?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-17T19:31:20+09:00",
+     "cat": "contracts"
+    },
     {
      "title": "5 Companies Win Spots on $2.1B Army D3I II Domain 2 Vehicle - GovCon Wire",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMkhwMm83STRlR0VpOXlUWG43YXlXQjBGSTVGZHNkQnkxM0xhb0xCcGU3RHd0RTdJWVVwcU9WeEdfR3JyZVNSWkd5MzYtTlVCUU0zSlJHeE5lSXNRNF95SGFLRmdEOHNvRHBVcnRPVS1YY0djUWhPWHlnQTJWSzVkTmZ0RThtbDVUQUhsY3dQYUU4aXZGdjF0SVZCMGZVN2pSSmdzNklPb0g5WGs?oc=5",
@@ -848,20 +862,6 @@
      "source": "GN:米軍",
      "dt": "2026-12-16T21:25:57+09:00",
      "cat": "military"
-    },
-    {
-     "title": "宿泊客救助の米兵に感謝状、沖縄 8月のホテル火災で - NEWSjp",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13amROUll0aE5iSEdYNTFvTks1d2NodUd6RTBzd0QtNU5VYXZuOTMzckVnMEY2ak1xUkRyeVc5M1ZUTHVlbjFicnFuMWZ5Zw?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-16T21:25:57+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "宿泊客救助の米兵に感謝状、沖縄　8月のホテル火災で - Infoseek",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNR2tlNFJZNVc2TGczMTFsamVjbzN0LWhWY211YWwydnNEa3FKcXp2Ni1PTWVNMkEtS0d5REEwNEhreldkOFNEYzR0VHMwWUtudS14cXNpRDJNdVVnTHBaVV9LbVJKNnM5aWI3X1VHMNIBdEFVX3lxTE0tTmYzS2xjUVIyMmhQQzdPZjBmQm42YzVNN0ItZjRGU0c4NlpqMkF0X3VrNExMSWx6cUtrZmlTemVzbU5WbEUzOWFKTmZsa0RYcEh3UTE0cWJ5TmZCcDdTR25sbFFMQXA3NHl2dG0zSlNwQWx6?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-16T21:25:57+09:00",
-     "cat": "military"
     }
    ]
   },
@@ -946,6 +946,13 @@
      "cat": "nk"
     },
     {
+     "title": "金正恩氏 軍需工場を視察 兵器の量産指示 ミサイル発射当日に - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oRW41clpFdDN0cUYwak1VeXpTMzhZNG9uNmIzV3FlOWRsVnRoMkROMmtCOEYwZG9ERUtnVExMbmxrdkpKbFg2MUJGU2d2Z2l3aDdGY3RVQkpCUDA5M2ZFYnlVLVF3QV9TUHY1S3piVkpmTURJNjdGUmVn?oc=5",
+     "source": "テレ朝NEWS",
+     "dt": "2026-12-17T18:33:23+09:00",
+     "cat": "nk"
+    },
+    {
      "title": "北朝鮮・金正恩総書記、近距離弾道ミサイル発射当日に軍需工場を視察…生産実績を称賛 - AFPBB News",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPREo3MXFNdEVQWWxYTGh2dW4zdXFSOFhQYmFYMVotTWgzdjkzMFNKSTlHaHctMHNTSThRTFNHLXFfVjFjMWJnN29QYXluTzg0NGlHYS1lWG1TbF9GYVIwcDFfMkVIeFIySmNERGZPbGx2QnNyOTN4T1VuWUEwSFJBatIBVEFVX3lxTE9HQlZQdk5xZG04ZUp6NFd3aXJfSTBvYlFxTW5NM284YWFBMzVOdEN5TXNEUldTQjVMTVA2Z0RJdGE1UVdUSG56NlFTTnZ1dTg1eV9iNA?oc=5",
      "source": "AFPBB News",
@@ -985,6 +992,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54RlB3SFBkQUNSQ19pZDlJSk9EMkFodnhVb2ZqQWJZTFhRZk83NmpiT2VxejFaN01PN1hMdjJsNFFkV1BpeDZyT2pTNU12cThqOThQMW0zcjljNzFuRXdRU2VRWGs1d2VCbFlHaDdBZ1BYSFJhTEFuU0RtWlNxM2c?oc=5",
      "source": "Yahoo!ニュース",
      "dt": "2026-12-17T08:00:41+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮 ミサイル発射 黄海に数発 近距離弾も - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zeDZHQ2lxeFY1SmtCSnV5Q0Z2WEk2MGpmMngxSEs4Y0lMU1ktVnplYVc0ZXNPZ2dWTXFrV3JobnJKeHlpS0NfR3lWVERjcmszRzFVMFhyZFI4Wm4zZmc?oc=5",
+     "source": "沖縄タイムス社",
+     "dt": "2026-12-17T03:57:00+09:00",
      "cat": "nk"
     },
     {
@@ -1132,20 +1146,6 @@
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFbGkwemZwUkJpS05LbkJDOFQ5UVFkb3poZHpObW40dm5VNkwxVWNicnZUZFgycHExMFlkN3FxY1R6NF9Pd25FNTJER1JDNGtlaUNBdWxvako?oc=5",
      "source": "QAB 琉球朝日放送",
      "dt": "2026-12-16T18:22:30+09:00",
-     "cat": "nk"
-    },
-    {
-     "title": "北朝鮮、短距離弾道ミサイル数発発射 韓国軍（テレビ朝日系（ANN）） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxSW9waWZWcVhBQXhPc3ppUTZmWEVwNmQxa18xZlRHOGtZbFRPWTlpeUlzVWNGazhtWXVsUzlNZWZlOGlHR3duMG9CRFFpR3lZNUhJLWJOc3Q1RWMxLXBLcXR2RHBxRWZFYmxuV3FRaUlxME9TZ0JPSDZGNEVaQUU?oc=5",
-     "source": "Yahoo!ニュース",
-     "dt": "2026-12-16T18:22:30+09:00",
-     "cat": "nk"
-    },
-    {
-     "title": "北朝鮮、黄海に向け近距離弾道ミサイルなど数発発射 韓国軍（2026年12月16日掲載） - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaDVEV3Yxc1E0UVU0ZTV5WGdWWGJHSU55UlF1ZDcwSXNsbm1FY1BtTU80NGd0b1VmYUNZeVRsWk5RbElCb3VrMEpGRkFJRl9BNENIR2sybmZlQlZmRDc4VXFCMmVrb1ZqMTh4Yk9GSU9kSU9jZkVSVzlZNWt5c0Jkbm9pVTc?oc=5",
-     "source": "日テレNEWS NNN",
-     "dt": "2026-12-16T18:14:00+09:00",
      "cat": "nk"
     }
    ]
