@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T21:10:01.914516+09:00",
+ "generated_at": "2026-12-17T21:30:02.556864+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -1197,6 +1197,13 @@
      "cat": "arson"
     },
     {
+     "title": "追跡２０２６－（３） 福島 クマ立てこもり 知能高く鍵開け逃走 - www.chukei-news.co.jp",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9neU8xdTI1VVVNbXJaaVV4TDl5LVVBYVV1YzZaazJxTktXWkJOLTliWllKY2c1ZmhINkxxMUdWOFNyNWJlazBDdDFyM2Y3RXlncEV5cGhqV3UtTFdKa0I4TzFmNDBHR2VrcXpGV19semlObnM?oc=5",
+     "source": "www.chukei-news.co.jp",
+     "dt": "2026-12-16T05:00:00+09:00",
+     "cat": "barricade"
+    },
+    {
      "title": "「煙が上がっている」京都市のショッピングセンターで客と従業員が一時避難 - au Webポータル",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXWVpDcXRCT2FuQ09YMm9HZmFOd1FjYmhkcFZLbllfVGp3MERPWWp6SnVpVWNjS1N0Tm9NU2xXaG9HS095UWowc2VSYTZ1MDlHQ2Z1dW54TVFTRHV5UG00b0Z4VGppckM2TWtrQ1lR?oc=5",
      "source": "au Webポータル",
@@ -1355,13 +1362,6 @@
      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5UNkpEZXlQWTViSjVaR2RydUozSi1nc3dzY1Btdm9QNFBwSi1QbGV2Qnd5YmJKcFVxaHhVaVJXZTQxOVk?oc=5",
      "source": "日刊SPA!",
      "dt": "2026-06-13T16:00:00+09:00",
-     "cat": "attack"
-    },
-    {
-     "title": "無差別の通り魔事件か シドニー西郊で1人死亡、2人重体 - NICHIGO PRESS",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QU1kwdkNLYXVHZUZ6S2x1dU9Va1dhcWJIY3JLbjJra2hhZVJBdEl3ZDkyTVBucUJkWVRKakIzZVVGS1dJNGlKa20zcTN2MUprZENJ?oc=5",
-     "source": "NICHIGO PRESS",
-     "dt": "2026-02-17T17:40:30+09:00",
      "cat": "attack"
     }
    ]
