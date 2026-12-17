@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T03:00:03.205458+09:00",
+ "generated_at": "2026-12-18T03:10:02.068673+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -278,6 +278,20 @@
      "cat": "gov"
     },
     {
+     "title": "「鞭と竹刀で叩くだけでなく、スタンガンを押しあて…」長野“私的訓練”死亡事件で陸自板妻駐屯地の自衛官の男ら5人が逮捕 地元からは驚きと遺憾の声=静岡・御殿場市（静岡放送（SBS）） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82QUFwbEk0YjNhbmdJLUhXZnFFaDFPM0ZHYnhvSUVpci1tVmtXQkVDMXJzZDE4dmN1Yi1QRktBOHAtTWV0U21GVl9ENXE5YjFoLWlxb3RWZm1rOXZjN2lsN1lyMHlGMW9CajRmY3hnLXNVdzIwWXhtZ19qMzMtb0E?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-17T21:06:18+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "スバル『BRZ Cup Car Basic』改良、AT車を新設定…GR86/BRZ Cup参戦用ベース車両",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://article.auone.jp/743fb078-8c37-4461-bbcb-ee844ac37af2&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2RBJLFGYDkhbB8K1my8jEb",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-17T21:02:39+09:00",
+     "cat": "alert"
+    },
+    {
      "title": "海自大麻事件 海上自衛隊練習艦「やまぎり…：防衛省・自衛隊の不祥事 写真特集：時事ドットコム - 時事ドットコム",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Zc1o0UWNuZl9QM1kyU3ZfMjk5cmpHN3FDZW1kQTRfWnVHUFlwQ0psbVRucFFYdFFyZk1KREhxUUZPYWx3bUtCajRMdnlrZWZELV9iYnowZHNKRGZ4dmxmRHd4TzIzUXZuTHczRXRB?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -416,20 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T19:27:15+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "運転手不足の救世主に 新常磐交通と自衛隊が連携 いわき市で自衛隊員向けのバス運転体験会 福島 （福島テレビ） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1aUp2RlpVRzBURmU0VGFOcHVsSTRJUUV3VlRDdmhNeUxKSWtSUmtXbU5QUDhvbWIyUGZDUzVISmJCRDlkblNaRFc2ZjVvbmNTeFV5NFFSLWg3eHBDUlhEdk1KcFdIU1hUSHJteG9rRi11NHp4RFBfSTdBeFdiNms?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T19:25:01+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "運転手不足の救世主に 新常磐交通と自衛隊が連携 いわき市で自衛隊員向けのバス運転体験会 福島 ：ニュース - FTV 福島テレビ",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80QnhWOVk2N0xyaUNsYnd5cHlybTVZVExRS2E4WWE0VEJWaUtUU0JpMGJWVnItS3p1R055Ul9HWGxpRmMyaWtmeWlLb1pLdXZxaEJuM3Rfa2w1UXl3UHZTdzRIMlpSRVBsMnpHb2E1S1libjBpZUtSSGpR?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T19:25:00+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -443,6 +443,20 @@
      "source": "JPCERT/CC",
      "dt": "2026-12-17T15:50:00+09:00",
      "cat": "jpcert"
+    },
+    {
+     "title": "CVE-2026-151754: Barracuda Networks Email Security Gateway (ESG) — Barracuda Email Security Gateway OS Command Injection Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-17T00:00:00+09:00",
+     "cat": "kev"
+    },
+    {
+     "title": "CVE-2026-154269: Drupal Core — Drupal Core Missing Authorization Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-17T00:00:00+09:00",
+     "cat": "kev"
     },
     {
      "title": "CVE-2022-32793: Apple Multiple Products — Apple Multiple Products Out-of-Bounds Write Vulnerability",
