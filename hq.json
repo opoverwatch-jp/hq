@@ -1,10 +1,24 @@
 {
- "generated_at": "2026-12-18T05:40:02.184978+09:00",
+ "generated_at": "2026-12-18T06:00:03.072685+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-18T03:57:20.125000+09:00",
+   "updated_at": "2026-12-18T05:45:09+09:00",
    "items": [
+    {
+     "title": "Senator says Army chief’s nomination held due to lack of confidence in Hegseth",
+     "link": "https://www.defensenews.com/video/2026/12/17/senator-says-army-chiefs-nomination-held-due-to-lack-of-confidence-in-hegseth/",
+     "source": "Defense News",
+     "dt": "2026-12-18T05:45:09+09:00",
+     "cat": "defense"
+    },
+    {
+     "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+     "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-18T04:48:21+09:00",
+     "cat": "cyber"
+    },
     {
      "title": "M 4.8 - South Sandwich Islands region",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/usd001616m",
@@ -199,20 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6me",
      "source": "USGS",
      "dt": "2026-12-17T06:13:03.171000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.6 - 58 km ENE of Ossora, Russia",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6md",
-     "source": "USGS",
-     "dt": "2026-12-17T06:05:28.205000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.9 - 64 km NE of Ossora, Russia",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6m1",
-     "source": "USGS",
-     "dt": "2026-12-17T05:49:27.493000+09:00",
      "cat": "quake"
     }
    ]
