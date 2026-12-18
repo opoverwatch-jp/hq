@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-19T08:00:02.988644+09:00",
+ "generated_at": "2026-12-19T08:10:01.952646+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-19T07:28:12.078000+09:00",
+   "updated_at": "2026-12-19T07:38:17.823000+09:00",
    "items": [
+    {
+     "title": "M 5.1 - 100 km W of El Aguilar, Argentina",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76t",
+     "source": "USGS",
+     "dt": "2026-12-19T07:38:17.823000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 5.6 - 244 km N of Saipan, Northern Mariana Islands",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76p",
@@ -207,13 +214,6 @@
      "source": "The Hacker News",
      "dt": "2026-12-18T15:00:54+09:00",
      "cat": "cyber"
-    },
-    {
-     "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-     "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-     "source": "The Hacker News",
-     "dt": "2026-12-18T14:21:43+09:00",
-     "cat": "cyber"
     }
    ]
   },
@@ -226,6 +226,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rd0JkUVFEVlkyMElyMkJhQldzU1p5RzhnWXpmZHlWdTVTOWJhYVlBZmZqM3RSUXJfRUJkMHlrRFl0RjR4OTl3c3huZGJSUzJMQTBRbncwc3VtRVR3TWtIeDBoTWhHb0JwclJQZlk0V2lEczNtLXdEM25EZnJDeUU?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T06:34:57+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "《自衛隊員“私的訓練”死亡事件》小泉進次郎防衛相の対応に『VIVANT』女優・キムラ緑子が「議員を辞職すべき」猛批判 - 週刊女性PRIME",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5kUzZOeWpDcnNldlNpaVpudHhwdFgtY09lcVNpVG56SmJMeXVTdEYzR205NE1qVUN5NDI3SWlqT0ltOWY2LW54dzJJT21HbTA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T06:30:00+09:00",
      "cat": "gov"
     },
     {
@@ -268,6 +275,13 @@
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82T1BuZjZRT0UtRWZZeHd6QVlWeXZDYm9TWDdwRFQySWFDYzFoQ0NSTS1XZVBtdDV3WEE4eEJGVk5Na2ZjRFVXbHpvNTk4VXlhWkd5QVZR?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T06:00:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "高市総理 “事実関係の全容解明が重要” 早期の再発防止策の検討を指示 「私的訓練」に参加の自衛隊員死亡事件 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE54UmNPbVQzdDFIanRnaEJ6YUdPTEtkNW5NaG1SVEJBaE1mU3pYRjVSVEZkT2w1T29YbkRIZFRxTUJxQTNvclc1RTZIeXJXY2JCNmF0alZkVQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T05:44:23+09:00",
      "cat": "gov"
     },
     {
@@ -416,20 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T22:48:51+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "防衛力整備計画の要旨：山陽新聞デジタル｜さんデジ",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.sanyonews.jp/article/2040588&ct=ga&cd=CAIyHjFlY2RkOGY3YmFhYTc4NzE6Y28uanA6amE6SlA6Ug&usg=AOvVaw1SvaSH6hr5lRFltFMh5vFx",
-     "source": "GA:高速滑空弾/研究",
-     "dt": "2026-12-18T22:43:53+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "「国家安全保障戦略」・「国家防衛戦略」・「防衛力整備計画」（令和８年１２月１８日閣議決定） - 防衛省",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52MFI5N0VtdENUWWN5STg0VU84UGVtZ3ZpUXhJdlJLeGYzNnlCWE5iOHNPNjhmSmpuZG5FYURxUlFzbzhqbXBQM0o4dEZidWRvMDJhV01mZGVZRWRYV1lyZDdXdzN4SVNYNVE?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T22:41:49+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -539,8 +539,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-19T07:21:38+09:00",
+   "updated_at": "2026-12-19T07:38:00+09:00",
    "items": [
+    {
+     "title": "トランプ氏、韓国に駐留経費負担増を要求 米軍撤退も警告（ロイター） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lQWhaczB6bnJJVXFLdmdIRFEwYXNqNDROTW5EYjc2SXdmUGtlaGw5WF91NFNRTll3enB6b0lRNk1pSERrT2JpTVhfZjk0dVpHaU9fakw2Tkp2V0ZnSGhBT1FkekJQVk45cTZnNGZJMGNSVy1Cc1JhUDhGRE9ZMjQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T07:38:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "トランプ氏、韓国に駐留経費負担増を要求　米軍撤退も警告 - ｄメニューニュース",
      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTDdTNk42NkU3RzdkY05zRGFweFYtVWNwQmdsQU5fYjRGa1ItSzRnT1VNZU15X1JQako1THFTYm1hRk1CQnZianl1V2s5R2tKbENqUjBIQzFBMXJJQ1lKaV9fNTVyRnBPeEpnakljLU01UGdLYmw2aVpBQjIzbGVrdndPazFaZDdpT1JuTXlDWDFsaG0yLXU3TzFDR2ZWRERZa0txNnh3ZFhPSGxVUFE5OC1JaVZfUEtoVGwyUjJTYnlpSzlVSk5DTXc3QkE0T3piWDB30gGDAUFVX3lxTFBodnVwQnBfdG9ENFpwbnhqNF84OTBDTUhLSjk5SDBjTUVxbjhlamZfdWdXNzZuUGVfbV9WeGR6WmJFaDRTZ2N1YkZid0lLRGFlQ0pqMGdvejlFN1RKMVZqVjdrN05WaElrZG12VU1UazFFS2tKVTVZS2hXZ3ZhZXhMODJJ?oc=5",
@@ -558,6 +565,13 @@
     {
      "title": "トランプ氏、韓国に駐留経費負担増を要求 米軍撤退も警告 - Infoseek",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPR1puakxSaEtQUUFfSTU3WEFNeVhFWHdxb1FFZkZpeUVkcFlranBfUDM1NkhPeUh1b0VGTEtyOXZwUno5TWVUYXRsejBPQnl3RjNkUlBLeUV0aDF3TjR1UG9NZEdiSWZic2R5bXd3?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T07:08:11+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "トランプ氏、韓国に駐留経費負担増を要求 米軍撤退も警告 - Howl.link",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9FZXZUeElGNXN6dUwwY0tDU0RPSjh6YUJxUnlZMmtBeTNLWE9RekRGTDRVcHF3bkhGZVBr?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-19T07:08:11+09:00",
      "cat": "military"
@@ -736,39 +750,25 @@
      "source": "GN:米軍",
      "dt": "2026-12-18T18:28:25+09:00",
      "cat": "military"
-    },
-    {
-     "title": "改定後初、沖縄で日米合同巡回 - 福井新聞社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZN3RnLTBxeEk3MlRRTlZ1WUJBZGJKbzNMVFRFY0RweWMzTm9lbkt2YVBScXNBX2RCXzNRZ0d6eGNWQUxVYThHZjVGTzE1X0hWOTA3WEFpX0Z0THcwalE?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-18T18:28:25+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍岩国基地の交付金の対象外に 財源で予定していた給食センター建て替えは「事業費を再精査」山口・和木町（ｔｙｓテレビ山口） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMalNsRm1sb3hxR2xNZW9iTDlBWnZabFhxMkNZd2dFQ2lMWmt3aGhKOXBoSENOQUNmSjh5LTdDUlBHRzZEQVFaN0NtM3I2UmRJaTdiODBOV05fc1FDdWtUNVdLcUxrcUh3Y0hzcEtQNnBDRDl5c19yRjRlS2tzTTg?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-18T18:20:29+09:00",
-     "cat": "military"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-19T06:22:56+09:00",
+   "updated_at": "2026-12-19T08:00:00+09:00",
    "items": [
+    {
+     "title": "降灰予報（定時）",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218230030_0_VFVO53_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-19T08:00:00+09:00",
+     "cat": "jma"
+    },
     {
      "title": "震源・震度に関する情報",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261218212256_0_VXSE53_270000.xml",
      "source": "気象庁",
      "dt": "2026-12-19T06:22:56+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218200031_0_VFVO53_010000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-19T05:00:00+09:00",
      "cat": "jma"
     },
     {
