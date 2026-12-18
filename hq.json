@@ -1,10 +1,31 @@
 {
- "generated_at": "2026-12-18T14:40:02.450064+09:00",
+ "generated_at": "2026-12-18T14:50:01.958413+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-18T13:21:35.403000+09:00",
+   "updated_at": "2026-12-18T14:21:43+09:00",
    "items": [
+    {
+     "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+     "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-18T14:21:43+09:00",
+     "cat": "cyber"
+    },
+    {
+     "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+     "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-18T14:21:26+09:00",
+     "cat": "cyber"
+    },
+    {
+     "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+     "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-18T14:18:19+09:00",
+     "cat": "cyber"
+    },
     {
      "title": "M 4.8 - 98 km WNW of Kirakira, Solomon Islands",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ye",
@@ -192,27 +213,6 @@
      "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
      "source": "CISA Advisories",
      "dt": "2026-12-17T21:00:00+09:00",
-     "cat": "cyber"
-    },
-    {
-     "title": "M 4.8 - 167 km SSE of King Cove, Alaska",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6s0",
-     "source": "USGS",
-     "dt": "2026-12-17T19:25:11.042000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.7 - 174 km SSE of Alo, Wallis and Futuna",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rt",
-     "source": "USGS",
-     "dt": "2026-12-17T18:27:56.952000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-     "source": "The Hacker News",
-     "dt": "2026-12-17T17:36:28+09:00",
      "cat": "cyber"
     }
    ]
