@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T06:40:02.208429+09:00",
+ "generated_at": "2026-12-19T07:10:02.181290+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-19T06:10:14+09:00",
+   "updated_at": "2026-12-19T06:34:57+09:00",
    "items": [
+    {
+     "title": "「大臣どころか議員を辞職すべき」『VIVANT』女優が猛批判、自衛隊員死亡事件で小泉防衛相の対応に疑念噴出 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rd0JkUVFEVlkyMElyMkJhQldzU1p5RzhnWXpmZHlWdTVTOWJhYVlBZmZqM3RSUXJfRUJkMHlrRFl0RjR4OTl3c3huZGJSUzJMQTBRbncwc3VtRVR3TWtIeDBoTWhHb0JwclJQZlk0V2lEczNtLXdEM25EZnJDeUU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T06:34:57+09:00",
+     "cat": "gov"
+    },
     {
      "title": "自衛隊リンチ事件〉逮捕された隊員の母が胸中を明かす「いくら頭を下げても足りない」 「ミリオタ社長」を知る専門家は「まず自分が拷問に耐えるべき」（デイリー新潮 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10cVFCYS13ZldxTUtvT0R3RVlEWkJhRGlMUzhGMHZzUnJQMzZPOGtJRWU5dmxCUkpGeFJvU2FiSElFY3NXM3lYWVhLVlFQX21Da0tvRndVbW9VeGJ2LXZ1SzNLcUo5dWYzcUpFbl9uZi1xX21QZ3BreUkxbXBqMDg?oc=5",
@@ -252,6 +259,13 @@
     {
      "title": "奄美の石材、沖縄辺野古への搬出決定――防衛省 - 南日本新聞",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KYnRwekRWUmNOcENJNC1DN1NoMlF1cVZPRTFqcGxSZWxMbm5fYURQdjJCLWdMT3hOalJzVzhQR0xpSUpCRW5uS1d5Tzhlc1VENTM4TWNTZnU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T06:00:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸自3尉死亡事件、防衛大臣への報告はなぜ遅れたのか？ 自衛隊の体質を方向付けた「ある事件」 - JBpress",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82T1BuZjZRT0UtRWZZeHd6QVlWeXZDYm9TWDdwRFQySWFDYzFoQ0NSTS1XZVBtdDV3WEE4eEJGVk5Na2ZjRFVXbHpvNTk4VXlhWkd5QVZR?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T06:00:00+09:00",
      "cat": "gov"
@@ -303,6 +317,13 @@
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.okinawatimes.co.jp/articles/-/1992216&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw09KDZ_GH3I_GmeSgCwt2Zz",
      "source": "GA:式/装備/防衛",
      "dt": "2026-12-19T04:00:33+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "<b>装備</b>移転、３５年度に１兆円＝<b>防衛</b>産業戦略を初策定（時事通信） - ｄメニューニュース",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/article/jiji/politics/jiji-2026121801078&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2e6xuL6vUCW3uqOOQ1V5sK",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-19T03:45:42+09:00",
      "cat": "alert"
     },
     {
@@ -409,27 +430,6 @@
      "source": "GA:式/装備/防衛",
      "dt": "2026-12-18T21:38:33+09:00",
      "cat": "alert"
-    },
-    {
-     "title": "安保3文書を改定、<b>防衛</b>費5年で66兆円 非核三原則「例外」見送り（朝日新聞）",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/article/asahi/nation/ASVDL23LHVDLUTFK00PM&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3Zk3rZbiXKYvn2ZDR6N72o",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-18T21:32:53+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "「しっかりと膿を出して、いい自衛隊を作ってもらいたい」自衛隊OBが苦言...長野“私的訓練”死亡事件で3等陸尉の遺体にやけどのような痕 数日間連続で暴行か（静岡放送（SBS）） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ray1Qc1EwRENWQWVBM2JHZFN1MnhSMW9mcVV5UWtsX2RzTkVDSkpRckF6NG1GQzFrdVpQVHN2TDBtOEdXcmlxRVR2RDNOVkhMTVNlcDRPeVBWcFJCaHFYZTBKNHN5S01iZkFQT2NVYzlkbTI4YW9pNThPUVJFS3c?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T21:25:25+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「しっかりと膿を出して、いい自衛隊を作ってもらいたい」自衛隊OBが苦言...長野“私的訓練”死亡事件で3等陸尉の遺体にやけどのような痕 数日間連続で暴行か - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTY2RvYnhDMk5tZUFHUmpURmNQckx2WlY3VmNtSHJ5OHI1QmxOdlh4RVV0OW5tUHUzamRIemR3MzNYeVdSXzkzcEdkWlREWHJ4SkhZLUdiTnQ3MVo2ZFZyQ3JQRzk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T21:04:00+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -553,6 +553,13 @@
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLck1fUVdMa3dNWEFzV2JiUjZzb016d1g4eVk0QmhBY3ExVF8wNEhNRVBtSmlITXYtT3didjVCYnMxTGR1Y0NHMGt2N2NvbzBRQWVUUWRiQ1pIQ0JMWUE?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-19T03:59:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "横須賀海軍基地に対する抗議活動が続く - アラブニュース",
+     "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxONENLdUZBWkE3bzJWTjhKUmxYUEVhemR4UDNXUXl6RW14MHRWTWpkbllQRWRqWmNKUlJ0TFZ3b2xXVF9CNERpQ1lsVGNjMV92UDFaNFMxcHA3N0dtLWhJa3FmV2tzbTdXRE9BcXotOWVPbGRPTmxzTEE2b1RBRUR1U1VzOXVIaWRsVkxNVXBhWDZNOG5NSFVvQkFZR1hhRTZTOFZsbXFELWdMWXB3RVFGODZHRV92Zm8yV1N5MHBSdVpGZzZpcVg2YmlyT2xFR0IwdGdRd3JwTzI1YUpmeDJfaGpOUU9vcDlmRXBZSW16UWxuTHpJU1ZWX1lkQ0lHTXMtUmFraE1hTGRXY1g1SHViZGx2a0NMMWZvdDZXUGloTlJSeFM1OTk4?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T03:52:27+09:00",
      "cat": "military"
     },
     {
@@ -743,13 +750,6 @@
      "source": "GN:米軍",
      "dt": "2026-12-18T17:11:00+09:00",
      "cat": "military"
-    },
-    {
-     "title": "米海軍の原子力潜水艦「バーモント」佐世保に寄港 約20分停泊し出港 2026年で5回目 | 長崎のニュース | 天気 | NBC長崎放送 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzTHN2VlFkX1ViOHdIRVFKSmdqNkNsOXkweXNwUEIzMlRiRmhKZ0ZzZDVXSnVJTDBSUmE1QlZFbFJOdWFrYzlNUFZTTDNlQjVXT3VOdDRHZUNhZw?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-18T17:11:00+09:00",
-     "cat": "military"
     }
    ]
   },
@@ -915,6 +915,13 @@
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54MnprWG43amtBWjZWbUdfWGpqUXhkdWxnSmw4d0dqRlQ0bEJ0aDJveWFIZWpyM1pDZ3c2WUV2ZG83T1JQNmJwUEI2bi1IR0NiMUxlRg?oc=5",
      "source": "Taiwan News",
      "dt": "2026-09-30T16:00:00+09:00",
+     "cat": "taiwan"
+    },
+    {
+     "title": "Taiwan tracks 9 Chinese ships, 3 military aircraft - Taiwan News",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NUGxGeUdDVDRLcWJiQTZ0NUJqNm9lZ3dlTTVxUmdNUEJreGlBZVc2NlRqOHhUc1ZxcWJibm5PLTFsZ0szaENORkxxUFhWZjhsQUNQdA?oc=5",
+     "source": "Taiwan News",
+     "dt": "2026-09-28T16:00:00+09:00",
      "cat": "taiwan"
     },
     {
