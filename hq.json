@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-18T09:40:02.262545+09:00",
+ "generated_at": "2026-12-18T10:00:02.887997+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-18T07:49:09+09:00",
+   "updated_at": "2026-12-18T09:32:48+09:00",
    "items": [
+    {
+     "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+     "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "dt": "2026-12-18T09:32:48+09:00",
+     "cat": "incident"
+    },
     {
      "title": "GOP senator slams Kushner, Witkoff for refusing to say Russia invaded Ukraine",
      "link": "https://www.defensenews.com/news/pentagon-congress/2026/12/17/gop-senator-slams-kushner-witkoff-for-refusing-to-say-russia-invaded-ukraine/",
@@ -206,13 +213,6 @@
      "link": "https://www.defensenews.com/video/2026/12/16/sen-thom-tillis-says-he-expects-defense-bill-debate-through-the-weekend/",
      "source": "Defense News",
      "dt": "2026-12-17T11:29:45+09:00",
-     "cat": "defense"
-    },
-    {
-     "title": "Senators prepared to work through weekend as NDAA remains unresolved",
-     "link": "https://www.defensenews.com/pentagon/2026/12/16/senators-prepared-to-work-through-weekend-as-ndaa-remains-unresolved/",
-     "source": "Defense News",
-     "dt": "2026-12-17T10:20:54+09:00",
      "cat": "defense"
     }
    ]
