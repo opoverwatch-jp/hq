@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-19T01:10:02.402215+09:00",
+ "generated_at": "2026-12-19T01:20:02.366790+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-18T22:23:51.558000+09:00",
+   "updated_at": "2026-12-19T01:10:00+09:00",
    "items": [
+    {
+     "title": "RTX awards subcontract to GM for Tomahawk missile components",
+     "link": "https://www.defensenews.com/industry/techwatch/2026/12/18/rtx-awards-subcontract-to-gm-for-tomahawk-missile-components/",
+     "source": "Defense News",
+     "dt": "2026-12-19T01:10:00+09:00",
+     "cat": "defense"
+    },
     {
      "title": "M 4.9 - 100 km SSE of Lorengau, Papua New Guinea",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72g",
@@ -207,13 +214,6 @@
      "source": "USGS",
      "dt": "2026-12-18T03:57:20.125000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "EU defense R&D fund to cover railgun, lasers and drone swarms in 2027",
-     "link": "https://www.defensenews.com/global/europe/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027/",
-     "source": "Defense News",
-     "dt": "2026-12-18T03:45:00+09:00",
-     "cat": "defense"
     }
    ]
   },
