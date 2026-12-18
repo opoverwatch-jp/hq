@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T12:50:02.054446+09:00",
+ "generated_at": "2026-12-18T13:10:01.600891+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,13 +219,34 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-18T12:00:02+09:00",
+   "updated_at": "2026-12-18T12:18:49+09:00",
    "items": [
+    {
+     "title": "〈社説〉自衛官の暴行死 文民統制の深刻な危機 - 東京新聞",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RTl82YWhrY3puN2NQcjVOaWhiemN5enlFWFJ5NUYxTUttbDRYSlRrLVBoVFhHRzBUM2g2Q0xZeWljSEN4RTlIREQ0QWVrT0dOOXdB?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T12:18:49+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【私的訓練】数日間連続、昼夜を問わず交代で暴行加えていたか…「むち」「竹刀」「スタンガン」で全身にけがさせた疑い…小泉進次郎防衛大臣、これまで3回報告「メールで秘書官を通じて」【25歳男性陸上自衛隊員死亡事件】 | SBC NEWS | 長野のニュース | SBC信越放送 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Oa2h3SUJmbVhweVBHOUI4OWlkcHdGRk91LWNvbVAtVDRwREdaLXZpVm1RSXlVcmtQbUZvd2lVVzdhUms1WkZ2dFNTLURJcVBua1pRT2ZXNUUxQQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T12:03:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "小泉防衛相「メールで報告を受けた」自衛隊員死亡めぐり「そんな軽いものなのか」野党追及（日刊スポーツ） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZMDhPbkxNaWJJdVAwV1pOVXRBby04Z0N2MTRCeGpEd2VDNDRBWGhUczk4SXNBYUxlN3pyRU1iSUUwNTNIY2pFbjRNREVwMjRJTXBoR1B4OTVrNWwxUHdYemhUSGt6SEVfRWt5MDk2Q0lLSjVkOFhFRzVneEcxaFE?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T12:00:02+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸自OBの阿部亮容疑者が病院に 「異状死」と連絡受け、警察が駆け付けた際 青森への移動にも関わっているとみて捜査 「私的な訓練」死亡した自衛官への傷害容疑で逮捕（NBS長野放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqMUdkdV9yRnMzU0VQMFd4N0Q3Rm1WRHBXX2dlZGtRd01YVmdjSmlWckoyX1BYTENoMVJUOTA3N2ZpSEVnX0RON3JHT0hRZExzTDN6UFJzTmZ5WjBQcWFqM3hwNzkzc1FNa0c0SUw1RThaeUt3aWFFVVY3aWJzOEk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T11:59:02+09:00",
      "cat": "gov"
     },
     {
@@ -243,6 +264,13 @@
      "cat": "gov"
     },
     {
+     "title": "「指導役」は数日間連続“昼夜問わず”交代で暴行か 現役自衛官ら5人逮捕 “私的な訓練”で隊員死亡 スタンガンなど使い全身にけがさせた疑い 長野・松本市（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MVV9wbmFJaFpKS0RSb1h1bWRlQWQ0SldMaGtVSFZjbFh4czY2N1BxS0xNUG1OSGxzUnlndVNtVnpzRTgtYnNtek1ZTVg5YWRPVzRkbkluMmFockhOOGlCb2pVeW9CNUJIQ3pDZWdXODB1eThBbGVVdGFNbUZUbUE?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T11:38:55+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "私的訓練の暴行で自衛隊員死亡、「次期首相候補」小泉氏に最大の危機（朝鮮日報日本語版） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mV19YNTBUc0NocUZEalBhMFQ2WUZGcF93cXIxUnd4ZkdXbGdJU01XWVV5a1k5X3h3aDc0SWVpNVl5UmxqWlI3d2M5VEZMQ013THRVS18yOTJmX0QweGp5VzV0WU14b0NYU09udFprc2NzckhsWE45QmZPOEwxRHc?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -250,10 +278,38 @@
      "cat": "gov"
     },
     {
+     "title": "“私的訓練”死亡事件で逮捕された「ミリタリーオタク」元自衛官の素顔 「暴力団にもグッズ販売」（AERA DIGITAL） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NRWx0QkdlR0J2Y183a1A1elQxdzFOSmYzdUx5Zm9WVmpCTWdLSFU3a29Bcld1X1FFcHZfN3BFRzBTY2lMVTVvS1JPYTFJdFYzUm9udk50Q2cxb3VMWVp5eE5kY29uZTNleEFfY2E4Y1NBVTlHOUZuZFpicG9YRU0?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T11:30:37+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "ムチや竹刀押収も小泉大臣知らされず 自衛隊の3回目報告 総理へ2カ月半報告なし - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kbTBXQ0o3VkFocnFILTlvZnFNenVpZDF2YVBMb2g0dXZQUmFxOFZua1BHRncwOTM0RHEzQmJWNDFNZlJ2R2R2UWQ3bE1LZlVBZXB6aFdGU1oyVEpLQmpjMncwbHJmNXRmR2pfYUJSaEVnb0U?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T11:12:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "長嶋一茂、被災地での自衛隊員の頑張りを知っているからこそ…私的訓練での事件に「一部の腐りすぎたリンゴ、とっとと排除して」（デイリースポーツ） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DRnBFWGFkZXV5WFhMcnVsWnhaZXRQTUxqcXNueW5EZnBUN2R4eEF1SFZ1Rm5OQWNNTWZQcG1NdHZMb0VVVEhTQTdqMjFXVmYwMlBZRFg4TVpfQkUxYk5hNjVzencyQ0N6SHBzaHg4ZEItSjlEQnpqY3I0U1hyS28?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T11:01:42+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "“暴行”の画像が複数存在 「私的訓練」主催の人物は…陸尉死亡事件 5人逮捕（テレビ朝日系（ANN）） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lRlg2VXBTRV8tMlBRbWtWQXRoUXZ2ZElvdWcwaHVsdUpnRDM4QzlHY3M4Yl9xV2NyQ3ZRdDN5c1dSdlpJTnI5Slk1cS1hbHNQYzIxNzgxemdJN2dyTEJUay03emZYQjFMaFRGUWxPMDRSZVBIQmo5RGFJV0QzcUE?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T11:00:38+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "訓練動画の詳細が判明》「動かないAさんに向かって“中指立て”」阿部容疑者が“私的訓練”の後に撮っていた衝撃動画、「スマホ壊して」と周囲に“隠蔽”を依頼か（NEWSポストセブン - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtX001V1NmaEs2MVhjZ0FkZEFyLVBNREFjUjRnZ2hHSFVObE1zelkwWHF6Z3YzZW5UT2FKcld6TUVjSFZISjlDY1BXRU1EOGkzUWRBZzRiYXNBbkdSX0ZycTJDRFpyRTdiOVFOWXNXWHI2MDE4bm1jek0zRXNKUDA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T11:00:00+09:00",
      "cat": "gov"
     },
     {
@@ -362,73 +418,17 @@
      "cat": "gov"
     },
     {
+     "title": "背景に「階級を飛び越え逆転した人間関係できていたのでは」と専門家 陸上自衛隊員が“私的な訓練”参加し死亡事件 逮捕の現役自衛官は被害者より「下の階級」 真相解明には「防衛省から独立した調査を」提言（関西テレビ） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOVI5X2Y3Rm9DaXlZVTJscnh6TEFrVEFfRktXYWNIMTZibGxpQUtDSlpzUnF4YlgwU1ZIWVJreElTNUxpSHpSMUtSNDBFTVQzTlUxbVpjWlVZQm9SeVRhYm5qdWdybEo2SjN0WFNjREJ1a19NdEZJaTVzRWY1YndfYmp3d0ZHMmpoQm5SZkJ3?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T05:26:29+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "母親と2人暮らしか…“私的訓練”企画したOBの素顔 3等陸曹、母親に「闇は…あの世に持っていく」 逮捕の自衛官らとは - 日テレNEWS NNN",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE40cExuNEJ0UHlGc1U2V1lNWXhmb3dLLUdfZHBKSzU2S2dxVC1pN1A2RkVkWTF2UTFuZlJ2TTZnX0dxNjFheE9JRldjMV8tdHdsMTlwWjFZYkc4MG5vV2ttYUNpZnZLUHhGMERFYUNTdUtXVF91RVc4Q2x5TVc?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T05:15:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "母親と2人暮らしか…“私的訓練”企画したOBの素顔 3等陸曹、母親に「闇は…あの世に持っていく」 逮捕の自衛官らとは - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50cnRLOThnbWQ1TWxkSTYzRi1TNmJ4SGVfeTVyMlNhNUEyN2JqZU9Tdk81YWo3MUUtWU5Fd3ZVcXNLLXBoNjk4RU1QTFlGa0JjWE4tc3phMDVLVXFvaG44S0ZrTllCMWtWZmZqVmd1ZXVmLTZlZDQxZlpObWpCZTg?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T05:15:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「私的訓練」陸尉死亡、押収したスマホに暴行動画…「訓練内容口外したら違約金」と誓約させる（読売新聞オンライン） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuMUMzaDdaZUZndjdfTVVLMFdIdVhnaE1leDJoWkZXeEtWc2F3U0Q3VUo1MFdwc3VXdkpyeHFYaUl1N2pHVDViUm9XT2FYaGViMUlqdnU1Sm9sd1lBSlZURkZfTWc0YUJpN2htc3pEdEIxaDlPamlJNDhBUFpjRG8?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T05:06:18+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "特殊部隊に憧れ「私的訓練」へ、主催ＯＢは「気性激しく」時に激高…３尉「生きて帰る」とメモ残す（読売新聞オンライン） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lQkV4amxiWUsxMlR4WFdHWXBMeVVnd014eXYzTHVDTlB3QU5wdVJVa1ZkRUFKUWdHM0ZlLWhGTy1CNXhqMjU3bUZsVVFOTzRKNlJ4SjZ2WWh4YnYzdVNrcnQyMGNRazFoeE83RUktS1g3VF94OElxSjJJYWo0VjA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T05:04:06+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自隊員死亡事件「暴行の認識なく訓練のつもりだった」説明 - NHKニュース",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16dUc1OWhrTnE2dTdlbGtiVWgtQU5jemY2NFd3eUQ3ejdIdXRxa1ZpX0hxRU5EYjlYNGVjaFBscHdLNjk2SVVwUzhqVjFjZU01aDhWcFN1OEthN2RkYm1B?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T05:01:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "背景に「階級を飛び越え逆転した人間関係できていたのでは」と専門家 陸上自衛隊員が“私的な訓練”参加し死亡事件 逮捕の現役自衛官は被害者より「下の階級」 真相解明には「防衛省から独立した調査を」提言 - FNNプライムオンライン",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE50Vm9MM05zbkVlX2pOWEdnXzljX2hqX3hYQUtGMWxIdmFFUkdJTmRUNGFtUDFJQ0o2UC03NFBsd3pIUVgwY0Fyd0Y0cUg1dw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T05:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自3尉死亡、逮捕者2人の松本駐屯地 20代の隊員「ショック」（朝日新聞） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DVVNXb0p0RVlLUzEzUVpVbTh2dW5nWTh1WWc4R3NhSE53cGJBNmxtTUZNMlRxUTk2RTFGLTdxNE55WGhBUEQ5V3d4ZUw4X0Mzc3c3blA5Z3JkVEhqMTVTZkpzRnJVZmQzX2dEdHJLUG9IeDUyXzVnQUtTbF95OVk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T05:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "（社説）自衛官ら逮捕 事案の重層的な解明を - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TY3BzeVBYZTBVV1lCQ0lZLUltM1IwYVNSZktIQm9hMndya01zdHB5eVVYTEVxSGZqUmxqV0l4aFNqU1lZMUhEOGpuenNjUHU0T1YwUXV3cDJ4bXVL?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T05:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "“私的な訓練” 陸自現役隊員ら5人逮捕 スタンガンでも暴行か 死亡隊員と容疑者の接点… 主催者の陸自OBを知る人は「ひとりだけ異質」【news23】（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CMV9BR1dmbkVLSFJiU0t3T2JHdjVOQlhVcDdaUzVXa0FCN2FOSEFHMGlSeS1YVTU1aFJ6WFotX0VaeEZDUzJrU1RHcWdiaFVlM0h0ekZfVlpkRWdjamlSUEFTQnRXSEVaQ3I4WHZYLW85OVBsWjlRRjIzeFM0VUk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T02:08:22+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "ガザ情勢への懸念から抗議者ら防衛省にPalantirのAI採用見送りを要求 - アラブニュース",
-     "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxOZFM5cjM4Z1YtRzJNeWx1THp2VGQ2WXd1RlJLZU5JOFVTR1FGQ0ZJaTNvWi1ZcEZoMkdENDJKSkhzampiOFQ3bXRjajlNcUtsd1RGY0pRSGRpV1ExYU1razd3STN1N1hDajkwZWhuTUh0THNjUDk5NExtUUk4bktLbzh4SVlnZ1NYSnkyaVJhV3lDd3ZRcGlvWkZTdDhDbE5VOUJxSVFVcnZGalByYkU0ZzlvdDJLS25KWHVjSmhmZ3VfbEFEYTNvb095Q1Z1U2l3OHZHbmlleTd0S3dlUkpzRVQ1Q2F0X3M1UGlLMnMxTDh3OTBEZUNvcC1yZ0E4czZ5QW5qUFFPWjJEcE5ReEx4TWtmQ3FmeWVCZVNQcV9xTHY5Q3lQWkJIUS1HYmN1UC1Va24xT2N2OVRLM200Vkg1MW4xZ0VmRk1oekVybFo2UG51RXkxVW5pcl9WZDlTM2tJTVFYaEFnNkg5R2J0MVdzSmhsd3BXYV9yNmUzVXdNUjNSbUZpV1ZFRjJSNWlST0wwb3gwb1ZOM1NMS2c1S1BHXw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T01:25:18+09:00",
      "cat": "gov"
     }
    ]
@@ -675,6 +675,13 @@
      "cat": "military"
     },
     {
+     "title": "「東京上空300メートル」アンコール上映 在日米軍の実態に迫るドキュメンタリー映画 佐賀 ／佐賀 - 毎日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KakZJNXQ3Uk9FajNWVGczeDI2dnB4bWcydHFUUUhqcmNqQnZUQ1JkU3BxeUVya2NyX2ttS3g3eGFfNjVxYXBjcGdyV2t0eVNwSUFpeXl3ejJHdnliNGxlX05pYjU1NElD?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-18T05:00:59+09:00",
+     "cat": "military"
+    },
+    {
      "title": "リバティー更新後に…米兵、女性宅敷地内に侵入疑い 那覇で深夜 沖縄 - 琉球新報デジタル",
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkekN0Wm5lRmVlLVE5dzFZWkRKd3RiMHpxbXVIeU5VaGw2OUppbktEVURuVHV2cGVjMTVkR0wzeHd2YmtVT3NqcnRUTTFiVWZyY1N6dmpBd1FXc3Awc1ZXUg?oc=5",
      "source": "GN:米軍",
@@ -826,13 +833,6 @@
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sTnJpdkRwVkxZMDhUeUpVdzVScmU5VUZKcXZtZDctVVE0bUR1RGFQdUg3X2xDWmpXNmRWQ1RnNzd4U3JtQTExeHE5bVRtdGJRZ0FwR20xamNBZHBLam1qRnZCaUhNQXdldm5QVEw2UnZ6Y3pmOUE?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-17T11:07:54+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "松型駆逐艦「槇（まき）」、南極観測船 宗谷 第一次南極観測隊、米海軍 戦艦 ノースカロライナ BB-55……艦船模型の新作を紹介！ – Hobby JAPAN Web - Hobby JAPAN Web",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xdDZWSDc1UVloOXZhT3lEOUpPT3pYLWN2WG9rdGN1N0JLTlZHZFZpTnhKOWx0c1huMEhfYWk3SUJwSzJkVmtQWA?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-17T10:05:58+09:00",
      "cat": "military"
     }
    ]
