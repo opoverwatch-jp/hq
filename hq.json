@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-19T05:30:03.278408+09:00",
+ "generated_at": "2026-12-19T05:40:02.593928+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-19T05:13:53+09:00",
+   "updated_at": "2026-12-19T05:23:54+09:00",
    "items": [
+    {
+     "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+     "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "dt": "2026-12-19T05:23:54+09:00",
+     "cat": "incident"
+    },
     {
      "title": "Germany, RTX’s Raytheon ink $1.9 billion deal for Patriot fire units",
      "link": "https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units/",
@@ -207,20 +214,27 @@
      "source": "USGS",
      "dt": "2026-12-18T12:45:23.218000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "M 5.2 - 59 km ENE of Ossora, Russia",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6y7",
-     "source": "USGS",
-     "dt": "2026-12-18T12:11:21.365000+09:00",
-     "cat": "quake"
     }
    ]
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-19T04:07:02+09:00",
+   "updated_at": "2026-12-19T05:02:55+09:00",
    "items": [
+    {
+     "title": "安保３文書改定 着実な<b>防衛</b>力強化で国益守れ（読売新聞） - ｄメニューニュース",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/article/yomiuri/nation/yomiuri-20261218-GYT1T00467&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3p4VwDWk2PwmixVmUSLjQf",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-19T05:02:55+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "苦しい訓練ほど本物に見える？25歳自衛官の死亡事件が突きつけた、厳しい指導と暴力の決定的な違い - ダイヤモンド・オンライン",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9xY2E3LXJEQ2FQeFdVTTVZdU5QRjVjTF9kSFY3cTVEZS03dGNNZ2pxZHY0eXRySzB3MzRlbDd6dU96NFNjWGdTYzhUc3Q?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T05:00:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "南西<b>防衛</b> 日米態勢を強化 負担軽減へ米軍再編明記 | 沖縄タイムス＋プラス",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.okinawatimes.co.jp/articles/-/1992109&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3Wnf2mb6YFtojYh62mi6Yw",
@@ -383,6 +397,13 @@
      "cat": "gov"
     },
     {
+     "title": "陸自OBの阿部亮容疑者（35）が暴行を主導か スマホから暴行の動画を押収 5人が昼夜問わず交代して鞭・竹刀・スタンガンで暴行か 「私的訓練」参加した自衛官が死亡 （FNNプライムオンライン） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9McENFQjJjQXRKTEN6c051UXR3RmpwdWppVjVKYnJ2RHlFSnpSYmpVQVFFNGQwdThpMW1sc3JzVEwwdlVLeUlkY1dPd1JwVFUzN0djc1FkUVYyeVRNeVdIM2tmMEFzbTVmNW9lTXBEdkFlNk9qSTVTZ0J2bUNNeVk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T20:41:18+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "自衛隊制服組トップ「最大の危機感」“私的な訓練”参加の自衛隊員死亡で - TBS NEWS DIG",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VWUtXdTNjUGNqTDE1bFhNSS10ZXVIcEFHdzVmd1NiYlhNbk5yY1ZWekVWT05sYlAwTmR4VXg1THdQYVVucEJHTHNmLTZTdnYwRkRlTVl3VQ?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -408,27 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IUzJqUFhGUU1oMkZoM3pvMzBFd3VZem81aFBrUHh1WUpBTnNrUkdCUXNsak1VMUVNb01iZm5kdFB5ajktM0QyOHBKUWpDemMwT3lBSEZ1c0g?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T20:27:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "高市首相「防衛省対応評価する段階ではない」 報告受け再発防止指示 3等陸尉死亡事件（産経新聞） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQNWhtaDBDbFJPNlMyS1cteGpCbzZCRTJ5TkotNnc4ZjhLbmQ1NHhRSXFSMWQzNEhBZzluNkpaS2xNdFo1UEh2SjBpOURPVHJRdG0yT2NORHZyelYxVWlmWndqR2pia2ZSOW9aTzc5LTdaQzgyN0dvU3dtWDhqT3c?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T20:21:12+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "高市首相「防衛省対応評価する段階ではない」 報告受け再発防止指示 3等陸尉死亡事件 - 産経ニュース",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZUp6bmRWOE9RYU9pOUFIWXdaRmZyZkxJdjIyNDg3d3g3NkVSOVdLNGx2LXM4Sm1hOHFMMzM4aGxRMVh1VVN2bDE2M1Zhc3VtenZwMDg1a3NDUXdSZUhjUjVNbWFDLWFSeGRVdU9NQ0VpQ25LakxyMmdNUDN0eVJfd0hWRWI2aV9hWFNHWQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T20:17:43+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "\"私的訓練”と称する集まりで自衛隊員が暴行被害 その後死亡 逮捕された御殿場市の隊員も送検 地元で憤りの声と不安の思い「常識外れ」「今までは国のためという印象…ショック大きい」 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aeU5uOXFCLU9zN2JXNkZVcUVOZFE3cjh2Ukh3aENBOFFRVy03c1AzRWdUUlBXaFg4MktCSm5GRmJNU2tKWUo2cWRKV2tkUnZjTDJGTHMyam5SRVRRaGhrbmlfRUJxUGtCVU80d0F3ckNIdnVReEtYSzFFUGFZeTA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T20:09:01+09:00",
      "cat": "gov"
     }
    ]
@@ -539,8 +539,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-19T03:59:00+09:00",
+   "updated_at": "2026-12-19T05:00:00+09:00",
    "items": [
+    {
+     "title": "安保３文書 閣議決定 日米共同態勢「強化」 米軍基地 自衛隊使用も南西地域 - 琉球新報デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXNV8xRGtUUzdSQS1wNGlTM2FibEFlakxucEhSdzhNajh5LVBGN3VSQ1pwUmlvbXR3QVlLeVRZVVI4eXIxUG5qUWFxQ1lKc0pKNGVDOXowNWFXUWZDME5NSnpn?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T05:00:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "南西防衛 日米態勢を強化 負担軽減へ米軍再編明記 - 沖縄タイムス社",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLck1fUVdMa3dNWEFzV2JiUjZzb016d1g4eVk0QmhBY3ExVF8wNEhNRVBtSmlITXYtT3didjVCYnMxTGR1Y0NHMGt2N2NvbzBRQWVUUWRiQ1pIQ0JMWUE?oc=5",
@@ -742,13 +749,6 @@
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzTHN2VlFkX1ViOHdIRVFKSmdqNkNsOXkweXNwUEIzMlRiRmhKZ0ZzZDVXSnVJTDBSUmE1QlZFbFJOdWFrYzlNUFZTTDNlQjVXT3VOdDRHZUNhZw?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-18T17:11:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍岩国基地周辺の防音助成範囲縮小で住民説明会開催申し入れ - NHKニュース",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZdjlZS2xab2dZOVVjTFpDTm1OTE9ZR3ZhLUl2ajJ6SWFSZ0R1UDFVVldyY1VxMUJEajBOeXE4Sy1YcjNLOVE0TU4teEZHaVkxSWRoZXFPdmhzOTRRZDBN?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-18T17:02:36+09:00",
      "cat": "military"
     }
    ]
