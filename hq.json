@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-18T16:30:03.659563+09:00",
+ "generated_at": "2026-12-18T16:40:02.498306+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-18T15:52:10.377000+09:00",
+   "updated_at": "2026-12-18T16:06:48.168000+09:00",
    "items": [
+    {
+     "title": "M 5.9 - 76 km SSW of Ende, Indonesia",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx",
+     "source": "USGS",
+     "dt": "2026-12-18T16:06:48.168000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 4.6 - south of the Fiji Islands",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yw",
@@ -207,23 +214,51 @@
      "source": "Defense News",
      "dt": "2026-12-17T22:00:30+09:00",
      "cat": "defense"
-    },
-    {
-     "title": "Pentagon seeks ‘elite engineers’ for new weapons development group",
-     "link": "https://www.defensenews.com/industry/techwatch/2026/12/17/pentagon-seeks-elite-engineers-for-new-weapons-development-group/",
-     "source": "Defense News",
-     "dt": "2026-12-17T22:00:00+09:00",
-     "cat": "defense"
     }
    ]
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-18T15:43:40+09:00",
+   "updated_at": "2026-12-18T16:15:00+09:00",
    "items": [
+    {
+     "title": "日米合同委員会、ノース・ウインド27での北海道エリア駐屯地の限定使用に合意（12月17日） - J ディフェンス ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKMFVIai1iRExyQy1nTEx2cm5JNng1R2FDZmZZM1g5UkoyUWFIQVRWVGpJUkxKM09BaUxIajBHWklRZEN4M052WEhqeEdjYThNSjhFN25DNjJUQ3JO?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T16:15:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「メールか対面かはあまり差異がない」小泉大臣への“メール報告”で自衛隊制服組トップが認識示す（2026年12月17日掲載） - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UbC1yODdFdmt3ZkV3NWVfQXdCdjJkN0pQaVpUdjZxMlVVUWw2OFNBXzVvQkQ2TzhmTkpDaHdJWE9SdGN5eGFNXzdFdHdKaWtJQXZscF9GWG9ab1lHUS1Nc3k3d1MyOU1TME1TYU5CQ2R3T29rODhsVkpFWjNWdw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T16:00:01+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "統幕長、３尉死亡「報道で認知」 自衛隊私的訓練 - 時事ドットコム",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZTEZRVjZGSTduZkw1UkNsV016dXJpVVRUOUIybmZ4cjNsd2VKdTFCcW1aMGdKUHRwNzVkc1VKM2NQM3piMjBLS1pZcEtnZDVwVWlGTXludkVmMl8xV0g2VjhEQQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T15:58:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸自が米・カナダ陸軍と実動訓練「ノース・ウインド27」を実施予定 令和9年1月23日から - J ディフェンス ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKdjJrMUdjZG50SU1IR0RSeFAxVkxUVHAydEJSVkR5ODNvNXNpNTdhQUVuTkxfZWE4NGtUdDgtaTRNRU1XYjY2ZzBseFEwOEQtcm1xeDlXM0ZTajdj?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T15:55:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "自衛隊制服組トップ「報道で知った」 私的「訓練」事件巡り説明 - 朝日新聞",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NQUUyNWZ6WWNVSzBiMVg0ajY2XzNlQXRVUWVJTDV0NHlfSlZmN3puV2txRnVCSFBSSE5XNnAzSlppaFVTWG40QVVINzR1ejFYNmJnMjQ5TDMwQjNXNWktMldMdjZtTlFrTzEzSmJ5V3NqZw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T15:43:40+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "自衛隊制服組トップ「報道で知った」 私的「訓練」事件巡り説明（朝日新聞） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBybW44aVpfazNJMkYtYlBCem10NVljb2cxOUtkNkZiNDJJVGs1ME5BRlBnaGR5STZMdnRkM05Jd0oyWTNSVllpQmxzLWNoSk1WLVZRc1ZCS2tZZlVKdWl4NGVFb2FhY29vYVpETmkxSWxMbklHcUJ0Sk1pVmQ0eTA?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T15:43:40+09:00",
      "cat": "gov"
@@ -243,6 +278,13 @@
      "cat": "gov"
     },
     {
+     "title": "「容疑者の兄では？」自衛官死亡めぐり憶測拡散、維新・阿部議員は否定…疑問形でも法的責任は問われる？ - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14a0YwSDdOalRBS0JRQ2cyajFCOXJUckw1OGlRdXJwRVE5SUVnbHdJSDBMa0FuWWwtTkZfOEt0b1ZEYVdaZVg4UHhIb3JuSXgzdXg0S3RBaUpiUEFJcENIMVRSSWhUUmhFdnBqMVBZVlhicHhWVjk0cnBtUGVUMjQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T14:42:08+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "統幕長、３尉死亡「報道で認知」＝自衛隊私的訓練 - 時事通信ニュース",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5leGhhWGZ1SGhFbXFaRF9EYkVuVXdIamt0dUg1d0dlN0VnM2JTNkMwNkVJemJPemhtTmU3U09NVHVsLTd5X3k1bXFSLUVsbHo3dk94Rg?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -254,6 +296,20 @@
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fMWlUR3lnLXFJaHg5YWpQMHNxUFR0THYzQjdHRWV4TDFOT2h6UlYtQlB3VnB0c1k5b284b3lKRm1pZ3lOUmdBUjBpVVFseHVrd3BpZGlMbmFsTU1vbU5oVzRYaE5SZw?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T14:31:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "大下容子アナ 陸自3尉死亡事件巡り自衛官の死亡者数に驚き「昨年度43人、一昨年度72人…多いのでは」（スポニチアネックス） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00clpMQXVKVVhXS1d4RjlNN1QyQmJrU0ZCakpxTDZUT3FOdTIzTm8wXzVDRkFuTTYwVTNWRUd6MGV4RkFBYVQ3b3JiM29tbFNQbFNrd1p2NExjLXVuQ1hfNGlLZVpFXzJCWEpYQ1hrdmEzbUpBMlVoU19nY2wwUFU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T14:15:48+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "小泉防衛大臣 3回の報告はメール「事件の実態に想像が至る十分な情報がなかった」 陸自「私的訓練」で国会答弁 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UWElOV0NQSXBWcUQtZTFsNDZQWWhJZW92QUl4QkRzM21rVHBVUTAwOEFSMFp2NXRzODRmWVNDZk9JLW85eTNpMVdSZGJCdjlPYk1YbWE4QU9CRVF4bDZJOXRXRDFjdm1nNGFTRVptYW00VEpyYkhkb2ktOTFyM1k?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T14:01:20+09:00",
      "cat": "gov"
     },
     {
@@ -355,6 +411,13 @@
      "cat": "alert"
     },
     {
+     "title": "「指導役」は数日間連続“昼夜問わず”交代で暴行か 現役自衛官ら5人逮捕 “私的な訓練”で隊員死亡 スタンガンなど使い全身にけがさせた疑い 長野・松本市 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4ODZHRUZDZ25yQzlPSmpITzlyTENaZXNFb0hvNjNJMnU0RGJnaHVxaEdjYnFNWENfbFlCdjd3RFFxa1RONENpdGZTeXdzajVvWDRGa0FiNA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T11:41:23+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "逮捕の現役自衛官“自衛官OBから暴行指示受けた” 阿部容疑者が最も権力持っていたか（2026年12月17日掲載） - 日テレNEWS NNN",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ubTNkNmtrZk00RElxWjVKYjhPNE5lcm01R1lkQWdKek1uN1dmUTJqNnpFRkgzemdIRzlCVElKckJTT0k2WGhEcDFvZHN1N21JQ0NOLUtMbVExc2ZKYVNGN1IwdzlJa2ltdWx0WmlXVml1V19aTG5EREVqSWM?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -367,76 +430,20 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T11:41:01+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "小泉防衛大臣への3回の報告はメール 自衛官死亡事件めぐり 衆院安保委 - テレ朝NEWS",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sekFXNXpBV210eGJBN3F4UWNzMGR5WUZxZkFKNkJFUU81MzEyUU1hOWZ2RWc1NEFTSjBkNDFBOUl0MF9ielZwT3ZINjR0RVA1TE16S1ZxY01KZU1xSmJnVWpoT3RicjBzaWN4d2tpU1pqNnc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T11:39:16+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「指導役」は数日間連続“昼夜問わず”交代で暴行か 現役自衛官ら5人逮捕 “私的な訓練”で隊員死亡 スタンガンなど使い全身にけがさせた疑い 長野・松本市（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MVV9wbmFJaFpKS0RSb1h1bWRlQWQ0SldMaGtVSFZjbFh4czY2N1BxS0xNUG1OSGxzUnlndVNtVnpzRTgtYnNtek1ZTVg5YWRPVzRkbkluMmFockhOOGlCb2pVeW9CNUJIQ3pDZWdXODB1eThBbGVVdGFNbUZUbUE?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T11:38:55+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛官死亡「見殺しにしたのと同じ」小泉防衛大臣への3回目の報告は「決定打」 “辞任の可能性”も「十分ある」佐藤正久元外務副大臣（FNNプライムオンライン（フジテレビ系）） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pdFhfY1ZfeERlNWlwaDJrRlRIQmRVTnhpai01RUJnM3hFQVZjNDhHWkNFZWVpcjd6RTJJb2Z2YWZVODA0YVdqdUd5ZU45V09pVC00N0p5ZGMxOW1DSllDdGFXa2VRU19HSnV5a1BSMURsTzdUZ25iVFd3Y2lUZkU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T11:36:23+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "私的訓練の暴行で自衛隊員死亡、「次期首相候補」小泉氏に最大の危機（朝鮮日報日本語版） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mV19YNTBUc0NocUZEalBhMFQ2WUZGcF93cXIxUnd4ZkdXbGdJU01XWVV5a1k5X3h3aDc0SWVpNVl5UmxqWlI3d2M5VEZMQ013THRVS18yOTJmX0QweGp5VzV0WU14b0NYU09udFprc2NzckhsWE45QmZPOEwxRHc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T11:33:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "小泉防衛相「3回の報告はメール」 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tVEktXzBCX1pKRFdfU211aHJ5V0FzdnpJd0NkQ2lvODFoaXVvdkdaMlcxMTh3WkJqdXk3UWt0aVZsNHdtRHEzcTN2aEpmRENq?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T11:32:33+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「自衛隊自身の課題も率直に感じる」 小泉防衛相、陸自3尉死亡事件（産経新聞） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uLUd1c2tucFYyQThHYVEyMmo3cEszbHg4UjNzcGJEVTlrQXk2dlRleVlTOXVFT3N6QUFLUTRBQTBKMnM4SnZHTi1GUkhrSFJ0aEpxazVVQmNOSDZyR3ZvVXRqaGdPaVhka3ZpN1VRSW9yMWFpQWxQX1hYZ0lEYlU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T11:31:34+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "“私的訓練”死亡事件で逮捕された「ミリタリーオタク」元自衛官の素顔 「暴力団にもグッズ販売」（AERA DIGITAL） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NRWx0QkdlR0J2Y183a1A1elQxdzFOSmYzdUx5Zm9WVmpCTWdLSFU3a29Bcld1X1FFcHZfN3BFRzBTY2lMVTVvS1JPYTFJdFYzUm9udk50Q2cxb3VMWVp5eE5kY29uZTNleEFfY2E4Y1NBVTlHOUZuZFpicG9YRU0?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T11:30:37+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "ムチや竹刀押収も小泉大臣知らされず 自衛隊の3回目報告 総理へ2カ月半報告なし - テレ朝NEWS",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kbTBXQ0o3VkFocnFILTlvZnFNenVpZDF2YVBMb2g0dXZQUmFxOFZua1BHRncwOTM0RHEzQmJWNDFNZlJ2R2R2UWQ3bE1LZlVBZXB6aFdGU1oyVEpLQmpjMncwbHJmNXRmR2pfYUJSaEVnb0U?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T11:12:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「自衛隊自身の課題も率直に感じる」 小泉防衛相、陸自3尉死亡事件 - 産経ニュース",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uYUdWenhta0RGNC1xY1VteS1tOTJFOXZQTXJlYnhZeFZEM3gxNXVRZ3BxUUtWQzlTV0ZuOEcteTdSUzYyTWNNNXhTQVFfOGQtRThielBxVU01RXFmR1lqMXp5UTdZRGoydlBYZEJrRFhpZmluc1E?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T11:08:06+09:00",
-     "cat": "gov"
     }
    ]
   },
   "cyber": {
    "label": "サイバー監視",
-   "updated_at": "2026-12-17T15:50:00+09:00",
+   "updated_at": "2026-12-18T15:31:00+09:00",
    "items": [
+    {
+     "title": "注意喚起: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起  (公開)",
+     "link": "https://www.jpcert.or.jp/at/2026/at260041.html",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-18T15:31:00+09:00",
+     "cat": "jpcert"
+    },
     {
      "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起  (公開)",
      "link": "https://www.jpcert.or.jp/at/2026/at260040.html",
@@ -640,6 +647,13 @@
      "cat": "military"
     },
     {
+     "title": "映画「トンネル 暗闇の中の太陽」ベトナム戦争の中、米軍の猛攻撃を受けた地下要塞の反撃 - ｄメニューニュース",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX29PWHprRzQxV1QtSHVKUWJjTGVpUzlvcE1pcDFwd1ZKSXBSV0ZWaXhuUmFwRkpQaUpJLUFfVHpxVGJRZTE1dVoxZ3FXeTEwMkhOLUxrbWpWYVc3QjN4bzZPMXhxVmxreEZwaE9PbTNoYUJsTG95UEJ0S2k1N2NxT09IMTV4UHR3T1Nwd2NpZl9UNS1kRGNSWUZMSVl5X2ViMDZqeXRndUotR3o0NlN1RTN6aVJjTlc4MlEzZDBWSGpzb1YyQ0V1bGx0bnk5QlFIOTBma3dPVzB0OGxVTFBCY242ZVRpQdIBlgFBVV95cUxQaU1NaUlpbTUzek1rSjFfWHlKanlyYk1jS00zd005QnZMYTltZXBuNS1UNHVkTjliTmtqeDMxaF84ZnozN2JhUTZ1NV84QXV0UmQtRGN3WDlINVE3SUZkbnRVSk0yRFU5bHNhcEg3c2NhT2ZtdDJreVQ2MFpadmIzaUQ3eXBkS1lJUmF5aEVEU1QtMDRKaFE?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-18T15:05:00+09:00",
+     "cat": "military"
+    },
+    {
      "title": "【トンネル 暗闇の中の太陽】ベトナム戦争の中、米軍の猛攻撃を受けた地下要塞の反撃｜孤独のキネマ - 日刊ゲンダイDIGITAL",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tbEJjVXJ0dVlqVmxYblMwdVRQU1gtdlBCdWFUM3VlS01RaUpObWRTZWM4TDJ3OFI4ZzRmb3JfQll4WUZqdUpzbkw0YTZPM0xFdF84ZlZjOF9SMkhTVmRWaGJWdE1IX1k?oc=5",
      "source": "GN:米軍",
@@ -827,13 +841,6 @@
      "source": "Defense One",
      "dt": "2026-12-17T16:05:32+09:00",
      "cat": "military"
-    },
-    {
-     "title": "Oshkosh Defense Secures $152M JLTV Contract for the US Marine Corps - Israel Defense",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jN3hpT1VZc3BrTlo2S1F6X250TjhFeUtCN0twalR5SDdSdmlrS0hDRWFQc3pqUFQ1QXYtRjVweFo3RVZzSXBnMzdWVVNEOFhiM0tsN0cyTUs?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-17T14:00:11+09:00",
-     "cat": "contracts"
     }
    ]
   },
