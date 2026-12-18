@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T13:20:01.898806+09:00",
+ "generated_at": "2026-12-18T13:40:02.590898+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-18T12:18:49+09:00",
+   "updated_at": "2026-12-18T12:22:13+09:00",
    "items": [
+    {
+     "title": "”私的訓練”北海道･東千歳駐屯地の隊員も受講者として参加か 陸自隊員死亡事件 駐屯地は回答控える - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qbFhhVVN4ZndFNmVqZEp1cEtoOGhiUWRpeTJscnlrOWd0WDlmRGo3MFF4Z1VjTEtKellqOTN2T3dJZEl1ckx1RUZXU0l6QVZLdkFPZTU5aVZCRkNmRUYyanB2Q1g0VmNKaEI3MDVVWDdrWmJYLW5Vb1dpckRUOEE?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T12:22:13+09:00",
+     "cat": "gov"
+    },
     {
      "title": "〈社説〉自衛官の暴行死 文民統制の深刻な危機 - 東京新聞",
      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RTl82YWhrY3puN2NQcjVOaWhiemN5enlFWFJ5NUYxTUttbDRYSlRrLVBoVFhHRzBUM2g2Q0xZeWljSEN4RTlIREQ0QWVrT0dOOXdB?oc=5",
@@ -255,6 +262,13 @@
      "source": "GA:式/装備/防衛",
      "dt": "2026-12-18T11:42:51+09:00",
      "cat": "alert"
+    },
+    {
+     "title": "逮捕の現役自衛官“自衛官OBから暴行指示受けた” 阿部容疑者が最も権力持っていたか（2026年12月17日掲載） - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ubTNkNmtrZk00RElxWjVKYjhPNE5lcm01R1lkQWdKek1uN1dmUTJqNnpFRkgzemdIRzlCVElKckJTT0k2WGhEcDFvZHN1N21JQ0NOLUtMbVExc2ZKYVNGN1IwdzlJa2ltdWx0WmlXVml1V19aTG5EREVqSWM?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T11:41:01+09:00",
+     "cat": "gov"
     },
     {
      "title": "小泉防衛大臣への3回の報告はメール 自衛官死亡事件めぐり 衆院安保委 - テレ朝NEWS",
@@ -310,6 +324,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtX001V1NmaEs2MVhjZ0FkZEFyLVBNREFjUjRnZ2hHSFVObE1zelkwWHF6Z3YzZW5UT2FKcld6TUVjSFZISjlDY1BXRU1EOGkzUWRBZzRiYXNBbkdSX0ZycTJDRFpyRTdiOVFOWXNXWHI2MDE4bm1jek0zRXNKUDA?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T11:00:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸自隊員死亡、納税者は「私的訓練」で納得してはいけない！自衛隊が守らなかった「最重要の原則」とは？ - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Tb0t4cDlwYUtReHdERXpZSUhGcjR6VU03Ulp3MEY2c1NQVzdYdnFzUGZUOWF5a2sxLTF5ZnI0Y3pLVmtsVXN4cWNqbUhBc2NPWk5JU2loNUFiM281NEFnbWkzRHVpazJld3VPM1dDVkpIZGFoazJQSE1wSXVIX2M?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T10:45:28+09:00",
      "cat": "gov"
     },
     {
@@ -408,27 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE43NlZjUlRnYXBSTVdxYzJOZnFJUkdRbGx5Mk9LS0RIdzNWVmppdUxfZ282ZXVucnFPWUZVRmNZRzBoenJ4ajNUMWpUM01EOTN2NXo4N2Y0M3dBR0JaMTdnS3pJbTMwLXFHS1dqa2p0R1J6dw?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T05:51:36+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「息子は殺された」現役自衛官ら5人逮捕に遺族コメント 「私的訓練」スタンガンなどで暴行か 「謝っても謝りきれない」容疑者母親が謝罪（FNNプライムオンライン（フジテレビ系）） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40c0dhek1sTGFSQmtuTWM2b3VnZ2gyY0gwZ29DRmFCYzZSWXctV19UcVF3TEhIWUhJNzh5Qm02M0xSdkFqNlpoRmFlYXV4UGRuY0hhN015cmZGZUMzd1FTWFFSdHk1MU1UbjJJalNTOHcyaWRCVkRoUzBKWHY4cUU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T05:30:43+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "背景に「階級を飛び越え逆転した人間関係できていたのでは」と専門家 陸上自衛隊員が“私的な訓練”参加し死亡事件 逮捕の現役自衛官は被害者より「下の階級」 真相解明には「防衛省から独立した調査を」提言（関西テレビ） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOVI5X2Y3Rm9DaXlZVTJscnh6TEFrVEFfRktXYWNIMTZibGxpQUtDSlpzUnF4YlgwU1ZIWVJreElTNUxpSHpSMUtSNDBFTVQzTlUxbVpjWlVZQm9SeVRhYm5qdWdybEo2SjN0WFNjREJ1a19NdEZJaTVzRWY1YndfYmp3d0ZHMmpoQm5SZkJ3?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T05:26:29+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "母親と2人暮らしか…“私的訓練”企画したOBの素顔 3等陸曹、母親に「闇は…あの世に持っていく」 逮捕の自衛官らとは - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE40cExuNEJ0UHlGc1U2V1lNWXhmb3dLLUdfZHBKSzU2S2dxVC1pN1A2RkVkWTF2UTFuZlJ2TTZnX0dxNjFheE9JRldjMV8tdHdsMTlwWjFZYkc4MG5vV2ttYUNpZnZLUHhGMERFYUNTdUtXVF91RVc4Q2x5TVc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T05:15:00+09:00",
      "cat": "gov"
     }
    ]
