@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T21:30:02.854381+09:00",
+ "generated_at": "2026-12-18T21:40:02.257030+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -24,6 +24,13 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71v",
      "source": "USGS",
      "dt": "2026-12-18T19:29:22.052000+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "M 4.8 - 296 km S of Sigatoka, Fiji",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71r",
+     "source": "USGS",
+     "dt": "2026-12-18T19:13:23.622000+09:00",
      "cat": "quake"
     },
     {
@@ -207,20 +214,20 @@
      "source": "USGS",
      "dt": "2026-12-18T00:42:26.109000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "77% of US military aircraft types have flunked mission-readiness goal, GAO finds",
-     "link": "https://www.defensenews.com/pentagon/2026/12/17/77-of-us-military-aircraft-types-have-flunked-mission-readiness-goal-gao-finds/",
-     "source": "Defense News",
-     "dt": "2026-12-17T23:49:49+09:00",
-     "cat": "defense"
     }
    ]
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-18T20:40:32+09:00",
+   "updated_at": "2026-12-18T21:04:00+09:00",
    "items": [
+    {
+     "title": "「しっかりと膿を出して、いい自衛隊を作ってもらいたい」自衛隊OBが苦言...長野“私的訓練”死亡事件で3等陸尉の遺体にやけどのような痕 数日間連続で暴行か - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTY2RvYnhDMk5tZUFHUmpURmNQckx2WlY3VmNtSHJ5OHI1QmxOdlh4RVV0OW5tUHUzamRIemR3MzNYeVdSXzkzcEdkWlREWHJ4SkhZLUdiTnQ3MVo2ZFZyQ3JQRzk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T21:04:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "自衛隊制服組トップ「最大の危機感」“私的な訓練”参加の自衛隊員死亡で - TBS NEWS DIG",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VWUtXdTNjUGNqTDE1bFhNSS10ZXVIcEFHdzVmd1NiYlhNbk5yY1ZWekVWT05sYlAwTmR4VXg1THdQYVVucEJHTHNmLTZTdnYwRkRlTVl3VQ?oc=5",
@@ -247,6 +254,13 @@
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IUzJqUFhGUU1oMkZoM3pvMzBFd3VZem81aFBrUHh1WUpBTnNrUkdCUXNsak1VMUVNb01iZm5kdFB5ajktM0QyOHBKUWpDemMwT3lBSEZ1c0g?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T20:27:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "高市首相「防衛省対応評価する段階ではない」 報告受け再発防止指示 3等陸尉死亡事件 - 産経ニュース",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZUp6bmRWOE9RYU9pOUFIWXdaRmZyZkxJdjIyNDg3d3g3NkVSOVdLNGx2LXM4Sm1hOHFMMzM4aGxRMVh1VVN2bDE2M1Zhc3VtenZwMDg1a3NDUXdSZUhjUjVNbWFDLWFSeGRVdU9NQ0VpQ25LakxyMmdNUDN0eVJfd0hWRWI2aV9hWFNHWQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T20:17:43+09:00",
      "cat": "gov"
     },
     {
@@ -415,20 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeXdaVElLc1hLcWtxVVN1bEtCVmNpZTdERmRtOXdPOWQ4eEttTDVfVUpKWWtlS01kWTY0eDR2ZzlMMlRUUjdIdnNXX0E2Mk1QRU41LXpic3hjbjJtVTJHS0tYRVgxeFA0TUJDRm5JcU9kRU9qNXY1S0xWSUVpT2ZSNmY1Z2N6SjZVVzFwUU1n?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T17:58:13+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "小泉防衛大臣への報告は「メール」 陸上自衛隊員が「私的な訓練」で暴行受けその後死亡 統合幕僚長「隊員の死亡をメールで報告したことも・受けたことも。違和感を持ったことはない」と説明も…野党が批判 - ktv.jp",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ldl9RWFV0UUdkQ09IRHVpODBrR2ItOVNieHpGY0RMeDFyeDVrYlE0TFBLc3VGMHBCM2sxNWFRQ3NMLWczMGRxWEVlNEFBd1pzMEd6bA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T17:58:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "長野で「私的な訓練」に参加し自衛隊員死亡の事件受け 自衛官の長男を亡くした遺族 組織改革を訴える - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWRU5DRkJiZlVqMHdzaGRfWndHRzRJQlVqSUJlVXZjTnFzcWM2QUdQZ2plc01JQmNpd2laQkdhZmlCUzlWbmdXd2h1LU5WbWdrc2V6d1Vldk9HVmVFbGhJMmVjb0ZoNlU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T17:57:00+09:00",
      "cat": "gov"
     }
    ]
@@ -630,8 +630,22 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-18T20:50:00+09:00",
+   "updated_at": "2026-12-18T21:03:30+09:00",
    "items": [
+    {
+     "title": "和木町、米軍基地交付金打ち切りなら「全事業見直し」 町長が危機感 - 中国新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WQk45ck5nVkR1R05LTXlzVWoxYUxvTjcwbk8zSHEwMzgxUk1nYWFZS3RmQXB1MWVSa3BfRjMxdXVIQ2hXbXRhWlEyMlV3MU1xZ283djBFNVJGdw?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-18T21:03:30+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "和木町、米軍基地交付金打ち切りなら「全事業見直し」 町長が危機感 - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0U1h5ZWdaQzhoN01uTFNNVWNpQ2syZ3I2dWZFWmdRVC1NUGE1SVNxdl8xYzF4SHcxaHJvSEJ2UG0waDFVMGNJQjVUVQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-18T21:03:30+09:00",
+     "cat": "military"
+    },
     {
      "title": "座間の米海軍人住宅が火事 木造２階建ての一部焼く、けが人なし - カナロコ",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXdVVza0hYNFJBazZ6bldwZ0k3LXdYeG45ODZ4MXVibGpPajBQd25LR0kyS01SUWgyaFJnbWRyNXkzRmpIYUhhTVk5YWZhOTItZjU0Mm41azFkREdvUmd4eTFOR29RaWtfa21JSEtR?oc=5",
@@ -826,20 +840,6 @@
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wRy1GaWVYQWdlU2xWbDdUOVFNVlhXNUFDdlhtdjlqNVNGb3dTQjhiVkMyWGtyMjQ3QmJmY3FyQXM1bWtRWF9HSktlOGh1aTJ6NWROUEQ5alAwR2VoNFE?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-18T06:00:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "Inside a deceptive, global, AI-powered Russian recruiting campaign",
-     "link": "https://www.defenseone.com/threats/2026/12/inside-deceptive-global-ai-powered-russian-recruiting-campaign/417874/",
-     "source": "Defense One",
-     "dt": "2026-12-18T05:32:11+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "「東京上空300メートル」アンコール上映 在日米軍の実態に迫るドキュメンタリー映画 佐賀 ／佐賀 - 毎日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KakZJNXQ3Uk9FajNWVGczeDI2dnB4bWcydHFUUUhqcmNqQnZUQ1JkU3BxeUVya2NyX2ttS3g3eGFfNjVxYXBjcGdyV2t0eVNwSUFpeXl3ejJHdnliNGxlX05pYjU1NElD?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-18T05:00:59+09:00",
      "cat": "military"
     }
    ]
