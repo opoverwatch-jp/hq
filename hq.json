@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T09:10:02.001620+09:00",
+ "generated_at": "2026-12-18T09:40:02.262545+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,22 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-18T08:00:00+09:00",
+   "updated_at": "2026-12-18T08:30:33+09:00",
    "items": [
+    {
+     "title": "「稼げる<b>防衛</b>産業」特集にSNSで批判 重工3社の株価は - ライブドアニュース - Livedoor",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.livedoor.com/topics/detail/33086020/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2zF8zZHRaVuiMGbFRTzhdg",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-18T08:30:33+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "「稼げる<b>防衛</b>産業」特集に SNSで批判 重工 3社の株価は - ライブドアニュース",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.livedoor.com/article/detail/33086020/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1GfIYczC57ckbrEBJC2tc1",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-18T08:30:15+09:00",
+     "cat": "alert"
+    },
     {
      "title": "民間人主導の「私的訓練」 実態把握できぬ防衛省、問われる巨大組織のガバナンス - 産経ニュース",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKYWE1VEJUX0toOXFvbVhDdG1jQWh3V21ISW5rWmFSeWJ2OVRBd3UxbHlnUjVvbHhEaW5PSGRNUjJETnRqNktGVXJ0UmxIVlJsR05vcC1ZUjIxUHE0cHNJZGdnY3Z1SHdpT0c3ajFpY0s3d1NrQlE?oc=5",
@@ -415,20 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82QUFwbEk0YjNhbmdJLUhXZnFFaDFPM0ZHYnhvSUVpci1tVmtXQkVDMXJzZDE4dmN1Yi1QRktBOHAtTWV0U21GVl9ENXE5YjFoLWlxb3RWZm1rOXZjN2lsN1lyMHlGMW9CajRmY3hnLXNVdzIwWXhtZ19qMzMtb0E?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T21:06:18+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "スバル『BRZ Cup Car Basic』改良、AT車を新設定…GR86/BRZ Cup参戦用ベース車両",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://article.auone.jp/743fb078-8c37-4461-bbcb-ee844ac37af2&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2RBJLFGYDkhbB8K1my8jEb",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-17T21:02:39+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "海自大麻事件 海上自衛隊練習艦「やまぎり…：防衛省・自衛隊の不祥事 写真特集：時事ドットコム - 時事ドットコム",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Zc1o0UWNuZl9QM1kyU3ZfMjk5cmpHN3FDZW1kQTRfWnVHUFlwQ0psbVRucFFYdFFyZk1KREhxUUZPYWx3bUtCajRMdnlrZWZELV9iYnowZHNKRGZ4dmxmRHd4TzIzUXZuTHczRXRB?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T21:00:20+09:00",
      "cat": "gov"
     }
    ]
@@ -633,6 +633,13 @@
      "cat": "military"
     },
     {
+     "title": "Pentagon Awards Dzyne a $500 Million Counter-Drone Contract and Raytheon a One-Bid PATRIOT Award - Howl.Link",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5UYjdqR0dxLWlFUHpneVRJLTFOTXBOeFU4anE3RVJjQWJnOXlFa0lCbVVUSzNDRV8yQXZ3?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-18T08:06:19+09:00",
+     "cat": "contracts"
+    },
+    {
      "title": "Contracts for Dec. 17, 2026 - U.S. Department of War (.gov)",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSE1ZS0R5MDVWX2IzNlJzT0RMaklLbXcwSzYybUZQa3FTOHJkRC1hOWFCZkF2ZXg5YXhkMU5iS3QyZHdVT0piY0NOeUJRcS12SC1MVGJJczlQZ1o0MmZ5UUFLVFRHYjhudWNsZDh2X1Q3LTFXUXVWMGdxLVhBYUR4T0ZmZ0huMFFhME5PbjlqSQ?oc=5",
      "source": "GN:DoD Contracts",
@@ -658,6 +665,13 @@
      "link": "https://www.defenseone.com/threats/2026/12/inside-deceptive-global-ai-powered-russian-recruiting-campaign/417874/",
      "source": "Defense One",
      "dt": "2026-12-18T05:32:11+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "リバティー更新後に…米兵、女性宅敷地内に侵入疑い 那覇で深夜 沖縄 - 琉球新報デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkekN0Wm5lRmVlLVE5dzFZWkRKd3RiMHpxbXVIeU5VaGw2OUppbktEVURuVHV2cGVjMTVkR0wzeHd2YmtVT3NqcnRUTTFiVWZyY1N6dmpBd1FXc3Awc1ZXUg?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-18T05:00:00+09:00",
      "cat": "military"
     },
     {
@@ -752,6 +766,13 @@
      "cat": "contracts"
     },
     {
+     "title": "Gentex wins $146 million U.S. military helmet deal - The Defence Blog",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zMEUzZmdOZUxJWWNHcXFpYUZiaFM1R3NCM2htTDJVcV80RWZteUt6STJlVVFMeGhJaENjZ3p5SFlhTEt4dGpMeG1XamQtMzBoVkhfaXdQUFpyRVFPQnloUVhCWEwxWWhTT0o5U2NFY3V4MVV6d2M3YkVyZkhXT3fSAYQBQVVfeXFMTVRGM0tjekFidkNWQURGYUg1TzRMT3dWeWNpN1BJdVBVZ3B3aXY5QVU0cGNWNWwzVGZRN3JuMEp1TGo3Z1ZSUUpRRGxWMjVYN1U4ekdiSHpCMmd4LUhuVXV0T1NrcG5wVXpfM2R4MEZydkw3S185RWFoMzhadGVMX3JWMTlW?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-17T18:38:14+09:00",
+     "cat": "contracts"
+    },
+    {
      "title": "5 Companies Win Spots on $2.1B Army D3I II Domain 2 Vehicle - GovCon Wire",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMkhwMm83STRlR0VpOXlUWG43YXlXQjBGSTVGZHNkQnkxM0xhb0xCcGU3RHd0RTdJWVVwcU9WeEdfR3JyZVNSWkd5MzYtTlVCUU0zSlJHeE5lSXNRNF95SGFLRmdEOHNvRHBVcnRPVS1YY0djUWhPWHlnQTJWSzVkTmZ0RThtbDVUQUhsY3dQYUU4aXZGdjF0SVZCMGZVN2pSSmdzNklPb0g5WGs?oc=5",
      "source": "GN:DoD Contracts",
@@ -813,27 +834,6 @@
      "source": "GN:米軍",
      "dt": "2026-12-17T09:40:48+09:00",
      "cat": "military"
-    },
-    {
-     "title": "Pentagon Awards Gentex a $145.8 Million Helmet Contract Without Competition - Howl.Link",
-     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9Pd1VpWlViSEV2MHlvMW1Ga0hhQi0wdC1UR3JpTVVlamNrV1pPVFFUYWJXeHQxS2FSa1c4?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-17T08:03:15+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "女性宅の敷地に侵入か 夜間外出を取り締まるMPに見つかり逃走 沖縄県警が米兵を聴取 - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NWFREb21Ld1FpY2NCODlic3pvMEtMSHVqdmZMaHozTXM4LWRoaF9zX3RxeDUtU1JnenoxVEtjQVdrcEJXelpHSk16MEFoTVlTbHNaU0tQOHpSUGpOblE?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-17T07:40:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "Contracts for Dec. 16, 2026 - U.S. Department of War (.gov)",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS2dWUzNLZy1RaS1yVkFRSkl5aXlLWDhGVUk4LVpUTWVxQmN5ZjJwQ2Jtd09KVGxkQnd5SWtUaGtNZ3BxU21vZzFaQjYybmFKTVdDLThCOV9FM09LeElNZ29FTTBhczIxc1FyVUZfS0kzTEpEMGhEQVNyYjBob1F2N2MwZFRkd0plNDU0U1BRVQ?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-17T07:18:39+09:00",
-     "cat": "contracts"
     }
    ]
   },
