@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T12:40:02.166198+09:00",
+ "generated_at": "2026-12-18T12:50:02.054446+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -839,20 +839,20 @@
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-18T11:00:00+09:00",
+   "updated_at": "2026-12-18T12:43:01+09:00",
    "items": [
+    {
+     "title": "震源・震度に関する情報",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218034301_0_VXSE53_270000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-18T12:43:01+09:00",
+     "cat": "jma"
+    },
     {
      "title": "降灰予報（定時）",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261218020030_0_VFVO53_010000.xml",
      "source": "気象庁",
      "dt": "2026-12-18T11:00:00+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "震源・震度に関する情報",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261217094924_0_VXSE53_270000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-17T18:49:24+09:00",
      "cat": "jma"
     },
     {
