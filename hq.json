@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:40:02.498306+09:00",
+ "generated_at": "2026-12-18T17:10:02.533595+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -271,6 +271,20 @@
      "cat": "gov"
     },
     {
+     "title": "「指導役」阿部亮容疑者（35）ら「数日間連続」「昼夜を問わず」交代で暴行を加えていたか…【私的訓練】「むち」「スタンガン」使い全身にけがをさせた疑い【25歳男性陸上自衛隊員死亡事件】（ＳＢＣ信越放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RV1FBQXk1MWJiWVJsNzhpdUR3SjZyeVU1Mm5SaUZRemdwSlhfZEZlMC1CdElOeE5zUEJOWGFqN1R0R1dJVm1MUTRwQXF1Mmh1RDFkY2dDT3hlQ2FVaUthazMybDVjTklqRXgwN24ya1N6cGVxcmFuSjlMbXpzbVU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T14:56:14+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「指導役」阿部亮容疑者（35）ら「数日間連続」「昼夜を問わず」交代で暴行を加えていたか…【私的訓練】「むち」「スタンガン」使い全身にけがをさせた疑い【25歳男性陸上自衛隊員死亡事件】 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5sWTZ1ZkNtR0l1eXJHUFdsQjRSOUZqeF8tdFo2R0Q1TVFITnBhY2JlOVlmMGNWMU5RS2dIajJoanhSb2hGYlJMei1uQkpqRjdDU0Q2YWJGZw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T14:55:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "上司に「バカなんですか？」「だまって見てろ」暴言の自衛官2人を停職処分 福島（2026年12月17日掲載） - 日テレNEWS NNN",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWk4tZ1hIb0d2N0ZyV2xCTTJFMUJoRmJRclpXU1FBa3d6d3UtSVJEYUItQkxfU18ybnJFSXhVbFJsbkJScFZmSVE3LVU2UzBJblVIMzJqTTh3T1dLa1BjaWhQTy1sV3dGVnNpeEtOQTdyT3ByN0VSWUNsMk5wR1NhejNDMWNyOWc?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -415,20 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4ODZHRUZDZ25yQzlPSmpITzlyTENaZXNFb0hvNjNJMnU0RGJnaHVxaEdjYnFNWENfbFlCdjd3RFFxa1RONENpdGZTeXdzajVvWDRGa0FiNA?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T11:41:23+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "逮捕の現役自衛官“自衛官OBから暴行指示受けた” 阿部容疑者が最も権力持っていたか（2026年12月17日掲載） - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ubTNkNmtrZk00RElxWjVKYjhPNE5lcm01R1lkQWdKek1uN1dmUTJqNnpFRkgzemdIRzlCVElKckJTT0k2WGhEcDFvZHN1N21JQ0NOLUtMbVExc2ZKYVNGN1IwdzlJa2ltdWx0WmlXVml1V19aTG5EREVqSWM?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T11:41:01+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "逮捕の現役自衛官“自衛官OBから暴行指示受けた” 阿部容疑者が最も権力持っていたか（日テレNEWS NNN） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxcmhEYkJ2NTlreHljTlBmR1dydUV1TGNENEx5ZWFSSU9ZNTJIUEVXeU5oVFVVQ0tJSkQxYXpmX2N4NWRiT1FXMFhTN0ZoWnAtZHNHMjFjLXN3clJFa05Xek5jSXFwRWJfWmhkVXRqdzZTdi1mbko4ZWhzUTRYbnc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T11:41:01+09:00",
      "cat": "gov"
     }
    ]
@@ -846,20 +846,20 @@
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-18T16:05:00+09:00",
+   "updated_at": "2026-12-18T17:00:00+09:00",
    "items": [
+    {
+     "title": "降灰予報（定時）",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218080030_0_VFVO53_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-18T17:00:00+09:00",
+     "cat": "jma"
+    },
     {
      "title": "火山の状況に関する解説情報",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261218070500_0_VFVO51_400000.xml",
      "source": "気象庁",
      "dt": "2026-12-18T16:05:00+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218050030_0_VFVO53_010000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-18T14:00:00+09:00",
      "cat": "jma"
     },
     {
