@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T07:20:02.679866+09:00",
+ "generated_at": "2026-12-19T07:40:02.609623+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -320,6 +320,13 @@
      "cat": "alert"
     },
     {
+     "title": "防衛力整備計画の要旨 - 沖縄タイムス＋プラス",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.okinawatimes.co.jp/articles/-/1992216&ct=ga&cd=CAIyHjFlY2RkOGY3YmFhYTc4NzE6Y28uanA6amE6SlA6Ug&usg=AOvVaw09KDZ_GH3I_GmeSgCwt2Zz",
+     "source": "GA:高速滑空弾/研究",
+     "dt": "2026-12-19T04:00:33+09:00",
+     "cat": "alert"
+    },
+    {
      "title": "<b>装備</b>移転、３５年度に１兆円＝<b>防衛</b>産業戦略を初策定（時事通信） - ｄメニューニュース",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/article/jiji/politics/jiji-2026121801078&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2e6xuL6vUCW3uqOOQ1V5sK",
      "source": "GA:式/装備/防衛",
@@ -369,6 +376,13 @@
      "cat": "alert"
     },
     {
+     "title": "【“私的訓練”で自衛官ら5人逮捕】“捕虜の拷問を想定”…死亡した隊員、手錠や結束バンドで拘束され暴行受けたか 企画者の男に現役隊員は“逆らえず”（2026年12月18日掲載） - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GLVN0cmk4TDVqUXlnV29rWmI3MEQwUkZObktzSUZKbUtaY2VIQnE4bFhRU1lZUGhSR2xGc2NtaFJRbTd5Wm81OFhQN3ZpTHJ0dS1mdDh0a016SXlNSnRxcF9FeVkxY2ZnbkwzRHRsVUZHNVExNTFZaW5zVjI?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T00:01:02+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "「<b>防衛</b>産業への新規参入と法務・契約実務」と題して、創・佐藤法律事務所 赤坂 ... - 調布経済新聞",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://chofu.keizai.biz/release/705424/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0E8zgzQ2xYAYEBWdUiDqh_",
      "source": "GA:式/装備/防衛",
@@ -416,20 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T22:41:49+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "陸上自衛隊の訓練公開を中止・新発田駐屯地 私的「訓練」隊員死亡事件受け（新潟日報） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SRzJVZWkybmdadEs0MDJpVkIyTjVjQXFKUmt5R1hOTEJGUWxXdEI3bXBhRHplNjF2VWctT3NENHpYem4yV1ZFOTRNVl9zWFhYbGNvSEtISDFCUU9NWFBYU2pvaHAxYy1jVjQ4enJkcTg1QXBTaUF6S1Ztc1RaMnc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T22:00:30+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "予算増額の恩恵に期待、再参入否定も 安保3文書改定 中部の製造事業者",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://biz.chunichi.co.jp/news/article/10/135320/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw18dzsbL4ubpHb4Nt15ivJd",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-18T21:38:33+09:00",
-     "cat": "alert"
     }
    ]
   },
@@ -539,8 +539,36 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-19T05:00:00+09:00",
+   "updated_at": "2026-12-19T07:21:38+09:00",
    "items": [
+    {
+     "title": "トランプ氏、韓国に駐留経費負担増を要求　米軍撤退も警告 - ｄメニューニュース",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTDdTNk42NkU3RzdkY05zRGFweFYtVWNwQmdsQU5fYjRGa1ItSzRnT1VNZU15X1JQako1THFTYm1hRk1CQnZianl1V2s5R2tKbENqUjBIQzFBMXJJQ1lKaV9fNTVyRnBPeEpnakljLU01UGdLYmw2aVpBQjIzbGVrdndPazFaZDdpT1JuTXlDWDFsaG0yLXU3TzFDR2ZWRERZa0txNnh3ZFhPSGxVUFE5OC1JaVZfUEtoVGwyUjJTYnlpSzlVSk5DTXc3QkE0T3piWDB30gGDAUFVX3lxTFBodnVwQnBfdG9ENFpwbnhqNF84OTBDTUhLSjk5SDBjTUVxbjhlamZfdWdXNzZuUGVfbV9WeGR6WmJFaDRTZ2N1YkZid0lLRGFlQ0pqMGdvejlFN1RKMVZqVjdrN05WaElrZG12VU1UazFFS2tKVTVZS2hXZ3ZhZXhMODJJ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T07:21:38+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "トランプ氏、韓国に駐留経費負担増を要求 米軍撤退も警告 - Reuters",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS0hMYXh1V3RaYUMzMTQxOXc1RHBScUlzMjVzbVNXSG1tYm9Gd3VEbW5hSngyekFmZlZUMElhM2JOdXl3WnhyODdDQlBKcjRZVjZGQXJfYnlsNmlyQW5CQkdRX1U1U1hfUWxHTUNoYmluQ3g5cW1TZUV3R0FMRGdIdjUzQ2Vjc0k?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T07:08:39+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "トランプ氏、韓国に駐留経費負担増を要求 米軍撤退も警告 - Infoseek",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPR1puakxSaEtQUUFfSTU3WEFNeVhFWHdxb1FFZkZpeUVkcFlranBfUDM1NkhPeUh1b0VGTEtyOXZwUno5TWVUYXRsejBPQnl3RjNkUlBLeUV0aDF3TjR1UG9NZEdiSWZic2R5bXd3?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T07:08:11+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "トランプ氏、韓国に駐留経費負担増を要求 米軍撤退も警告 - ニューズウィーク日本版",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJTUIwX3JnSzIwWE92cDhmQWY4UHhDVWlCYTZvT0FCMGpuVkVkbXdEV0MwVWF1WVhCczd3cXA2d3JqM3J2QjhZV3ZQc3E3UXY5QWItVWZzWEl5Zw?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T07:08:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "安保３文書 閣議決定 日米共同態勢「強化」 米軍基地 自衛隊使用も南西地域 - 琉球新報デジタル",
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXNV8xRGtUUzdSQS1wNGlTM2FibEFlakxucEhSdzhNajh5LVBGN3VSQ1pwUmlvbXR3QVlLeVRZVVI4eXIxUG5qUWFxQ1lKc0pKNGVDOXowNWFXUWZDME5NSnpn?oc=5",
@@ -722,34 +750,6 @@
      "source": "GN:米軍",
      "dt": "2026-12-18T18:20:29+09:00",
      "cat": "military"
-    },
-    {
-     "title": "米軍岩国基地の交付金の対象外に 財源で予定していた給食センター建て替えは「事業費を再精査」山口・和木町 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9GUWdvUmxRT2hlSWhEWmt2WVlQTzlicUhYcExMS1gyeVVwMkwzMGZkb1djbk91Zy02X1hwbXhWbWlmMGZXZjJsb1FhWVhCb0Q5aUhVTWZYOA?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-18T18:12:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "U.S. Army hands Dronebuster maker DZYNE $500M counter-drone deal - The Defence Blog",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNFg2RTlZanhqSUdiOVB4WG5xakxhTUxwb2dvRUU1d01BTmkwQVF2Sy1KZnJXNWg2VlRmbHRXemwxenRfcmJaYWlLTmxiT0UwcmVUSWVYOFk1SnBmdEZlbGExN1l4TUlYM25vdXNLdFFOYW9OOXBnZWpER1JtQXJreTMzUTNZMGZWbGI5U2V0eGNFZ9IBlwFBVV95cUxQUWhTMms5RzBwY0paS3dhRDhhb05aNUVZbndLbk5FWkFTeThXQ0s0X3NNTGFHMEVXMVZxb0xXbkNIUUxzUFhFeGdId0YwUlQtQ2hlTkFaNFk0bWxDX3phenJ5U01JNTJZTWFYMWdqRzNvQXprcmNJR0JaTFB6MzVSSnRNNUVCVjl4UUxwanN5UXZ1cHJTMHN3?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-18T17:28:56+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "米海軍の原子力潜水艦「バーモント」佐世保に寄港 約20分停泊し出港 2026年で5回目（NBC長崎放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IZ2ltSzVTNldQQktOeDFUekZOd3VzQkZUUXA5bUU0N3hJb09BYWl6RERvRDZmWG1wMVBzTkY0VEhyaUhrNjNOMkd0bXZZRUxmclJsaW5fNXNmbFBfelNGY1IzdUtOTjJtb0prb2FrYkpIZFBvZEowYWVlWlBDcnc?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-18T17:12:16+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米海軍の原子力潜水艦「バーモント」佐世保に寄港　約20分停泊し出港　2026年で5回目 - ｄメニューニュース",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uMngzWWlaRmFMMEZRODAxSFBLQ3ZSQUhIOWFhNnM3N2xSUlJDZGNFT0FfNGc0SGNqLWtDZUFUd3h4eFhrbFg4YXhGaDd4VUsycGs0NjdvSGJybG40M3hPNDVLNF85Ql9pcVFQWUd3RdIBdEFVX3lxTE9jNV9qQWZsdjVPcy1IWTM0VDFncmhiUTJGb3k1VWdJV2dKdHZndDAzZXRVUThPaXBiejNIdVlmYlN6eE9ycmNySGtHb2NJOXpqaGhRM0NaclN6a1dCNEN3djdyR0RKZm9aVmxtNUpyUWo5V1hs?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-18T17:11:00+09:00",
-     "cat": "military"
     }
    ]
   },
@@ -845,6 +845,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WVVh2Y25pQmVPUDRxWHdLWVNmQjItWmVaVENZN25Fa0xIemhSUjBxR0MyQTB5azVsZTBZYnU5LWhMbS0ydGdkSUI4VnNiYWpWSVZucE5EOV9QMVo3V1ZqTEx6WTdCYU5xbDFlT2pqZXdyNDFyekRPbHExOEp4M2s?oc=5",
      "source": "Yahoo!ニュース",
      "dt": "2026-12-16T18:47:57+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮、西岸沖へ短距離弾道ミサイル数発発射＝韓国軍（ロイター） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkZzhtdkhjTkk4cGIxSjR5NHVGZnNSdjA0VHNYRmtRV3NqWnJTaVI0WUsxQ3VVTVVmc1dYNjdWakFfYlc4TldvQXZHbXBZX0hfdWJBRlNUVTd5bktNdF9WYTU4LWJ1NVZDYkFscDZyMXo4MTc0QzVKOExWbzZSZUE?oc=5",
+     "source": "Yahoo!ニュース",
+     "dt": "2026-12-16T18:44:40+09:00",
      "cat": "nk"
     },
     {
