@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-18T20:20:02.387784+09:00",
+ "generated_at": "2026-12-18T20:40:02.167977+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-18T17:57:58.713000+09:00",
+   "updated_at": "2026-12-18T20:21:06+09:00",
    "items": [
+    {
+     "title": "After Serbian explosives plant blast, Europe rushes to expand TNT production",
+     "link": "https://www.defensenews.com/global/europe/2026/12/18/after-serbian-explosives-plant-blast-europe-rushes-to-expand-tnt-production/",
+     "source": "Defense News",
+     "dt": "2026-12-18T20:21:06+09:00",
+     "cat": "defense"
+    },
     {
      "title": "M 4.9 - 180 km S of Lata, Solomon Islands",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71l",
@@ -207,25 +214,46 @@
      "source": "USGS",
      "dt": "2026-12-17T23:36:57.427000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "Leonardo teams with Babcock to propose M-346 jet trainer for Britain",
-     "link": "https://www.defensenews.com/global/europe/2026/12/17/leonardo-teams-with-babcock-to-propose-m-346-jet-trainer-for-britain/",
-     "source": "Defense News",
-     "dt": "2026-12-17T23:01:39+09:00",
-     "cat": "defense"
     }
    ]
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-18T19:50:00+09:00",
+   "updated_at": "2026-12-18T20:27:24+09:00",
    "items": [
+    {
+     "title": "隊員に暴行や傷害 陸上自衛隊員の懲戒処分相次ぐ 北海道 - NHKニュース",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxS2tLWllGb1A5YW1fNXpIcWFmNXVSWTFtRnAySE5aZmlfYXp6N3Nncnh3OFRGeHd2bEw3YVp3dk9oNTVINV9OUkJjdTZ5QWlBRk9sWTFoUXdQNHEyLS1z?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T20:27:24+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "\"私的訓練”と称する集まりで自衛隊員が暴行被害 その後死亡 逮捕された御殿場市の隊員も送検 地元で憤りの声と不安の思い「常識外れ」「今までは国のためという印象…ショック大きい」 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aeU5uOXFCLU9zN2JXNkZVcUVOZFE3cjh2Ukh3aENBOFFRVy03c1AzRWdUUlBXaFg4MktCSm5GRmJNU2tKWUo2cWRKV2tkUnZjTDJGTHMyam5SRVRRaGhrbmlfRUJxUGtCVU80d0F3ckNIdnVReEtYSzFFUGFZeTA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T20:09:01+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸自隊員死亡の私的「訓練」事件の時系列 防衛省・自衛隊の報告や説明は - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzdXZsWl9yWGYtTWFLdjBwZjlZa0xyby1pVEVjLXc4QVBGYi0tM3NGWmhqVmxjYnFVY0Y1Sk1GQTNOMUxlTXpldUVlNm9LalB2R2pENWJaZHNSWHlic0tj?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T20:08:50+09:00",
+     "cat": "gov"
+    },
     {
      "title": "陸上自衛隊の新発田駐屯地、訓練公開を中止 私的訓練の隊員死亡事件受け - 47NEWS",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBrNlNYUklmVG1CTEdUTWhQTnZaQ1JHWTkzQ2xoQzAwS1JqaTNrVVZKTHVISHEwZE9MVUtDaU1NaWFOUmNmS3o5bDlrNA?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T19:50:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「敵対心をあおる」防衛省が高校に配布した冊子に共産党県議団が異議（山口）（2026年12月18日掲載）｜KRY NEWS NNN - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSks3WWtDU0FKUHJQeTQ1VHB4ZU5xWS1uaEVlb3F2SURQYUhHMGRNNFNXR04yYkFmM0dleDZZMVNfQktyTm5SNEgwVFlCTVNHZ1pwbFhKYTVUbDdNZmVvaXp1U2tRZ29obzViTncxR2dhLWw5TmlLREJBYk5IVERvaDcxaFVaVXc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T19:46:00+09:00",
      "cat": "gov"
     },
     {
@@ -327,6 +355,13 @@
      "cat": "gov"
     },
     {
+     "title": "事件の“私的訓練”は「犯罪そのもの」元陸上自衛隊陸将の男性が訓練について語る 隊員守るため自衛隊組織の変化が必要【長野】（2026年12月18日掲載） - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYktWM1A1Z2xLazhSX3lTVGxyT1Y4TVdJQXhicDgyVWhGbHpYOWt0UHR0V0FxZjQ1Zk1DajlLeXNNTUNrdDFmZk5Ia1dSaG1mMFJ1akpfbFpIQm9wN2RJWmxRUVdKbVBLNG84T3RONklSVlNqZHBjQTFZaDBoeFM1alg3MXYxMlU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T18:28:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "「彼だけ入れ墨して、非常に目につく、異質だから…」【私的訓練】企画・元自衛官の阿部亮容疑者を知る自衛隊OBが語る「人物像」兵庫県尼崎市でミリタリーショップ「グッズを自衛官に売り出して…それはちょっとよくないね…」（ＳＢＣ信越放送） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vOGpVV0JUUlhWU1pvRURZMEJMVFNPbDdFc0dIVUtUcnlyY1NYTzVlSTdVZ3dMWmdPWGRFX2RybzJ4YkdsZDRjV1BMS0ZadzBnT3NUZnlCUzBIbjZZWVRXLXBQeGg4MFhzN0dRZGJTczg1TU11U3c2Q2t0QUc4c00?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -383,52 +418,17 @@
      "cat": "gov"
     },
     {
+     "title": "「3~4年前に『地方で格闘訓練をやった』と言っていた。報道はショック」 逮捕された自衛官知る現役自衛官が独自取材に 人物像は「非常に優秀で弱音吐かない」 “私的な訓練”自衛隊員が暴行受けその後死亡（関西テレビ） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYOWo5eWdLM0pUSHJ2UV9CS0dhVmROUDFfRFVKekx5eXUzSmQ3YlpkMXQ1OG50WThLV2VMc2x4aG1hck5GR0NDT0JfWjd1NGxudEVXdzMwQkM4dHZHZEIzdVNzeHo0MFVVSURmbl9jdUJ3WEJkRE5tX0Z3UE5SZkk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T17:33:01+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "自衛隊員死亡の“私的訓練” なぜ殺人でなく「傷害」で逮捕？ 弁護士が解説（弁護士ドットコムニュース） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwZnI2TVMzNksxTFNqZEtOWUdBRHAwbk5MN2dPa3c0aDZGM2dFS3FiUU1OWW1mNHpaNi1TbEM4Ni1Ta1JsRUxRMjhjUnBmWS1rUGFRd0hCME1tb0NoZkxKdXJ6MHlDaE11d3h0VktxUXYwVUdGaXJudVBmLUFyQ2M?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T17:10:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊員死亡の“私的訓練” なぜ殺人でなく「傷害」で逮捕？ 弁護士が解説 - 弁護士ドットコム",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ZdUE1bkNZTWFkbS01RWNLOW9EdnIxVUQtTEhHbTM5M0g0TFhaUGJSSkpMLXpOVkYwUUI3a2hIRkgwM0wxU3hJUklJODh1Qkk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T16:57:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸尉死亡事件、報告はメール 小泉防衛相「事態類推できず」―自衛隊私的訓練 - 時事ドットコム",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Zckd2Qmt0dm43d2V1eXNOOTVldW1yVl95YTFjdlJiTFpXRl9lZ0ViWEJITnZRUXdTQlloTlNrRXp0Y3c3TExzZHNfdWw4bXVoVTdNTS04QW5fZV9zc0s5NGdwTQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T16:27:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "隊員の遺体に“やけどのような痕”「想像の10倍ひどい」昼夜問わず交代で暴行か 「誓約書」の存在、金銭要求も “私的な訓練”参加後に死亡（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MczJYbEFqdFdRVzdJZTcyNFFRemJxN1BOUVYwMmVENEpvUkRZbTRrb1BXYXVnRmQ0RlgyWUJjUld3ZFBsZmR6YkhpQXpGSHpxOU1ycV9uNUhlSUVpdEFvQ19lQTlodU5YNUdFVUtRcVNDRkVac0QtQmFoNlJGY3c?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T16:20:29+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "日米合同委員会、ノース・ウインド27での北海道エリア駐屯地の限定使用に合意（12月17日） - J ディフェンス ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKMFVIai1iRExyQy1nTEx2cm5JNng1R2FDZmZZM1g5UkoyUWFIQVRWVGpJUkxKM09BaUxIajBHWklRZEN4M052WEhqeEdjYThNSjhFN25DNjJUQ3JO?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T16:15:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「私的訓練」で陸自隊員死亡 交代しながら昼夜問わず暴行か 警察が動画押収 「主催者」と現役自衛官の計5人を送検 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YQ3BpdWxwNzQ4VEhpaWc1eXY1NUs1WjZRa2dzblVSLU1XYW5MSldRM2sxRUotRjQ2X2swS3BRcG1NU0xJdzdSQ0JEdlBtZGxneHRRMmQxMFBXN2MwNzd4SUNLeEcwZ3ZBUXhTaUZ6SlJIcGhJUnV3aUFiY3dhNlE?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T16:05:30+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自OB阿部亮容疑者が「青森に同行」か 病院が“異状死”と連絡 警察が駆けつけると、そこには阿部容疑者の姿 「私的訓練」死亡した自衛官への傷害容疑で逮捕 容疑者5人の身柄を送検（FNNプライムオンライン） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZRFJNT2c5Z1hLZTRfOE4zeGd4SjlidFNNejVFdE53NVZVUzdhREpLSWtMVGtsbGh1eHJqc3g4cV9oYzB1TC1lWlMtVG85WUQ3ZmNmNF9Tbm55QnQ1a0tWaF9Ca09HSTQ0cjVLTDNXdFUycDdneFgxQzcxLXJIajQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T16:01:20+09:00",
      "cat": "gov"
     }
    ]
