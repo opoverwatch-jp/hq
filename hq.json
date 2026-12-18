@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-19T03:10:02.663709+09:00",
+ "generated_at": "2026-12-19T03:40:02.308534+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-19T02:57:06+09:00",
+   "updated_at": "2026-12-19T03:03:22.303000+09:00",
    "items": [
+    {
+     "title": "M 4.5 - 123 km WSW of Gorontalo, Indonesia",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u74t",
+     "source": "USGS",
+     "dt": "2026-12-19T03:03:22.303000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "Ukraine unveils rifle sight that lets soldiers see around corners",
      "link": "https://www.defensenews.com/industry/techwatch/2026/12/18/ukraine-unveils-rifle-sight-that-lets-soldiers-see-around-corners/",
@@ -207,20 +214,20 @@
      "source": "USGS",
      "dt": "2026-12-18T10:40:56.707000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-     "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "dt": "2026-12-18T09:32:48+09:00",
-     "cat": "incident"
     }
    ]
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-19T02:22:22+09:00",
+   "updated_at": "2026-12-19T02:24:56+09:00",
    "items": [
+    {
+     "title": "原潜導入を視野に、VLS搭載潜水艦3隻建造へ 新型FFMは何隻？ 安保3文書改定（高橋浩祐）",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.yahoo.co.jp/expert/articles/a90b610418a2c6a6f8ed367a5f0a2048826e7808&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw23Iti9SgarL6I1m_1eXD9r",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-19T02:24:56+09:00",
+     "cat": "alert"
+    },
     {
      "title": "【“私的訓練”自衛隊員死亡】昼夜問わず交代で暴行か 至る所にやけどのような痕も…【news23】 - TBS NEWS DIG",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1BOFVheThGMlF0ZlJyR0tqRV8xQ0tjcEphQTYxQVJSSDQwUUx1dEoyY2dUX29wSlZpN2RnRjRyOXg4NHZhbTJOdGxvYjMzMGpCWGVvX3JsWQ?oc=5",
@@ -232,6 +239,13 @@
      "title": "海自護衛艦8隻減・VLS潜水艦1隻新造、空自戦闘機30機減・無人機増 - Yahoo!ニュース",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.yahoo.co.jp/expert/articles/e936e212e72b7093ca3b4a874390d239c042118b&ct=ga&cd=CAIyHjFlY2RkOGY3YmFhYTc4NzE6Y28uanA6amE6SlA6Ug&usg=AOvVaw0Gxx7kcLcDvEL4pWdtAzDY",
      "source": "GA:高速滑空弾/研究",
+     "dt": "2026-12-19T01:39:48+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "陸自1万人減・ミサイル部隊増、海自護衛艦8隻減・VLS潜水艦1隻新造、空自戦闘機30機減・無人 ...",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.yahoo.co.jp/expert/articles/e936e212e72b7093ca3b4a874390d239c042118b&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0Gxx7kcLcDvEL4pWdtAzDY",
+     "source": "GA:式/装備/防衛",
      "dt": "2026-12-19T01:39:48+09:00",
      "cat": "alert"
     },
@@ -415,20 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPY1lWQ2xkOU5DLURZTGdPc2VXQ2d6RllpVUhtX0k3aHlaTmVpRkFiY3R5RFpKbkdFdkhvVDJMRGJucDhzSU1INWhHTG84eGFJSVp6aFhpLUZqZDdOX1padXJLUXNhQVBYWEwwTkkzbmlCSUhpdGRDOGphQmhCVUk?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T20:02:20+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸上自衛隊の新発田駐屯地、訓練公開を中止 私的訓練の隊員死亡事件受け - 47NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBrNlNYUklmVG1CTEdUTWhQTnZaQ1JHWTkzQ2xoQzAwS1JqaTNrVVZKTHVISHEwZE9MVUtDaU1NaWFOUmNmS3o5bDlrNA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T19:50:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「敵対心をあおる」防衛省が高校に配布した冊子に共産党県議団が異議（山口）（2026年12月18日掲載）｜KRY NEWS NNN - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSks3WWtDU0FKUHJQeTQ1VHB4ZU5xWS1uaEVlb3F2SURQYUhHMGRNNFNXR04yYkFmM0dleDZZMVNfQktyTm5SNEgwVFlCTVNHZ1pwbFhKYTVUbDdNZmVvaXp1U2tRZ29obzViTncxR2dhLWw5TmlLREJBYk5IVERvaDcxaFVaVXc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T19:46:00+09:00",
      "cat": "gov"
     }
    ]
