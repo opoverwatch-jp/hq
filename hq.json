@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T13:50:02.669710+09:00",
+ "generated_at": "2026-12-18T14:10:02.493197+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-18T12:22:13+09:00",
+   "updated_at": "2026-12-18T13:56:03+09:00",
    "items": [
+    {
+     "title": "自衛隊\"私的訓練\"死亡事件 「類似の事故がないか調べるべき」「責任問題はその先」 - 文化放送",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45bXZvSWR5UGN3ZDZrWnpKUmlfNjNjYTBob25GVFUyUVo4TnJXamUyWVdMNGFFWG95aW9vOVJxWUFqTzNTWUhwS3lkd1E0LWNzcUNUb1p3?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T13:56:03+09:00",
+     "cat": "gov"
+    },
     {
      "title": "”私的訓練”北海道･東千歳駐屯地の隊員も受講者として参加か 陸自隊員死亡事件 駐屯地は回答控える - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qbFhhVVN4ZndFNmVqZEp1cEtoOGhiUWRpeTJscnlrOWd0WDlmRGo3MFF4Z1VjTEtKellqOTN2T3dJZEl1ckx1RUZXU0l6QVZLdkFPZTU5aVZCRkNmRUYyanB2Q1g0VmNKaEI3MDVVWDdrWmJYLW5Vb1dpckRUOEE?oc=5",
@@ -271,6 +278,13 @@
      "cat": "gov"
     },
     {
+     "title": "逮捕の現役自衛官“自衛官OBから暴行指示受けた” 阿部容疑者が最も権力持っていたか（日テレNEWS NNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxcmhEYkJ2NTlreHljTlBmR1dydUV1TGNENEx5ZWFSSU9ZNTJIUEVXeU5oVFVVQ0tJSkQxYXpmX2N4NWRiT1FXMFhTN0ZoWnAtZHNHMjFjLXN3clJFa05Xek5jSXFwRWJfWmhkVXRqdzZTdi1mbko4ZWhzUTRYbnc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T11:41:01+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "小泉防衛大臣への3回の報告はメール 自衛官死亡事件めぐり 衆院安保委 - テレ朝NEWS",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sekFXNXpBV210eGJBN3F4UWNzMGR5WUZxZkFKNkJFUU81MzEyUU1hOWZ2RWc1NEFTSjBkNDFBOUl0MF9ielZwT3ZINjR0RVA1TE16S1ZxY01KZU1xSmJnVWpoT3RicjBzaWN4d2tpU1pqNnc?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -285,10 +299,24 @@
      "cat": "gov"
     },
     {
+     "title": "自衛官死亡「見殺しにしたのと同じ」小泉防衛大臣への3回目の報告は「決定打」 “辞任の可能性”も「十分ある」佐藤正久元外務副大臣（FNNプライムオンライン（フジテレビ系）） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pdFhfY1ZfeERlNWlwaDJrRlRIQmRVTnhpai01RUJnM3hFQVZjNDhHWkNFZWVpcjd6RTJJb2Z2YWZVODA0YVdqdUd5ZU45V09pVC00N0p5ZGMxOW1DSllDdGFXa2VRU19HSnV5a1BSMURsTzdUZ25iVFd3Y2lUZkU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T11:36:23+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "私的訓練の暴行で自衛隊員死亡、「次期首相候補」小泉氏に最大の危機（朝鮮日報日本語版） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mV19YNTBUc0NocUZEalBhMFQ2WUZGcF93cXIxUnd4ZkdXbGdJU01XWVV5a1k5X3h3aDc0SWVpNVl5UmxqWlI3d2M5VEZMQ013THRVS18yOTJmX0QweGp5VzV0WU14b0NYU09udFprc2NzckhsWE45QmZPOEwxRHc?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T11:33:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「自衛隊自身の課題も率直に感じる」 小泉防衛相、陸自3尉死亡事件（産経新聞） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uLUd1c2tucFYyQThHYVEyMmo3cEszbHg4UjNzcGJEVTlrQXk2dlRleVlTOXVFT3N6QUFLUTRBQTBKMnM4SnZHTi1GUkhrSFJ0aEpxazVVQmNOSDZyR3ZvVXRqaGdPaVhka3ZpN1VRSW9yMWFpQWxQX1hYZ0lEYlU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T11:31:34+09:00",
      "cat": "gov"
     },
     {
@@ -320,10 +348,24 @@
      "cat": "gov"
     },
     {
+     "title": "「政権ぐるみの隠蔽工作」辻元清美議員が高市早苗首相の責任追及…陸自隊員死亡直後に防衛省幹部と“23分間面会”の矛盾 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mOVZabzlHVG94S0NkUGtScGFmWkdIZGcwOUUtUDFXR2g4WXBxSnVOLXBqbFhUbkF5NUdsR3FULXBJbGduMXFVQ2lhOF9KLVdPZkRINFdEcjY1N0lnTHpfLUlRejJral84WnlMWXpBNm1oNTF5UHlGS1FnZlA3TVE?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T11:00:20+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "訓練動画の詳細が判明》「動かないAさんに向かって“中指立て”」阿部容疑者が“私的訓練”の後に撮っていた衝撃動画、「スマホ壊して」と周囲に“隠蔽”を依頼か（NEWSポストセブン - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtX001V1NmaEs2MVhjZ0FkZEFyLVBNREFjUjRnZ2hHSFVObE1zelkwWHF6Z3YzZW5UT2FKcld6TUVjSFZISjlDY1BXRU1EOGkzUWRBZzRiYXNBbkdSX0ZycTJDRFpyRTdiOVFOWXNXWHI2MDE4bm1jek0zRXNKUDA?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T11:00:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "スマホ押収 事件前後を捜査 「私的訓練」で陸上自衛官（25）死亡 5人逮捕 - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oUEg3YXVoTmdPV1Yta1pKdVFvSkFFLTk0WE8weTU1TmZadmJ1UHRLaGlkY3BSaGZXMzBSWXJyYVFPSHp2R2hybkNzUG9rT0VLakRmdEQ2cUxWam5hV213RWlaNmZSeHZxTXNyLTBpV1lkQQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T10:51:18+09:00",
      "cat": "gov"
     },
     {
@@ -387,48 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xUmE5dFFzeS1iZVpmWFJwQWJESDlBSXlYTThWUnJCWE1yMS1jQlNMcUlQT3k0QkFVQjA1NG00aS03dFYyeTQxbDlIMVhzQi0yMGUtM1dLbGxmUVpGX0I4MFhXTmhCLWptQnJ6b3VYaTV3el9vblE2NU9DdHFpTE0?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T07:14:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "日本の「継戦能力」、供給体制が焦点に 元防衛装備庁長官・土本氏 - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fb0xyQnU2aWhhMi1qUjVBTUlvMFRqX2pzVEZNZjJrOUhMSXFrTmVQSlFnQ0dTT0hmUGd2QkU5MEZfRXV1azNzdGlrb194ejQtWUg4dUtmeldWbEc5?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T06:55:22+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "文民統制、強まる懸念 陸自幹部、処分不可避―小泉氏進退発展の見方・自衛隊私的訓練：時事ドットコム - 時事ドットコム",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JUk9zLTBweDRJSGNsMXVOYnhJZXRFTGNzSW9tdldfRWlyckN6ZHk3Y2ZoZWZjUDBiYVozX2lnYjJCcUlBUWdYUkNhSlZ5UWpkX29CYlVYRC1WZElYOXA2clpxVQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T06:49:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自リンチ死事件〉「辞任は不可避だろう」小泉進次郎防衛相の説明の変化に自民党内から厳しい声「防衛の素人」「パフォーマンスには長けているけども…」（集英社オンライン - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnQmVJRnV1V2M5a0NBTjk2MzBmWEphMkhueXB5YmtNZWFzc2gyVHEzbTJrWWJoZHdTaXJxdGlDTFEzSkdiU0RuU1ZvSWUtY0xlZ2FxbWxMNG02eWMyZ2xTVHdtUGVUYW1aQTJLMVlKVm5LVldwYms0a2l3c1VySnM?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T06:37:58+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛官リンチ死５人逮捕〉「何で119番もせずにそんなことをした！」 “拷問訓練”指導役34歳を母親は叱責「子どもじゃないんだからね」遺族への謝罪も促していた母が明かす息子の素顔（集英社オンライン - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lVWwxYldjTk5UQjZoQi03OUQ5UWV2cGFsN1h1ajd5ZlRpMVNYMGxaWkNmOTQ3WGY3eFUyblg4Q2R5bDI5a042QmZHbFhuMjdtUTRMSWczUFVtNkdXTWhQZ1NBdTU4ZUdrNnJBbkhmcGFwa01zZGhGME9zbGQyd3c?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T06:31:52+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸幕長「改善できることは直ちに」、防衛省幹部は「陸自の体質を根本的に変える必要がある事件」 - 読売新聞",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4ydjktV3RFX3UwRFloczM5OFljUHVya1YwRG40YnJ6NDFicXBEdUhzc3Q2QUV2QUJnRlRla1dFQ2l1dVFQNk9IbVdBNGFDWG8xZDR0ejZzeFB1WVk1NzE4ZkJNZjgweVJqLVczMzQ0Yk9wUQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T06:30:47+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "“私的訓練”参加の自衛官死亡 容疑者らが車で青森へ運ぶ - テレ朝NEWS",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE43NlZjUlRnYXBSTVdxYzJOZnFJUkdRbGx5Mk9LS0RIdzNWVmppdUxfZ282ZXVucnFPWUZVRmNZRzBoenJ4ajNUMWpUM01EOTN2NXo4N2Y0M3dBR0JaMTdnS3pJbTMwLXFHS1dqa2p0R1J6dw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T05:51:36+09:00",
      "cat": "gov"
     }
    ]
@@ -839,20 +839,20 @@
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-18T13:13:32+09:00",
+   "updated_at": "2026-12-18T14:00:00+09:00",
    "items": [
+    {
+     "title": "降灰予報（定時）",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218050030_0_VFVO53_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-18T14:00:00+09:00",
+     "cat": "jma"
+    },
     {
      "title": "震源・震度に関する情報",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261218041332_0_VXSE53_270000.xml",
      "source": "気象庁",
      "dt": "2026-12-18T13:13:32+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218020030_0_VFVO53_010000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-18T11:00:00+09:00",
      "cat": "jma"
     },
     {
