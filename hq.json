@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-18T22:50:02.513020+09:00",
+ "generated_at": "2026-12-18T23:00:03.079711+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-18T22:07:07+09:00",
+   "updated_at": "2026-12-18T22:23:51.558000+09:00",
    "items": [
+    {
+     "title": "M 4.9 - 100 km SSE of Lorengau, Papua New Guinea",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72g",
+     "source": "USGS",
+     "dt": "2026-12-18T22:23:51.558000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "Green earthquake (Magnitude 7.1M, Depth:79.744km) in Russia 18/12/2026 12:54 UTC, 7 thousand in MMI VI.",
      "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583198",
@@ -206,13 +213,6 @@
      "link": "https://www.defensenews.com/global/europe/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027/",
      "source": "Defense News",
      "dt": "2026-12-18T03:45:00+09:00",
-     "cat": "defense"
-    },
-    {
-     "title": "First squadron to shoot down Japanese plane in WWII resurrected for F-35 training",
-     "link": "https://www.defensenews.com/air/2026/12/17/first-squadron-to-shoot-down-japanese-plane-in-wwii-resurrected-for-f-35-training/",
-     "source": "Defense News",
-     "dt": "2026-12-18T03:08:54+09:00",
      "cat": "defense"
     }
    ]
