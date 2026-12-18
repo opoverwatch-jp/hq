@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-18T11:00:02.698924+09:00",
+ "generated_at": "2026-12-18T11:10:01.859837+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-18T09:32:48+09:00",
+   "updated_at": "2026-12-18T10:40:56.707000+09:00",
    "items": [
+    {
+     "title": "M 4.5 - 277 km SSW of Ambon, Indonesia",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6xp",
+     "source": "USGS",
+     "dt": "2026-12-18T10:40:56.707000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
@@ -207,13 +214,6 @@
      "source": "The Hacker News",
      "dt": "2026-12-17T14:16:22+09:00",
      "cat": "cyber"
-    },
-    {
-     "title": "Sen. Thom Tillis says he expects defense bill debate ‘through the weekend’",
-     "link": "https://www.defensenews.com/video/2026/12/16/sen-thom-tillis-says-he-expects-defense-bill-debate-through-the-weekend/",
-     "source": "Defense News",
-     "dt": "2026-12-17T11:29:45+09:00",
-     "cat": "defense"
     }
    ]
   },
@@ -227,6 +227,13 @@
      "source": "IHI",
      "dt": "2026-12-18T10:30:15.921161+09:00",
      "cat": "corp"
+    },
+    {
+     "title": "自衛官ら5人逮捕 松本駐屯地司令が松本市長に謝罪 長野県松本市（市民タイムスWEB） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04NEI4MFFPWlROTDB4ZlFSOWNUeFhFOVpZLXFLd1V2a2lnbjB0b1pEbHNsQUlvbWhzUFo3UWRYWUp0UnB1QWJPSHRUSTNXdnJqNElZaXZPSGlvZHBySjlEbVJOM000cE12c1A3SnM5aEMteU1EMEktbHdvRTNwaE0?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T09:36:24+09:00",
+     "cat": "gov"
     },
     {
      "title": "「稼げる<b>防衛</b>産業」特集にSNSで批判 重工3社の株価は - ライブドアニュース - Livedoor",
@@ -422,13 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1oOXM1TTR5XzhkdVY5UkJpaU5HdldQVzFJXzc2RzIwamV4RHVDY1NfUTZBb0NxaTVqWVlGZGNpZDJ2M25rb3JQckpPMGF5SWhVbjVwY3VRRVpReE4zLVJwTzF3?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T22:04:03+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「コミュニケーションの一環で許されるであろうと…」同僚隊員に複数回の“セクハラ” 陸上自衛隊の隊員2人を停職6か月の懲戒処分に 性的発言や身体接触など繰り返す 2人は依願退職の意向示す 陸上自衛隊八戸駐屯地（ＡＴＶ青森テレビ） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NSmZiRkhkNHNLWlJYd0FXTmU1SjBYYVRCaVI2U2pud3JraVE5TXg4T1lKQ0NYWEpGbjZKUmxYSHNPbHB6N1NnWGwtM051WU9La0NFWVM5SmpPUk92RkJrUzJpSlhlNW83SlZLcVY3WlBYZlRqRWZyR0tuTTNKVDQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T21:47:13+09:00",
      "cat": "gov"
     }
    ]
@@ -839,13 +839,13 @@
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-18T08:00:00+09:00",
+   "updated_at": "2026-12-18T11:00:00+09:00",
    "items": [
     {
      "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261217230039_0_VFVO53_010000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218020030_0_VFVO53_010000.xml",
      "source": "気象庁",
-     "dt": "2026-12-18T08:00:00+09:00",
+     "dt": "2026-12-18T11:00:00+09:00",
      "cat": "jma"
     },
     {
