@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-18T16:00:02.764194+09:00",
+ "generated_at": "2026-12-18T16:10:02.187368+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-18T14:21:43+09:00",
+   "updated_at": "2026-12-18T15:00:54+09:00",
    "items": [
+    {
+     "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-18T15:00:54+09:00",
+     "cat": "cyber"
+    },
     {
      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
      "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
@@ -207,25 +214,32 @@
      "source": "The Hacker News",
      "dt": "2026-12-17T21:40:00+09:00",
      "cat": "cyber"
-    },
-    {
-     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-     "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-     "source": "CISA Advisories",
-     "dt": "2026-12-17T21:00:00+09:00",
-     "cat": "cyber"
     }
    ]
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-18T15:19:21+09:00",
+   "updated_at": "2026-12-18T15:43:40+09:00",
    "items": [
+    {
+     "title": "自衛隊制服組トップ「報道で知った」 私的「訓練」事件巡り説明 - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NQUUyNWZ6WWNVSzBiMVg0ajY2XzNlQXRVUWVJTDV0NHlfSlZmN3puV2txRnVCSFBSSE5XNnAzSlppaFVTWG40QVVINzR1ejFYNmJnMjQ5TDMwQjNXNWktMldMdjZtTlFrTzEzSmJ5V3NqZw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T15:43:40+09:00",
+     "cat": "gov"
+    },
     {
      "title": "【速報】部下に「舌打ち・無視」で海上自衛隊員を懲戒処分 - TBS NEWS DIG",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1GZGRfdzBSUFU2UnFGVkoxaDN6S1RmVVFkQkNCcnpSc0JiRi1Da2VxSHVmS0RpY2dQTXVRdjNQVEI3TFU2clY1VENmSHRFdVAwV093UzhVZw?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T15:19:21+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "上司に「バカなんですか？」「だまって見てろ」暴言の自衛官2人を停職処分 福島（2026年12月17日掲載） - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWk4tZ1hIb0d2N0ZyV2xCTTJFMUJoRmJRclpXU1FBa3d6d3UtSVJEYUItQkxfU18ybnJFSXhVbFJsbkJScFZmSVE3LVU2UzBJblVIMzJqTTh3T1dLa1BjaWhQTy1sV3dGVnNpeEtOQTdyT3ByN0VSWUNsMk5wR1NhejNDMWNyOWc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T14:50:00+09:00",
      "cat": "gov"
     },
     {
@@ -261,6 +275,20 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMNzFMMTJ6aUt2V2RYejVJV285bmVCWlF0aVBQNk5ybnlHdXJXdEtoM3FwbjlDVWZYR3VyMGFNQWRVOHhtbTV4ZGE4MU1QM0xTeWtkQkt5V0ZCclhjYnhJYzlzdVJnNldTZVNDTDN4ZkhFZU9SN29EYW52UWQxUUk?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T13:50:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "小泉防衛大臣 「軍事訓練を模擬した部外活動を当面見合わせ」指示 「私的な訓練」で暴行、自衛隊員が死亡した事件を受け - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZZE5UWDJXVXpRNGw3SFl6Z2FTc2J6cnRkSTZQMHlxRlF0SzJRcGV0UjF5MkJfeTFodzVNcHRqQnlaYnM2MnpnNXMzX2dIcHUzY0U4OEpxU2otWjJzMjY4RVlyY3RXMnJwY1ZoOXo1by1ob21HWWhsNGNSS0p3VEU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T13:13:19+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「私的訓練」のチケット情報を入手！5日で50万円超、若手自衛官を集めた高額講習ビジネスの実態【陸自3等陸尉死亡事件】 - ダイヤモンド・オンライン",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5rcEJ2WjA3NmtjS3NjVmw0ZTVWVTFKQWNYM2JYSU1RTlFQUklfSzE2N1huR0lZNVZ4dElpa1l4WHFNb1EzRHota0hFb2I?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T13:00:00+09:00",
      "cat": "gov"
     },
     {
@@ -401,34 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uYUdWenhta0RGNC1xY1VteS1tOTJFOXZQTXJlYnhZeFZEM3gxNXVRZ3BxUUtWQzlTV0ZuOEcteTdSUzYyTWNNNXhTQVFfOGQtRThielBxVU01RXFmR1lqMXp5UTdZRGoydlBYZEJrRFhpZmluc1E?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T11:08:06+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "長嶋一茂、被災地での自衛隊員の頑張りを知っているからこそ…私的訓練での事件に「一部の腐りすぎたリンゴ、とっとと排除して」（デイリースポーツ） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DRnBFWGFkZXV5WFhMcnVsWnhaZXRQTUxqcXNueW5EZnBUN2R4eEF1SFZ1Rm5OQWNNTWZQcG1NdHZMb0VVVEhTQTdqMjFXVmYwMlBZRFg4TVpfQkUxYk5hNjVzencyQ0N6SHBzaHg4ZEItSjlEQnpqY3I0U1hyS28?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T11:01:42+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "“暴行”の画像が複数存在 「私的訓練」主催の人物は…陸尉死亡事件 5人逮捕（テレビ朝日系（ANN）） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lRlg2VXBTRV8tMlBRbWtWQXRoUXZ2ZElvdWcwaHVsdUpnRDM4QzlHY3M4Yl9xV2NyQ3ZRdDN5c1dSdlpJTnI5Slk1cS1hbHNQYzIxNzgxemdJN2dyTEJUay03emZYQjFMaFRGUWxPMDRSZVBIQmo5RGFJV0QzcUE?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T11:00:38+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「政権ぐるみの隠蔽工作」辻元清美議員が高市早苗首相の責任追及…陸自隊員死亡直後に防衛省幹部と“23分間面会”の矛盾 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mOVZabzlHVG94S0NkUGtScGFmWkdIZGcwOUUtUDFXR2g4WXBxSnVOLXBqbFhUbkF5NUdsR3FULXBJbGduMXFVQ2lhOF9KLVdPZkRINFdEcjY1N0lnTHpfLUlRejJral84WnlMWXpBNm1oNTF5UHlGS1FnZlA3TVE?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T11:00:20+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "訓練動画の詳細が判明》「動かないAさんに向かって“中指立て”」阿部容疑者が“私的訓練”の後に撮っていた衝撃動画、「スマホ壊して」と周囲に“隠蔽”を依頼か（NEWSポストセブン - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtX001V1NmaEs2MVhjZ0FkZEFyLVBNREFjUjRnZ2hHSFVObE1zelkwWHF6Z3YzZW5UT2FKcld6TUVjSFZISjlDY1BXRU1EOGkzUWRBZzRiYXNBbkdSX0ZycTJDRFpyRTdiOVFOWXNXWHI2MDE4bm1jek0zRXNKUDA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T11:00:00+09:00",
      "cat": "gov"
     }
    ]
@@ -839,8 +839,15 @@
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-18T14:00:00+09:00",
+   "updated_at": "2026-12-18T16:05:00+09:00",
    "items": [
+    {
+     "title": "火山の状況に関する解説情報",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218070500_0_VFVO51_400000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-18T16:05:00+09:00",
+     "cat": "jma"
+    },
     {
      "title": "降灰予報（定時）",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261218050030_0_VFVO53_010000.xml",
@@ -853,13 +860,6 @@
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261218041332_0_VXSE53_270000.xml",
      "source": "気象庁",
      "dt": "2026-12-18T13:13:32+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "火山の状況に関する解説情報",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261214070030_0_VFVO51_400000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-14T16:00:30+09:00",
      "cat": "jma"
     },
     {
