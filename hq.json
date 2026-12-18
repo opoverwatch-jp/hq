@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T07:10:02.181290+09:00",
+ "generated_at": "2026-12-19T07:20:02.679866+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -1055,6 +1055,13 @@
      "source": "Yahoo!ニュース",
      "dt": "2024-06-25T16:00:00+09:00",
      "cat": "attack"
+    },
+    {
+     "title": "「反移民」感情高まる アイルランド 放火や暴動 - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10ZDFYLUZWc0MyZWM4aGU4TU1RbWZFNmxOR25IbXFTVXNWeVg2R1pXYXdCNXRHeTlmWWVoajh6ZkpfUXFrVzdHMFA0VURDMkI1Ylk4TVE1b2tQdWhoR2c?oc=5",
+     "source": "沖縄タイムス社",
+     "dt": "2023-12-19T17:00:00+09:00",
+     "cat": "arson"
     },
     {
      "title": "「ジョーカー」に仮装…京王線無差別刺傷事件、きょう初公判 - 産経ニュース",
