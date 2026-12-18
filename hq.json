@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T15:10:02.314911+09:00",
+ "generated_at": "2026-12-18T15:40:02.150410+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,36 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-18T13:56:03+09:00",
+   "updated_at": "2026-12-18T15:19:21+09:00",
    "items": [
+    {
+     "title": "【速報】部下に「舌打ち・無視」で海上自衛隊員を懲戒処分 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1GZGRfdzBSUFU2UnFGVkoxaDN6S1RmVVFkQkNCcnpSc0JiRi1Da2VxSHVmS0RpY2dQTXVRdjNQVEI3TFU2clY1VENmSHRFdVAwV093UzhVZw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T15:19:21+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "統幕長、３尉死亡「報道で認知」＝自衛隊私的訓練 - 時事通信ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5leGhhWGZ1SGhFbXFaRF9EYkVuVXdIamt0dUg1d0dlN0VnM2JTNkMwNkVJemJPemhtTmU3U09NVHVsLTd5X3k1bXFSLUVsbHo3dk94Rg?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T14:41:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【速報】陸上自衛隊員らによる私的訓練事件で、制服組トップの統合幕僚長は「報道により認知した」と述べた - 時事ドットコム",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fMWlUR3lnLXFJaHg5YWpQMHNxUFR0THYzQjdHRWV4TDFOT2h6UlYtQlB3VnB0c1k5b284b3lKRm1pZ3lOUmdBUjBpVVFseHVrd3BpZGlMbmFsTU1vbU5oVzRYaE5SZw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T14:31:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「私的訓練」主催の陸自ＯＢ、「けがの責任を負わない」書面に署名させる…責任逃れか - 読売新聞",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkbXBXeVFOdTY5Z1VPNGNpME9pSGRWVV9BRy1MYU1hUWxiTnJYZUZYR3hRdnR5UmNyV0pVNXZzWjN4YU5NS0k4Zk9xSU14TU5tQl9CNkhrSFZ6VWp4bVdXTDlJa3l3aGIwN0Jadnc1ZjVOZw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T14:00:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "自衛隊\"私的訓練\"死亡事件 「類似の事故がないか調べるべき」「責任問題はその先」 - 文化放送",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45bXZvSWR5UGN3ZDZrWnpKUmlfNjNjYTBob25GVFUyUVo4TnJXamUyWVdMNGFFWG95aW9vOVJxWUFqTzNTWUhwS3lkd1E0LWNzcUNUb1p3?oc=5",
@@ -401,34 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtX001V1NmaEs2MVhjZ0FkZEFyLVBNREFjUjRnZ2hHSFVObE1zelkwWHF6Z3YzZW5UT2FKcld6TUVjSFZISjlDY1BXRU1EOGkzUWRBZzRiYXNBbkdSX0ZycTJDRFpyRTdiOVFOWXNXWHI2MDE4bm1jek0zRXNKUDA?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T11:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "スマホ押収 事件前後を捜査 「私的訓練」で陸上自衛官（25）死亡 5人逮捕 - テレ朝NEWS",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oUEg3YXVoTmdPV1Yta1pKdVFvSkFFLTk0WE8weTU1TmZadmJ1UHRLaGlkY3BSaGZXMzBSWXJyYVFPSHp2R2hybkNzUG9rT0VLakRmdEQ2cUxWam5hV213RWlaNmZSeHZxTXNyLTBpV1lkQQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T10:51:18+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自隊員死亡、納税者は「私的訓練」で納得してはいけない！自衛隊が守らなかった「最重要の原則」とは？ - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Tb0t4cDlwYUtReHdERXpZSUhGcjR6VU03Ulp3MEY2c1NQVzdYdnFzUGZUOWF5a2sxLTF5ZnI0Y3pLVmtsVXN4cWNqbUhBc2NPWk5JU2loNUFiM281NEFnbWkzRHVpazJld3VPM1dDVkpIZGFoazJQSE1wSXVIX2M?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T10:45:28+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「PRIDE指標2026」において 9年連続で最高評価の「ゴールド」を獲得",
-     "link": "https://www.ihi.co.jp/all_news/2026/other/1202309_13809.html",
-     "source": "IHI",
-     "dt": "2026-12-18T10:30:15.921161+09:00",
-     "cat": "corp"
-    },
-    {
-     "title": "“私的訓練”参加の自衛官死亡 容疑者らが車で青森へ運ぶ（テレビ朝日系（ANN）） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjdVhmYVJOMjRMalp2OTNpREZWb1ljaHlubEFNNjFyVkpIVDVtLUluelF6NEhPS3l1cV9zTnBJRkdHOXBZSHRUcnJEeFZTbzRISENqZ3prZFM1Q1MtTHlxNW1lYUlkTHR5NkpBa05FTDRVUkV6U1RNUGE3THhCdU0?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T09:43:04+09:00",
      "cat": "gov"
     }
    ]
@@ -623,8 +623,22 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-18T14:25:00+09:00",
+   "updated_at": "2026-12-18T15:05:00+09:00",
    "items": [
+    {
+     "title": "映画「トンネル 暗闇の中の太陽」ベトナム戦争の中、米軍の猛攻撃を受けた地下要塞の反撃 - au Webポータル",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXQTVUdEdNSFBnOG4xQlpTcEoxN1RQVmUtNnJoX1pBNXpwd3BrUlBUNXFDM0RUMEhyNXQwTGhiSFV0ZVdBNlVwa1FYMkRIZ2pVcEtmYTM2U3ZSeVd5MzlYSmFYQllubk1LN3A4V3pR?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-18T15:05:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "映画「トンネル 暗闇の中の太陽」ベトナム戦争の中、米軍の猛攻撃を受けた地下要塞の反撃 - UQライフ",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUDVhVThHOGRwcUpvd3lVbnk2azJ0VzJxcnV4eFd0N3k4SG9LcVRiZ1pRbHdXYnlKMjlVOHRJeG9iRC11dVVSa0gzekNJRTJXbFFOVGV3a2lqc2Z5RGVTRGNSdFNoQXVnRkVmaWJFSXFNODBEUnpDQVZscEVEZVRFNg?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-18T15:05:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "【トンネル 暗闇の中の太陽】ベトナム戦争の中、米軍の猛攻撃を受けた地下要塞の反撃｜孤独のキネマ - 日刊ゲンダイDIGITAL",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tbEJjVXJ0dVlqVmxYblMwdVRQU1gtdlBCdWFUM3VlS01RaUpObWRTZWM4TDJ3OFI4ZzRmb3JfQll4WUZqdUpzbkw0YTZPM0xFdF84ZlZjOF9SMkhTVmRWaGJWdE1IX1k?oc=5",
@@ -820,20 +834,6 @@
      "source": "GN:DoD Contracts",
      "dt": "2026-12-17T14:00:11+09:00",
      "cat": "contracts"
-    },
-    {
-     "title": "Army’s new munitions tracker uses AI to forecast usage, solve problems",
-     "link": "https://www.defenseone.com/technology/2026/12/armys-new-munitions-tracker-uses-ai-forecast-usage-solve-problems/417852/",
-     "source": "Defense One",
-     "dt": "2026-12-17T12:26:24+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "元米海軍トップが初訪台 61万人を率いたギルデイ氏が明かす台湾との意外な縁 | 劉煥彦（リュウ・カンゲン） | ニュース - 風傳媒日本語版",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4ycjlPTXlvTGowS0c1MVRXNmFudlFQWkg4dUV2MDRScEFWUVQ4bHRiMDFCZ21rdDhEY25aTWtaZ1hUTTBkaW5xS0tHOHJkamNy?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-17T12:02:00+09:00",
-     "cat": "military"
     }
    ]
   },
