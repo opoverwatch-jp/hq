@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-18T21:20:02.574499+09:00",
+ "generated_at": "2026-12-18T21:30:02.854381+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-18T20:21:06+09:00",
+   "updated_at": "2026-12-18T20:56:13+09:00",
    "items": [
+    {
+     "title": "We have never seen this many cyber-attacks. This is why they're happening",
+     "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "dt": "2026-12-18T20:56:13+09:00",
+     "cat": "incident"
+    },
     {
      "title": "After Serbian explosives plant blast, Europe rushes to expand TNT production",
      "link": "https://www.defensenews.com/global/europe/2026/12/18/after-serbian-explosives-plant-blast-europe-rushes-to-expand-tnt-production/",
@@ -207,13 +214,6 @@
      "source": "Defense News",
      "dt": "2026-12-17T23:49:49+09:00",
      "cat": "defense"
-    },
-    {
-     "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-     "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-     "source": "The Hacker News",
-     "dt": "2026-12-17T23:49:19+09:00",
-     "cat": "cyber"
     }
    ]
   },
