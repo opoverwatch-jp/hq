@@ -1,10 +1,24 @@
 {
- "generated_at": "2026-12-19T02:50:02.698321+09:00",
+ "generated_at": "2026-12-19T03:10:02.663709+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-19T02:36:40+09:00",
+   "updated_at": "2026-12-19T02:57:06+09:00",
    "items": [
+    {
+     "title": "Ukraine unveils rifle sight that lets soldiers see around corners",
+     "link": "https://www.defensenews.com/industry/techwatch/2026/12/18/ukraine-unveils-rifle-sight-that-lets-soldiers-see-around-corners/",
+     "source": "Defense News",
+     "dt": "2026-12-19T02:57:06+09:00",
+     "cat": "defense"
+    },
+    {
+     "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-19T02:44:35+09:00",
+     "cat": "cyber"
+    },
     {
      "title": "President is ‘dead wrong’ for supporting Putin in Ukraine negotiations: senator",
      "link": "https://www.defensenews.com/video/2026/12/18/president-is-dead-wrong-for-supporting-putin-in-ukraine-negotiations-senator/",
@@ -200,27 +214,20 @@
      "source": "BBC World",
      "dt": "2026-12-18T09:32:48+09:00",
      "cat": "incident"
-    },
-    {
-     "title": "GOP senator slams Kushner, Witkoff for refusing to say Russia invaded Ukraine",
-     "link": "https://www.defensenews.com/news/pentagon-congress/2026/12/17/gop-senator-slams-kushner-witkoff-for-refusing-to-say-russia-invaded-ukraine/",
-     "source": "Defense News",
-     "dt": "2026-12-18T07:49:09+09:00",
-     "cat": "defense"
-    },
-    {
-     "title": "Senator says Army chief’s nomination held due to lack of confidence in Hegseth",
-     "link": "https://www.defensenews.com/video/2026/12/17/senator-says-army-chiefs-nomination-held-due-to-lack-of-confidence-in-hegseth/",
-     "source": "Defense News",
-     "dt": "2026-12-18T05:45:09+09:00",
-     "cat": "defense"
     }
    ]
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-19T01:39:48+09:00",
+   "updated_at": "2026-12-19T02:22:22+09:00",
    "items": [
+    {
+     "title": "【“私的訓練”自衛隊員死亡】昼夜問わず交代で暴行か 至る所にやけどのような痕も…【news23】 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1BOFVheThGMlF0ZlJyR0tqRV8xQ0tjcEphQTYxQVJSSDQwUUx1dEoyY2dUX29wSlZpN2RnRjRyOXg4NHZhbTJOdGxvYjMzMGpCWGVvX3JsWQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T02:22:22+09:00",
+     "cat": "gov"
+    },
     {
      "title": "海自護衛艦8隻減・VLS潜水艦1隻新造、空自戦闘機30機減・無人機増 - Yahoo!ニュース",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.yahoo.co.jp/expert/articles/e936e212e72b7093ca3b4a874390d239c042118b&ct=ga&cd=CAIyHjFlY2RkOGY3YmFhYTc4NzE6Y28uanA6amE6SlA6Ug&usg=AOvVaw0Gxx7kcLcDvEL4pWdtAzDY",
@@ -422,13 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSks3WWtDU0FKUHJQeTQ1VHB4ZU5xWS1uaEVlb3F2SURQYUhHMGRNNFNXR04yYkFmM0dleDZZMVNfQktyTm5SNEgwVFlCTVNHZ1pwbFhKYTVUbDdNZmVvaXp1U2tRZ29obzViTncxR2dhLWw5TmlLREJBYk5IVERvaDcxaFVaVXc?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T19:46:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "病院から「異状死」 5人で昼夜問わず暴行…交代しながら長時間 暴行の様子が映った動画を押収 「私的訓練」陸自OB阿部亮容疑者（35）が主催か 死亡した自衛官への傷害容疑で逮捕（FNNプライムオンライン） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NQzV4YVdZc1dzSS1sUDFlU0FXWW14SDJBeXhfamVWMjhIUXF4QzRkUk5ZYkNYUVppY0R2VVg2VGJxZHd4bmRUWFRzY0czS0dFMGlxX2JHdThNdElhQThNdkpVN2llbG1HQ256TVZVQWJlZ1NKaWtwWXE2X1dIZXc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T19:41:20+09:00",
      "cat": "gov"
     }
    ]
@@ -857,10 +857,10 @@
      "cat": "military"
     },
     {
-     "title": "【トンネル 暗闇の中の太陽】ベトナム戦争の中、米軍の猛攻撃を受けた地下要塞の反撃｜孤独のキネマ - 日刊ゲンダイDIGITAL",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tbEJjVXJ0dVlqVmxYblMwdVRQU1gtdlBCdWFUM3VlS01RaUpObWRTZWM4TDJ3OFI4ZzRmb3JfQll4WUZqdUpzbkw0YTZPM0xFdF84ZlZjOF9SMkhTVmRWaGJWdE1IX1k?oc=5",
+     "title": "防衛省調査を疑問視、市民団体が住民説明会を要請 米軍岩国基地周辺の騒音問題で - 産経ニュース",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0ycVR5ZkpFeUNEdy0yblZSaHQ3amdVQ25VazNVcEYzLUtvWVhVR3pXdExJNzNuVDA3VnkwQ29XUWhTaUlnc25ZU3VlT1l6QWVteWRENTJGSnQ3Z1ZSTnNod3haN1pEZzBvcmZxVzZ5OHp2OFBMX1E?oc=5",
      "source": "GN:米軍",
-     "dt": "2026-12-18T14:25:00+09:00",
+     "dt": "2026-12-18T14:48:35+09:00",
      "cat": "military"
     }
    ]
