@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-19T01:40:02.287398+09:00",
+ "generated_at": "2026-12-19T01:50:02.380826+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-19T01:10:00+09:00",
+   "updated_at": "2026-12-19T01:31:25+09:00",
    "items": [
+    {
+     "title": "Fincantieri tapped to build spy ships for Italy, landing vessels for the US Navy",
+     "link": "https://www.defensenews.com/global/europe/2026/12/18/fincantieri-tapped-to-build-spy-ships-for-italy-landing-vessels-for-the-us-navy/",
+     "source": "Defense News",
+     "dt": "2026-12-19T01:31:25+09:00",
+     "cat": "defense"
+    },
     {
      "title": "RTX awards subcontract to GM for Tomahawk missile components",
      "link": "https://www.defensenews.com/industry/techwatch/2026/12/18/rtx-awards-subcontract-to-gm-for-tomahawk-missile-components/",
@@ -207,13 +214,6 @@
      "source": "The Hacker News",
      "dt": "2026-12-18T04:48:21+09:00",
      "cat": "cyber"
-    },
-    {
-     "title": "M 4.8 - South Sandwich Islands region",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/usd001616m",
-     "source": "USGS",
-     "dt": "2026-12-18T03:57:20.125000+09:00",
-     "cat": "quake"
     }
    ]
   },
