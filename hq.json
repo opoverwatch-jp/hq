@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T19:40:01.983839+09:00",
+ "generated_at": "2026-12-18T20:10:01.670739+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,11 +219,39 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-18T19:15:01+09:00",
+   "updated_at": "2026-12-18T19:50:00+09:00",
    "items": [
+    {
+     "title": "陸上自衛隊の新発田駐屯地、訓練公開を中止 私的訓練の隊員死亡事件受け - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBrNlNYUklmVG1CTEdUTWhQTnZaQ1JHWTkzQ2xoQzAwS1JqaTNrVVZKTHVISHEwZE9MVUtDaU1NaWFOUmNmS3o5bDlrNA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T19:50:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【自衛隊員死亡事件】傷害容疑で5人逮捕も「殺人罪での起訴は難しい」弁護士が指摘する“捜査の壁”（女性自身） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kOEtXU0MzQTVOSmE3VENpT3lUZm9Wc2poUUdLdXhRU2hFNjZIVDBFLXpWOWlxeHBuVVVWeFk3NVF1NU5GRXVWcHpMREhvdVZ5MDMzeS11dDBMRDF2Z1RJRG1kTWh0RHZRQ1hFNW45bURjZW9FSk5NSlk2T2dJcUE?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T19:40:45+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸上自衛隊の新発田駐屯地、訓練公開を中止 私的訓練の隊員死亡事件受け - 新潟日報",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HcXhQWmNNejRiSUJSUWxOZi03eVRfNlRmWkJKVmFHOHhMLXE1WkVaTTFkSXhJSzhjX0dZbC1wUXE1NzI0amFRVjhhUE9uMEtTbXRxT2tucmdnWmY3d0E?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T19:40:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "「クズ、自衛隊なんてやめちまえ」 後輩に暴行・暴言…隊員3人を懲戒 発覚から6年後の処分 陸上自衛隊北千歳駐屯地 北海道 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DRXlUdUVtZWs1RW1rMzlRVEswLU0wVEg3bmczVUxEN0xjRHExUU81N1l1akVqelZOZFh6SlZFVG52d0hra1dhTWdJTXZwdHh6aDA3dkR5dmI3Z0dNMG92RG9fVldTODRPNDRCZkFsdUxpUHUxTDRjelFPQlpHNzg?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T19:15:01+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「クズ、自衛隊なんてやめちまえ」 後輩に暴行・暴言…隊員3人を懲戒 発覚から6年後の処分 陸上自衛隊北千歳駐屯地 北海道 - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWnJGUDl0Sk9SRmE5SUVrRUotdTItX2JOVkViZ2YyRElWdmF6VlFhRHBtTzRMMUNaZkJRUld0XzAzaWFrZ1VqQkVIS2tYanZMd0g2Y0UtMjZwQ0ZCT3Z1WlpiSUFVOGFTWGJ4cVNKclNnUmpURVhRUEhJNVNxa1dTbklYUGlsN2s?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T19:15:01+09:00",
      "cat": "gov"
@@ -247,6 +275,13 @@
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB5a2tpZ3hVcWxqZUxQOTNMQ1dFMEhkVE9zZk1TSk9BTkltQTlPN2tFbFJqeXc3VUZVaWFfczIzUTJsczl3T2xia3JzSjVzTVhoMkNlY01sZFA?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T19:09:41+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "大規模災害時の支援に備え 航空自衛隊が宮崎空港でKC-46A輸送機の飛来訓練を実施 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vTWlVLVlqU1JsNWVwSFhwQ21xMHRYRFRmeW15d0xhNmVkc19CUDZIYUozQ0phcUREQ1E1TFRmcktiZTRKaGs5YWNmNVNGSVlzQjhsMWVBNVpDWmtnMDhqU19OX1FVc2VMNFRPQThTdjRGV2YwTE9IMVZJR21rV28?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T19:07:02+09:00",
      "cat": "gov"
     },
     {
@@ -394,41 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZRFJNT2c5Z1hLZTRfOE4zeGd4SjlidFNNejVFdE53NVZVUzdhREpLSWtMVGtsbGh1eHJqc3g4cV9oYzB1TC1lWlMtVG85WUQ3ZmNmNF9Tbm55QnQ1a0tWaF9Ca09HSTQ0cjVLTDNXdFUycDdneFgxQzcxLXJIajQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T16:01:20+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「メールか対面かはあまり差異がない」小泉大臣への“メール報告”で自衛隊制服組トップが認識示す（2026年12月17日掲載） - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UbC1yODdFdmt3ZkV3NWVfQXdCdjJkN0pQaVpUdjZxMlVVUWw2OFNBXzVvQkQ2TzhmTkpDaHdJWE9SdGN5eGFNXzdFdHdKaWtJQXZscF9GWG9ab1lHUS1Nc3k3d1MyOU1TME1TYU5CQ2R3T29rODhsVkpFWjNWdw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T16:00:01+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「メールか対面かはあまり差異がない」小泉大臣への“メール報告”で自衛隊制服組トップが認識示す（日テレNEWS NNN） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sU2pfQXU3SDlyNjl0YnlPb3lxeVh1Wk5iZWR6dW1oWmtTNDE5R2tnWENEajktaXducUpjc1ZsbjluMUhiZjBiQlRwY1d5QklzU3V3dlFLZ1BZSzFqbkdpVlVab3FuT0E4V1R5OG1VTnlXNVVmV2NUTldsM0g4aW8?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T16:00:01+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "統幕長、３尉死亡「報道で認知」 自衛隊私的訓練 - 時事ドットコム",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZTEZRVjZGSTduZkw1UkNsV016dXJpVVRUOUIybmZ4cjNsd2VKdTFCcW1aMGdKUHRwNzVkc1VKM2NQM3piMjBLS1pZcEtnZDVwVWlGTXludkVmMl8xV0g2VjhEQQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T15:58:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自が米・カナダ陸軍と実動訓練「ノース・ウインド27」を実施予定 令和9年1月23日から - J ディフェンス ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKdjJrMUdjZG50SU1IR0RSeFAxVkxUVHAydEJSVkR5ODNvNXNpNTdhQUVuTkxfZWE4NGtUdDgtaTRNRU1XYjY2ZzBseFEwOEQtcm1xeDlXM0ZTajdj?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T15:55:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊員が「私的訓練」で死亡 陸上自衛隊第１３旅団の新旅団長 勤務時間外の活動についても必要に応じて把握 広島 - FNNプライムオンライン",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTdTVhM01Ya1cwZ1l2cTctQWZwWlZaZ005UkNLX3c3cmJwUVpHQllMdUh6NnRZWjJBbXBUVXdXYkFHUExLeTNtd3BWYjlxUQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T15:48:00+09:00",
      "cat": "gov"
     }
    ]
@@ -630,8 +630,29 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-18T19:19:00+09:00",
+   "updated_at": "2026-12-18T19:40:13+09:00",
    "items": [
+    {
+     "title": "AMERICAN RAG CIE × 熊谷隆志｜米軍名作ウエアを再構築した2型を数量限定発売 - Dtimes",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1YUGo2OXEyNjBPampKS0dCVV9aUDM0ek04WHBBbzhkSkpCckY2Y18wMnlXaWdCTDRBNE9Na2NXVlAyVjh2ZWc?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-18T19:40:13+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "「15億円超の給食センターどうなる？」米軍基地交付金の対象外へ（山口・和木町）（2026年12月18日掲載）｜KRY NEWS NNN - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUFlmTF8wQzRSeGZRV0d0ZHZya3ZRSFNoc0NEbENWRExxdUdqZm9XcXVJS3RZR0hFU21tbzJ6WG1nOS13cGlTS0otZ1NtWEV1ZDJOOHY0YXBYanZNZ3B6eW9ReW5hckhyLU5iNGtzXzc1Y3JJZERiZkJxQ2FiWDJQbXpuLTdrNms?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-18T19:36:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米国は、カリブ海で麻薬密輸の疑いのある船舶を攻撃し、3人を殺害したことを確認した。 - Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPczJaQ1pJaEJMUUgwUDV3TkRfR2VwVXdLODRuSDFqbjhsWWNYeXp1Ykw1ZHZkQ0J2QWpyTEpPRThzQUgzMTBQTldPU1ZTWkVlcXZtUHJyY193QXdNWWpoNlpreTVWZHRocW5VcWVRbzJMTVhTMUhRM1VDTWN6TE8yMVBKUXh0UXphSVkxU3p2VldYVmZ1b25hcmJ4a2JVNmJXMWc?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-18T19:33:32+09:00",
+     "cat": "military"
+    },
     {
      "title": "米軍上層部、キューバでの軍事作戦を視野に計画立案 特殊部隊投入に重点 情報筋 - CNN.co.jp",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqR2hsTl9HSmhHWUdnb2FaVGZMSTBsWDhEWkRrUzlxSC1ReDVRaEYtam00SFhoY21xbDJubW5INmdYNmtGRWxHdkZRT1MzN3lzUzF4V0NoNGNvek0?oc=5",
@@ -820,39 +841,18 @@
      "source": "GN:米軍",
      "dt": "2026-12-17T23:13:00+09:00",
      "cat": "military"
-    },
-    {
-     "title": "認定NPO法人とちぎボランティアネットワーク ｜ 未来を創る。よりそう。仲間とともに。 - 認定NPO法人とちぎボランティアネットワーク",
-     "link": "https://news.google.com/rss/articles/CBMipAVBVV95cUxPRlIyM01fc0c2X21WREd6WWVFcklZc05KQ194Y2daNUh3eHhoY0llNlV3ODJNa0RuZXZZNjV4SG1PQmZ4WVhLUTQxbkZCSjRMdXpZZ01ZZkpnNlRwZmc2bjV0OXhNMVZNa05hX1YyclpQQ0xlRnQweTNsek1kM1RKQmZFYkNYdTQ2UzYzOWpYeFZsUjlLRG5QT2ttRjdjY2lweTdkQTR4bnpraTloNDdnV09rSHlXd1U5RXdlMk1fRkQ2bmE3bVAzeHZ0N1JOSDhfaE5naTZCODlkTWhuWlByNjc0Q1A1b2F4MWpRWVpsZzNnSXctaHJwQV95Q2FMaTdEb2dYUGJUbF9vWHMtd3N4c2k3SlJVY3pQZmlUZ2xnV3k1NEd1WDF0M1dRengwd09SME1pY1ZyMTFyenBzTnZuNDRyMWkyeHU2dEIyTjFWNXgyV1JpZEJ2MmxQUFl0LWFEeng1MWNqVlFaUFlKSk5PcTdEV0k4QW5nRmNWSGVYdEZacm1XOEI1U3labjRRNnotYTdTakVsd0VoeW5OOGk3NUI4Nm9zUGJJbnlXcEVLaUtaU2h2eFE4NXM5UWFnS1BldWZld1Zyc3FaTHRVTjBhUG0yWnFYV0lTdmVhbklodXdTVkFXbjJZOTdiV2xZMUMtXzM1Mlg1VWxmVkl0aDduMjdva1BXenprcHVTcjJzdW9PXzZfZk8xb3lVSUF6VDhMNDF0M05IQUV5bV82X0t6bE9LajJkVjhTeVdPRWUtVVRQZWJNeUlmek40MlhRYURKdV95RXphLUdsS1Z1LXhCSTYyUHJNVFRXRWRUVkJ5SFlsaHBuaF94cE9JUGx1TWVyUlVyOExMMTlYVVpuTUxMM3Rmc0pMTVpITTNqeHk2OV9jVlEy?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-17T21:48:49+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "US Army Awards $5.38B Hardware Integration Contract for Redstone Prototype Facility - The Defense Post",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VVWJ5dVZ4dzhDY0V5RGpXWXBDM2ZRV0hURS1hNEhjZ3l2SkZKb3pJclNPNTRpOEpMaFkzclMtQTl0X3BFZndOM2xiR0paLXRQV1JCWFc4eGxrSHRIZWdWYlFVcmtMbUhGcWxSV1ROemt2M2VaeFE?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-17T21:06:16+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "14億円弱回収困難に 米軍関係取引の青森県内業者｜経済・産業｜青森ニュース｜Web東奥 - 東奥日報社",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tNlE2Vk1sM2w5dDItZEEwVmJFbVRMaHZEb25sRGwyWUhUQXAzbHFzQmY1NnZrbFYzTFNuaWlNTlVqNHoyUzNSN1h4dm0tWWtDQ1NOVkNwczI?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-17T20:25:00+09:00",
-     "cat": "military"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-18T17:00:00+09:00",
+   "updated_at": "2026-12-18T20:00:00+09:00",
    "items": [
     {
      "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218080030_0_VFVO53_010000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218110031_0_VFVO53_010000.xml",
      "source": "気象庁",
-     "dt": "2026-12-18T17:00:00+09:00",
+     "dt": "2026-12-18T20:00:00+09:00",
      "cat": "jma"
     },
     {
