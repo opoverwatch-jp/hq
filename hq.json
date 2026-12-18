@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T21:10:02.016763+09:00",
+ "generated_at": "2026-12-18T21:20:02.574499+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -11,6 +11,13 @@
      "source": "Defense News",
      "dt": "2026-12-18T20:21:06+09:00",
      "cat": "defense"
+    },
+    {
+     "title": "M 4.5 - 48 km SE of San Pedro de Atacama, Chile",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71v",
+     "source": "USGS",
+     "dt": "2026-12-18T19:29:22.052000+09:00",
+     "cat": "quake"
     },
     {
      "title": "M 4.9 - 180 km S of Lata, Solomon Islands",
@@ -207,13 +214,6 @@
      "source": "The Hacker News",
      "dt": "2026-12-17T23:49:19+09:00",
      "cat": "cyber"
-    },
-    {
-     "title": "M 5.1 - 80 km N of Ruteng, Indonesia",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6t1",
-     "source": "USGS",
-     "dt": "2026-12-17T23:36:57.427000+09:00",
-     "cat": "quake"
     }
    ]
   },
