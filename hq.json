@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T10:00:02.887997+09:00",
+ "generated_at": "2026-12-18T10:10:01.701965+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -313,6 +313,13 @@
      "cat": "gov"
     },
     {
+     "title": "陸自隊員死亡事件「暴行の認識なく訓練のつもりだった」説明 - NHKニュース",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16dUc1OWhrTnE2dTdlbGtiVWgtQU5jemY2NFd3eUQ3ejdIdXRxa1ZpX0hxRU5EYjlYNGVjaFBscHdLNjk2SVVwUzhqVjFjZU01aDhWcFN1OEthN2RkYm1B?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T05:01:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "背景に「階級を飛び越え逆転した人間関係できていたのでは」と専門家 陸上自衛隊員が“私的な訓練”参加し死亡事件 逮捕の現役自衛官は被害者より「下の階級」 真相解明には「防衛省から独立した調査を」提言 - FNNプライムオンライン",
      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE50Vm9MM05zbkVlX2pOWEdnXzljX2hqX3hYQUtGMWxIdmFFUkdJTmRUNGFtUDFJQ0o2UC03NFBsd3pIUVgwY0Fyd0Y0cUg1dw?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -422,13 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80bzl5WVc2MkJ2U09wQ3VXQllxbmNfLVl3SXY5RUxPd084YktJS3l2RjRlaEdPcGdTSDdFMFR6RjNTYWtQd0xPV3hWd0M4NHRLc255LTAzbXF1X0dWNHE2dnM1cDBManlhd0d6UVBSWWpBY2dwOVlZWVFnTUJTbGs?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-17T21:06:40+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「鞭と竹刀で叩くだけでなく、スタンガンを押しあて…」長野“私的訓練”死亡事件で陸自板妻駐屯地の自衛官の男ら5人が逮捕 地元からは驚きと遺憾の声=静岡・御殿場市（静岡放送（SBS）） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82QUFwbEk0YjNhbmdJLUhXZnFFaDFPM0ZHYnhvSUVpci1tVmtXQkVDMXJzZDE4dmN1Yi1QRktBOHAtTWV0U21GVl9ENXE5YjFoLWlxb3RWZm1rOXZjN2lsN1lyMHlGMW9CajRmY3hnLXNVdzIwWXhtZ19qMzMtb0E?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-17T21:06:18+09:00",
      "cat": "gov"
     }
    ]
@@ -623,8 +623,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-18T08:10:49+09:00",
+   "updated_at": "2026-12-18T09:48:04+09:00",
    "items": [
+    {
+     "title": "降下訓練に抗議 北谷町議会可決 米兵酒気帯び運転も - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZN0ZadlhiN0lsWHpOY0MzbTZkdURnanUxNVlUNWh4WG94anZ1N1JtX2JJMHZiOVpDZ1NtdXpGNFRoUkxVTi1CQ3dDOHQyOHNhcnJqV1FMS3U0NDhOcFE?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-18T09:48:04+09:00",
+     "cat": "military"
+    },
     {
      "title": "米軍、キューバでの軍事作戦の可能性に備え計画策定－CNN - Bloomberg.com",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVGJ1ZUs3UzZoV3RIMkxVNVhJRmhYeUd6STBvbG5vOWs4UmtVWWp3RXE2WnE2bDlzS0pNR1lNVHIwTDc2eVVXZVNrc3JncDF2dUdTTzhVdG9rNHgwLXVXNE1SYlE0d3NDTnhaNEtXYVVJd3RtYVlGMjZCYzFYdXZwMGU5VmdpYzFxN3ZWSEF3?oc=5",
@@ -827,13 +834,6 @@
      "source": "GN:米軍",
      "dt": "2026-12-17T10:05:58+09:00",
      "cat": "military"
-    },
-    {
-     "title": "イランが米軍艦艇への攻撃を承認。ペルシャ湾で石油タンカー3隻が炎上。 - Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcE4yWDE5SldXSTV4azZWN0R0NEN0OWJXRDhGZmphSmd0LXlSQ0ZGOGJTQ1JQd2FiWmZxUkpTZ2doVTFlTFljanZUdGFubVVOZkVEaWNpeTNuUjdSc0hVbXRuYU1ObDlDT3g5QWd4OTd5bWRxYzNocmZ2ZDNMTXF2Njg1TFAxUDVKZW11dmZIRTE5ekQ0NHdHaQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-17T09:40:48+09:00",
-     "cat": "military"
     }
    ]
   },
@@ -1016,6 +1016,13 @@
      "cat": "nk"
     },
     {
+     "title": "Taiwan Navy gives warship ‘Yueh Fei’ Christmas makeover - Taiwan News",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hdm1QWWx5R1RKcnFUelpWdzA4N1NWZTBLdnNxbEJuOHpERS0zaU9vblhKQ3hPZ2F2aHpyblJZc0tSb2c3MnJRX3JLV3ZmZW50TnJuaQ?oc=5",
+     "source": "Taiwan News",
+     "dt": "2026-12-14T17:46:00+09:00",
+     "cat": "taiwan"
+    },
+    {
      "title": "北朝鮮が２日連続で弾道ミサイル発射、日本のＥＥＺ外に落下か…政府は厳重抗議 - au Webポータル",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SX2lPZzJTUnF0OV95eWFHOFNJRTRNY0h4Z1lSR1Y4cFN6TEo0clV4VXUtV3VjZnEwYWtDZzlHTE84NG1DVjFkOThRZXRURkoyQ25tZ2ZJSG1rVTRzU0lNX0ZPTkdXYlltUUxPWlF3?oc=5",
      "source": "au Webポータル",
@@ -1097,13 +1104,6 @@
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1iaUVCZU5KR3ZOZXJKMkhFdU8xZzEyMHlEU3hzd2xDNjJ1Z3V1bEd3UFVRQndJM2ZzOWY0akY2WnA2aVNoOVp2WDZrcHg5TkdUYVpvTQ?oc=5",
      "source": "Taiwan News",
      "dt": "2026-10-07T16:00:00+09:00",
-     "cat": "taiwan"
-    },
-    {
-     "title": "Taiwan tracks 7 Chinese ships and 5 military aircraft - Taiwan News",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16R3Q2WTlXVnUzSUFscVJaSjNVckh3U2VNZk9mVWNJdDlvazlRV25mNVpsZVkxM0xORDJQemF0MURpMmVUbGljTG94MUVSVDFqc0ZoWQ?oc=5",
-     "source": "Taiwan News",
-     "dt": "2026-09-13T16:00:00+09:00",
      "cat": "taiwan"
     }
    ]
