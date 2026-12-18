@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-18T11:10:01.859837+09:00",
+ "generated_at": "2026-12-18T11:20:02.193952+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-18T10:40:56.707000+09:00",
+   "updated_at": "2026-12-18T11:02:10+09:00",
    "items": [
+    {
+     "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+     "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "dt": "2026-12-18T11:02:10+09:00",
+     "cat": "incident"
+    },
     {
      "title": "M 4.5 - 277 km SSW of Ambon, Indonesia",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6xp",
@@ -206,13 +213,6 @@
      "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
      "source": "The Hacker News",
      "dt": "2026-12-17T16:14:15+09:00",
-     "cat": "cyber"
-    },
-    {
-     "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-     "source": "The Hacker News",
-     "dt": "2026-12-17T14:16:22+09:00",
      "cat": "cyber"
     }
    ]
@@ -1110,8 +1110,15 @@
   },
   "kokunai": {
    "label": "国内重大事件",
-   "updated_at": "2026-12-17T14:01:38+09:00",
+   "updated_at": "2026-12-18T06:00:00+09:00",
    "items": [
+    {
+     "title": "「誰もが生きやすい社会に」北新地ビル放火殺人事件で兄を亡くした女性の思い、絵本に - 京都新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PcURrY09zeEVLWVk3blgxWnBtWGhlZF9kQ3podEZpc2FHcVo5LUpjckZjSWZmdEo5dHB2ZWZMYWgtakxBb2g4YkhQNWxOVE5BQkk1RC1Pd2c?oc=5",
+     "source": "京都新聞デジタル",
+     "dt": "2026-12-18T06:00:00+09:00",
+     "cat": "arson"
+    },
     {
      "title": "山口市の空き家に放火し全焼させた疑いで無職の女（75）を逮捕～女は容疑を認める - TVer",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxV1RKMWc4ejNhSThxbnB2TGhjbmN0dmdyVFdWM2E0X0ZSUk9kLVlUU29SS3BLd1hWR0FYQUpCWmZuU2s0N0Vka2NjWQ?oc=5",
