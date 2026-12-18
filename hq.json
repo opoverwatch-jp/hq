@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T21:50:02.330470+09:00",
+ "generated_at": "2026-12-18T22:00:02.999050+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -846,13 +846,27 @@
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-18T21:45:03+09:00",
+   "updated_at": "2026-12-18T21:58:02.351436+09:00",
    "items": [
     {
-     "title": "震源・震度に関する情報",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218124503_0_VXSE53_270000.xml",
+     "title": "最大震度5强の地震（震源情報なし）",
+     "link": "https://www.jma.go.jp/bosai/map.html#contents=earthquake_map",
+     "source": "P2P地震情報",
+     "dt": "2026-12-18T21:58:02.351436+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "震度速報",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218125653_0_VXSE51_010000.xml",
      "source": "気象庁",
-     "dt": "2026-12-18T21:45:03+09:00",
+     "dt": "2026-12-18T21:56:52+09:00",
+     "cat": "jma"
+    },
+    {
+     "title": "震源・震度に関する情報",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218125239_0_VXSE53_270000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-18T21:52:39+09:00",
      "cat": "jma"
     },
     {
@@ -867,34 +881,6 @@
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261218070500_0_VFVO51_400000.xml",
      "source": "気象庁",
      "dt": "2026-12-18T16:05:00+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "岩手県沖 M4.4 最大震度3 深さ50km",
-     "link": "https://www.jma.go.jp/bosai/map.html#contents=earthquake_map",
-     "source": "P2P地震情報",
-     "dt": "2026-12-14T01:58:02.457068+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "震源に関する情報",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261213165617_0_VXSE52_010000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-14T01:56:17+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "最大震度3の地震（震源情報なし）",
-     "link": "https://www.jma.go.jp/bosai/map.html#contents=earthquake_map",
-     "source": "P2P地震情報",
-     "dt": "2026-12-14T01:56:01.484557+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "震度速報",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261213165530_0_VXSE51_270000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-14T01:55:29+09:00",
      "cat": "jma"
     }
    ]
