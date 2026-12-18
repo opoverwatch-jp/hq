@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-18T13:10:01.600891+09:00",
+ "generated_at": "2026-12-18T13:20:01.898806+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-18T12:11:21.365000+09:00",
+   "updated_at": "2026-12-18T12:45:23.218000+09:00",
    "items": [
+    {
+     "title": "M 5.2 - 52 km ENE of Ossora, Russia",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ya",
+     "source": "USGS",
+     "dt": "2026-12-18T12:45:23.218000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 5.2 - 59 km ENE of Ossora, Russia",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6y7",
@@ -207,13 +214,6 @@
      "source": "USGS",
      "dt": "2026-12-17T17:18:47.039000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-     "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-     "source": "The Hacker News",
-     "dt": "2026-12-17T17:01:26+09:00",
-     "cat": "cyber"
     }
    ]
   },
@@ -839,13 +839,13 @@
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-18T12:43:01+09:00",
+   "updated_at": "2026-12-18T13:13:32+09:00",
    "items": [
     {
      "title": "震源・震度に関する情報",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218034301_0_VXSE53_270000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218041332_0_VXSE53_270000.xml",
      "source": "気象庁",
-     "dt": "2026-12-18T12:43:01+09:00",
+     "dt": "2026-12-18T13:13:32+09:00",
      "cat": "jma"
     },
     {
