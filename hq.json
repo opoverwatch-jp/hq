@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T06:00:02.698578+09:00",
+ "generated_at": "2026-12-19T06:10:02.401171+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -67,6 +67,13 @@
      "source": "Defense News",
      "dt": "2026-12-19T01:10:00+09:00",
      "cat": "defense"
+    },
+    {
+     "title": "M 4.5 - 90 km WNW of San Antonio de los Cobres, Argentina",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72r",
+     "source": "USGS",
+     "dt": "2026-12-18T23:24:18.411000+09:00",
+     "cat": "quake"
     },
     {
      "title": "M 4.5 - 11 km SW of Ha, Bhutan",
@@ -207,20 +214,20 @@
      "source": "The Hacker News",
      "dt": "2026-12-18T14:18:19+09:00",
      "cat": "cyber"
-    },
-    {
-     "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-     "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "dt": "2026-12-18T14:18:13+09:00",
-     "cat": "incident"
     }
    ]
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-19T05:02:55+09:00",
+   "updated_at": "2026-12-19T05:15:35+09:00",
    "items": [
+    {
+     "title": "「<b>防衛</b>と経済の好循環」目指し政策転換 <b>防衛</b>産業基盤戦略、初の策定（朝日新聞）",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/article/asahi/nation/ASVDL3Q0MVDLUTFK00XM%3Ffm%3Dlatestnews&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2h31dxbBc1xtJz2nSbSySD",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-19T05:15:35+09:00",
+     "cat": "alert"
+    },
     {
      "title": "安保３文書改定 着実な<b>防衛</b>力強化で国益守れ（読売新聞） - ｄメニューニュース",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/article/yomiuri/nation/yomiuri-20261218-GYT1T00467&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3p4VwDWk2PwmixVmUSLjQf",
@@ -422,13 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxS2tLWllGb1A5YW1fNXpIcWFmNXVSWTFtRnAySE5aZmlfYXp6N3Nncnh3OFRGeHd2bEw3YVp3dk9oNTVINV9OUkJjdTZ5QWlBRk9sWTFoUXdQNHEyLS1z?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T20:27:24+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "海上自衛隊の元潜水艦長に罰金20万円 注意義務怠り、ボートに接触 鹿児島簡裁 - 南日本新聞",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IUzJqUFhGUU1oMkZoM3pvMzBFd3VZem81aFBrUHh1WUpBTnNrUkdCUXNsak1VMUVNb01iZm5kdFB5ajktM0QyOHBKUWpDemMwT3lBSEZ1c0g?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T20:27:00+09:00",
      "cat": "gov"
     }
    ]
