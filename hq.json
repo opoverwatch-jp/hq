@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T21:40:02.257030+09:00",
+ "generated_at": "2026-12-18T21:50:02.330470+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -11,6 +11,13 @@
      "source": "BBC World",
      "dt": "2026-12-18T20:56:13+09:00",
      "cat": "incident"
+    },
+    {
+     "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+     "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-18T20:37:38+09:00",
+     "cat": "cyber"
     },
     {
      "title": "After Serbian explosives plant blast, Europe rushes to expand TNT production",
@@ -207,13 +214,6 @@
      "source": "Defense News",
      "dt": "2026-12-18T01:00:02+09:00",
      "cat": "defense"
-    },
-    {
-     "title": "M 4.8 - 94 km N of Ruteng, Indonesia",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6td",
-     "source": "USGS",
-     "dt": "2026-12-18T00:42:26.109000+09:00",
-     "cat": "quake"
     }
    ]
   },
@@ -846,13 +846,13 @@
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-18T20:17:19+09:00",
+   "updated_at": "2026-12-18T21:45:03+09:00",
    "items": [
     {
      "title": "震源・震度に関する情報",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218111719_0_VXSE53_010000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218124503_0_VXSE53_270000.xml",
      "source": "気象庁",
-     "dt": "2026-12-18T20:17:19+09:00",
+     "dt": "2026-12-18T21:45:03+09:00",
      "cat": "jma"
     },
     {
