@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-19T07:50:02.485853+09:00",
+ "generated_at": "2026-12-19T08:00:02.988644+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-19T07:11:23.794000+09:00",
+   "updated_at": "2026-12-19T07:28:12.078000+09:00",
    "items": [
+    {
+     "title": "M 5.6 - 244 km N of Saipan, Northern Mariana Islands",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76p",
+     "source": "USGS",
+     "dt": "2026-12-19T07:28:12.078000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 5.0 - 57 km WSW of Puerto Madero, Mexico",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76d",
@@ -206,13 +213,6 @@
      "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
      "source": "The Hacker News",
      "dt": "2026-12-18T14:21:43+09:00",
-     "cat": "cyber"
-    },
-    {
-     "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-     "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-     "source": "The Hacker News",
-     "dt": "2026-12-18T14:21:26+09:00",
      "cat": "cyber"
     }
    ]
