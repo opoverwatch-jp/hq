@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T22:20:02.274331+09:00",
+ "generated_at": "2026-12-18T22:30:03.220252+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -11,6 +11,13 @@
      "source": "Defense News",
      "dt": "2026-12-18T21:57:56+09:00",
      "cat": "defense"
+    },
+    {
+     "title": "M 7.1 - 75 km ENE of Shikotan, Russia",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
+     "source": "USGS",
+     "dt": "2026-12-18T21:54:45.853000+09:00",
+     "cat": "quake"
     },
     {
      "title": "M 7.2 - 78 km E of Shikotan, Russia",
@@ -206,13 +213,6 @@
      "link": "https://www.defensenews.com/video/2026/12/17/congress-passes-sweeping-veterans-benefits-bill/",
      "source": "Defense News",
      "dt": "2026-12-18T02:40:31+09:00",
-     "cat": "defense"
-    },
-    {
-     "title": "US House rejects defense policy bill, raising concern it may fail for the first time",
-     "link": "https://www.defensenews.com/news/pentagon-congress/2026/12/17/us-house-rejects-defense-policy-bill-raising-concern-it-may-fail-for-the-first-time/",
-     "source": "Defense News",
-     "dt": "2026-12-18T01:59:43+09:00",
      "cat": "defense"
     }
    ]
