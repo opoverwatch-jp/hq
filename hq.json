@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-18T22:30:03.220252+09:00",
+ "generated_at": "2026-12-18T22:40:01.910963+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-18T21:57:56+09:00",
+   "updated_at": "2026-12-18T22:07:07+09:00",
    "items": [
+    {
+     "title": "Green earthquake (Magnitude 7.1M, Depth:79.744km) in Russia 18/12/2026 12:54 UTC, 7 thousand in MMI VI.",
+     "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583198",
+     "source": "GDACS",
+     "dt": "2026-12-18T22:07:07+09:00",
+     "cat": "disaster"
+    },
     {
      "title": "South Korea bets big on unmanned weaponry in standoff with the North",
      "link": "https://www.defensenews.com/global/asia-pacific/2026/12/18/south-korea-bets-big-on-unmanned-weaponry-in-standoff-with-the-north/",
@@ -207,13 +214,6 @@
      "source": "Defense News",
      "dt": "2026-12-18T03:08:54+09:00",
      "cat": "defense"
-    },
-    {
-     "title": "Congress passes sweeping veterans benefits bill",
-     "link": "https://www.defensenews.com/video/2026/12/17/congress-passes-sweeping-veterans-benefits-bill/",
-     "source": "Defense News",
-     "dt": "2026-12-18T02:40:31+09:00",
-     "cat": "defense"
     }
    ]
   },
@@ -390,6 +390,13 @@
      "cat": "gov"
     },
     {
+     "title": "陸自リンチ死〉“凶暴、野蛮、指導不能”と言われたギャンブル好きの34歳容疑者は「訳あってSNS系ほとんど削除した」“サイコにみえる”松本レンジャーの特殊性も事件の背景に？（集英社オンライン - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qQ2hVRWZXV0d6dmhZR3A2Nk4wbGRsMXpSbDEwemFRbUJTaGtRM08tZUQ1NC1ZVWlkUTZZNVFrRFhJbnR3ajJfOG4yUGVuUUJhZzhiYjN3d0pDRzF0QXdvMFdmcW5HaVh1VU5fUmlaNE80Wl95VDFEQkNNUDUzVkk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T18:45:29+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "統幕議長「超法規」発言 １９７８年７月２…：防衛省・自衛隊の不祥事 写真特集：時事ドットコム - 時事ドットコム",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MM0wyYXBtd1BuNWs2VkVOblEybllTNER0Ykc1Z3pVUHFJN1ZqcHh0bmtaNG0zYlZzT1BLSmdfQ2ptaFFfVXQxdzFJNGdBUkZJd25ZV01FdHNKcUdtLXBacnBHMmw0SExjT1VjMw?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -422,13 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYktWM1A1Z2xLazhSX3lTVGxyT1Y4TVdJQXhicDgyVWhGbHpYOWt0UHR0V0FxZjQ1Zk1DajlLeXNNTUNrdDFmZk5Ia1dSaG1mMFJ1akpfbFpIQm9wN2RJWmxRUVdKbVBLNG84T3RONklSVlNqZHBjQTFZaDBoeFM1alg3MXYxMlU?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T18:28:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「彼だけ入れ墨して、非常に目につく、異質だから…」【私的訓練】企画・元自衛官の阿部亮容疑者を知る自衛隊OBが語る「人物像」兵庫県尼崎市でミリタリーショップ「グッズを自衛官に売り出して…それはちょっとよくないね…」（ＳＢＣ信越放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vOGpVV0JUUlhWU1pvRURZMEJMVFNPbDdFc0dIVUtUcnlyY1NYTzVlSTdVZ3dMWmdPWGRFX2RybzJ4YkdsZDRjV1BMS0ZadzBnT3NUZnlCUzBIbjZZWVRXLXBQeGg4MFhzN0dRZGJTczg1TU11U3c2Q2t0QUc4c00?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T18:11:13+09:00",
      "cat": "gov"
     }
    ]
@@ -711,9 +711,9 @@
     },
     {
      "title": "米軍が中南米の麻薬組織攻撃継続 これまでに密輸船少なくとも83隻破壊 254人死亡（テレビ朝日系（ANN）） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84Y1FaUklVU19nNG82TlZsd0RBTlg5eDlkSUZXV1hnT0xqLUVqVUN0NURMemRNZlhyT05JS2otcXg5dy11QmlubEU0ZzJ0ZTRGMFhNem12TjBFZU1VVDlkQkY3UlpYOElPQnlDcUVZaDZlX3ZBNjVwSnNuR3cwRjg?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tNkJuOGFFYjRuZlE2SG1IQWtodEY2VGdTa1ROd040ZThWbFJQNU1jV2cxUTlialFYa04yYWltT1Y2TU9ZVUVsR0RmdVZWelplWWlYbWF3SWVocEd0b285aGNRalN4b2VEdWg4MnkxU3BSRlVGU2V2S3czRWRONXM?oc=5",
      "source": "GN:米軍",
-     "dt": "2026-12-18T18:29:48+09:00",
+     "dt": "2026-12-18T19:00:30+09:00",
      "cat": "military"
     },
     {
