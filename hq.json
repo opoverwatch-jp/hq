@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-19T07:40:02.609623+09:00",
+ "generated_at": "2026-12-19T07:50:02.485853+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-19T05:23:54+09:00",
+   "updated_at": "2026-12-19T07:11:23.794000+09:00",
    "items": [
+    {
+     "title": "M 5.0 - 57 km WSW of Puerto Madero, Mexico",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76d",
+     "source": "USGS",
+     "dt": "2026-12-19T07:11:23.794000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
      "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
@@ -206,13 +213,6 @@
      "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
      "source": "The Hacker News",
      "dt": "2026-12-18T14:21:26+09:00",
-     "cat": "cyber"
-    },
-    {
-     "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-     "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-     "source": "The Hacker News",
-     "dt": "2026-12-18T14:18:19+09:00",
      "cat": "cyber"
     }
    ]
