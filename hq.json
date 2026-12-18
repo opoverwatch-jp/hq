@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-19T02:40:02.601993+09:00",
+ "generated_at": "2026-12-19T02:50:02.698321+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-19T01:31:25+09:00",
+   "updated_at": "2026-12-19T02:36:40+09:00",
    "items": [
+    {
+     "title": "President is ‘dead wrong’ for supporting Putin in Ukraine negotiations: senator",
+     "link": "https://www.defensenews.com/video/2026/12/18/president-is-dead-wrong-for-supporting-putin-in-ukraine-negotiations-senator/",
+     "source": "Defense News",
+     "dt": "2026-12-19T02:36:40+09:00",
+     "cat": "defense"
+    },
     {
      "title": "Fincantieri tapped to build spy ships for Italy, landing vessels for the US Navy",
      "link": "https://www.defensenews.com/global/europe/2026/12/18/fincantieri-tapped-to-build-spy-ships-for-italy-landing-vessels-for-the-us-navy/",
@@ -207,13 +214,6 @@
      "source": "Defense News",
      "dt": "2026-12-18T05:45:09+09:00",
      "cat": "defense"
-    },
-    {
-     "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-     "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-     "source": "The Hacker News",
-     "dt": "2026-12-18T04:48:21+09:00",
-     "cat": "cyber"
     }
    ]
   },
