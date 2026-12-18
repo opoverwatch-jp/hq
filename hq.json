@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T05:40:02.593928+09:00",
+ "generated_at": "2026-12-19T06:00:02.698578+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -69,6 +69,13 @@
      "cat": "defense"
     },
     {
+     "title": "M 4.5 - 11 km SW of Ha, Bhutan",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72q",
+     "source": "USGS",
+     "dt": "2026-12-18T23:20:33.848000+09:00",
+     "cat": "quake"
+    },
+    {
      "title": "M 4.9 - 100 km SSE of Lorengau, Papua New Guinea",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72g",
      "source": "USGS",
@@ -102,6 +109,13 @@
      "source": "USGS",
      "dt": "2026-12-18T21:54:45+09:00",
      "cat": "quake"
+    },
+    {
+     "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+     "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+     "source": "CISA Advisories",
+     "dt": "2026-12-18T21:00:00+09:00",
+     "cat": "cyber"
     },
     {
      "title": "We have never seen this many cyber-attacks. This is why they're happening",
@@ -200,20 +214,6 @@
      "source": "BBC World",
      "dt": "2026-12-18T14:18:13+09:00",
      "cat": "incident"
-    },
-    {
-     "title": "M 4.8 - 98 km WNW of Kirakira, Solomon Islands",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ye",
-     "source": "USGS",
-     "dt": "2026-12-18T13:21:35.403000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 5.2 - 52 km ENE of Ossora, Russia",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ya",
-     "source": "USGS",
-     "dt": "2026-12-18T12:45:23.218000+09:00",
-     "cat": "quake"
     }
    ]
   },
