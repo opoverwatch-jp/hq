@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T17:10:02.533595+09:00",
+ "generated_at": "2026-12-18T17:40:02.053564+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-18T16:15:00+09:00",
+   "updated_at": "2026-12-18T16:27:00+09:00",
    "items": [
+    {
+     "title": "陸尉死亡事件、報告はメール 小泉防衛相「事態類推できず」―自衛隊私的訓練 - 時事ドットコム",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Zckd2Qmt0dm43d2V1eXNOOTVldW1yVl95YTFjdlJiTFpXRl9lZ0ViWEJITnZRUXdTQlloTlNrRXp0Y3c3TExzZHNfdWw4bXVoVTdNTS04QW5fZV9zc0s5NGdwTQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T16:27:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "日米合同委員会、ノース・ウインド27での北海道エリア駐屯地の限定使用に合意（12月17日） - J ディフェンス ニュース",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKMFVIai1iRExyQy1nTEx2cm5JNng1R2FDZmZZM1g5UkoyUWFIQVRWVGpJUkxKM09BaUxIajBHWklRZEN4M052WEhqeEdjYThNSjhFN25DNjJUQ3JO?oc=5",
@@ -231,6 +238,13 @@
     {
      "title": "「メールか対面かはあまり差異がない」小泉大臣への“メール報告”で自衛隊制服組トップが認識示す（2026年12月17日掲載） - 日テレNEWS NNN",
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UbC1yODdFdmt3ZkV3NWVfQXdCdjJkN0pQaVpUdjZxMlVVUWw2OFNBXzVvQkQ2TzhmTkpDaHdJWE9SdGN5eGFNXzdFdHdKaWtJQXZscF9GWG9ab1lHUS1Nc3k3d1MyOU1TME1TYU5CQ2R3T29rODhsVkpFWjNWdw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T16:00:01+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「メールか対面かはあまり差異がない」小泉大臣への“メール報告”で自衛隊制服組トップが認識示す（日テレNEWS NNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sU2pfQXU3SDlyNjl0YnlPb3lxeVh1Wk5iZWR6dW1oWmtTNDE5R2tnWENEajktaXducUpjc1ZsbjluMUhiZjBiQlRwY1d5QklzU3V3dlFLZ1BZSzFqbkdpVlVab3FuT0E4V1R5OG1VTnlXNVVmV2NUTldsM0g4aW8?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T16:00:01+09:00",
      "cat": "gov"
@@ -247,6 +261,13 @@
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKdjJrMUdjZG50SU1IR0RSeFAxVkxUVHAydEJSVkR5ODNvNXNpNTdhQUVuTkxfZWE4NGtUdDgtaTRNRU1XYjY2ZzBseFEwOEQtcm1xeDlXM0ZTajdj?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T15:55:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "自衛隊員が「私的訓練」で死亡 陸上自衛隊第１３旅団の新旅団長 勤務時間外の活動についても必要に応じて把握 広島 - FNNプライムオンライン",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTdTVhM01Ya1cwZ1l2cTctQWZwWlZaZ005UkNLX3c3cmJwUVpHQllMdUh6NnRZWjJBbXBUVXdXYkFHUExLeTNtd3BWYjlxUQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T15:48:00+09:00",
      "cat": "gov"
     },
     {
@@ -408,27 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZMDhPbkxNaWJJdVAwV1pOVXRBby04Z0N2MTRCeGpEd2VDNDRBWGhUczk4SXNBYUxlN3pyRU1iSUUwNTNIY2pFbjRNREVwMjRJTXBoR1B4OTVrNWwxUHdYemhUSGt6SEVfRWt5MDk2Q0lLSjVkOFhFRzVneEcxaFE?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T12:00:02+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自OBの阿部亮容疑者が病院に 「異状死」と連絡受け、警察が駆け付けた際 青森への移動にも関わっているとみて捜査 「私的な訓練」死亡した自衛官への傷害容疑で逮捕（NBS長野放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqMUdkdV9yRnMzU0VQMFd4N0Q3Rm1WRHBXX2dlZGtRd01YVmdjSmlWckoyX1BYTENoMVJUOTA3N2ZpSEVnX0RON3JHT0hRZExzTDN6UFJzTmZ5WjBQcWFqM3hwNzkzc1FNa0c0SUw1RThaeUt3aWFFVVY3aWJzOEk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T11:59:02+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "日本政府、原潜保有を認めない政府統一見解に変更なしと決定 - 航空万能論GF",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://grandfleet.info/japan-related/japanese-government-decides-to-maintain-its-unified-official-stance-no-possession-of-nuclear-powered-submarines/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1hFM_3WuUWbBzko6M9i-Lt",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-18T11:42:51+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "「指導役」は数日間連続“昼夜問わず”交代で暴行か 現役自衛官ら5人逮捕 “私的な訓練”で隊員死亡 スタンガンなど使い全身にけがさせた疑い 長野・松本市 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4ODZHRUZDZ25yQzlPSmpITzlyTENaZXNFb0hvNjNJMnU0RGJnaHVxaEdjYnFNWENfbFlCdjd3RFFxa1RONENpdGZTeXdzajVvWDRGa0FiNA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T11:41:23+09:00",
      "cat": "gov"
     }
    ]
@@ -630,8 +630,22 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-18T15:05:00+09:00",
+   "updated_at": "2026-12-18T17:11:00+09:00",
    "items": [
+    {
+     "title": "米海軍の原子力潜水艦「バーモント」佐世保に寄港　約20分停泊し出港　2026年で5回目 - ｄメニューニュース",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uMngzWWlaRmFMMEZRODAxSFBLQ3ZSQUhIOWFhNnM3N2xSUlJDZGNFT0FfNGc0SGNqLWtDZUFUd3h4eFhrbFg4YXhGaDd4VUsycGs0NjdvSGJybG40M3hPNDVLNF85Ql9pcVFQWUd3RdIBdEFVX3lxTE9jNV9qQWZsdjVPcy1IWTM0VDFncmhiUTJGb3k1VWdJV2dKdHZndDAzZXRVUThPaXBiejNIdVlmYlN6eE9ycmNySGtHb2NJOXpqaGhRM0NaclN6a1dCNEN3djdyR0RKZm9aVmxtNUpyUWo5V1hs?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-18T17:11:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍岩国基地周辺の防音助成範囲縮小で住民説明会開催申し入れ - NHKニュース",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZdjlZS2xab2dZOVVjTFpDTm1OTE9ZR3ZhLUl2ajJ6SWFSZ0R1UDFVVldyY1VxMUJEajBOeXE4Sy1YcjNLOVE0TU4teEZHaVkxSWRoZXFPdmhzOTRRZDBN?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-18T17:02:36+09:00",
+     "cat": "military"
+    },
     {
      "title": "映画「トンネル 暗闇の中の太陽」ベトナム戦争の中、米軍の猛攻撃を受けた地下要塞の反撃 - au Webポータル",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXQTVUdEdNSFBnOG4xQlpTcEoxN1RQVmUtNnJoX1pBNXpwd3BrUlBUNXFDM0RUMEhyNXQwTGhiSFV0ZVdBNlVwa1FYMkRIZ2pVcEtmYTM2U3ZSeVd5MzlYSmFYQllubk1LN3A4V3pR?oc=5",
@@ -827,20 +841,6 @@
      "source": "GN:DoD Contracts",
      "dt": "2026-12-17T18:38:14+09:00",
      "cat": "contracts"
-    },
-    {
-     "title": "5 Companies Win Spots on $2.1B Army D3I II Domain 2 Vehicle - GovCon Wire",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMkhwMm83STRlR0VpOXlUWG43YXlXQjBGSTVGZHNkQnkxM0xhb0xCcGU3RHd0RTdJWVVwcU9WeEdfR3JyZVNSWkd5MzYtTlVCUU0zSlJHeE5lSXNRNF95SGFLRmdEOHNvRHBVcnRPVS1YY0djUWhPWHlnQTJWSzVkTmZ0RThtbDVUQUhsY3dQYUU4aXZGdjF0SVZCMGZVN2pSSmdzNklPb0g5WGs?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-17T18:05:59+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "Defense Business Brief: 1:1 with the Army’s chief weapons buyer",
-     "link": "https://www.defenseone.com/business/2026/12/defense-business-brief-11-armys-chief-weapons-buyer/417855/",
-     "source": "Defense One",
-     "dt": "2026-12-17T16:05:32+09:00",
-     "cat": "military"
     }
    ]
   },
