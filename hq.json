@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-18T22:00:02.999050+09:00",
+ "generated_at": "2026-12-18T22:10:01.992927+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-18T20:56:13+09:00",
+   "updated_at": "2026-12-18T21:57:56+09:00",
    "items": [
+    {
+     "title": "South Korea bets big on unmanned weaponry in standoff with the North",
+     "link": "https://www.defensenews.com/global/asia-pacific/2026/12/18/south-korea-bets-big-on-unmanned-weaponry-in-standoff-with-the-north/",
+     "source": "Defense News",
+     "dt": "2026-12-18T21:57:56+09:00",
+     "cat": "defense"
+    },
     {
      "title": "We have never seen this many cyber-attacks. This is why they're happening",
      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
@@ -207,20 +214,20 @@
      "source": "USGS",
      "dt": "2026-12-18T01:53:14.201000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "Hegseth announces expansion of Drone Dominance program to 8 categories",
-     "link": "https://www.defensenews.com/video/2026/12/17/hegseth-announces-expansion-of-drone-dominance-program-to-8-categories/",
-     "source": "Defense News",
-     "dt": "2026-12-18T01:00:02+09:00",
-     "cat": "defense"
     }
    ]
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-18T21:04:00+09:00",
+   "updated_at": "2026-12-18T21:25:25+09:00",
    "items": [
+    {
+     "title": "「しっかりと膿を出して、いい自衛隊を作ってもらいたい」自衛隊OBが苦言...長野“私的訓練”死亡事件で3等陸尉の遺体にやけどのような痕 数日間連続で暴行か（静岡放送（SBS）） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ray1Qc1EwRENWQWVBM2JHZFN1MnhSMW9mcVV5UWtsX2RzTkVDSkpRckF6NG1GQzFrdVpQVHN2TDBtOEdXcmlxRVR2RDNOVkhMTVNlcDRPeVBWcFJCaHFYZTBKNHN5S01iZkFQT2NVYzlkbTI4YW9pNThPUVJFS3c?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T21:25:25+09:00",
+     "cat": "gov"
+    },
     {
      "title": "「しっかりと膿を出して、いい自衛隊を作ってもらいたい」自衛隊OBが苦言...長野“私的訓練”死亡事件で3等陸尉の遺体にやけどのような痕 数日間連続で暴行か - TBS NEWS DIG",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTY2RvYnhDMk5tZUFHUmpURmNQckx2WlY3VmNtSHJ5OHI1QmxOdlh4RVV0OW5tUHUzamRIemR3MzNYeVdSXzkzcEdkWlREWHJ4SkhZLUdiTnQ3MVo2ZFZyQ3JQRzk?oc=5",
@@ -327,6 +334,13 @@
      "cat": "gov"
     },
     {
+     "title": "自衛隊員が「私的訓練」で死亡 陸上自衛隊第１３旅団の新旅団長 勤務時間外の活動についても必要に応じて把握 広島 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JSHllaHVVSlRzMC0zcFhTbm0yamNhMXRiZGdXME9SaHJmdWo2RmpPeEc1d1VGSUZWaFVDdXBNcTFqcmtvaV9MWFFTMHUycXhyb1o2RkdfRUdNU25TUkMwTjlOVDRodk5PR2w1SkMtSUdJcG9hOVF4dE5CTExld1U?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T19:10:01+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "防衛省の対応を評価する段階でないと首相 - 沖縄タイムス社",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDR3UzbFVHNGp5Y2FJSDZjRnBjcWtfRE5tWFVnOVR3U08zT1pPYjk4cS1mNjNTM2s2d0dHcTZyLWM5RmJycW1BWVJZYzVZVTNqZDZoVXpJTFZpRTllQXc?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -359,6 +373,13 @@
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91c0wzX1U4TnVvZWVNYUpZMVRzMFFCSVhsYUZ3SjRZbFJPeGNyWWNmck5jN01KblFpYTRpb2VRSXhJYWRWaDF0UEtoTmNYakNXbVVjTg?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T19:02:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "5人で暴行…交代しながら昼夜問わず長時間 暴行の様子が映った動画を押収 陸自OB阿部容疑者が「私的訓練」主催か 死亡した自衛官への傷害容疑で逮捕（NBS長野放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5raHkyUUd2NGdFVGtKVkRRRFJWanJ2aDRFWkpLbGdLY3dYc3BTWG03M3NXUjY2WFd3a21LUG5BYWpBTFFLWnpQVEI4TEtfSG5YUl9MV3piVUI4YXRUVklWcFFqVElTWmFVZDN3UzB3ZG53OW94RHVIUldTdTlGYlE?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T18:52:01+09:00",
      "cat": "gov"
     },
     {
@@ -408,27 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vOGpVV0JUUlhWU1pvRURZMEJMVFNPbDdFc0dIVUtUcnlyY1NYTzVlSTdVZ3dMWmdPWGRFX2RybzJ4YkdsZDRjV1BMS0ZadzBnT3NUZnlCUzBIbjZZWVRXLXBQeGg4MFhzN0dRZGJTczg1TU11U3c2Q2t0QUc4c00?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T18:11:13+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "小泉防衛大臣への報告は「メール」 陸上自衛隊員が「私的な訓練」で暴行受けその後死亡 統合幕僚長「隊員の死亡をメールで報告したことも・受けたことも。違和感を持ったことはない」と説明も…野党が批判（関西テレビ） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LWEJNcnJ1cGlvQnJwZ3o1SkJBUTA5Z2ZHQ1llc0YzV2YzRHZ0X1AxYTVwOGNiVXYyUU1SeWgzQ2Y1SlVlaEhDQ1Qxc0k0dW1uWGN1Wm1hbVdQV3Etb3lIY3RrRnAtQ2RvMXZ6eGdtSFZXMXQ4T3UtN3VfdnUwQkU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T18:00:01+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "なぜ「傷害致死」ではなく「傷害」容疑なのか…25歳自衛官死亡事件、捜査の焦点はどこにある？ - ダイヤモンド・オンライン",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE10VHhLalYxcXFxWS1rNWxlMXBrWWx2NjhxZ2YzczMtUTg2Ry1UVGoxNnJUWnR1czVKS09BWUZSNjNjWFhfV0EtWkxwN18?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T18:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "長野で「私的な訓練」に参加し自衛隊員死亡の事件受け 自衛官の長男を亡くした遺族 組織改革を訴える（tbc東北放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeXdaVElLc1hLcWtxVVN1bEtCVmNpZTdERmRtOXdPOWQ4eEttTDVfVUpKWWtlS01kWTY0eDR2ZzlMMlRUUjdIdnNXX0E2Mk1QRU41LXpic3hjbjJtVTJHS0tYRVgxeFA0TUJDRm5JcU9kRU9qNXY1S0xWSUVpT2ZSNmY1Z2N6SjZVVzFwUU1n?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T17:58:13+09:00",
      "cat": "gov"
     }
    ]
@@ -846,27 +846,55 @@
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-18T21:58:02.351436+09:00",
+   "updated_at": "2026-12-18T22:05:08+09:00",
    "items": [
+    {
+     "title": "長周期地震動に関する観測情報",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218130508_0_VXSE62_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-18T22:05:08+09:00",
+     "cat": "jma"
+    },
+    {
+     "title": "北海道東方沖 M7.2 最大震度5强 深さ40km",
+     "link": "https://www.jma.go.jp/bosai/map.html#contents=earthquake_map",
+     "source": "P2P地震情報",
+     "dt": "2026-12-18T22:02:02.119296+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "津波警報・注意報・予報a",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218130055_0_VTSE41_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-18T22:00:55+09:00",
+     "cat": "jma"
+    },
     {
      "title": "最大震度5强の地震（震源情報なし）",
      "link": "https://www.jma.go.jp/bosai/map.html#contents=earthquake_map",
      "source": "P2P地震情報",
-     "dt": "2026-12-18T21:58:02.351436+09:00",
+     "dt": "2026-12-18T22:00:05.092078+09:00",
      "cat": "quake"
     },
     {
-     "title": "震度速報",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218125653_0_VXSE51_010000.xml",
+     "title": "震源・震度に関する情報",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218125953_0_VXSE53_010000.xml",
      "source": "気象庁",
-     "dt": "2026-12-18T21:56:52+09:00",
+     "dt": "2026-12-18T21:59:53+09:00",
      "cat": "jma"
     },
     {
-     "title": "震源・震度に関する情報",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218125239_0_VXSE53_270000.xml",
+     "title": "震度速報",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218125923_0_VXSE51_010000.xml",
      "source": "気象庁",
-     "dt": "2026-12-18T21:52:39+09:00",
+     "dt": "2026-12-18T21:59:22+09:00",
+     "cat": "jma"
+    },
+    {
+     "title": "震源に関する情報",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218125827_0_VXSE52_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-18T21:58:27+09:00",
      "cat": "jma"
     },
     {
