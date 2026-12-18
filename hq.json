@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T20:40:02.167977+09:00",
+ "generated_at": "2026-12-18T21:10:02.016763+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,13 +219,34 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-18T20:27:24+09:00",
+   "updated_at": "2026-12-18T20:40:32+09:00",
    "items": [
+    {
+     "title": "自衛隊制服組トップ「最大の危機感」“私的な訓練”参加の自衛隊員死亡で - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VWUtXdTNjUGNqTDE1bFhNSS10ZXVIcEFHdzVmd1NiYlhNbk5yY1ZWekVWT05sYlAwTmR4VXg1THdQYVVucEJHTHNmLTZTdnYwRkRlTVl3VQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T20:40:32+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "自衛隊制服組トップ「最大の危機感」“私的な訓練”参加の自衛隊員死亡で（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UYU85dmJlcUwwa1JpV21EQ1d1VHNaRUYxQkVOVDBpdFF5a0N1MUl5dXlRYjRMSzR1ekd0UlhKcnJxLWduQU1WSUsxV1k2S1dPX2VfdnVCUVdPSkk5SGRsNlpZWWo4OUFsbVNwa1FxaVlEdDYzVW1mZDc4eWpOWkU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T20:39:39+09:00",
+     "cat": "gov"
+    },
     {
      "title": "隊員に暴行や傷害 陸上自衛隊員の懲戒処分相次ぐ 北海道 - NHKニュース",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxS2tLWllGb1A5YW1fNXpIcWFmNXVSWTFtRnAySE5aZmlfYXp6N3Nncnh3OFRGeHd2bEw3YVp3dk9oNTVINV9OUkJjdTZ5QWlBRk9sWTFoUXdQNHEyLS1z?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T20:27:24+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "海上自衛隊の元潜水艦長に罰金20万円 注意義務怠り、ボートに接触 鹿児島簡裁 - 南日本新聞",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IUzJqUFhGUU1oMkZoM3pvMzBFd3VZem81aFBrUHh1WUpBTnNrUkdCUXNsak1VMUVNb01iZm5kdFB5ajktM0QyOHBKUWpDemMwT3lBSEZ1c0g?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T20:27:00+09:00",
      "cat": "gov"
     },
     {
@@ -282,6 +303,13 @@
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWnJGUDl0Sk9SRmE5SUVrRUotdTItX2JOVkViZ2YyRElWdmF6VlFhRHBtTzRMMUNaZkJRUld0XzAzaWFrZ1VqQkVIS2tYanZMd0g2Y0UtMjZwQ0ZCT3Z1WlpiSUFVOGFTWGJ4cVNKclNnUmpURVhRUEhJNVNxa1dTbklYUGlsN2s?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T19:15:01+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸自隊員死亡 「私的な訓練」容疑者主催とする過去の動画入手 - NHKニュース",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SYnFQTjBFWlZ5eFFrTmdJVDUxaUxVU2V5ZEdPemhOYzFGUkZNMUdsc3NnNndZdzl3akVKODFKakZ1ek1vZEVYSUhySlpiUkRXLThOUHhna3ZuYXd2cFlF?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T19:12:54+09:00",
      "cat": "gov"
     },
     {
@@ -401,34 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWRU5DRkJiZlVqMHdzaGRfWndHRzRJQlVqSUJlVXZjTnFzcWM2QUdQZ2plc01JQmNpd2laQkdhZmlCUzlWbmdXd2h1LU5WbWdrc2V6d1Vldk9HVmVFbGhJMmVjb0ZoNlU?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T17:57:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【速報】「くず、自衛隊なんてやめちまえ」部下など8人に暴行・暴言 陸自北千歳駐屯地の隊員3人を懲戒処分 - HTB 北海道テレビ",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01RmxpY3RDZVM1S3oxUFlOVnBFeE5xTmpRTjVYODF4TFphUExyR2lncHZTekhFQXEwUVc5VXdoVjZiVFc2UVJlUXgtRi0tOVl0TC1YUG9qN2NGdw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T17:57:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「3~4年前に『地方で格闘訓練をやった』と言っていた。報道はショック」 逮捕された自衛官知る現役自衛官が独自取材に 人物像は「非常に優秀で弱音吐かない」 “私的な訓練”自衛隊員が暴行受けその後死亡 - ktv.jp",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nampLZ29Gdl9XaHlLVGd6TWhnOUZsTzdHSGd4cElBQ1hWU1Y0N2RuZ083a1ZuQUsydXJDaEc4Z2pxY2l0X3YxVUdIc2tlOXBpcGllOA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T17:39:29+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「3~4年前に『地方で格闘訓練をやった』と言っていた。報道はショック」 逮捕された自衛官知る現役自衛官が独自取材に 人物像は「非常に優秀で弱音吐かない」 “私的な訓練”自衛隊員が暴行受けその後死亡（関西テレビ） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYOWo5eWdLM0pUSHJ2UV9CS0dhVmROUDFfRFVKekx5eXUzSmQ3YlpkMXQ1OG50WThLV2VMc2x4aG1hck5GR0NDT0JfWjd1NGxudEVXdzMwQkM4dHZHZEIzdVNzeHo0MFVVSURmbl9jdUJ3WEJkRE5tX0Z3UE5SZkk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T17:33:01+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊員死亡の“私的訓練” なぜ殺人でなく「傷害」で逮捕？ 弁護士が解説（弁護士ドットコムニュース） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwZnI2TVMzNksxTFNqZEtOWUdBRHAwbk5MN2dPa3c0aDZGM2dFS3FiUU1OWW1mNHpaNi1TbEM4Ni1Ta1JsRUxRMjhjUnBmWS1rUGFRd0hCME1tb0NoZkxKdXJ6MHlDaE11d3h0VktxUXYwVUdGaXJudVBmLUFyQ2M?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T17:10:00+09:00",
      "cat": "gov"
     }
    ]
@@ -630,8 +630,29 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-18T19:40:13+09:00",
+   "updated_at": "2026-12-18T20:50:00+09:00",
    "items": [
+    {
+     "title": "座間の米海軍人住宅が火事 木造２階建ての一部焼く、けが人なし - カナロコ",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXdVVza0hYNFJBazZ6bldwZ0k3LXdYeG45ODZ4MXVibGpPajBQd25LR0kyS01SUWgyaFJnbWRyNXkzRmpIYUhhTVk5YWZhOTItZjU0Mm41azFkREdvUmd4eTFOR29RaWtfa21JSEtR?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-18T20:50:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "岩国の米軍基地騒音範囲縮小、住民が説明会要請も市は国に求めず - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnSWw0QlVVQTFoUDJVQzQ2N2Y0X1JhOHJqcmstZEVhOFZVdVEtQ2ozVk0wNmtOZnBSV3dUS0lCLVlVYmplbVk5UGxyTQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-18T20:26:59+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "岩国の米軍基地騒音範囲縮小、住民が説明会要請も市は国に求めず - 中国新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XWVFJRUVxOFBscTAxdGItUy1TcUFXSE1Pd3N4Qlhlb25XTjg3MnFEekprZW80QldJV3VvREluVkFRTXN0TnlqRGNVd1R0QUtOd2kxTVVGNFRCZw?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-18T20:26:59+09:00",
+     "cat": "military"
+    },
     {
      "title": "AMERICAN RAG CIE × 熊谷隆志｜米軍名作ウエアを再構築した2型を数量限定発売 - Dtimes",
      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1YUGo2OXEyNjBPampKS0dCVV9aUDM0ek04WHBBbzhkSkpCckY2Y18wMnlXaWdCTDRBNE9Na2NXVlAyVjh2ZWc?oc=5",
@@ -668,10 +689,24 @@
      "cat": "military"
     },
     {
+     "title": "米軍が中南米の麻薬組織攻撃継続 これまでに密輸船少なくとも83隻破壊 254人死亡 - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1tWEpWMDRNREttTl9QM3pza3ZDbzlZd3Vjc1Qyblo0Q01GY3ZhRGtCdm5wRG4tdzV0Y09kdDdkS3pWcnRIenpRTXFxS0FNMEV2Zm80M255akdlOURGUUxtSWFmNkpGSFdHZG9LV0pnNkRYYTk0c2I3VVNB?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-18T19:00:30+09:00",
+     "cat": "military"
+    },
+    {
      "title": "米軍が中南米の麻薬組織攻撃継続 これまでに密輸船少なくとも83隻破壊 254人死亡（テレビ朝日系（ANN）） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84Y1FaUklVU19nNG82TlZsd0RBTlg5eDlkSUZXV1hnT0xqLUVqVUN0NURMemRNZlhyT05JS2otcXg5dy11QmlubEU0ZzJ0ZTRGMFhNem12TjBFZU1VVDlkQkY3UlpYOElPQnlDcUVZaDZlX3ZBNjVwSnNuR3cwRjg?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-18T18:29:48+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "改定後初、沖縄で日米合同巡回 - 福井新聞社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZN3RnLTBxeEk3MlRRTlZ1WUJBZGJKbzNMVFRFY0RweWMzTm9lbkt2YVBScXNBX2RCXzNRZ0d6eGNWQUxVYThHZjVGTzE1X0hWOTA3WEFpX0Z0THcwalE?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-18T18:28:25+09:00",
      "cat": "military"
     },
     {
@@ -805,41 +840,6 @@
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KakZJNXQ3Uk9FajNWVGczeDI2dnB4bWcydHFUUUhqcmNqQnZUQ1JkU3BxeUVya2NyX2ttS3g3eGFfNjVxYXBjcGdyV2t0eVNwSUFpeXl3ejJHdnliNGxlX05pYjU1NElD?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-18T05:00:59+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "リバティー更新後に…米兵、女性宅敷地内に侵入疑い 那覇で深夜 沖縄 - 琉球新報デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkekN0Wm5lRmVlLVE5dzFZWkRKd3RiMHpxbXVIeU5VaGw2OUppbktEVURuVHV2cGVjMTVkR0wzeHd2YmtVT3NqcnRUTTFiVWZyY1N6dmpBd1FXc3Awc1ZXUg?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-18T05:00:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "Defense firms can use Chinese AI for now, but new rules may loom ahead",
-     "link": "https://www.defenseone.com/business/2026/12/defense-firms-can-use-chinese-ai-now-new-rules-may-loom-ahead/417870/",
-     "source": "Defense One",
-     "dt": "2026-12-18T04:19:46+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "Judge: Trump admin cannot tie security grants to election-rule changes",
-     "link": "https://www.defenseone.com/policy/2026/12/judge-trump-security-grants-election-changes/417871/",
-     "source": "Defense One",
-     "dt": "2026-12-18T04:00:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "Pentagon Awarded Fuel Contract to Businessman Implicated in Alleged Fuel Bribery Scheme in Kurdistan - Organized Crime and Corruption Reporting Project | OCCRP",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPenJQNEQ5eGlnZlZNaWlPSHpuWmlIVlJvZXZmS3RlSlVTd1NhOWc5ZUVmVDlMVW5YWFFNODR6TUtROWthbHQxVkRJUkR4Q0NOVmpKeXMtVUNrTG1DQm9qajJVM0NiWGdzTFlKaTlsRGZMOWVDRXJiNVBJX0hCZlExTC1jWWJSZ3ByWFFqc0Z2YnlOZE5YREw1UHVHek1CS3l3dU5ZYVQ0dWJOeHVpLUM3akc5YW81M2h3c2VkejdWemlHZkJHRHlFemVoRFpFa2VrV2lvWndR?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-18T03:03:26+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "プラネット・ラボス、太平洋海洋データで米海軍と契約を獲得 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fR21WMS1MVVl3cDdMZkhjSVRFUGlmeHJTVENmNzhWZzVnZG82Wndrb0FINkEwc2V4VGhxdE1iOFFya2VMeGZCUWd5QXdmaG9Tc3B3NVg0RDB0Z1FZQ3lIbzE2NkY1c3ktT1RBb3R1SXM?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-17T23:13:00+09:00",
      "cat": "military"
     }
    ]
