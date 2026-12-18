@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T08:10:01.952646+09:00",
+ "generated_at": "2026-12-19T08:40:02.672763+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-19T06:34:57+09:00",
+   "updated_at": "2026-12-19T07:06:48+09:00",
    "items": [
+    {
+     "title": "<b>防衛</b>費、３３兆円先送り＝<b>装備</b>品ローン、将来計画も圧迫（時事通信） - ｄメニューニュース",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/article/jiji/politics/jiji-2026121800994&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2Rc4isacur59s4b3is91MM",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-19T07:06:48+09:00",
+     "cat": "alert"
+    },
     {
      "title": "「大臣どころか議員を辞職すべき」『VIVANT』女優が猛批判、自衛隊員死亡事件で小泉防衛相の対応に疑念噴出 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rd0JkUVFEVlkyMElyMkJhQldzU1p5RzhnWXpmZHlWdTVTOWJhYVlBZmZqM3RSUXJfRUJkMHlrRFl0RjR4OTl3c3huZGJSUzJMQTBRbncwc3VtRVR3TWtIeDBoTWhHb0JwclJQZlk0V2lEczNtLXdEM25EZnJDeUU?oc=5",
@@ -423,13 +430,6 @@
      "source": "GA:式/装備/防衛",
      "dt": "2026-12-18T22:59:21+09:00",
      "cat": "alert"
-    },
-    {
-     "title": "【速報】北海道東方沖の地震で防衛省・自衛隊が情報収集開始 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qcjQxV3JZOWlYMVZ4LV9PSGFCZmhvd2w3QlBzR1FSNzl1OFdiM0ttMkdLRl8ydzU1ekFTSHljVWQzaVdtMGNsVHZWMlVEYkxYdEl3aE5UOA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T22:48:51+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -539,8 +539,22 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-19T07:38:00+09:00",
+   "updated_at": "2026-12-19T08:05:41+09:00",
    "items": [
+    {
+     "title": "Contracts for Dec. 18, 2026 - U.S. Department of War (.gov)",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTW1iTDFZX0xYc0o3N1pac3BXSmo0V2pDa01OdlpoakRPZTZFb3p3cllvVWtWaWlMYWwtektkTzRPYVU0V1I2S0lTdlZ3ZWk3cGdSMEM3M2NWQ0dtVklZaVRqR216OWZvcUo4YVlDN3VacVpicU1hczFjakgxUUplR25ZOVVNMEVLUXhZSEc0SQ?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-19T08:05:41+09:00",
+     "cat": "contracts"
+    },
+    {
+     "title": "キューバ＝フロリダ沖に漂う戦雲＝米軍作戦協議の報に猛反発＝勢力圏再編がはらむ世界リスク - ブラジル日報",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjQ0x4enI3c3BxWlMyelZwZmRDb2R5WXFuQTlaWEE2Ti1CeXIzT3Rhb1lFNUJ0YjA0eE5EenBSb3BFTGJ2ckltS29WUFlxT2JGTVpvMkNVSDlIbS01cXpURTVsc2pSUQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T08:01:03+09:00",
+     "cat": "military"
+    },
     {
      "title": "トランプ氏、韓国に駐留経費負担増を要求 米軍撤退も警告（ロイター） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lQWhaczB6bnJJVXFLdmdIRFEwYXNqNDROTW5EYjc2SXdmUGtlaGw5WF91NFNRTll3enB6b0lRNk1pSERrT2JpTVhfZjk0dVpHaU9fakw2Tkp2V0ZnSGhBT1FkekJQVk45cTZnNGZJMGNSVy1Cc1JhUDhGRE9ZMjQ?oc=5",
@@ -736,39 +750,25 @@
      "source": "GN:米軍",
      "dt": "2026-12-18T19:00:30+09:00",
      "cat": "military"
-    },
-    {
-     "title": "米軍が中南米の麻薬組織攻撃継続 これまでに密輸船少なくとも83隻破壊 254人死亡（テレビ朝日系（ANN）） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tNkJuOGFFYjRuZlE2SG1IQWtodEY2VGdTa1ROd040ZThWbFJQNU1jV2cxUTlialFYa04yYWltT1Y2TU9ZVUVsR0RmdVZWelplWWlYbWF3SWVocEd0b285aGNRalN4b2VEdWg4MnkxU3BSRlVGU2V2S3czRWRONXM?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-18T19:00:30+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "改定後初、沖縄で日米合同巡回 外務副大臣も参加 - 中日新聞Web",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tUm5EbXVkUHVHMy1WQjI3RW5nczJFTC03SEdZSzl3eE9sVGRBejZ4d053VldhRE15cnd1RTlsMUJyazJnX1BmVEdzNHQ5QUhQbFVoRQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-18T18:28:25+09:00",
-     "cat": "military"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-19T08:00:00+09:00",
+   "updated_at": "2026-12-19T08:30:06+09:00",
    "items": [
+    {
+     "title": "震源・震度に関する情報",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218233006_0_VXSE53_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-19T08:30:06+09:00",
+     "cat": "jma"
+    },
     {
      "title": "降灰予報（定時）",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261218230030_0_VFVO53_010000.xml",
      "source": "気象庁",
      "dt": "2026-12-19T08:00:00+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "震源・震度に関する情報",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218212256_0_VXSE53_270000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-19T06:22:56+09:00",
      "cat": "jma"
     },
     {
