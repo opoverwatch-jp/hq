@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:20:01.778899+09:00",
+ "generated_at": "2026-12-18T16:30:03.659563+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -39,6 +39,13 @@
      "source": "The Hacker News",
      "dt": "2026-12-18T14:18:19+09:00",
      "cat": "cyber"
+    },
+    {
+     "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+     "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "dt": "2026-12-18T14:18:13+09:00",
+     "cat": "incident"
     },
     {
      "title": "M 4.8 - 98 km WNW of Kirakira, Solomon Islands",
@@ -207,13 +214,6 @@
      "source": "Defense News",
      "dt": "2026-12-17T22:00:00+09:00",
      "cat": "defense"
-    },
-    {
-     "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-     "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-     "source": "The Hacker News",
-     "dt": "2026-12-17T21:57:41+09:00",
-     "cat": "cyber"
     }
    ]
   },
@@ -1258,6 +1258,13 @@
      "source": "山陰中央新報デジタル",
      "dt": "2023-09-06T16:00:00+09:00",
      "cat": "arson"
+    },
+    {
+     "title": "「ジョーカー」に仮装…京王線無差別刺傷事件、きょう初公判 - 産経ニュース",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuNDZINXBTaWdRWVZObVRDY01UUjVDY19xbV81RW9vdnctVjFQSXBTY2dBYUYzR0xsSjJoSXdxT1Rwb3pPdTA3dnVRZjBubWFqUXRjWTVpTzExaHB4a0E5SWQ5bE5PeC02LUpNZUNGMmFHYTMwRlE?oc=5",
+     "source": "産経ニュース",
+     "dt": "2023-06-26T16:00:00+09:00",
+     "cat": "attack"
     }
    ]
   }
