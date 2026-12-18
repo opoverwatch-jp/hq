@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T04:50:02.326937+09:00",
+ "generated_at": "2026-12-19T05:10:01.969136+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -445,11 +445,74 @@
      "cat": "jpcert"
     },
     {
-     "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起  (公開)",
-     "link": "https://www.jpcert.or.jp/at/2026/at260040.html",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-17T15:50:00+09:00",
-     "cat": "jpcert"
+     "title": "CVE-2026-152070: Acronis Acronis Backup — Acronis Backup Improper Authorization Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-18T00:00:00+09:00",
+     "cat": "kev"
+    },
+    {
+     "title": "CVE-2026-152079: Acronis Acronis Backup — Acronis Backup OS Command Injection Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-18T00:00:00+09:00",
+     "cat": "kev"
+    },
+    {
+     "title": "CVE-2026-146888: Mitel MiCollab — Mitel MiCollab OS Command Injection Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-18T00:00:00+09:00",
+     "cat": "kev"
+    },
+    {
+     "title": "CVE-2026-146879: Mitel MiCollab — Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-18T00:00:00+09:00",
+     "cat": "kev"
+    },
+    {
+     "title": "CVE-2026-146868: Mitel MiCollab and MiVoice — Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-18T00:00:00+09:00",
+     "cat": "kev"
+    },
+    {
+     "title": "CVE-2026-146859: Mitel MiCollab — Mitel MiCollab OS Command Injection Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-18T00:00:00+09:00",
+     "cat": "kev"
+    },
+    {
+     "title": "CVE-2026-146857: Mitel MiCollab — Mitel MiCollab SQL Injection Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-18T00:00:00+09:00",
+     "cat": "kev"
+    },
+    {
+     "title": "CVE-2026-155117: Mitel MiCollab — Mitel MiCollab Untrusted Search Path Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-18T00:00:00+09:00",
+     "cat": "kev"
+    },
+    {
+     "title": "CVE-2026-155111: Mitel MiCollab — Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-18T00:00:00+09:00",
+     "cat": "kev"
+    },
+    {
+     "title": "CVE-2026-155112: Mitel MiCollab — Mitel MiCollab OS Command Injection Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-18T00:00:00+09:00",
+     "cat": "kev"
     },
     {
      "title": "CVE-2026-151754: Barracuda Networks Email Security Gateway (ESG) — Barracuda Email Security Gateway OS Command Injection Vulnerability",
@@ -470,181 +533,6 @@
      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
      "source": "CISA KEV",
      "dt": "2026-12-17T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "Weekly Report: Sambaに複数の脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#1",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: MongoDBに複数の脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#2",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: PaperCut NG/MFに複数の脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#3",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: Citrix NetScaler ADC、GatewayおよびSVMに複数の脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#4",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: Apache HTTP Serverに複数の脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#5",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: Unboundに複数の脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#6",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: 複数のFortinet製品に脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#7",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: Cisco Secure Email Gatewayに任意のOSコマンド実行につながる脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#8",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: 複数のAtlassian製品に脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#9",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: PowerCMSにOSコマンドインジェクションの脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#10",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: 複数のMozilla製品に脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#11",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: 複数のWatchGuard製品に脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#12",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: Google Chromeに複数の脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#13",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: 複数のIvanti製品に脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#14",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: 複数のSAP製品に脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#15",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: ManageEngine Applications Managerにリモートコマンド実行につながる脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#16",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: Shibboleth Service Providerにデジタル署名の不適切な検証の脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#17",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: F5 BIG-IP Access Policy Managerにリモートコード実行につながる脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#18",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: JPCERT/CCが「AI悪用攻撃インフラの追跡から見えた長期的対処の課題について」を公開",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#19",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: JPCERT/CCが「攻撃者によるAIリソースの悪用」を公開",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#20",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: .NET Frameworkにリモートコード実行につながる脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#21",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: 複数のアドビ製品に脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#22",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: 複数のマイクロソフト製品に脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#23",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: JPCERT/CCが「2026年に観測した攻撃グループKimsukyによる攻撃活動」を公開",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#24",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "CVE-2022-32793: Apple Multiple Products — Apple Multiple Products Out-of-Bounds Write Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-16T00:00:00+09:00",
      "cat": "kev"
     }
    ]
@@ -687,6 +575,13 @@
      "source": "GN:DoD Contracts",
      "dt": "2026-12-18T22:52:00+09:00",
      "cat": "contracts"
+    },
+    {
+     "title": "「15億円超の給食センターどうなる？」米軍基地交付金の対象外へ（山口・和木町） (2026年12月18日掲載) - ライブドアニュース",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YRnNoamRqWVdXVUFacTJ1WGRNczdZRjVvOFNHNVh3T2dkR0NaUTNHZHpOSE9SY3BQd0ZrajBaRTREWFNRdFVaRDZwWXNmbFJxR0lzOUpCelRTRjBJRWc?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-18T21:16:29+09:00",
+     "cat": "military"
     },
     {
      "title": "和木町、米軍基地交付金打ち切りなら「全事業見直し」 町長が危機感 - 中国新聞デジタル",
@@ -742,6 +637,13 @@
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tSFIybXpBY0JmejRBYy1BeURFTW8tSUNPc1FqZnl4dzZmSXFFeVM2d0NSdWJvNkRvenpBaG5aM0lJTVB1UDFlMTd3WFNMUmJKNjZtQWJueUc3WEZIUVE?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-18T19:39:01+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "「15億円超の給食センターどうなる？」米軍基地交付金の対象外へ（山口・和木町）（ＫＲＹ山口放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZa25NQ3p3M01PNXFpWFB4S2JBMjJIb29UanVBRlFkZlBQaUxwaE1nbXZNcElUZ1U3Zk9vUVNQbGNRU0dzYXVRWU9rZlZSRHA1VXlva0JUcjMySmZIMkNLMlByZmdfY3R1Y25UQUJpWGFUbTNlOEtkNDQ3Q2xYcEk?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-18T19:36:00+09:00",
      "cat": "military"
     },
     {
@@ -848,39 +750,25 @@
      "source": "GN:米軍",
      "dt": "2026-12-18T17:02:36+09:00",
      "cat": "military"
-    },
-    {
-     "title": "映画「トンネル 暗闇の中の太陽」ベトナム戦争の中、米軍の猛攻撃を受けた地下要塞の反撃 - au Webポータル",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXQTVUdEdNSFBnOG4xQlpTcEoxN1RQVmUtNnJoX1pBNXpwd3BrUlBUNXFDM0RUMEhyNXQwTGhiSFV0ZVdBNlVwa1FYMkRIZ2pVcEtmYTM2U3ZSeVd5MzlYSmFYQllubk1LN3A4V3pR?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-18T15:05:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "映画「トンネル 暗闇の中の太陽」ベトナム戦争の中、米軍の猛攻撃を受けた地下要塞の反撃 - UQライフ",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUDVhVThHOGRwcUpvd3lVbnk2azJ0VzJxcnV4eFd0N3k4SG9LcVRiZ1pRbHdXYnlKMjlVOHRJeG9iRC11dVVSa0gzekNJRTJXbFFOVGV3a2lqc2Z5RGVTRGNSdFNoQXVnRkVmaWJFSXFNODBEUnpDQVZscEVEZVRFNg?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-18T15:05:00+09:00",
-     "cat": "military"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-19T04:43:39+09:00",
+   "updated_at": "2026-12-19T05:00:00+09:00",
    "items": [
+    {
+     "title": "降灰予報（定時）",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218200031_0_VFVO53_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-19T05:00:00+09:00",
+     "cat": "jma"
+    },
     {
      "title": "震源・震度に関する情報",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261218194339_0_VXSE53_010000.xml",
      "source": "気象庁",
      "dt": "2026-12-19T04:43:39+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218170039_0_VFVO53_010000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-19T02:00:00+09:00",
      "cat": "jma"
     },
     {
@@ -957,6 +845,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WVVh2Y25pQmVPUDRxWHdLWVNmQjItWmVaVENZN25Fa0xIemhSUjBxR0MyQTB5azVsZTBZYnU5LWhMbS0ydGdkSUI4VnNiYWpWSVZucE5EOV9QMVo3V1ZqTEx6WTdCYU5xbDFlT2pqZXdyNDFyekRPbHExOEp4M2s?oc=5",
      "source": "Yahoo!ニュース",
      "dt": "2026-12-16T18:47:57+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮が弾道ミサイル発射 北西部・定州から黄海に - 北海道新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmcFRVOUk1cXUtaHY3dWxvRDFKVzNsOF9WNEx3aEl5YVpMR3ZNcHNTMk5wNjhUQzRfMmh5cm5OczQ3cC1mV0R5cm8xN2xCTndSNkpiSkdhWG5hQQ?oc=5",
+     "source": "北海道新聞デジタル",
+     "dt": "2026-12-16T18:17:12+09:00",
      "cat": "nk"
     },
     {
