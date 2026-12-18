@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-19T08:40:02.672763+09:00",
+ "generated_at": "2026-12-19T08:50:02.593001+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-19T07:38:17.823000+09:00",
+   "updated_at": "2026-12-19T08:00:13.875000+09:00",
    "items": [
+    {
+     "title": "M 5.0 - central Mid-Atlantic Ridge",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u775",
+     "source": "USGS",
+     "dt": "2026-12-19T08:00:13.875000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 5.1 - 100 km W of El Aguilar, Argentina",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76t",
@@ -207,13 +214,6 @@
      "source": "USGS",
      "dt": "2026-12-18T15:52:10.377000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-     "source": "The Hacker News",
-     "dt": "2026-12-18T15:00:54+09:00",
-     "cat": "cyber"
     }
    ]
   },
