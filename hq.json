@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T03:50:01.861037+09:00",
+ "generated_at": "2026-12-19T04:40:02.041011+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,29 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-19T02:24:56+09:00",
+   "updated_at": "2026-12-19T04:07:02+09:00",
    "items": [
+    {
+     "title": "南西<b>防衛</b> 日米態勢を強化 負担軽減へ米軍再編明記 | 沖縄タイムス＋プラス",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.okinawatimes.co.jp/articles/-/1992109&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3Wnf2mb6YFtojYh62mi6Yw",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-19T04:07:02+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "拒否力や継戦能力重視 意思決定支援にAI活用 | 沖縄タイムス＋プラス",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.okinawatimes.co.jp/articles/-/1992140&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3hy2TxFDSnywLYmhZ1lJnz",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-19T04:04:34+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "<b>防衛</b>力整備計画の要旨 - 沖縄タイムス＋プラス",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.okinawatimes.co.jp/articles/-/1992216&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw09KDZ_GH3I_GmeSgCwt2Zz",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-19T04:00:33+09:00",
+     "cat": "alert"
+    },
     {
      "title": "原潜導入を視野に、VLS搭載潜水艦3隻建造へ 新型FFMは何隻？ 安保3文書改定（高橋浩祐）",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.yahoo.co.jp/expert/articles/a90b610418a2c6a6f8ed367a5f0a2048826e7808&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw23Iti9SgarL6I1m_1eXD9r",
@@ -408,27 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aeU5uOXFCLU9zN2JXNkZVcUVOZFE3cjh2Ukh3aENBOFFRVy03c1AzRWdUUlBXaFg4MktCSm5GRmJNU2tKWUo2cWRKV2tkUnZjTDJGTHMyam5SRVRRaGhrbmlfRUJxUGtCVU80d0F3ckNIdnVReEtYSzFFUGFZeTA?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T20:09:01+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自隊員死亡の私的「訓練」事件の時系列 防衛省・自衛隊の報告や説明は - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzdXZsWl9yWGYtTWFLdjBwZjlZa0xyby1pVEVjLXc4QVBGYi0tM3NGWmhqVmxjYnFVY0Y1Sk1GQTNOMUxlTXpldUVlNm9LalB2R2pENWJaZHNSWHlic0tj?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T20:08:50+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "現役自衛官の大谷陸斗・新井比呂司容疑者は「まじめで勤務態度よかった」後輩指導も「ちゃんとしていた」 「私的訓練」20代の自衛官が暴行を受け死亡 松本駐屯地の周辺住民「すごく怖い」「普通の常識では考えられない」（FNNプライムオンライン） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Kb0lUejZZcm1lRENVcnUxcXZvblJta0tnMlBIdkk1MHBPZWJJTGJnZ2dUVU5NWmpYUk5qY3B1VmYwZmZENFBoSjFRdWpvRXZqaGxNMWJkMkd1djVycmoyUjFvR2VvZ3NraTRxd2hCNWJmaUJ4MkYwc1c5V0ZsSFk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T20:02:21+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「タトゥーが目立つ」主催者の元自衛官 「私的訓練」暴行の動画押収 昼夜問わず「訓練の中で暴行」5人全員が供述 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPY1lWQ2xkOU5DLURZTGdPc2VXQ2d6RllpVUhtX0k3aHlaTmVpRkFiY3R5RFpKbkdFdkhvVDJMRGJucDhzSU1INWhHTG84eGFJSVp6aFhpLUZqZDdOX1padXJLUXNhQVBYWEwwTkkzbmlCSUhpdGRDOGphQmhCVUk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T20:02:20+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-19T01:10:00+09:00",
+   "updated_at": "2026-12-19T03:59:00+09:00",
    "items": [
+    {
+     "title": "南西防衛 日米態勢を強化 負担軽減へ米軍再編明記 - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLck1fUVdMa3dNWEFzV2JiUjZzb016d1g4eVk0QmhBY3ExVF8wNEhNRVBtSmlITXYtT3didjVCYnMxTGR1Y0NHMGt2N2NvbzBRQWVUUWRiQ1pIQ0JMWUE?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T03:59:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "RTX awards subcontract to GM for Tomahawk missile components - Defense News",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaEVqWVhDV2tadUZma1l4TFhPc1Rpd0cyTnhSRXl4OHloTGlWWGhfczd6RjlpallsdC1vUmYwVWk3VDJ0VFhWalRkTWtTOGdsNXdGdkduc1JJNVppNnlkdEt5aHJqNWlzd0V0cGhOdG1tU1BqdUZWWUdIUjRjbUhraWtETGExZkg2SWUweFRLa2p4b3IzcUlfd3FRN2ZzM1VCZ00zVElKckd6aXNONTYwOV91SlBLVC1wRk1n?oc=5",
@@ -665,6 +672,13 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQWljZXY0Q1B0TXJkSUtBaEItWlJlQV9nQjV0Um4xRTJtLUVqUFJGU3FKeHk1UmZzNkVFbWlScGQ2Qjh2UDZpeGRCaFpfcUo4QlN3aXZOREYxNU12dE9uY2Vlb09IbHlteG5icDZuNXZyLVByYjRtSElCcXI0Q2tjMHJmTEtaSWFKZ09YMG5B?oc=5",
      "source": "GN:DoD Contracts",
      "dt": "2026-12-19T01:07:38+09:00",
+     "cat": "contracts"
+    },
+    {
+     "title": "U.S. Navy Awards $1.2 Billion Deal for Four McClung-Class Landing Ships for U.S. Marines - Army Recognition",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORVVscWdpbGJKZlpkX2o1VHhicUhGcVNrOEMxVTJqWGNIekIybFdZamtYY1Vvakt2NzQ4VWp0cXdNQ0FNNVAxREJWdE8wTElUVWZjQjI3eXNGX3VvQm9zaWlHd24wVkxMUDROdWwxcFdNdC1VSEJHaGl1RnVZcWtfTWg1UEQ1QmVtTVpobXNLb01Qa2V1VDFsVFhXOTdDOS04VjJ5RjllX3plc25rX2N1X1hBUW90dGRaZVFxLXlqbGpZc19Pdi1ROTdWaEJuU0xzNGx3?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-19T00:31:36+09:00",
      "cat": "contracts"
     },
     {
@@ -847,20 +861,6 @@
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUDVhVThHOGRwcUpvd3lVbnk2azJ0VzJxcnV4eFd0N3k4SG9LcVRiZ1pRbHdXYnlKMjlVOHRJeG9iRC11dVVSa0gzekNJRTJXbFFOVGV3a2lqc2Z5RGVTRGNSdFNoQXVnRkVmaWJFSXFNODBEUnpDQVZscEVEZVRFNg?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-18T15:05:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "映画「トンネル 暗闇の中の太陽」ベトナム戦争の中、米軍の猛攻撃を受けた地下要塞の反撃 - ｄメニューニュース",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX29PWHprRzQxV1QtSHVKUWJjTGVpUzlvcE1pcDFwd1ZKSXBSV0ZWaXhuUmFwRkpQaUpJLUFfVHpxVGJRZTE1dVoxZ3FXeTEwMkhOLUxrbWpWYVc3QjN4bzZPMXhxVmxreEZwaE9PbTNoYUJsTG95UEJ0S2k1N2NxT09IMTV4UHR3T1Nwd2NpZl9UNS1kRGNSWUZMSVl5X2ViMDZqeXRndUotR3o0NlN1RTN6aVJjTlc4MlEzZDBWSGpzb1YyQ0V1bGx0bnk5QlFIOTBma3dPVzB0OGxVTFBCY242ZVRpQdIBlgFBVV95cUxQaU1NaUlpbTUzek1rSjFfWHlKanlyYk1jS00zd005QnZMYTltZXBuNS1UNHVkTjliTmtqeDMxaF84ZnozN2JhUTZ1NV84QXV0UmQtRGN3WDlINVE3SUZkbnRVSk0yRFU5bHNhcEg3c2NhT2ZtdDJreVQ2MFpadmIzaUQ3eXBkS1lJUmF5aEVEU1QtMDRKaFE?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-18T15:05:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "防衛省調査を疑問視、市民団体が住民説明会を要請 米軍岩国基地周辺の騒音問題で - 産経ニュース",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0ycVR5ZkpFeUNEdy0yblZSaHQ3amdVQ25VazNVcEYzLUtvWVhVR3pXdExJNzNuVDA3VnkwQ29XUWhTaUlnc25ZU3VlT1l6QWVteWRENTJGSnQ3Z1ZSTnNod3haN1pEZzBvcmZxVzZ5OHp2OFBMX1E?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-18T14:48:35+09:00",
      "cat": "military"
     }
    ]
