@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-19T05:10:01.969136+09:00",
+ "generated_at": "2026-12-19T05:20:02.682808+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-19T03:03:22.303000+09:00",
+   "updated_at": "2026-12-19T04:42:55.555000+09:00",
    "items": [
+    {
+     "title": "M 5.5 - central Mid-Atlantic Ridge",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75e",
+     "source": "USGS",
+     "dt": "2026-12-19T04:42:55.555000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 4.5 - 123 km WSW of Gorontalo, Indonesia",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u74t",
@@ -207,13 +214,6 @@
      "source": "BBC World",
      "dt": "2026-12-18T11:02:10+09:00",
      "cat": "incident"
-    },
-    {
-     "title": "M 4.5 - 277 km SSW of Ambon, Indonesia",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6xp",
-     "source": "USGS",
-     "dt": "2026-12-18T10:40:56.707000+09:00",
-     "cat": "quake"
     }
    ]
   },
