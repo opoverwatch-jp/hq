@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T01:20:02.366790+09:00",
+ "generated_at": "2026-12-19T01:40:02.287398+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,43 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-18T22:48:51+09:00",
+   "updated_at": "2026-12-19T00:20:53+09:00",
    "items": [
+    {
+     "title": "安保関連3文書改定、無人戦闘機を80機導入して有人戦闘機を30機削減",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://grandfleet.info/japan-related/revision-of-three-security-related-documents-80-unmanned-combat-aircraft-to-be-acquired-30-manned-combat-aircraft-to-be-cut/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2OCrgc4r84gy6_OTe6Uwg2",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-19T00:20:53+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "「<b>防衛</b>産業への新規参入と法務・契約実務」と題して、創・佐藤法律事務所 赤坂 ... - 調布経済新聞",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://chofu.keizai.biz/release/705424/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0E8zgzQ2xYAYEBWdUiDqh_",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-18T23:52:16+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "安保３文書を閣議決定、原潜導入「２７年度中に結論」・「新しい戦い方」対応・非核三原則 ...",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.livedoor.com/article/detail/33098060/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0mXz-QvbfImj_ffFxHkp8Z",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-18T23:46:24+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "<b>防衛</b>技術のAnduril Industries、AEyeと5年間のセンサー供給契約 - AT PARTNERS",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.atpartners.co.jp/news/2026-12-16-article-3b08854907&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw217FFTfHkwBE_EaergQyLU",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-18T23:38:36+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "安保3文書を閣議決定、<b>防衛</b>費は5年で約66兆3000億円 原子力潜水艦は2027年度中に結論",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://mediadogs.jp/2026/12/18/japan-security-documents-cabinet-approval/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw05u-u-7bE43ifqc0014v3Z",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-18T22:59:21+09:00",
+     "cat": "alert"
+    },
     {
      "title": "【速報】北海道東方沖の地震で防衛省・自衛隊が情報収集開始 - TBS NEWS DIG",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qcjQxV3JZOWlYMVZ4LV9PSGFCZmhvd2w3QlBzR1FSNzl1OFdiM0ttMkdLRl8ydzU1ekFTSHljVWQzaVdtMGNsVHZWMlVEYkxYdEl3aE5UOA?oc=5",
@@ -243,6 +278,20 @@
      "cat": "gov"
     },
     {
+     "title": "予算増額の恩恵に期待、再参入否定も 安保3文書改定 中部の製造事業者",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://biz.chunichi.co.jp/news/article/10/135320/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw18dzsbL4ubpHb4Nt15ivJd",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-18T21:38:33+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "安保3文書を改定、<b>防衛</b>費5年で66兆円 非核三原則「例外」見送り（朝日新聞）",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/article/asahi/nation/ASVDL23LHVDLUTFK00PM&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3Zk3rZbiXKYvn2ZDR6N72o",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-18T21:32:53+09:00",
+     "cat": "alert"
+    },
+    {
      "title": "「しっかりと膿を出して、いい自衛隊を作ってもらいたい」自衛隊OBが苦言...長野“私的訓練”死亡事件で3等陸尉の遺体にやけどのような痕 数日間連続で暴行か（静岡放送（SBS）） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ray1Qc1EwRENWQWVBM2JHZFN1MnhSMW9mcVV5UWtsX2RzTkVDSkpRckF6NG1GQzFrdVpQVHN2TDBtOEdXcmlxRVR2RDNOVkhMTVNlcDRPeVBWcFJCaHFYZTBKNHN5S01iZkFQT2NVYzlkbTI4YW9pNThPUVJFS3c?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -254,6 +303,13 @@
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTY2RvYnhDMk5tZUFHUmpURmNQckx2WlY3VmNtSHJ5OHI1QmxOdlh4RVV0OW5tUHUzamRIemR3MzNYeVdSXzkzcEdkWlREWHJ4SkhZLUdiTnQ3MVo2ZFZyQ3JQRzk?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T21:04:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【陸自の3等男性陸尉死亡】「私的訓練」に”東千歳駐屯地の隊員”も参加→骨折の大けが…現役自衛官ら5人逮捕→警察は陸尉の暴行と死亡の因果関係を捜査―傷害致死容疑も視野〈北海道千歳市〉 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rc2JjaWlPRWkwdlV1VkNCSlcwSldRT2gxMFhkV09GUWloTVM3OU8tWTdXMkpTdkNxemR2RF9KM2w4SjlNb0VTU1lCb2xWSVg1VFZ3dnctX1U3NDViTVBtRDEyWl9pdFZ2T0pYdFl3elN6eEtTVzNYcVhoS09FclE?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T21:00:01+09:00",
      "cat": "gov"
     },
     {
@@ -373,62 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DRXlUdUVtZWs1RW1rMzlRVEswLU0wVEg3bmczVUxEN0xjRHExUU81N1l1akVqelZOZFh6SlZFVG52d0hra1dhTWdJTXZwdHh6aDA3dkR5dmI3Z0dNMG92RG9fVldTODRPNDRCZkFsdUxpUHUxTDRjelFPQlpHNzg?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T19:15:01+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「クズ、自衛隊なんてやめちまえ」 後輩に暴行・暴言…隊員3人を懲戒 発覚から6年後の処分 陸上自衛隊北千歳駐屯地 北海道 - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWnJGUDl0Sk9SRmE5SUVrRUotdTItX2JOVkViZ2YyRElWdmF6VlFhRHBtTzRMMUNaZkJRUld0XzAzaWFrZ1VqQkVIS2tYanZMd0g2Y0UtMjZwQ0ZCT3Z1WlpiSUFVOGFTWGJ4cVNKclNnUmpURVhRUEhJNVNxa1dTbklYUGlsN2s?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T19:15:01+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自隊員死亡 「私的な訓練」容疑者主催とする過去の動画入手 - NHKニュース",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SYnFQTjBFWlZ5eFFrTmdJVDUxaUxVU2V5ZEdPemhOYzFGUkZNMUdsc3NnNndZdzl3akVKODFKakZ1ek1vZEVYSUhySlpiUkRXLThOUHhna3ZuYXd2cFlF?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T19:12:54+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊員が「私的訓練」で死亡 陸上自衛隊第１３旅団の新旅団長 勤務時間外の活動についても必要に応じて把握 広島 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JSHllaHVVSlRzMC0zcFhTbm0yamNhMXRiZGdXME9SaHJmdWo2RmpPeEc1d1VGSUZWaFVDdXBNcTFqcmtvaV9MWFFTMHUycXhyb1o2RkdfRUdNU25TUkMwTjlOVDRodk5PR2w1SkMtSUdJcG9hOVF4dE5CTExld1U?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T19:10:01+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "防衛省の対応を評価する段階でないと首相 - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDR3UzbFVHNGp5Y2FJSDZjRnBjcWtfRE5tWFVnOVR3U08zT1pPYjk4cS1mNjNTM2s2d0dHcTZyLWM5RmJycW1BWVJZYzVZVTNqZDZoVXpJTFZpRTllQXc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T19:09:41+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【速報】防衛省の対応を評価する段階でないと首相 - 47NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Vd19JUG9LYVRaZTFqMUZ6elp1SGV0OU5iR1Zia0dEbVlJazMxbGZhSmhCbDBzenZCX2VJWVdzV01XV1JaYzVWVE9jVQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T19:09:41+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "防衛省の対応を評価する段階でないと首相 - 京都新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB5a2tpZ3hVcWxqZUxQOTNMQ1dFMEhkVE9zZk1TSk9BTkltQTlPN2tFbFJqeXc3VUZVaWFfczIzUTJsczl3T2xia3JzSjVzTVhoMkNlY01sZFA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T19:09:41+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "大規模災害時の支援に備え 航空自衛隊が宮崎空港でKC-46A輸送機の飛来訓練を実施 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vTWlVLVlqU1JsNWVwSFhwQ21xMHRYRFRmeW15d0xhNmVkc19CUDZIYUozQ0phcUREQ1E1TFRmcktiZTRKaGs5YWNmNVNGSVlzQjhsMWVBNVpDWmtnMDhqU19OX1FVc2VMNFRPQThTdjRGV2YwTE9IMVZJR21rV28?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T19:07:02+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「防衛の基盤を揺るがしかねない」陸自“私的訓練”で隊員死亡 事件後の小泉防衛大臣への報告はメール「『メールでいいや』となっていたら問題」青山和弘氏指摘 - ktv.jp",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91c0wzX1U4TnVvZWVNYUpZMVRzMFFCSVhsYUZ3SjRZbFJPeGNyWWNmck5jN01KblFpYTRpb2VRSXhJYWRWaDF0UEtoTmNYakNXbVVjTg?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T19:02:00+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-18T21:03:30+09:00",
+   "updated_at": "2026-12-18T22:52:00+09:00",
    "items": [
+    {
+     "title": "RTX awards subcontract to GM for Tomahawk missile components - Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRVRPT09jaWxLX2dpT241LUxzN21uWXdBNzhfR2VNcjh3cS1jZXlUcG55OFZ6bUY5TmM5cnh4dDRkZGF6WDVDbWVQTEVEdlVuTl85alRDQkt6eUdtTURnZm9YTFJ4SFJ0d1dlZ01KemIxb3diZ0FQcndwTmNkODhXcllGLUNVSVRhc2N3XzBLWUlfMXMta0lMaVM1c1pXLWV6T1hRODlZWndwODBZVGU4UUZ0UGJrWnFnVXhR?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-18T22:52:00+09:00",
+     "cat": "contracts"
+    },
     {
      "title": "和木町、米軍基地交付金打ち切りなら「全事業見直し」 町長が危機感 - 中国新聞デジタル",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WQk45ck5nVkR1R05LTXlzVWoxYUxvTjcwbk8zSHEwMzgxUk1nYWFZS3RmQXB1MWVSa3BfRjMxdXVIQ2hXbXRhWlEyMlV3MU1xZ283djBFNVJGdw?oc=5",
@@ -855,13 +862,6 @@
      "source": "GN:米軍",
      "dt": "2026-12-18T08:10:49+09:00",
      "cat": "military"
-    },
-    {
-     "title": "Pentagon Awards Dzyne a $500 Million Counter-Drone Contract and Raytheon a One-Bid PATRIOT Award - Howl.Link",
-     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5UYjdqR0dxLWlFUHpneVRJLTFOTXBOeFU4anE3RVJjQWJnOXlFa0lCbVVUSzNDRV8yQXZ3?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-18T08:06:19+09:00",
-     "cat": "contracts"
     }
    ]
   },
