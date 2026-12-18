@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-19T05:20:02.682808+09:00",
+ "generated_at": "2026-12-19T05:30:03.278408+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-19T04:42:55.555000+09:00",
+   "updated_at": "2026-12-19T05:13:53+09:00",
    "items": [
+    {
+     "title": "Germany, RTX’s Raytheon ink $1.9 billion deal for Patriot fire units",
+     "link": "https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units/",
+     "source": "Defense News",
+     "dt": "2026-12-19T05:13:53+09:00",
+     "cat": "defense"
+    },
     {
      "title": "M 5.5 - central Mid-Atlantic Ridge",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75e",
@@ -207,13 +214,6 @@
      "source": "USGS",
      "dt": "2026-12-18T12:11:21.365000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-     "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "dt": "2026-12-18T11:02:10+09:00",
-     "cat": "incident"
     }
    ]
   },
