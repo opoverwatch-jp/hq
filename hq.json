@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T23:00:03.079711+09:00",
+ "generated_at": "2026-12-18T23:10:02.238503+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-18T21:25:25+09:00",
+   "updated_at": "2026-12-18T22:48:51+09:00",
    "items": [
+    {
+     "title": "【速報】北海道東方沖の地震で防衛省・自衛隊が情報収集開始 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qcjQxV3JZOWlYMVZ4LV9PSGFCZmhvd2w3QlBzR1FSNzl1OFdiM0ttMkdLRl8ydzU1ekFTSHljVWQzaVdtMGNsVHZWMlVEYkxYdEl3aE5UOA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T22:48:51+09:00",
+     "cat": "gov"
+    },
     {
      "title": "「しっかりと膿を出して、いい自衛隊を作ってもらいたい」自衛隊OBが苦言...長野“私的訓練”死亡事件で3等陸尉の遺体にやけどのような痕 数日間連続で暴行か（静岡放送（SBS）） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ray1Qc1EwRENWQWVBM2JHZFN1MnhSMW9mcVV5UWtsX2RzTkVDSkpRckF6NG1GQzFrdVpQVHN2TDBtOEdXcmlxRVR2RDNOVkhMTVNlcDRPeVBWcFJCaHFYZTBKNHN5S01iZkFQT2NVYzlkbTI4YW9pNThPUVJFS3c?oc=5",
@@ -420,13 +427,6 @@
     {
      "title": "事件の“私的訓練”は「犯罪そのもの」元陸上自衛隊陸将の男性が訓練について語る 隊員守るため自衛隊組織の変化が必要【長野】（テレビ信州） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pS2hnbDRKXzBwUnMtdzZweElvVmtsZ1JzclBXR0RaSDl1ck9EazhuZ2drS0M3SEdfQzVEN19PTXlZanFOWEZZZkxEcWlEeUpfQ1FBRUgtTi1XOFdXcjZBTVJzd0pRNlRKTzUwdmp3djZuMDVyZVJGaTh6SVprZFk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T18:28:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "事件の“私的訓練”は「犯罪そのもの」元陸上自衛隊陸将の男性が訓練について語る 隊員守るため自衛隊組織の変化が必要【長野】（2026年12月18日掲載） - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYktWM1A1Z2xLazhSX3lTVGxyT1Y4TVdJQXhicDgyVWhGbHpYOWt0UHR0V0FxZjQ1Zk1DajlLeXNNTUNrdDFmZk5Ia1dSaG1mMFJ1akpfbFpIQm9wN2RJWmxRUVdKbVBLNG84T3RONklSVlNqZHBjQTFZaDBoeFM1alg3MXYxMlU?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T18:28:00+09:00",
      "cat": "gov"
@@ -846,8 +846,15 @@
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-18T22:37:18+09:00",
+   "updated_at": "2026-12-18T23:00:00+09:00",
    "items": [
+    {
+     "title": "降灰予報（定時）",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218140035_0_VFVO53_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-18T23:00:00+09:00",
+     "cat": "jma"
+    },
     {
      "title": "震源・震度に関する情報",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261218133718_0_VXSE53_010000.xml",
@@ -895,13 +902,6 @@
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261218125827_0_VXSE52_010000.xml",
      "source": "気象庁",
      "dt": "2026-12-18T21:58:27+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218110031_0_VFVO53_010000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-18T20:00:00+09:00",
      "cat": "jma"
     },
     {
