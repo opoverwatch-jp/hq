@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T02:00:03.214904+09:00",
+ "generated_at": "2026-12-19T02:10:02.494552+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-19T00:20:53+09:00",
+   "updated_at": "2026-12-19T01:39:48+09:00",
    "items": [
+    {
+     "title": "海自護衛艦8隻減・VLS潜水艦1隻新造、空自戦闘機30機減・無人機増 - Yahoo!ニュース",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.yahoo.co.jp/expert/articles/e936e212e72b7093ca3b4a874390d239c042118b&ct=ga&cd=CAIyHjFlY2RkOGY3YmFhYTc4NzE6Y28uanA6amE6SlA6Ug&usg=AOvVaw0Gxx7kcLcDvEL4pWdtAzDY",
+     "source": "GA:高速滑空弾/研究",
+     "dt": "2026-12-19T01:39:48+09:00",
+     "cat": "alert"
+    },
     {
      "title": "安保関連3文書改定、無人戦闘機を80機導入して有人戦闘機を30機削減",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://grandfleet.info/japan-related/revision-of-three-security-related-documents-80-unmanned-combat-aircraft-to-be-acquired-30-manned-combat-aircraft-to-be-cut/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2OCrgc4r84gy6_OTe6Uwg2",
@@ -264,6 +271,13 @@
      "cat": "gov"
     },
     {
+     "title": "防衛力整備計画の要旨：山陽新聞デジタル｜さんデジ",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.sanyonews.jp/article/2040588&ct=ga&cd=CAIyHjFlY2RkOGY3YmFhYTc4NzE6Y28uanA6amE6SlA6Ug&usg=AOvVaw1SvaSH6hr5lRFltFMh5vFx",
+     "source": "GA:高速滑空弾/研究",
+     "dt": "2026-12-18T22:43:53+09:00",
+     "cat": "alert"
+    },
+    {
      "title": "「国家安全保障戦略」・「国家防衛戦略」・「防衛力整備計画」（令和８年１２月１８日閣議決定） - 防衛省",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52MFI5N0VtdENUWWN5STg0VU84UGVtZ3ZpUXhJdlJLeGYzNnlCWE5iOHNPNjhmSmpuZG5FYURxUlFzbzhqbXBQM0o4dEZidWRvMDJhV01mZGVZRWRYV1lyZDdXdzN4SVNYNVE?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -272,7 +286,7 @@
     },
     {
      "title": "陸上自衛隊の訓練公開を中止・新発田駐屯地 私的「訓練」隊員死亡事件受け（新潟日報） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQal9FaXVqM2tUdnZnbVFsd0l0YUY5Q3pCcURrbTAzTUNGbS1Zc3d1WFdVYnlURkxiR3pGOXF2RVBMTFdXS0k3RmpBWDdMNmg2bkFvNHlvZS02Y3h0ZmZGQWc4TUNKUVVadjZabkc1b1pEZXNUb0dtQWRJSndubmlDYkFWQjEyaElfTzAxV1ZB?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SRzJVZWkybmdadEs0MDJpVkIyTjVjQXFKUmt5R1hOTEJGUWxXdEI3bXBhRHplNjF2VWctT3NENHpYem4yV1ZFOTRNVl9zWFhYbGNvSEtISDFCUU9NWFBYU2pvaHAxYy1jVjQ4enJkcTg1QXBTaUF6S1Ztc1RaMnc?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T22:00:30+09:00",
      "cat": "gov"
@@ -376,6 +390,20 @@
      "cat": "gov"
     },
     {
+     "title": "現役自衛官の大谷陸斗・新井比呂司容疑者は「まじめで勤務態度よかった」後輩指導も「ちゃんとしていた」 「私的訓練」20代の自衛官が暴行を受け死亡 松本駐屯地の周辺住民「すごく怖い」「普通の常識では考えられない」（FNNプライムオンライン） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Kb0lUejZZcm1lRENVcnUxcXZvblJta0tnMlBIdkk1MHBPZWJJTGJnZ2dUVU5NWmpYUk5qY3B1VmYwZmZENFBoSjFRdWpvRXZqaGxNMWJkMkd1djVycmoyUjFvR2VvZ3NraTRxd2hCNWJmaUJ4MkYwc1c5V0ZsSFk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T20:02:21+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「タトゥーが目立つ」主催者の元自衛官 「私的訓練」暴行の動画押収 昼夜問わず「訓練の中で暴行」5人全員が供述 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPY1lWQ2xkOU5DLURZTGdPc2VXQ2d6RllpVUhtX0k3aHlaTmVpRkFiY3R5RFpKbkdFdkhvVDJMRGJucDhzSU1INWhHTG84eGFJSVp6aFhpLUZqZDdOX1padXJLUXNhQVBYWEwwTkkzbmlCSUhpdGRDOGphQmhCVUk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T20:02:20+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "陸上自衛隊の新発田駐屯地、訓練公開を中止 私的訓練の隊員死亡事件受け - 47NEWS",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBrNlNYUklmVG1CTEdUTWhQTnZaQ1JHWTkzQ2xoQzAwS1JqaTNrVVZKTHVISHEwZE9MVUtDaU1NaWFOUmNmS3o5bDlrNA?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -401,34 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORS13c0hzTVU3YUdLUXpUYlJWSGlUNVpaOURTRzBsalR1LXowc1JxSl9qOENjc3k4SVdob1AwYklocW1XVDYwUF9DLTJ2d28wR1pNSHRXQnRyLXdia1pheXJzNXVmd0lBbzYwLU5KbjF5bDlTM2pYeExxWnNObmluNUlVM01lUjF6YVluOTBB?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T19:40:45+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【自衛隊員死亡事件】傷害容疑で5人逮捕も「殺人罪での起訴は難しい」弁護士が指摘する“捜査の壁”（女性自身） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kOEtXU0MzQTVOSmE3VENpT3lUZm9Wc2poUUdLdXhRU2hFNjZIVDBFLXpWOWlxeHBuVVVWeFk3NVF1NU5GRXVWcHpMREhvdVZ5MDMzeS11dDBMRDF2Z1RJRG1kTWh0RHZRQ1hFNW45bURjZW9FSk5NSlk2T2dJcUE?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T19:40:45+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸上自衛隊の新発田駐屯地、訓練公開を中止 私的訓練の隊員死亡事件受け - 新潟日報",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HcXhQWmNNejRiSUJSUWxOZi03eVRfNlRmWkJKVmFHOHhMLXE1WkVaTTFkSXhJSzhjX0dZbC1wUXE1NzI0amFRVjhhUE9uMEtTbXRxT2tucmdnWmY3d0E?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T19:40:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「私的訓練」で隊員死亡 逮捕の5人が交代で暴行か、動画撮影も 指導役の1人「地方で格闘訓練やっていた」と周囲に言及 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xRk9TYzUxVm5rbEdvNE5BQnZXYkN4U0stTktwSkMwT0xaMEtIWG4tSk1vS3Uycm9CbDI5djZISzBEdUt4Q0pEdDMyLVFxM0hrTXViRVhjUWk1U2hQek11bGRkVUJTM2I2dVZXMTlnNXQ4LVRlb1cyWlV6STFJLWc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T19:39:28+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「クズ、自衛隊なんてやめちまえ」 後輩に暴行・暴言…隊員3人を懲戒 発覚から6年後の処分 陸上自衛隊北千歳駐屯地 北海道 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DRXlUdUVtZWs1RW1rMzlRVEswLU0wVEg3bmczVUxEN0xjRHExUU81N1l1akVqelZOZFh6SlZFVG52d0hra1dhTWdJTXZwdHh6aDA3dkR5dmI3Z0dNMG92RG9fVldTODRPNDRCZkFsdUxpUHUxTDRjelFPQlpHNzg?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T19:15:01+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-18T22:52:00+09:00",
+   "updated_at": "2026-12-19T01:10:00+09:00",
    "items": [
+    {
+     "title": "RTX awards subcontract to GM for Tomahawk missile components - Defense News",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaEVqWVhDV2tadUZma1l4TFhPc1Rpd0cyTnhSRXl4OHloTGlWWGhfczd6RjlpallsdC1vUmYwVWk3VDJ0VFhWalRkTWtTOGdsNXdGdkduc1JJNVppNnlkdEt5aHJqNWlzd0V0cGhOdG1tU1BqdUZWWUdIUjRjbUhraWtETGExZkg2SWUweFRLa2p4b3IzcUlfd3FRN2ZzM1VCZ00zVElKckd6aXNONTYwOV91SlBLVC1wRk1n?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-19T01:10:00+09:00",
+     "cat": "contracts"
+    },
     {
      "title": "RTX awards subcontract to GM for Tomahawk missile components - Reuters",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRVRPT09jaWxLX2dpT241LUxzN21uWXdBNzhfR2VNcjh3cS1jZXlUcG55OFZ6bUY5TmM5cnh4dDRkZGF6WDVDbWVQTEVEdlVuTl85alRDQkt6eUdtTURnZm9YTFJ4SFJ0d1dlZ01KemIxb3diZ0FQcndwTmNkODhXcllGLUNVSVRhc2N3XzBLWUlfMXMta0lMaVM1c1pXLWV6T1hRODlZWndwODBZVGU4UUZ0UGJrWnFnVXhR?oc=5",
@@ -694,6 +701,13 @@
      "source": "GN:米軍",
      "dt": "2026-12-18T20:26:59+09:00",
      "cat": "military"
+    },
+    {
+     "title": "US Army Hires Raytheon for Qatar Patriot Depot Work and Training - The Defense Post",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBhaVREekYxbjFxQ3haQ2pFNVZmbXRHVVcyem9iNGdOdnhCVm11TGJ6RzdDX0gxVF83VGoxYXg2VUxlVEJFXzF2Zm5XLVE4YU0yeGdVSUtsTzBoRWU5bXA2WXBsTG1xZEdsT01leWYyUUhjNVZuOU9Sdg?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-18T20:04:41+09:00",
+     "cat": "contracts"
     },
     {
      "title": "AMERICAN RAG CIE × 熊谷隆志｜米軍名作ウエアを再構築した2型を数量限定発売 - Dtimes",
@@ -848,27 +862,20 @@
      "source": "GN:米軍",
      "dt": "2026-12-18T14:14:00+09:00",
      "cat": "military"
-    },
-    {
-     "title": "降下訓練に抗議 北谷町議会可決 米兵酒気帯び運転も - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZN0ZadlhiN0lsWHpOY0MzbTZkdURnanUxNVlUNWh4WG94anZ1N1JtX2JJMHZiOVpDZ1NtdXpGNFRoUkxVTi1CQ3dDOHQyOHNhcnJqV1FMS3U0NDhOcFE?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-18T09:48:04+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍、キューバでの軍事作戦の可能性に備え計画策定－CNN - Bloomberg.com",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVGJ1ZUs3UzZoV3RIMkxVNVhJRmhYeUd6STBvbG5vOWs4UmtVWWp3RXE2WnE2bDlzS0pNR1lNVHIwTDc2eVVXZVNrc3JncDF2dUdTTzhVdG9rNHgwLXVXNE1SYlE0d3NDTnhaNEtXYVVJd3RtYVlGMjZCYzFYdXZwMGU5VmdpYzFxN3ZWSEF3?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-18T08:10:49+09:00",
-     "cat": "military"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-19T01:53:00+09:00",
+   "updated_at": "2026-12-19T02:00:00+09:00",
    "items": [
+    {
+     "title": "降灰予報（定時）",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218170039_0_VFVO53_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-19T02:00:00+09:00",
+     "cat": "jma"
+    },
     {
      "title": "震源・震度に関する情報",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261218165301_0_VXSE53_270000.xml",
@@ -888,13 +895,6 @@
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261218151518_0_VYSE60_010000.xml",
      "source": "気象庁",
      "dt": "2026-12-19T00:15:17+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218140035_0_VFVO53_010000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-18T23:00:00+09:00",
      "cat": "jma"
     },
     {
