@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-18T16:10:02.187368+09:00",
+ "generated_at": "2026-12-18T16:20:01.778899+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-18T15:00:54+09:00",
+   "updated_at": "2026-12-18T15:52:10.377000+09:00",
    "items": [
+    {
+     "title": "M 4.6 - south of the Fiji Islands",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yw",
+     "source": "USGS",
+     "dt": "2026-12-18T15:52:10.377000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
@@ -206,13 +213,6 @@
      "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
      "source": "The Hacker News",
      "dt": "2026-12-17T21:57:41+09:00",
-     "cat": "cyber"
-    },
-    {
-     "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-     "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-     "source": "The Hacker News",
-     "dt": "2026-12-17T21:40:00+09:00",
      "cat": "cyber"
     }
    ]
