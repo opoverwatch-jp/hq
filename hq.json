@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T19:10:01.981557+09:00",
+ "generated_at": "2026-12-18T19:40:01.983839+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,50 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-18T18:44:26+09:00",
+   "updated_at": "2026-12-18T19:15:01+09:00",
    "items": [
+    {
+     "title": "「クズ、自衛隊なんてやめちまえ」 後輩に暴行・暴言…隊員3人を懲戒 発覚から6年後の処分 陸上自衛隊北千歳駐屯地 北海道 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DRXlUdUVtZWs1RW1rMzlRVEswLU0wVEg3bmczVUxEN0xjRHExUU81N1l1akVqelZOZFh6SlZFVG52d0hra1dhTWdJTXZwdHh6aDA3dkR5dmI3Z0dNMG92RG9fVldTODRPNDRCZkFsdUxpUHUxTDRjelFPQlpHNzg?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T19:15:01+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "防衛省の対応を評価する段階でないと首相 - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDR3UzbFVHNGp5Y2FJSDZjRnBjcWtfRE5tWFVnOVR3U08zT1pPYjk4cS1mNjNTM2s2d0dHcTZyLWM5RmJycW1BWVJZYzVZVTNqZDZoVXpJTFZpRTllQXc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T19:09:41+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【速報】防衛省の対応を評価する段階でないと首相 - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Vd19JUG9LYVRaZTFqMUZ6elp1SGV0OU5iR1Zia0dEbVlJazMxbGZhSmhCbDBzenZCX2VJWVdzV01XV1JaYzVWVE9jVQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T19:09:41+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "防衛省の対応を評価する段階でないと首相 - 京都新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB5a2tpZ3hVcWxqZUxQOTNMQ1dFMEhkVE9zZk1TSk9BTkltQTlPN2tFbFJqeXc3VUZVaWFfczIzUTJsczl3T2xia3JzSjVzTVhoMkNlY01sZFA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T19:09:41+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「防衛の基盤を揺るがしかねない」陸自“私的訓練”で隊員死亡 事件後の小泉防衛大臣への報告はメール「『メールでいいや』となっていたら問題」青山和弘氏指摘 - ktv.jp",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91c0wzX1U4TnVvZWVNYUpZMVRzMFFCSVhsYUZ3SjRZbFJPeGNyWWNmck5jN01KblFpYTRpb2VRSXhJYWRWaDF0UEtoTmNYakNXbVVjTg?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T19:02:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【速報】陸上自衛隊、訓練中に先輩隊員へ暴行 全治2週間のけが 2等陸曹(40)を停職3カ月 陸自東千歳駐屯地 - HTB 北海道テレビ",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxaXN1TDRCcHFHSjE4ZnYzMXZ6MG82akRCR3BYM1l4ZFVWZWR1b2lKa3NEZ2tmSkZYU1IwYTB5SnNPRXhOZm5uTmJybExOV2NMM3AyV09tRFUzZw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T18:48:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "統幕議長「超法規」発言 １９７８年７月２…：防衛省・自衛隊の不祥事 写真特集：時事ドットコム - 時事ドットコム",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MM0wyYXBtd1BuNWs2VkVOblEybllTNER0Ykc1Z3pVUHFJN1ZqcHh0bmtaNG0zYlZzT1BLSmdfQ2ptaFFfVXQxdzFJNGdBUkZJd25ZV01FdHNKcUdtLXBacnBHMmw0SExjT1VjMw?oc=5",
@@ -341,6 +383,13 @@
      "cat": "gov"
     },
     {
+     "title": "「私的訓練」で陸自隊員死亡 交代しながら昼夜問わず暴行か 警察が動画押収 「主催者」と現役自衛官の計5人を送検 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YQ3BpdWxwNzQ4VEhpaWc1eXY1NUs1WjZRa2dzblVSLU1XYW5MSldRM2sxRUotRjQ2X2swS3BRcG1NU0xJdzdSQ0JEdlBtZGxneHRRMmQxMFBXN2MwNzd4SUNLeEcwZ3ZBUXhTaUZ6SlJIcGhJUnV3aUFiY3dhNlE?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-18T16:05:30+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "陸自OB阿部亮容疑者が「青森に同行」か 病院が“異状死”と連絡 警察が駆けつけると、そこには阿部容疑者の姿 「私的訓練」死亡した自衛官への傷害容疑で逮捕 容疑者5人の身柄を送検（FNNプライムオンライン） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZRFJNT2c5Z1hLZTRfOE4zeGd4SjlidFNNejVFdE53NVZVUzdhREpLSWtMVGtsbGh1eHJqc3g4cV9oYzB1TC1lWlMtVG85WUQ3ZmNmNF9Tbm55QnQ1a0tWaF9Ca09HSTQ0cjVLTDNXdFUycDdneFgxQzcxLXJIajQ?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -380,55 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTdTVhM01Ya1cwZ1l2cTctQWZwWlZaZ005UkNLX3c3cmJwUVpHQllMdUh6NnRZWjJBbXBUVXdXYkFHUExLeTNtd3BWYjlxUQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-18T15:48:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊制服組トップ「報道で知った」 私的「訓練」事件巡り説明 - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NQUUyNWZ6WWNVSzBiMVg0ajY2XzNlQXRVUWVJTDV0NHlfSlZmN3puV2txRnVCSFBSSE5XNnAzSlppaFVTWG40QVVINzR1ejFYNmJnMjQ5TDMwQjNXNWktMldMdjZtTlFrTzEzSmJ5V3NqZw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T15:43:40+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊制服組トップ「報道で知った」 私的「訓練」事件巡り説明（朝日新聞） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBybW44aVpfazNJMkYtYlBCem10NVljb2cxOUtkNkZiNDJJVGs1ME5BRlBnaGR5STZMdnRkM05Jd0oyWTNSVllpQmxzLWNoSk1WLVZRc1ZCS2tZZlVKdWl4NGVFb2FhY29vYVpETmkxSWxMbklHcUJ0Sk1pVmQ0eTA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T15:43:40+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【速報】部下に「舌打ち・無視」で海上自衛隊員を懲戒処分 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1GZGRfdzBSUFU2UnFGVkoxaDN6S1RmVVFkQkNCcnpSc0JiRi1Da2VxSHVmS0RpY2dQTXVRdjNQVEI3TFU2clY1VENmSHRFdVAwV093UzhVZw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T15:19:21+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「指導役」阿部亮容疑者（35）ら「数日間連続」「昼夜を問わず」交代で暴行を加えていたか…【私的訓練】「むち」「スタンガン」使い全身にけがをさせた疑い【25歳男性陸上自衛隊員死亡事件】（ＳＢＣ信越放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RV1FBQXk1MWJiWVJsNzhpdUR3SjZyeVU1Mm5SaUZRemdwSlhfZEZlMC1CdElOeE5zUEJOWGFqN1R0R1dJVm1MUTRwQXF1Mmh1RDFkY2dDT3hlQ2FVaUthazMybDVjTklqRXgwN24ya1N6cGVxcmFuSjlMbXpzbVU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T14:56:14+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「指導役」阿部亮容疑者（35）ら「数日間連続」「昼夜を問わず」交代で暴行を加えていたか…【私的訓練】「むち」「スタンガン」使い全身にけがをさせた疑い【25歳男性陸上自衛隊員死亡事件】 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5sWTZ1ZkNtR0l1eXJHUFdsQjRSOUZqeF8tdFo2R0Q1TVFITnBhY2JlOVlmMGNWMU5RS2dIajJoanhSb2hGYlJMei1uQkpqRjdDU0Q2YWJGZw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T14:55:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "上司に「バカなんですか？」「だまって見てろ」暴言の自衛官2人を停職処分 福島（2026年12月17日掲載） - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWk4tZ1hIb0d2N0ZyV2xCTTJFMUJoRmJRclpXU1FBa3d6d3UtSVJEYUItQkxfU18ybnJFSXhVbFJsbkJScFZmSVE3LVU2UzBJblVIMzJqTTh3T1dLa1BjaWhQTy1sV3dGVnNpeEtOQTdyT3ByN0VSWUNsMk5wR1NhejNDMWNyOWc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T14:50:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「容疑者の兄では？」自衛官死亡めぐり憶測拡散、維新・阿部議員は否定…疑問形でも法的責任は問われる？ - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14a0YwSDdOalRBS0JRQ2cyajFCOXJUckw1OGlRdXJwRVE5SUVnbHdJSDBMa0FuWWwtTkZfOEt0b1ZEYVdaZVg4UHhIb3JuSXgzdXg0S3RBaUpiUEFJcENIMVRSSWhUUmhFdnBqMVBZVlhicHhWVjk0cnBtUGVUMjQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-18T14:42:08+09:00",
      "cat": "gov"
     }
    ]
@@ -630,8 +630,22 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-18T18:29:48+09:00",
+   "updated_at": "2026-12-18T19:19:00+09:00",
    "items": [
+    {
+     "title": "米軍上層部、キューバでの軍事作戦を視野に計画立案 特殊部隊投入に重点 情報筋 - CNN.co.jp",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqR2hsTl9HSmhHWUdnb2FaVGZMSTBsWDhEWkRrUzlxSC1ReDVRaEYtam00SFhoY21xbDJubW5INmdYNmtGRWxHdkZRT1MzN3lzUzF4V0NoNGNvek0?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-18T19:19:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍内部の性的暴◯ 年間8,500件 自衛隊どころじゃなかった | Tweeter BreakingＮews－ツイッ速！ - Howl.Link",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4tNzNrcmJlRnZvdUlRTTZsMzFTaUxaQnhHMHdSNnFucmN1VVY2RVktbmxSbjFKTXRiQm5v?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-18T19:10:29+09:00",
+     "cat": "military"
+    },
     {
      "title": "米軍が中南米の麻薬組織攻撃継続 これまでに密輸船少なくとも83隻破壊 254人死亡（テレビ朝日系（ANN）） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84Y1FaUklVU19nNG82TlZsd0RBTlg5eDlkSUZXV1hnT0xqLUVqVUN0NURMemRNZlhyT05JS2otcXg5dy11QmlubEU0ZzJ0ZTRGMFhNem12TjBFZU1VVDlkQkY3UlpYOElPQnlDcUVZaDZlX3ZBNjVwSnNuR3cwRjg?oc=5",
@@ -824,20 +838,6 @@
     {
      "title": "14億円弱回収困難に 米軍関係取引の青森県内業者｜経済・産業｜青森ニュース｜Web東奥 - 東奥日報社",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tNlE2Vk1sM2w5dDItZEEwVmJFbVRMaHZEb25sRGwyWUhUQXAzbHFzQmY1NnZrbFYzTFNuaWlNTlVqNHoyUzNSN1h4dm0tWWtDQ1NOVkNwczI?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-17T20:25:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "14億円弱回収困難に 米軍関係取引の青森県内業者 - 47NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBNT2hMOTdJclZDWDQ5UHJoc1JIZFZqM3VwT0lxWllQQy02RDRQNkZyZDJKUTBJS2dSOFI1SzNPOUVCZnBVQzB0bHFMNA?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-17T20:25:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "14億円弱回収困難に　米軍関係取引の青森県内業者 - ｄメニューニュース",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAyZzg1ajNUSi0tcG1HMXJvRWExenlReUVDUFBEVWZzYk9RSENtSjNqdDFUMHFSdFJOQXBYM0pISHRRbnVMM1JCNWpBYXBqNUJlRGRYN19yeVRkS0Ytd0xzbE05VVJleHFDWTB6LVlOeklqYXh0THZCZS1Ib9IBgAFBVV95cUxOVEVhRFgzSUV2bmFvRmd2RE1MLVBHeThuSkpkSkR3OER5Q1VOOU80dEp1dWwxME0wTTUwMlZtTWhqblV0MU51S3pzX1lURUIxWWhoUVladHJtbVllN055RFpQZ1F4djN4REhnb3doOThXelNMck04NUl5SjJqNHZReQ?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-17T20:25:00+09:00",
      "cat": "military"
@@ -1086,6 +1086,13 @@
      "cat": "china"
     },
     {
+     "title": "Chinese warships and aircraft operate around Taiwan overnight - The Defence Blog",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcjlWNDB5Q3pjeENjaEZDYVd4ZzFiMmRmbGlEemFNVFVCdFlmVjJLUmZnM3JaX01hdmRFa2UwMXdRZDJOQnlkTGVWZ0pxcndwdUwtTml3THM5NkxRRmtGbE1qMWZZUnI5VWZheHpZdXdPMDkwNzd2cXZYOXF2QUMxZFF5TklmS0d1Q0c2U3Zqak7SAZYBQVVfeXFMTUpKcW5LcFJveGFQTEVicm5FcWRMUS05bGh5NUZTYzY2T0pETHRwX0pWaDRnZUJETFdJLWpyT3BmZlhRazd2a3NaMmRnUWFHUThwQVFSMG1UMzNxbjJ4QW5WYUxzcVBJT3VycjR2NEJtU1JFVEhFV2RiRk1qVEJWcUdicFQ2MTROUDBtQmVkU1Z1OVhUc3Zn?oc=5",
+     "source": "The Defence Blog",
+     "dt": "2026-10-29T16:00:00+09:00",
+     "cat": "taiwan"
+    },
+    {
      "title": "中国海警船、海軍艦艇と同行＝防衛省が初公表―鹿児島県沖 - 時事通信ニュース",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NQmZWRWZyUHBDWU5wNEt0ZExKcEJaZF9aZFJ4TkVhMGdyTXFtTVE1T1QtRDZZVWJOdmxxMFBHc1ZpZjRON3BPdkpSZUNkQng1TmJUVQ?oc=5",
      "source": "時事通信ニュース",
@@ -1104,13 +1111,6 @@
      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1hQjRjVVdHYkh6Yk9idXdIVkQ5Mmxfa3hybmo4LXVmRGFUc0ttRmt3RXptTlhoVERjQm04MkpVTlhHRmZMUHJienV3?oc=5",
      "source": "Funeco",
      "dt": "2026-10-21T16:00:00+09:00",
-     "cat": "china"
-    },
-    {
-     "title": "中国海軍情報収集艦が大隅海峡を東進（10月17～18日、ドンディアオ級） - J ディフェンス ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oY3M0YnRTRzJzUmZZVlNianRYMEhZZFlvaVVfbHpZdFY1TEpDRl9YcC1xZFRhWGRBazNFMDNDQnQ0VVoyaXJwZXpMLXVDRkcxWEtaeFVWZXZ2Z0lS?oc=5",
-     "source": "J ディフェンス ニュース",
-     "dt": "2026-10-20T16:00:00+09:00",
      "cat": "china"
     }
    ]
