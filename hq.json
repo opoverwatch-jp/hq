@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T18:40:02.481313+09:00",
+ "generated_at": "2026-12-19T19:00:04.553206+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -1104,6 +1104,13 @@
      "source": "UQライフ",
      "dt": "2026-12-13T19:31:00+09:00",
      "cat": "suspicious"
+    },
+    {
+     "title": "コロンビアのスーパー立てこもり事件、人質全員を救出 治安部隊が突入 - 時事通信ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52RDR4cEREa3d1Y096czRjb2xVZUhvZWoyU0t3UWlUTVl1bWE0UEQ2MWJ0ckFzTVdmSUZUWXkxc0JaZXczUndtNlJpVHVhYTJXRndMUQ?oc=5",
+     "source": "時事通信ニュース",
+     "dt": "2026-11-25T17:00:00+09:00",
+     "cat": "barricade"
     },
     {
      "title": "コロンビアで立てこもり スーパーの客ら人質２５人 - 高知新聞",
