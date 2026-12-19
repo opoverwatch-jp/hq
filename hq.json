@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-20T03:40:02.725082+09:00",
+ "generated_at": "2026-12-20T04:10:02.855173+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-20T00:59:59+09:00",
+   "updated_at": "2026-12-20T03:29:59.491000+09:00",
    "items": [
+    {
+     "title": "M 4.5 - Kermadec Islands, New Zealand",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7b4",
+     "source": "USGS",
+     "dt": "2026-12-20T03:29:59.491000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
      "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
@@ -206,13 +213,6 @@
      "link": "https://www.defensenews.com/global/europe/2026/12/18/fincantieri-tapped-to-build-spy-ships-for-italy-landing-vessels-for-the-us-navy/",
      "source": "Defense News",
      "dt": "2026-12-19T01:31:25+09:00",
-     "cat": "defense"
-    },
-    {
-     "title": "RTX awards subcontract to GM for Tomahawk missile components",
-     "link": "https://www.defensenews.com/industry/techwatch/2026/12/18/rtx-awards-subcontract-to-gm-for-tomahawk-missile-components/",
-     "source": "Defense News",
-     "dt": "2026-12-19T01:10:00+09:00",
      "cat": "defense"
     }
    ]
