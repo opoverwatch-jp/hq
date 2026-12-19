@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T09:10:02.224229+09:00",
+ "generated_at": "2026-12-19T09:40:02.643537+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,22 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-19T08:39:00+09:00",
+   "updated_at": "2026-12-19T09:05:30+09:00",
    "items": [
+    {
+     "title": "専守<b>防衛</b>を逸脱するな／安保3文書決定｜時論 - 東奥日報",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.toonippo.co.jp/articles/-/2427894&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1twfkZeL7cFB8_e6Q3LQdS",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-19T09:05:30+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "安保3文書改定と重なった私的「訓練」事件 防衛省に広がる危機感 - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YZkpZUDdCNW1Pa3ZNeXN6UWUwMGFJT0xHQnYtVGpEejNURVFNT3Z5dl9rdjMycXVLUzRWUkhTU05FcVY0WUhuNWYxaFpzalhaTnRSWTBBWHZ3eDNfbUNKVHRFbXB3Qk0?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T09:00:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "駐屯地の「指導」で７年間後輩隊員に殴打や足蹴り、２等陸曹を処分…当初は暴行を否定 - 読売新聞",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZbGptMXJsbDltc01INU9jb0sybTg4SE5hWmVGbUQ0eUlCMl9FUFNHQV9EYU1nUGxOcE5tREVzRWZTZGhXUlhpNkwtdE1LMFdHZjlacmVaZ1BQVnMxU1Z2NnhUVzRzSEstMmc2N3BSa1Z2dw?oc=5",
@@ -255,6 +269,13 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T06:30:00+09:00",
      "cat": "gov"
+    },
+    {
+     "title": "安保３文書改定 着実な<b>防衛</b>力強化で国益守れ - ライブドアニュース",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.livedoor.com/article/detail/33098953/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0WZmmXbD_YozXzTt9yef-6",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-19T06:17:34+09:00",
+     "cat": "alert"
     },
     {
      "title": "自衛隊リンチ事件〉逮捕された隊員の母が胸中を明かす「いくら頭を下げても足りない」 「ミリオタ社長」を知る専門家は「まず自分が拷問に耐えるべき」（デイリー新潮 - Yahoo!ニュース",
@@ -334,6 +355,13 @@
      "cat": "alert"
     },
     {
+     "title": "政府、安保3文書を閣議決定 <b>防衛</b>費5年で66兆円、原潜検討（共同通信） - ｄメニューニュース",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/article/kyodo_nor/politics/kyodo_nor-2026121801001019&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2-KEBnHINnLosQd1hxhdUG",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-19T05:01:49+09:00",
+     "cat": "alert"
+    },
+    {
      "title": "苦しい訓練ほど本物に見える？25歳自衛官の死亡事件が突きつけた、厳しい指導と暴力の決定的な違い - ダイヤモンド・オンライン",
      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9xY2E3LXJEQ2FQeFdVTTVZdU5QRjVjTF9kSFY3cTVEZS03dGNNZ2pxZHY0eXRySzB3MzRlbDd6dU96NFNjWGdTYzhUc3Q?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -402,34 +430,6 @@
      "source": "GA:高速滑空弾/研究",
      "dt": "2026-12-19T01:39:48+09:00",
      "cat": "alert"
-    },
-    {
-     "title": "陸自1万人減・ミサイル部隊増、海自護衛艦8隻減・VLS潜水艦1隻新造、空自戦闘機30機減・無人 ...",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.yahoo.co.jp/expert/articles/e936e212e72b7093ca3b4a874390d239c042118b&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0Gxx7kcLcDvEL4pWdtAzDY",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-19T01:39:48+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "「社長の指示で…」暴行をスマホで撮影“私的訓練”自衛官ら5人逮捕 - テレ朝NEWS",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pb0dNMlY4THktNjJwTG8xVHZZTTBCa2tBbEhvXzVPajczdkh5ek5ZOG9jLVBvZHhibTMteFJYN2ptWm1MUlQyRDlubWFuUmNwVjFCZlVleVd1V19XaEs5b1l4bER4aVVvT3BDTjBsMmkzUQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T01:32:21+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "安保関連3文書改定、無人戦闘機を80機導入して有人戦闘機を30機削減",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://grandfleet.info/japan-related/revision-of-three-security-related-documents-80-unmanned-combat-aircraft-to-be-acquired-30-manned-combat-aircraft-to-be-cut/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2OCrgc4r84gy6_OTe6Uwg2",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-19T00:20:53+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "【“私的訓練”で自衛官ら5人逮捕】“捕虜の拷問を想定”…死亡した隊員、手錠や結束バンドで拘束され暴行受けたか 企画者の男に現役隊員は“逆らえず”（2026年12月18日掲載） - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GLVN0cmk4TDVqUXlnV29rWmI3MEQwUkZObktzSUZKbUtaY2VIQnE4bFhRU1lZUGhSR2xGc2NtaFJRbTd5Wm81OFhQN3ZpTHJ0dS1mdDh0a016SXlNSnRxcF9FeVkxY2ZnbkwzRHRsVUZHNVExNTFZaW5zVjI?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T00:01:02+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -539,8 +539,43 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-19T08:22:24+09:00",
+   "updated_at": "2026-12-19T09:23:00+09:00",
    "items": [
+    {
+     "title": "トランプ氏、韓国経費負担に不満　米軍撤退を警告し圧力 - ｄメニューニュース",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeXFib21TOTloaEdnWjJZc25YRWwyTnNSSHZLNUZvcERsQ1YtcmJobzhDVHdMR1kwcFRvcERUTTZtczZ5VlYwUEtLM1pyS2JxSzluRkVMdXF6MVI0bnFCS0hPb0ZKcmRaZlJ1RENnZElsVXZuTnhreC1Ta3V3VDkzNlBEWWx3R2JrVmfSAY8BQVVfeXFMTkZQZU1rdTZPTWNoaUhVQVROUkNTZU1oVEdzTjhjTEx5dEdPV2dvZGFCNjI4OGNNdHhHdnR6U1NCSnNNNEY1SzdzZ1pyeDZrZFk5Sk4tUHFBS3M5WThrYmZvQzZhVHZaank5Rk5xRnFKbXJTUTdiN3p2YmZjOEg3OWJsaE9CNHFXN3Axby1Mem8?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T09:23:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米兵、飲酒運転で指針違反か 沖縄県警が現行犯逮捕（共同通信） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10cDZ6bTdVT1J1Tkg2bHBtUDRaWUkwTUdQa0pYSHhYUlNVNi1meThzWTFSM0prQzBmV0c2TkV0aG1jQnNBRHR4VElzQ0EtWUJKQlpNLW92N2hKWV82cEsxV3gtemJ2WnMwU2REU21PcnhlbkJVUDctV3AzS1U0c00?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T09:19:56+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "Google’s deal with U.S. Army grows to nearly $443 million - AL.com",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVElXS0dzVThMOWRmTjEyMnJsWlhSeGlPZDg5eVV2RGVTeFZXajRiaFlERXV0RDl3TFZSeGgxT3ctdXZxcThmZkZqa19tNG9sWmhFWW5nZUh5MDBjWVh3emRBQnA2dXlRd3VJOWQwWWs3NGEwSXM2RlRJcEhUSlVtNG5BYlUxVkI0dmVJOTNUSmNjQ2RE0gGoAUFVX3lxTE8tSnYxVmowdjJkNE1abkNodXRrQUNIcnpjVDFSN0pjTGs1QWFoUEhRSExNdGlJdnpBbUxXSTBtR2IweGtTcHd5aGFsZHpLVGMyalhNTlJoUzc0STdYb25Ga1RScGtKNUxDTERyV2FWUU5PeGFRRFRhVzBCUmFTdE9lNTJLZ2FrUTlfblRXUF9MaTR3RkRla0U5UlJOM1V1ZWkzclEwZ2tUcA?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-19T09:04:00+09:00",
+     "cat": "contracts"
+    },
+    {
+     "title": "米軍三沢基地業務13億円未払い、青森県内取引先「裏切られた」｜青森県｜青森ニュース｜Web東奥 - 東奥日報社",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Xb1ptMTFpTm5TTjZ1YVNUZExKRU5UUU1tazByWk14MUhZNFh2WlVoVkhlaVRBU2M2YUpDR2xtbEt5V2NqbFptVlBqNjBvMVRpQWdrRWVKeVU?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T09:00:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "【速報】酒気帯び疑いで在沖縄米兵逮捕、指針違反か - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9jRUxjcF80amdxRXVGQnpaOEJFVWZhaldrbklBbWkwUGVXVXNsZS00ZHFzSmxiNVFJVUFyZGpLNHJ0NC1yeTVRWEpibw?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T08:56:47+09:00",
+     "cat": "military"
+    },
     {
      "title": "Army’s divers are putting underwater robots to work",
      "link": "https://www.defenseone.com/technology/2026/12/armys-divers-are-putting-underwater-robots-work/417910/",
@@ -710,45 +745,10 @@
      "cat": "contracts"
     },
     {
-     "title": "AMERICAN RAG CIE × 熊谷隆志｜米軍名作ウエアを再構築した2型を数量限定発売 - Dtimes",
-     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1YUGo2OXEyNjBPampKS0dCVV9aUDM0ek04WHBBbzhkSkpCckY2Y18wMnlXaWdCTDRBNE9Na2NXVlAyVjh2ZWc?oc=5",
+     "title": "米軍上層部、キューバでの軍事作戦を視野に計画立案 特殊部隊投入に重点 情報筋 - 千葉テレビ放送株式会社",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43LUdOV3FWaUhPNVR4WlJ2N0VhSVZoRHhOR0MwZVNwZUVhWjduYUN3TE9GT05DVHFNeVdCUDBQeTlMRVlDbnRNNXdmdG02Zno4WlVMTDhWMDFzZTdkRlpv?oc=5",
      "source": "GN:米軍",
-     "dt": "2026-12-18T19:40:13+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "AMERICAN RAG CIE × 熊谷隆志｜米軍名作ウエアを再構築した2型を数量限定発売 (2026年12月18日掲載) - ライブドアニュース",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tSFIybXpBY0JmejRBYy1BeURFTW8tSUNPc1FqZnl4dzZmSXFFeVM2d0NSdWJvNkRvenpBaG5aM0lJTVB1UDFlMTd3WFNMUmJKNjZtQWJueUc3WEZIUVE?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-18T19:39:01+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "「15億円超の給食センターどうなる？」米軍基地交付金の対象外へ（山口・和木町）（ＫＲＹ山口放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZa25NQ3p3M01PNXFpWFB4S2JBMjJIb29UanVBRlFkZlBQaUxwaE1nbXZNcElUZ1U3Zk9vUVNQbGNRU0dzYXVRWU9rZlZSRHA1VXlva0JUcjMySmZIMkNLMlByZmdfY3R1Y25UQUJpWGFUbTNlOEtkNDQ3Q2xYcEk?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-18T19:36:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "「15億円超の給食センターどうなる？」米軍基地交付金の対象外へ（山口・和木町）（2026年12月18日掲載）｜KRY NEWS NNN - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUFlmTF8wQzRSeGZRV0d0ZHZya3ZRSFNoc0NEbENWRExxdUdqZm9XcXVJS3RZR0hFU21tbzJ6WG1nOS13cGlTS0otZ1NtWEV1ZDJOOHY0YXBYanZNZ3B6eW9ReW5hckhyLU5iNGtzXzc1Y3JJZERiZkJxQ2FiWDJQbXpuLTdrNms?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-18T19:36:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米国は、カリブ海で麻薬密輸の疑いのある船舶を攻撃し、3人を殺害したことを確認した。 - Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPczJaQ1pJaEJMUUgwUDV3TkRfR2VwVXdLODRuSDFqbjhsWWNYeXp1Ykw1ZHZkQ0J2QWpyTEpPRThzQUgzMTBQTldPU1ZTWkVlcXZtUHJyY193QXdNWWpoNlpreTVWZHRocW5VcWVRbzJMTVhTMUhRM1VDTWN6TE8yMVBKUXh0UXphSVkxU3p2VldYVmZ1b25hcmJ4a2JVNmJXMWc?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-18T19:33:32+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍上層部、キューバでの軍事作戦を視野に計画立案 特殊部隊投入に重点 情報筋 - CNN.co.jp",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqR2hsTl9HSmhHWUdnb2FaVGZMSTBsWDhEWkRrUzlxSC1ReDVRaEYtam00SFhoY21xbDJubW5INmdYNmtGRWxHdkZRT1MzN3lzUzF4V0NoNGNvek0?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-18T19:19:00+09:00",
+     "dt": "2026-12-18T19:56:18+09:00",
      "cat": "military"
     }
    ]
