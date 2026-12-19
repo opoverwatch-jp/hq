@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T04:10:02.855173+09:00",
+ "generated_at": "2026-12-20T04:40:02.913052+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -511,8 +511,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-20T01:09:40+09:00",
+   "updated_at": "2026-12-20T04:00:00+09:00",
    "items": [
+    {
+     "title": "［「国防」の陰で］第4部つくられる「最前線」（1） 島民慣れさせ軍拡推進 民間施設を次々使用 米軍、与那国連動に期待 拡大する共同演習 （1面から続く） - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WczJibGlRemo3cndrRW1abEI2cmxLUm9aZTNleHhlR0xKRUxYVzR4VTRCT2JHSUFTbTFoUUphV3JfeUktVlZjeVR2QzRMQ0JiVUg1dkY5QVhGTW9XQUE?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-20T04:00:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "【事件】広島市の風俗店からパソコン盗み逃亡 自称米軍岩国基地所属の米兵を強盗致傷容疑で逮捕 - 47NEWS",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02M2I2dkFfSXFCLWpxUjF3bVFrQ3N5UzI2dVk2QkdxNENwc3plUlN2ZWhzMDV2SHpTaUR3VVZIQzYwcTFMZmgwakVJTQ?oc=5",
@@ -714,13 +721,6 @@
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yaVNrS2xsMXdsdWwtOS1sd2VBUnZ0RjhGV0NiaDdCZDFsVHdjbDEyblFqbEhmVXVMM3ZtRlRzVFVsMTBBd0JLcV9sRk5FSkp1OUVERG12SzI0aWdqZUtZbHVB?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-19T11:00:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米大統領は韓国からの米軍撤退を示唆し、北朝鮮の指導者と会談する見込み。 - Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa0hKTTczcm9TV2lWdkN4YXMzTWt5RXFpc0l0V3pCdWdDX2M5SlZPUDBWbUVTSHV4YzJnZTFQVEFEQ09zX3BJWkxIVHEwVW5JQXNoclppSUJ1bkhXdUpnUzlacXEtNW5GYlp2RURNNjc1cnhCTGkzb0pMT1VObXBBZEdvMHViTjlfVzVCd3QtbEVJOEd0eGF4c3hYNGw3eU0?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T10:56:11+09:00",
      "cat": "military"
     }
    ]
