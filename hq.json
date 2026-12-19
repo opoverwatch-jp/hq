@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T00:20:02.128703+09:00",
+ "generated_at": "2026-12-20T00:40:02.447468+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -307,7 +307,7 @@
     },
     {
      "title": "“私的訓練”で自衛隊員死亡 “箝口令”か内部文書独自入手「回答差し控え」指示も “隠蔽体質”現役自衛官が証言【報道特集】 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1KN3lsV0pXXy1Qc1Bra2xJOVFReEpsRUtJOUdUd1NXSm03LWM3OVZMWHY2THNyUnBMSUdQYzdzWHBMNERsOGVEN0NsZVRMUDhvNGVrMUVhWQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GOGFPY3EzNlU1TVNsYTVVdlZpTEw3eTA2MDNtSkpzbVlibl96aEF3SE1Lc0lVMm8xWWpVVXZtbmE1cUNiOUZrVTFlM1dvcnZKQV9QNjJZckllRzVLRUJnUg?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T20:30:00+09:00",
      "cat": "gov"
@@ -556,6 +556,13 @@
      "cat": "military"
     },
     {
+     "title": "米兵が酒気帯び運転で逮捕 - au Webポータル",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05enFkczdpT0IxaUV6eVRLbEduZVA5dnQyalBHYzVmZks0aUYzQmU2UXVhRDlWWWs4SlNGbWZMcmpyVjBzbWxkOVo1cERpWGEyQXpOSHlHa3hDYWRWX19kc3J5dmc2bm96NEVTNTZR?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T18:08:12+09:00",
+     "cat": "military"
+    },
+    {
      "title": "マドゥロ大統領の拘束に関してPolymarketで賭けを行った米軍兵士が、電子詐欺の罪で有罪判決を受けた - Informat.ro",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNXzRaNVBaQVZyTFEtNG16YkJ2ZzNhMlByVHlQOXNoc1VnNndPZ3RKaXdJZlMydUNIUTFiY3dDdDFwRXY2cTFrVGpfV3NYZ090NTB0alRrRmRYSDNsM2VaT2ZaN1dDSTYyYVJxYmthOGpyTUpzVUNsMDZpRXZHZlcwcnU5Nmx5dW45dzJaZmtCQW9JMHNtd3RNSnZnSW0tbnBkTEJLSkZ5T0pHM0FWVERKTTlUbDFPTGFCZUE?oc=5",
      "source": "GN:米軍",
@@ -715,13 +722,6 @@
      "source": "GN:米軍",
      "dt": "2026-12-19T10:55:00+09:00",
      "cat": "military"
-    },
-    {
-     "title": "Lawmakers’ inaction, Pentagon’s promises have arms makers in limbo",
-     "link": "https://www.defenseone.com/policy/2026/12/lawmakers-pentagon-arms-makers-limbo/417911/",
-     "source": "Defense One",
-     "dt": "2026-12-19T10:48:54+09:00",
-     "cat": "military"
     }
    ]
   },
@@ -853,6 +853,13 @@
      "source": "Funeco",
      "dt": "2026-12-03T08:14:20+09:00",
      "cat": "china"
+    },
+    {
+     "title": "ロシア機か…航空機2機が日本の領空侵犯 空自の戦闘機が緊急発進 福岡・沖ノ島周辺（2026年11月16日掲載） - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9OYzJzMEJYUi1hcnlfRW1aRjhCcHRJUkZIOUdtbERoZGxJMVZhSnMzMjliaUdYQU1JbzFROFlYU1JtN1ZlUFcxeGRxSVpXWHA4dkJZTmV2aUJVMXU5bHlxU2hHcENkV0oxRHdZNDN6XzN1RDRXeXdDTG1nR1VaQQ?oc=5",
+     "source": "日テレNEWS NNN",
+     "dt": "2026-11-16T17:00:00+09:00",
+     "cat": "airspace"
     },
     {
      "title": "中国海軍ミサイル駆逐艦1隻が沖縄本島・宮古島間を通過し東シナ海へ（11月4日、ルーヤンⅢ級） - J ディフェンス ニュース",
