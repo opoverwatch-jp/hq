@@ -1,10 +1,24 @@
 {
- "generated_at": "2026-12-20T00:10:02.468733+09:00",
+ "generated_at": "2026-12-20T00:20:02.128703+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-19T17:30:45.439000+09:00",
+   "updated_at": "2026-12-19T23:43:33.467000+09:00",
    "items": [
+    {
+     "title": "M 4.9 - 294 km E of Levuka, Fiji",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7af",
+     "source": "USGS",
+     "dt": "2026-12-19T23:43:33.467000+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "M 4.5 - 45 km S of Jurm, Afghanistan",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ac",
+     "source": "USGS",
+     "dt": "2026-12-19T23:13:58.751000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 4.6 - 43 km SE of Astypálaia, Greece",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u79f",
@@ -200,13 +214,6 @@
      "source": "USGS",
      "dt": "2026-12-18T23:20:33.848000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-     "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-     "source": "CISA Advisories",
-     "dt": "2026-12-18T21:00:00+09:00",
-     "cat": "cyber"
     }
    ]
   },
