@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T02:10:02.294083+09:00",
+ "generated_at": "2026-12-20T02:40:02.023272+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-19T23:16:45+09:00",
+   "updated_at": "2026-12-20T01:10:59+09:00",
    "items": [
+    {
+     "title": "「3カ月で技術は一変」ウクライナ軍を支える“ドローン工房”で見た空中戦の裏側、部品調達に中国 ...",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://jbpress.ismedia.jp/articles/-/98624&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw29-mF9civkdmmXzhPPh2mE",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-20T01:10:59+09:00",
+     "cat": "alert"
+    },
     {
      "title": "27年度の防衛省予算案 全容が判明 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE80bUhROVJFazZSU0F2Qk9YX3NhU3JRM01ZT0R5c09aQUxhQS1PV2ctbDl4NVQyLUYtSmlmSW1RZ18wRGhOWU1TN1VqUG10TUdi?oc=5",
@@ -248,6 +255,13 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T22:54:24+09:00",
      "cat": "gov"
+    },
+    {
+     "title": "新たな「防衛力整備計画」を閣議決定 “保有すべき防衛力への中長期的計画”（12月18日）",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://j-defense.ikaros.jp/docs/mod/006511.html&ct=ga&cd=CAIyHjUyMjVhNjlkYzFmMzJkN2U6Y28uanA6amE6SlA6Ug&usg=AOvVaw1wIs2A2U22A3XBQQ9LAd3Z",
+     "source": "GA:高速滑空弾/能力向上",
+     "dt": "2026-12-19T21:41:50+09:00",
+     "cat": "alert"
     },
     {
      "title": "新たな「<b>防衛</b>力整備計画」を閣議決定 “保有すべき<b>防衛</b>力への中長期的計画”（12月18日）",
@@ -416,20 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T16:16:25+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "米<b>防衛</b>産業は商用向け産業基盤を活用、日本には真似できない事情がある",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://grandfleet.info/japan-related/the-u-s-defense-industry-leverages-its-commercial-industrial-base-a-strategy-japan-cannot-replicate-due-to-specific-circumstances/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1Ziw5pvNvMrTZHWBrliWiY",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-19T15:53:01+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "契約実績の開示、初年度のみ 従来の<b>防衛</b>力整備計画43兆円 専門家「負担の全体像見えず」 …",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.yahoo.co.jp/articles/a8262517a58fcce9d1563b38143029226cf862af&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1MHAEYZv4ACgvR5a-VA1e1",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-19T15:28:39+09:00",
-     "cat": "alert"
     }
    ]
   },
