@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T12:10:02.103176+09:00",
+ "generated_at": "2026-12-19T12:20:02.123939+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -755,21 +755,21 @@
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-19T11:20:02.740903+09:00",
+   "updated_at": "2026-12-19T12:15:55+09:00",
    "items": [
+    {
+     "title": "震源・震度に関する情報",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261219031555_0_VXSE53_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-19T12:15:55+09:00",
+     "cat": "jma"
+    },
     {
      "title": "福井県嶺北 M4 最大震度3 深さ10km",
      "link": "https://www.jma.go.jp/bosai/map.html#contents=earthquake_map",
      "source": "P2P地震情報",
      "dt": "2026-12-19T11:20:02.740903+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "震源・震度に関する情報",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261219021953_0_VXSE53_010000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-19T11:19:52+09:00",
-     "cat": "jma"
     },
     {
      "title": "震源に関する情報",
