@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T06:30:04.028577+09:00",
+ "generated_at": "2026-12-20T06:40:03.003003+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-20T05:18:12+09:00",
+   "updated_at": "2026-12-20T06:20:32+09:00",
    "items": [
+    {
+     "title": "陸上自衛隊松本駐屯地＝19日午後、長野県松本市 - 逮捕の陸自OBら、病院搬送の助言従わず 松本駐屯地で衛生隊員が指摘 - 写真・画像(1/1) - 西日本新聞me",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zLS1NX3lNcUFEalQ0eEtfYTQxel9fV0JXYU1qdTBqRlVuYmpSLU9FZmJBbjNPcG11eng4WV9zU2JmRjdITXRZbGZDZGFvUHE3WWJvTHp1cw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T06:20:32+09:00",
+     "cat": "gov"
+    },
     {
      "title": "巨額な<b>防衛</b>予算、効率的な執行へ高市首相「柔軟な対応」「国産化に力」促す…実効性確保へ問 ...",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.yomiuri.co.jp/politics/20261219-GYT1T00278/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0ZjZx3U5mQlKJUFJk9s-Vh",
@@ -422,13 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9paFU5c04tVURqY0RFbjJOZHI2bnVtb0x5OWdrQjFWQVIybGJ6TU1na3hFUDdSSG1NSjB4XzlsMFRfSTg1X2xMX1dkN1pUYkdFMnprSFdjM1ZiVWExc1o0Q3JHMnotY1hMa1dzTDVtLUpocHpBWXdSTmdLbFQ4NWs?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T17:54:05+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「腐りすぎたリンゴ」「とっとと排除」プロ野球2世タレント『モーニングショー』自衛隊員死亡事件を過激表現で批判（SmartFLASH） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92c1pac0oxVFBEbVl5b1h0Wndzdng4TDlFV05iU2M4akJ4OVkyOVZvd0syaGlTRGlYclo0NFk5ZGU4cW9tejlsb0JMN1hyZXlPX21TUk43bDh2Q0xFYkFjQmJNa0lCcV9oWjlVWlVmQk84Mlc2QzFoX1gzaWdISEk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T17:50:14+09:00",
      "cat": "gov"
     }
    ]
@@ -727,20 +727,20 @@
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-20T05:00:00+09:00",
+   "updated_at": "2026-12-20T06:34:33+09:00",
    "items": [
+    {
+     "title": "震源・震度に関する情報",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261219213433_0_VXSE53_270000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-20T06:34:33+09:00",
+     "cat": "jma"
+    },
     {
      "title": "降灰予報（定時）",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261219200030_0_VFVO53_010000.xml",
      "source": "気象庁",
      "dt": "2026-12-20T05:00:00+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "震源・震度に関する情報",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261219165339_0_VXSE53_010000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-20T01:53:39+09:00",
      "cat": "jma"
     },
     {
