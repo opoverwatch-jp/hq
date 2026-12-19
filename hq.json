@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T09:40:02.643537+09:00",
+ "generated_at": "2026-12-19T10:10:02.679599+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-19T09:05:30+09:00",
+   "updated_at": "2026-12-19T09:43:57+09:00",
    "items": [
+    {
+     "title": "「くず、自衛隊なんてやめちまえ」後輩隊員に暴言 別の隊員は暴行を…陸自・北千歳駐屯地の２人を懲戒処分 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORTVnbDlTMkNfVVkzaUczdDdqNE5oSHZhM2dqRWdiMmhRekF4aVVxU2l1d0pVUjZaQk5fX0lSQ1NZR244YVM4UTA4c0xHbTYzZ2l5UExmZFI3eDhGWFlUUHRiTmFwNEdXanNNUExFWWlWc2EwdkIzajFDMnZfZ0JMVHdtVE9qSmxnamIzYnN3?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T09:43:57+09:00",
+     "cat": "gov"
+    },
     {
      "title": "専守<b>防衛</b>を逸脱するな／安保3文書決定｜時論 - 東奥日報",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.toonippo.co.jp/articles/-/2427894&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1twfkZeL7cFB8_e6Q3LQdS",
@@ -376,6 +383,13 @@
      "cat": "gov"
     },
     {
+     "title": "安保関連・有識者会議に参加の軍需企業・銀行6社、過去4年間に自民党へ計5億2800万円献金 ...",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://tansajp.org/investigativejournal/15925/&ct=ga&cd=CAIyHmY0NTg1OWI1NjAwMmI5OTA6Y28uanA6amE6SlA6Ug&usg=AOvVaw3xMgHknJz1PEVwiuThwFfM",
+     "source": "GA:防衛装備庁/NEC",
+     "dt": "2026-12-19T04:38:38+09:00",
+     "cat": "alert"
+    },
+    {
      "title": "南西<b>防衛</b> 日米態勢を強化 負担軽減へ米軍再編明記 | 沖縄タイムス＋プラス",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.okinawatimes.co.jp/articles/-/1992109&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3Wnf2mb6YFtojYh62mi6Yw",
      "source": "GA:式/装備/防衛",
@@ -415,20 +429,6 @@
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.yahoo.co.jp/expert/articles/a90b610418a2c6a6f8ed367a5f0a2048826e7808&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw23Iti9SgarL6I1m_1eXD9r",
      "source": "GA:式/装備/防衛",
      "dt": "2026-12-19T02:24:56+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "【“私的訓練”自衛隊員死亡】昼夜問わず交代で暴行か 至る所にやけどのような痕も…【news23】 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1BOFVheThGMlF0ZlJyR0tqRV8xQ0tjcEphQTYxQVJSSDQwUUx1dEoyY2dUX29wSlZpN2RnRjRyOXg4NHZhbTJOdGxvYjMzMGpCWGVvX3JsWQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T02:22:22+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "海自護衛艦8隻減・VLS潜水艦1隻新造、空自戦闘機30機減・無人機増 - Yahoo!ニュース",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.yahoo.co.jp/expert/articles/e936e212e72b7093ca3b4a874390d239c042118b&ct=ga&cd=CAIyHjFlY2RkOGY3YmFhYTc4NzE6Y28uanA6amE6SlA6Ug&usg=AOvVaw0Gxx7kcLcDvEL4pWdtAzDY",
-     "source": "GA:高速滑空弾/研究",
-     "dt": "2026-12-19T01:39:48+09:00",
      "cat": "alert"
     }
    ]
@@ -539,8 +539,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-19T09:23:00+09:00",
+   "updated_at": "2026-12-19T09:23:54+09:00",
    "items": [
+    {
+     "title": "トランプ氏、韓国経費負担に不満 米軍撤退を警告し圧力 - 新潟日報",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5LUdyOHRmZFBXU056QUZGRjZUV2JXWl81eDhfX25fa1FtZm1PYkpLbmMzZU1Md29Ea29veDdNZGgzU0wwS3BLd1dSOWdzblJIS1UyOTl5V3NwbzJUMXc?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T09:23:54+09:00",
+     "cat": "military"
+    },
     {
      "title": "トランプ氏、韓国経費負担に不満　米軍撤退を警告し圧力 - ｄメニューニュース",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeXFib21TOTloaEdnWjJZc25YRWwyTnNSSHZLNUZvcERsQ1YtcmJobzhDVHdMR1kwcFRvcERUTTZtczZ5VlYwUEtLM1pyS2JxSzluRkVMdXF6MVI0bnFCS0hPb0ZKcmRaZlJ1RENnZElsVXZuTnhreC1Ta3V3VDkzNlBEWWx3R2JrVmfSAY8BQVVfeXFMTkZQZU1rdTZPTWNoaUhVQVROUkNTZU1oVEdzTjhjTEx5dEdPV2dvZGFCNjI4OGNNdHhHdnR6U1NCSnNNNEY1SzdzZ1pyeDZrZFk5Sk4tUHFBS3M5WThrYmZvQzZhVHZaank5Rk5xRnFKbXJTUTdiN3p2YmZjOEg3OWJsaE9CNHFXN3Axby1Mem8?oc=5",
@@ -743,13 +750,6 @@
      "source": "GN:DoD Contracts",
      "dt": "2026-12-18T20:04:41+09:00",
      "cat": "contracts"
-    },
-    {
-     "title": "米軍上層部、キューバでの軍事作戦を視野に計画立案 特殊部隊投入に重点 情報筋 - 千葉テレビ放送株式会社",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43LUdOV3FWaUhPNVR4WlJ2N0VhSVZoRHhOR0MwZVNwZUVhWjduYUN3TE9GT05DVHFNeVdCUDBQeTlMRVlDbnRNNXdmdG02Zno4WlVMTDhWMDFzZTdkRlpv?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-18T19:56:18+09:00",
-     "cat": "military"
     }
    ]
   },
