@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-20T08:10:02.460985+09:00",
+ "generated_at": "2026-12-20T08:20:02.657086+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-20T06:57:25+09:00",
+   "updated_at": "2026-12-20T07:17:53.262000+09:00",
    "items": [
+    {
+     "title": "M 4.7 - 57 km SW of Port-Vila, Vanuatu",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bx",
+     "source": "USGS",
+     "dt": "2026-12-20T07:17:53.262000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
      "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
@@ -206,13 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75e",
      "source": "USGS",
      "dt": "2026-12-19T04:42:55.555000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.5 - 123 km WSW of Gorontalo, Indonesia",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u74t",
-     "source": "USGS",
-     "dt": "2026-12-19T03:03:22.303000+09:00",
      "cat": "quake"
     }
    ]
@@ -914,8 +914,15 @@
   },
   "kokunai": {
    "label": "国内重大事件",
-   "updated_at": "2026-12-20T05:57:51+09:00",
+   "updated_at": "2026-12-20T08:00:56+09:00",
    "items": [
+    {
+     "title": "ベトナム料理店で男性が刃物で脇腹を刺される 刺した男は現場から逃走 警察が行方を追う （関西テレビ） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LVGxwT2p0NlR5RC14U0pBN1pwVnZrNXlWU3B2VmlsX1hNQk85YzFtcWR6RUdreUZuWnA1cjk5STk4NWdlNVl0WWl5YU9uUHh4ZThiOUdfVTV6Y2x0cnJpX2k1ZnYyWUhjdE00MFdnVXFQbnozZmVrdG5HajY1SGM?oc=5",
+     "source": "Yahoo!ニュース",
+     "dt": "2026-12-20T08:00:56+09:00",
+     "cat": "fleeing"
+    },
     {
      "title": "「従業員が胸を」 ベトナム料理店で男性が刺される 刺した男は逃走中 神戸・三宮 繁華街のビルの2階 - Infoseek",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdnE5UzdqSnBrWkRoSXNSc1pHNTlLRjYyNTJSQVE1Vk0tRjRyMzZmcmE3VHNBWnFjODJIVVB5MkdZNXVMVnViRXFaT1ZIWlo2QjRrT2UyWGN3cWhSR3Jv0gFkQVVfeXFMUHNWVjlReXdmSGNhRnF1bFpBSk93Y0JobG9DNTBQV1F2Z3AxVVpiRXIzN3FVNHU4U1ZyQ082dzJ2d3hDeHlSR0h5cFJBQUNFVGozeDVsd2QzcE11OHRCd0ZCYTc3Ug?oc=5",
