@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-19T08:50:02.593001+09:00",
+ "generated_at": "2026-12-19T09:10:02.224229+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-19T08:00:13.875000+09:00",
+   "updated_at": "2026-12-19T08:21:32.707000+09:00",
    "items": [
+    {
+     "title": "M 4.9 - 17 km WSW of Charikar, Afghanistan",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u77a",
+     "source": "USGS",
+     "dt": "2026-12-19T08:21:32.707000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 5.0 - central Mid-Atlantic Ridge",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u775",
@@ -207,26 +214,33 @@
      "source": "USGS",
      "dt": "2026-12-18T16:06:48.168000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "M 4.6 - south of the Fiji Islands",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yw",
-     "source": "USGS",
-     "dt": "2026-12-18T15:52:10.377000+09:00",
-     "cat": "quake"
     }
    ]
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-19T07:06:48+09:00",
+   "updated_at": "2026-12-19T08:39:00+09:00",
    "items": [
+    {
+     "title": "駐屯地の「指導」で７年間後輩隊員に殴打や足蹴り、２等陸曹を処分…当初は暴行を否定 - 読売新聞",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZbGptMXJsbDltc01INU9jb0sybTg4SE5hWmVGbUQ0eUlCMl9FUFNHQV9EYU1nUGxOcE5tREVzRWZTZGhXUlhpNkwtdE1LMFdHZjlacmVaZ1BQVnMxU1Z2NnhUVzRzSEstMmc2N3BSa1Z2dw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T08:39:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "<b>防衛</b>費、３３兆円先送り＝<b>装備</b>品ローン、将来計画も圧迫（時事通信） - ｄメニューニュース",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/article/jiji/politics/jiji-2026121800994&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2Rc4isacur59s4b3is91MM",
      "source": "GA:式/装備/防衛",
      "dt": "2026-12-19T07:06:48+09:00",
      "cat": "alert"
+    },
+    {
+     "title": "陸自隊員死亡 スタンガン押しつける動画 警察が押収 - NHKニュース",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FOGx5dHZ0TGtuVDhnVVh4NVFhcXk1YUt0S09KU2hiZEhXamZyZEVqUEtyNnlPVmNnbTRsemNKWFZVZHFYa1p2cGgyc29Hc0pSZk9vSVo1R2RvLVRxa0hV?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T06:45:00+09:00",
+     "cat": "gov"
     },
     {
      "title": "「大臣どころか議員を辞職すべき」『VIVANT』女優が猛批判、自衛隊員死亡事件で小泉防衛相の対応に疑念噴出 - Yahoo!ニュース",
@@ -285,6 +299,13 @@
      "cat": "gov"
     },
     {
+     "title": "協力しながら完歩 - 未来への翼-航空自衛隊幹部候補生学校(8)【60キロ徒歩行進訓練(下)】 - 奈良新聞",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12czZnajc1SlpHQld6VXV0enRuSEJiNFVRRDNSY01uVVhUZzVpb2drS2cwV2JBN0ZoYml0OVhSZjExU0t4dS13VHBWOXE2RWdaa3pVVUpDRGNHZVg3V2Qw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T06:00:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "高市総理 “事実関係の全容解明が重要” 早期の再発防止策の検討を指示 「私的訓練」に参加の自衛隊員死亡事件 - TBS NEWS DIG",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE54UmNPbVQzdDFIanRnaEJ6YUdPTEtkNW5NaG1SVEJBaE1mU3pYRjVSVEZkT2w1T29YbkRIZFRxTUJxQTNvclc1RTZIeXJXY2JCNmF0alZkVQ?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -297,6 +318,13 @@
      "source": "GA:式/装備/防衛",
      "dt": "2026-12-19T05:15:35+09:00",
      "cat": "alert"
+    },
+    {
+     "title": "容疑者グループが撮影、常軌逸した「私的訓練」動画を入手…山中で流血・うめき声上げる「受講者」（読売新聞オンライン） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qR05DdHBmbF9aZFNwWW1qdTkyZnRLWHVaQnkzN0NCYWVqclM2bG1fU2hUWGZFMVBUNVc0SzBGTmJVbWFLNV9KeGE1RzhGaXQ3V3kxRi1ucDJEdmM3cUVIaHNhMWJCQ0pZMF8wU0MzQjZ6UkJsbU1HaVdObjhrZWc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T05:03:31+09:00",
+     "cat": "gov"
     },
     {
      "title": "安保３文書改定 着実な<b>防衛</b>力強化で国益守れ（読売新聞） - ｄメニューニュース",
@@ -402,34 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T00:01:02+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "「<b>防衛</b>産業への新規参入と法務・契約実務」と題して、創・佐藤法律事務所 赤坂 ... - 調布経済新聞",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://chofu.keizai.biz/release/705424/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0E8zgzQ2xYAYEBWdUiDqh_",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-18T23:52:16+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "安保３文書を閣議決定、原潜導入「２７年度中に結論」・「新しい戦い方」対応・非核三原則 ...",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.livedoor.com/article/detail/33098060/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0mXz-QvbfImj_ffFxHkp8Z",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-18T23:46:24+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "<b>防衛</b>技術のAnduril Industries、AEyeと5年間のセンサー供給契約 - AT PARTNERS",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.atpartners.co.jp/news/2026-12-16-article-3b08854907&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw217FFTfHkwBE_EaergQyLU",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-18T23:38:36+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "安保3文書を閣議決定、<b>防衛</b>費は5年で約66兆3000億円 原子力潜水艦は2027年度中に結論",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://mediadogs.jp/2026/12/18/japan-security-documents-cabinet-approval/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw05u-u-7bE43ifqc0014v3Z",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-18T22:59:21+09:00",
-     "cat": "alert"
     }
    ]
   },
@@ -539,8 +539,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-19T08:05:41+09:00",
+   "updated_at": "2026-12-19T08:22:24+09:00",
    "items": [
+    {
+     "title": "Army’s divers are putting underwater robots to work",
+     "link": "https://www.defenseone.com/technology/2026/12/armys-divers-are-putting-underwater-robots-work/417910/",
+     "source": "Defense One",
+     "dt": "2026-12-19T08:22:24+09:00",
+     "cat": "military"
+    },
     {
      "title": "Contracts for Dec. 18, 2026 - U.S. Department of War (.gov)",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTW1iTDFZX0xYc0o3N1pac3BXSmo0V2pDa01OdlpoakRPZTZFb3p3cllvVWtWaWlMYWwtektkTzRPYVU0V1I2S0lTdlZ3ZWk3cGdSMEM3M2NWQ0dtVklZaVRqR216OWZvcUo4YVlDN3VacVpicU1hczFjakgxUUplR25ZOVVNMEVLUXhZSEc0SQ?oc=5",
@@ -567,6 +574,13 @@
      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTDdTNk42NkU3RzdkY05zRGFweFYtVWNwQmdsQU5fYjRGa1ItSzRnT1VNZU15X1JQako1THFTYm1hRk1CQnZianl1V2s5R2tKbENqUjBIQzFBMXJJQ1lKaV9fNTVyRnBPeEpnakljLU01UGdLYmw2aVpBQjIzbGVrdndPazFaZDdpT1JuTXlDWDFsaG0yLXU3TzFDR2ZWRERZa0txNnh3ZFhPSGxVUFE5OC1JaVZfUEtoVGwyUjJTYnlpSzlVSk5DTXc3QkE0T3piWDB30gGDAUFVX3lxTFBodnVwQnBfdG9ENFpwbnhqNF84OTBDTUhLSjk5SDBjTUVxbjhlamZfdWdXNzZuUGVfbV9WeGR6WmJFaDRTZ2N1YkZid0lLRGFlQ0pqMGdvejlFN1RKMVZqVjdrN05WaElrZG12VU1UazFFS2tKVTVZS2hXZ3ZhZXhMODJJ?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-19T07:21:38+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "キューバ》フロリダ沖に漂う戦雲＝米軍作戦協議の報に猛反発＝勢力圏再編がはらむ世界リスク（ブラジル日報 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92bGd0ak5vaENJNXlzVFBmdWNVQjgzTTNPcVEtVlRsTFRDcE1KX1VMOG42d3lFeG5jNnh5RHpXcjNuWVJXZ3ZJS0xrdjZUcnlybFRUaHFibHRXMHlraHREbjdwQ1M2Tlk4Vjlual83SjJHWWs3SjM3ZkJDN1N0Zm8?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T07:12:40+09:00",
      "cat": "military"
     },
     {
@@ -736,20 +750,6 @@
      "source": "GN:米軍",
      "dt": "2026-12-18T19:19:00+09:00",
      "cat": "military"
-    },
-    {
-     "title": "米軍内部の性的暴◯ 年間8,500件 自衛隊どころじゃなかった | Tweeter BreakingＮews－ツイッ速！ - Howl.Link",
-     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4tNzNrcmJlRnZvdUlRTTZsMzFTaUxaQnhHMHdSNnFucmN1VVY2RVktbmxSbjFKTXRiQm5v?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-18T19:10:29+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍が中南米の麻薬組織攻撃継続 これまでに密輸船少なくとも83隻破壊 254人死亡 - テレ朝NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1tWEpWMDRNREttTl9QM3pza3ZDbzlZd3Vjc1Qyblo0Q01GY3ZhRGtCdm5wRG4tdzV0Y09kdDdkS3pWcnRIenpRTXFxS0FNMEV2Zm80M255akdlOURGUUxtSWFmNkpGSFdHZG9LV0pnNkRYYTk0c2I3VVNB?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-18T19:00:30+09:00",
-     "cat": "military"
     }
    ]
   },
@@ -876,11 +876,25 @@
      "cat": "taiwan"
     },
     {
+     "title": "北朝鮮が弾道ミサイルの可能性があるものを発射 EEZ外に落下か 変則軌道で飛翔の可能性も 防衛省（FNNプライムオンライン） - ｄメニューニュース",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CRXh2X3Y3Ujl3cE9XR25HM0szWW5OSG0wOVZiVjFWc1VmcmhLMmFsV0xDYTZtZUhLSWtYc3lQMzloVGZIbFBhTUJneTBZX21sWjh5VUdCNExYU3RIdkxURWNmU0VScnhCTVpsaGk4SQ?oc=5",
+     "source": "ｄメニューニュース",
+     "dt": "2026-12-10T16:10:00+09:00",
+     "cat": "nk"
+    },
+    {
      "title": "北朝鮮が少なくとも2発の弾道ミサイル発射…既に落下とみられる 政府、厳重に抗議し強く非難 - 日テレNEWS NNN",
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BTVFzV3BJeTNZQVN6MlVtdnNydFhiYnhNNkdiVHFsY1EtQU9kYU80QW0wd2pJTEV4UkpHWUs3UWdaWUNSbXFvSE1ZVnRpWGZoZnV0OHVlTHNIZUlxaVVZQ3VMU1NucFlsNnJHWDM4ekx1bkQ5QzE4M3VzcmlYZw?oc=5",
      "source": "日テレNEWS NNN",
      "dt": "2026-12-09T20:14:00+09:00",
      "cat": "nk"
+    },
+    {
+     "title": "中国海軍ミサイル駆逐艦「拉薩」「西寧」とフリゲート「塩城」、対馬海峡を南西進し東シナ海へ ミサイル艇「しらたか」等が警戒監視 - Funeco",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA5cUNDRDVBdWFLSGtsNHhpNHNTOUVFVHZiQWN4clZ3Z0E3c20wMUFGWDNmRXNRczlHaUZweFNfeUEwSDl2VzVXOUhR?oc=5",
+     "source": "Funeco",
+     "dt": "2026-12-03T08:14:20+09:00",
+     "cat": "china"
     },
     {
      "title": "Chinese research ships map Taiwan’s undersea infrastructure - Taiwan News",
