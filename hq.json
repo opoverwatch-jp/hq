@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T01:10:02.036133+09:00",
+ "generated_at": "2026-12-20T01:20:02.623357+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -153,6 +153,13 @@
      "cat": "defense"
     },
     {
+     "title": "M 4.6 - 117 km SSW of Labuan, Indonesia",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75j",
+     "source": "USGS",
+     "dt": "2026-12-19T05:02:02.834000+09:00",
+     "cat": "quake"
+    },
+    {
      "title": "M 5.5 - central Mid-Atlantic Ridge",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75e",
      "source": "USGS",
@@ -206,13 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72r",
      "source": "USGS",
      "dt": "2026-12-18T23:24:18.411000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.5 - 11 km SW of Ha, Bhutan",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72q",
-     "source": "USGS",
-     "dt": "2026-12-18T23:20:33.848000+09:00",
      "cat": "quake"
     }
    ]
