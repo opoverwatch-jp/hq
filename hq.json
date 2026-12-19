@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-19T16:10:01.863347+09:00",
+ "generated_at": "2026-12-19T16:30:03.262699+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-19T15:03:01.622000+09:00",
+   "updated_at": "2026-12-19T15:49:06+09:00",
    "items": [
+    {
+     "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-19T15:49:06+09:00",
+     "cat": "cyber"
+    },
     {
      "title": "M 5.7 - 252 km SE of Masohi, Indonesia",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j",
@@ -207,13 +214,6 @@
      "source": "CISA Advisories",
      "dt": "2026-12-18T21:00:00+09:00",
      "cat": "cyber"
-    },
-    {
-     "title": "We have never seen this many cyber-attacks. This is why they're happening",
-     "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "dt": "2026-12-18T20:56:13+09:00",
-     "cat": "incident"
     }
    ]
   },
