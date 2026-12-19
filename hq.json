@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-19T13:20:01.999661+09:00",
+ "generated_at": "2026-12-19T13:30:03.742724+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-19T12:10:23+09:00",
+   "updated_at": "2026-12-19T13:00:35.529000+09:00",
    "items": [
+    {
+     "title": "M 4.6 - 16 km S of Nyaungdon, Burma (Myanmar)",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u789",
+     "source": "USGS",
+     "dt": "2026-12-19T13:00:35.529000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
      "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
@@ -206,13 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71v",
      "source": "USGS",
      "dt": "2026-12-18T19:29:22.052000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.8 - 296 km S of Sigatoka, Fiji",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71r",
-     "source": "USGS",
-     "dt": "2026-12-18T19:13:23.622000+09:00",
      "cat": "quake"
     }
    ]
