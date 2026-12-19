@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T00:00:02.867973+09:00",
+ "generated_at": "2026-12-20T00:10:02.468733+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -229,6 +229,13 @@
      "cat": "gov"
     },
     {
+     "title": "自衛隊「私的訓練」で隊員死亡 「小泉大臣には踏みとどまって改革を」元防衛大臣の稲田朋美氏 自身も南スーダンPKO日報問題で辞任 - 福井テレビ",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xWFpmNUpYRGJMazgxNzJyd2RaTWl6UkMyakwxNXFEanFhbExveWZ1NVdjbnBrY2NUMWFjcDNUREZOd0FwQXJqUlZvQWttcDZCdzZ2MGpSdUpEU0tucDBuZGp6YUpFT213?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T23:02:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "自衛隊“私的訓練”での隊員死亡 「小泉大臣には踏みとどまって改革を」元防衛大臣の稲田朋美氏 自身もPKO日報問題で辞任 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mWXhnNDVaYUhiVDduU3JIVWwwYThjVVozTmtiU0FhOE1UWEZwWE5xMFA0YTBXWm0tbjkxaU83R295bWc1dzQzOFE4dzlsWldFZHN0S1hjNWxZNEhCLTFSZ3ZTNnJtS0pFaUVLVFdkOXZJUFB1Y0FkWTVJWEUwcnM?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -416,13 +423,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T15:12:19+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "硫黄島に航空自衛隊の戦闘機拠点を整備、伊豆諸島では移動式の警戒管制レーダー配備を検討 - 読売新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaLXRaWDI2ZExaSmFtNmRzanpLUEdRUkRPblBjSmRWdHMyRWJmM0Q1YnZzTTRqajZSOHpzb2J0OTg2N29aU3UyQ282REhRMFdEWmNXVWUyZjlsV3I0dFNwMXNlVGhrdw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T15:00:00+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -518,6 +518,13 @@
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMERFRW1TQkFfYnNndE5reUJqTU9NZUpZQzJMWGhLalRWY3pZSGFsVUc1WGVVcDlzNUZDYzN0dnhlRHhhaVVjcnpxbnFaVkl3RUlSNjc3NXhxNERVRi1MMTZ5VUFkOV9YT05hOS11bkpXQkpSTHZxNGNKNFpFWEVodGFfcng1eWYyWjFPZVVENGVrUU52NXJoZDVudFZPX0lldGg2MDl2X0pIazQ?oc=5",
      "source": "GN:DoD Contracts",
      "dt": "2026-12-19T21:02:02+09:00",
+     "cat": "contracts"
+    },
+    {
+     "title": "US Air Force Pays GE Aerospace $44.8M to Speed Up F-15EX Engine Output - The Defense Post",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTHlLSDhsUElxTjI4NXlqSTBZMjFZdWNpS21HLVVaUXZVdzJuQTJXQ0hGZHJZX0lYRnRoWVNwU0FjekdHcDVNc1FqV1FMZk56MWxpYTd0OHdTVVdVU0NqT25YRV9FeEZTUXJ3dXJ0blA0QU5xZDdQVUVLSk9XQXBnUnl2M1prSXVrdmpNZm5jRW5fSDJHX3RoQU90RFBiRzdrbmJKMmtsRm1hc0Y1?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-19T20:59:02+09:00",
      "cat": "contracts"
     },
     {
@@ -654,6 +661,13 @@
      "cat": "military"
     },
     {
+     "title": "米軍 中南米の麻薬組織攻撃 継続 【アベマ厳選】注目の最新&独自ニュースをチェック! | 厳選 - ABEMA",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44QVJ1a1JkdmQ2WmFISFJoSTMyak5VaFFzdlZTWlRfTmhxVnhtVUNGODgyQ01PazhhS09WT19qY1JqSjhlbjM2YTlwdEc4VGZxaHk3MEJ6dHU4MTA?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T11:16:02+09:00",
+     "cat": "military"
+    },
+    {
      "title": "外務副大臣が初参加 沖縄市で日米合同パトロール 米軍リバティー制度改訂後で初 - 沖縄タイムス社",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tTUlPb1NFdjlGSjB2aGtpc0NGQTlUOWJXeE1CT1FRb3BFSVB4cUZTbFFtcHd2QVpIbE81cEhuWmdOOUlveFhnaVRKZk1oSTM4YmtFZkZlLUI0YWt2Qmc?oc=5",
      "source": "GN:米軍",
@@ -700,20 +714,6 @@
      "link": "https://www.defenseone.com/policy/2026/12/lawmakers-pentagon-arms-makers-limbo/417911/",
      "source": "Defense One",
      "dt": "2026-12-19T10:48:54+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米兵を酒気帯び運転容疑で逮捕 新リバティー違反か 19日未明に現行犯 - 琉球新報デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VSWpMbHM0eWtFcFQ2RHRLbUszYXJ2OGNLc0o0VGVYNEpKMFlwbV9KTnpJTmdXOGp2U19fb29Za1hqV3ZJZ0J2QWFaX3pXQ2xlTmtYTGd0SDRpZDh1OWV0VA?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T10:48:34+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "トランプ米大統領は、韓国からの米軍撤退を示唆した。 - Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMzVDaG1VNUhtcFNhREdlUXhVNzJvdnNtNlNGcTN1ekFkT3M1cnE4LXllX0dpVHdsWjRMRXRrMW1reWRqVjUxV3lYbV9GMFBJSEtMMDRaUjVPa0RzZ1N3dG1RNGR2ckRJR0VTMTFCeXFuVmp5SV94SVZNOUtOYzh5cw?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T10:31:49+09:00",
      "cat": "military"
     }
    ]
