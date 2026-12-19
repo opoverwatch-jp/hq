@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-19T17:30:03.585375+09:00",
+ "generated_at": "2026-12-19T17:40:02.633831+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-19T15:49:06+09:00",
+   "updated_at": "2026-12-19T16:27:23+09:00",
    "items": [
+    {
+     "title": "US says thousands of Somali refugees could be deported",
+     "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "dt": "2026-12-19T16:27:23+09:00",
+     "cat": "incident"
+    },
     {
      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
@@ -206,13 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
      "source": "USGS",
      "dt": "2026-12-18T21:54:45.853000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 7.2 - 78 km E of Shikotan, Russia",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/attq8rv9",
-     "source": "USGS",
-     "dt": "2026-12-18T21:54:45+09:00",
      "cat": "quake"
     }
    ]
@@ -539,8 +539,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-19T15:44:48+09:00",
+   "updated_at": "2026-12-19T16:56:45+09:00",
    "items": [
+    {
+     "title": "マドゥロ大統領の拘束に関してPolymarketで賭けを行った米軍兵士が、電子詐欺の罪で有罪判決を受けた - Informat.ro",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNXzRaNVBaQVZyTFEtNG16YkJ2ZzNhMlByVHlQOXNoc1VnNndPZ3RKaXdJZlMydUNIUTFiY3dDdDFwRXY2cTFrVGpfV3NYZ090NTB0alRrRmRYSDNsM2VaT2ZaN1dDSTYyYVJxYmthOGpyTUpzVUNsMDZpRXZHZlcwcnU5Nmx5dW45dzJaZmtCQW9JMHNtd3RNSnZnSW0tbnBkTEJLSkZ5T0pHM0FWVERKTTlUbDFPTGFCZUE?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T16:56:45+09:00",
+     "cat": "military"
+    },
     {
      "title": "沖縄 在日米軍の飲酒規制強化後初の日米合同パトロール - NHKニュース",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HTUNISFZZa0tHZFQ3elBicHNHRjNRUXF4M3Q1cHh0a1U3anhXeVVFdkdDVTdHY0dQZHFiWUlBRFYwS0hoam8ySE5scjVOdnpJYjlGbWIyRWVRY2tRUUhj?oc=5",
@@ -743,13 +750,6 @@
      "source": "GN:米軍",
      "dt": "2026-12-19T09:33:00+09:00",
      "cat": "military"
-    },
-    {
-     "title": "トランプ氏、韓国経費負担に不満 米軍撤退を警告し圧力 - 新潟日報",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5LUdyOHRmZFBXU056QUZGRjZUV2JXWl81eDhfX25fa1FtZm1PYkpLbmMzZU1Md29Ea29veDdNZGgzU0wwS3BLd1dSOWdzblJIS1UyOTl5V3NwbzJUMXc?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T09:23:54+09:00",
-     "cat": "military"
     }
    ]
   },
@@ -915,6 +915,13 @@
      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA5cUNDRDVBdWFLSGtsNHhpNHNTOUVFVHZiQWN4clZ3Z0E3c20wMUFGWDNmRXNRczlHaUZweFNfeUEwSDl2VzVXOUhR?oc=5",
      "source": "Funeco",
      "dt": "2026-12-03T08:14:20+09:00",
+     "cat": "china"
+    },
+    {
+     "title": "中国海軍ミサイル駆逐艦1隻が沖縄本島・宮古島間を通過し東シナ海へ（11月4日、ルーヤンⅢ級） - J ディフェンス ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kUlRTcVVUcjZ1bnRyOUZsbk1Kdnc4RGFwM1h0dGk5enVnUXk0YUtyekd5VEFrQW1NZWMyVHFjN1dhN1Y4N3pkMHlvR2NGZkp6ZXdRcW1PbHd5aHd0?oc=5",
+     "source": "J ディフェンス ニュース",
+     "dt": "2026-11-09T17:00:00+09:00",
      "cat": "china"
     },
     {
