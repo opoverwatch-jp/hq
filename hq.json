@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T17:10:02.223279+09:00",
+ "generated_at": "2026-12-19T17:30:03.585375+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -17,6 +17,13 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j",
      "source": "USGS",
      "dt": "2026-12-19T15:03:01.622000+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "M 4.5 - 44 km SSE of Champerico, Guatemala",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78h",
+     "source": "USGS",
+     "dt": "2026-12-19T14:42:53.637000+09:00",
      "cat": "quake"
     },
     {
@@ -207,13 +214,6 @@
      "source": "USGS",
      "dt": "2026-12-18T21:54:45+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-     "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-     "source": "CISA Advisories",
-     "dt": "2026-12-18T21:00:00+09:00",
-     "cat": "cyber"
     }
    ]
   },
