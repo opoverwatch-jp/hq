@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T02:40:02.023272+09:00",
+ "generated_at": "2026-12-20T03:40:02.725082+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-20T01:10:59+09:00",
+   "updated_at": "2026-12-20T02:51:56+09:00",
    "items": [
+    {
+     "title": "村上水軍 対 海上自衛隊【生成AI】 - Howl.link",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB2SUFVcmNYME5kM1RaMi0wc3g5OG9FdFJGTk5PN0k2QkpBRkJRRDYxcU93elJxUmJMOFAw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T02:51:56+09:00",
+     "cat": "gov"
+    },
     {
      "title": "「3カ月で技術は一変」ウクライナ軍を支える“ドローン工房”で見た空中戦の裏側、部品調達に中国 ...",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://jbpress.ismedia.jp/articles/-/98624&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw29-mF9civkdmmXzhPPh2mE",
@@ -248,6 +255,13 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T23:02:00+09:00",
      "cat": "gov"
+    },
+    {
+     "title": "オーストラリアと米国、防衛研究用衛星の開発で提携 - Indo-Pacific Defense FORUM",
+     "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQY2dOMXpRZmktTG9CYkRoVnc1NHBTSzdIZmdqSzFRNmNTdWVNbWUwWklsNk9obGRodDdhZ2N3eHliRnpIYzVHUXFXZkJub2hVN3ZTQ0hLQ1dGVkkwMkFRbkJYNjBVWGFsOGFqb2loRElvb1RmWU1RR2p2c3pOQ2Z1MUcwS29vWnpPVFNHcUR6WFg5MU9pN2ZKUkoycm5mQzlYUHY3UzFLdHRWcU96TXdDX2V0dFVrOEpvdU5ISFdKRC1CeEh2MmVaWXhfcmhGOXJ2dl9iamx0YUo2azN4QkZTREFVanVRUHVSZFBMVnQyWFEtd3Q1M29hMzd1U1g3Yjg2LW1QV3pDRElvVUxneVItbEsyektZbGNHLUY1cFFQVEJ1d1d0X1FFY0ZLTmdEYV9na211dTJSWDhrRC11VS1FSHBFd0pELUViS3hsUGtnZ050a0Zsc21MUA?oc=5",
+     "source": "GN:防衛研究所",
+     "dt": "2026-12-19T23:00:39+09:00",
+     "cat": "rd"
     },
     {
      "title": "自衛隊“私的訓練”での隊員死亡 「小泉大臣には踏みとどまって改革を」元防衛大臣の稲田朋美氏 自身もPKO日報問題で辞任 - Yahoo!ニュース",
@@ -415,20 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tMU13NnFtX1ZwWDU3X1NWaGNrd3NxNTNEcUZPbTlqNWNHOFBEMVJzVHVKUUpDVlZuVWQ2Sm9kZEdOTFEyZ09aREFyc0ZQZkhjWmhHRUNtY2F2dkE3Q1kzelRjSnZzczdob0gyZ3ZmUXhUcUVWMER3X2xqSEdUdzA?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T17:12:16+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "松本駐屯地の衛生自衛官が男性の容体を確認か - テレ朝NEWS",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84VUFxaTBjQ0hwbTRGMVFDOHhOSFl1c3QwYnlRY2djbGZHdERiWHJpVU5OX19yaG1uMkpwaUc1V3dDbGU0NXN6U2tVR29pRTAxc3pUYXctZDlKeTV4eUFmNU14Mi1ITHlZVDlQakxYdEZWdVU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T16:28:05+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "酒気を帯びた状態で自家用車を運転、航空自衛隊の空士長を停職３か月（読売新聞オンライン） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XNWFkUzlCelg1dkxBMGpZLVRDQV9zRGtlWlZUcVZ5elYzREQ1cVhDRlY3SGNNTmZqdDZ4Nm1tbllrelFkZDlxcnkzZG1HODgyMW1tS1BITGR6WktMdU1YM2JwQmVtXzVHM0ZwbTlrMlpYSlBmTXBteEhncEQ4QUk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T16:16:25+09:00",
      "cat": "gov"
     }
    ]
@@ -936,6 +936,13 @@
      "source": "Ameba News [アメーバニュース]",
      "dt": "2026-10-26T16:00:00+09:00",
      "cat": "attack"
+    },
+    {
+     "title": "北谷のホテル放火、宿泊者らを殺害しようとした疑い 米国籍の32歳男を鑑定留置 - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ERmpIaHZMYkhTZEZaVFJFTTVtZFVaQmRzN2RVcG5fNEVrRzU5bFhja29GZGUydGlDZ2JXNUF5UUJiU3pQbHVfZ0I2dTMzTjFhNUVmdFpnRHh0M1JYdXc?oc=5",
+     "source": "沖縄タイムス社",
+     "dt": "2026-09-17T16:00:00+09:00",
+     "cat": "arson"
     },
     {
      "title": "2人死亡のグループホーム火災は放火 当時入居していた61歳の男を逮捕…自室に放火したか 静岡・富士市 - LOOK 静岡朝日テレビ",
