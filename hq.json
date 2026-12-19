@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T19:00:04.553206+09:00",
+ "generated_at": "2026-12-19T19:40:02.386196+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -10,6 +10,13 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u79f",
      "source": "USGS",
      "dt": "2026-12-19T17:30:45.439000+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "M 4.5 - 170 km ESE of Kimbe, Papua New Guinea",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u79d",
+     "source": "USGS",
+     "dt": "2026-12-19T17:22:59.141000+09:00",
      "cat": "quake"
     },
     {
@@ -207,13 +214,6 @@
      "source": "GDACS",
      "dt": "2026-12-18T22:07:07+09:00",
      "cat": "disaster"
-    },
-    {
-     "title": "South Korea bets big on unmanned weaponry in standoff with the North",
-     "link": "https://www.defensenews.com/global/asia-pacific/2026/12/18/south-korea-bets-big-on-unmanned-weaponry-in-standoff-with-the-north/",
-     "source": "Defense News",
-     "dt": "2026-12-18T21:57:56+09:00",
-     "cat": "defense"
     }
    ]
   },
@@ -539,8 +539,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-19T16:56:45+09:00",
+   "updated_at": "2026-12-19T19:00:00+09:00",
    "items": [
+    {
+     "title": "米軍戦闘糧食「MRE」のリアル「普通の食事が恋しくなる」元米兵が語る食事事情 - ライブドアニュース",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1QNGxUVUx6VkVUM1ZIOVNNLVNGQXI2T2l0aDd2OUtDQkhYS2hxVzNyMUpBZHJhS21DM1ZPY2VSanphNVI3Vlk5Rjh2TkJtX3VqZlFBV0JJQ0s1SVptVWowT2g5ZTMxaG93ZUtVeXNKeFVCNGlITlhaeFB3?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T19:00:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "マドゥロ大統領の拘束に関してPolymarketで賭けを行った米軍兵士が、電子詐欺の罪で有罪判決を受けた - Informat.ro",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNXzRaNVBaQVZyTFEtNG16YkJ2ZzNhMlByVHlQOXNoc1VnNndPZ3RKaXdJZlMydUNIUTFiY3dDdDFwRXY2cTFrVGpfV3NYZ090NTB0alRrRmRYSDNsM2VaT2ZaN1dDSTYyYVJxYmthOGpyTUpzVUNsMDZpRXZHZlcwcnU5Nmx5dW45dzJaZmtCQW9JMHNtd3RNSnZnSW0tbnBkTEJLSkZ5T0pHM0FWVERKTTlUbDFPTGFCZUE?oc=5",
@@ -560,6 +567,13 @@
      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU2tVUWJ5TGZLMDVZVjMtQUlQd3JWQVN3V2NEWERkYXFldnpVcjJzRUVDSlFsUThDOFctTmVUWUhURXRQTlpiTHczeTBXTUZSSlhncWRtWkJfOHN5MzA4SldndlBfd0ZKTlN1ZE44RmVuV0syaFpmN0NiMGdoR1hSc1Y4RFo4cVRlMl9NZk0tdjFOZUlmZEc1ZGV2WjlSNVJ5Qmdad1Flb191bFdqc1hCLTJQSEw0R2djZWVmU3BR?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-19T13:32:01+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "更なる費用負担がなければ“韓国から米軍を撤退させる” 米韓首脳会談でトランプ氏が警告 - TVer",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQRFh1LXNWbFRRVjVWMGhqc0dOWThPS2N5cmp2cDBzcmpkU1ZkTXdyRW4xcU90cFVyajVLNTB3M2kzMk02NUwzczFTNA?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T13:18:25+09:00",
      "cat": "military"
     },
     {
@@ -735,20 +749,6 @@
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YQzJqVzA1eWRlTE1HbmtBREVEWlp4eVJEYU1sVkpPLVZHY3lIQjZiS2tvX1FkaWtzNGQwcUtXek5LYmRYV2tpY20wdkdFY0VWLVHSAVRBVV95cUxPckJCUDZIX0NQRE9sWDJIc3ItQk1JNFg2UkVUcTQySkR3QTVXSFIxd01RblBCdmRJcVY3VDBPUDRYazVwWmtJWFBVV1RITDA4a09zNTU?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-19T10:04:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "トランプ氏、韓国経費負担に不満 米軍撤退を警告し圧力 (2026年12月19日掲載) - ライブドアニュース",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xbDhmdW81OVRoOXpCb2k1ckRkd3VFR2E3d1pLMXdJV0Q2UHl3azhfYUI4Tm5vY1pIODJMUUNocHNBUGp2Y0FBWFVXLXdWNUR2c3cyZW9KMy1peDVDN2c?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T09:33:01+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "トランプ氏、韓国経費負担に不満 米軍撤退を警告し圧力 - 47NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkSk9fMml5T1F0RjRWQWdlMjVKTnBsZ2lGM3hEWDZsMTJYU1AwczdOWE1hTVF6Rkd6TDRNU1pVVUE1ZnpDZ0VZUEJEMA?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T09:33:00+09:00",
      "cat": "military"
     }
    ]
@@ -1173,11 +1173,6 @@
  },
  "taiwan": [
   {
-   "date": "2026-12-03",
-   "aircraft": 7,
-   "vessels": 8
-  },
-  {
    "date": "2026-12-04",
    "aircraft": 11,
    "vessels": 8
@@ -1239,6 +1234,11 @@
   },
   {
    "date": "2026-12-18",
+   "vessels": 7,
+   "aircraft": 3
+  },
+  {
+   "date": "2026-12-19",
    "vessels": 7,
    "aircraft": 3
   }
