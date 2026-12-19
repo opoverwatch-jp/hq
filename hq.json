@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T11:10:02.688502+09:00",
+ "generated_at": "2026-12-19T11:20:02.075727+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -755,8 +755,15 @@
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-19T11:00:00+09:00",
+   "updated_at": "2026-12-19T11:18:01.646288+09:00",
    "items": [
+    {
+     "title": "最大震度3の地震（震源情報なし）",
+     "link": "https://www.jma.go.jp/bosai/map.html#contents=earthquake_map",
+     "source": "P2P地震情報",
+     "dt": "2026-12-19T11:18:01.646288+09:00",
+     "cat": "quake"
+    },
     {
      "title": "降灰予報（定時）",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261219020034_0_VFVO53_010000.xml",
@@ -1069,6 +1076,13 @@
      "source": "日テレNEWS NNN",
      "dt": "2026-10-26T16:00:00+09:00",
      "cat": "fleeing"
+    },
+    {
+     "title": "2人死亡のグループホーム火災は放火 当時入居していた61歳の男を逮捕…自室に放火したか 静岡・富士市 - LOOK 静岡朝日テレビ",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBV3JPMWRFVVFIOThkWENUZ3hIakh0Uk1hbjRlQkJrc1dHZDRFVF96YmQ5NG1XSTBnZmptLXFNNnVieW5DVTJDVnpSOUllNHNUMjMxUi1vMThZbVlPY1VGaw?oc=5",
+     "source": "LOOK 静岡朝日テレビ",
+     "dt": "2026-07-15T16:00:00+09:00",
+     "cat": "arson"
     },
     {
      "title": "何者かが放火した可能性を含めて調べる 空き家と倉庫、軽乗用車2台が全焼 現場は普段、火の気なし 山梨 - TBS NEWS DIG",
