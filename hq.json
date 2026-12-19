@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T11:30:03.256430+09:00",
+ "generated_at": "2026-12-19T11:40:02.372117+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-19T10:25:15+09:00",
+   "updated_at": "2026-12-19T10:50:36+09:00",
    "items": [
+    {
+     "title": "自衛隊ヘリ2機で上空から情報収集 連絡員を別海町役場などに派遣 - NCC長崎文化放送",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5faFlIU1VIOXk3bnhxZnNCY200Y1hrT1liQ3k4RmMwR1JfYnpwb1NRbmVDb3dxNG96NXhyMGVNLXNscHkzYmdaT1AwSVAtY2o2ZTUxcWVrYzU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T10:50:36+09:00",
+     "cat": "gov"
+    },
     {
      "title": "自衛隊ヘリ2機で上空から情報収集 連絡員を別海町役場などに派遣 - テレ朝NEWS",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TMHJRRnJJSXJmenFoMEI2MWRGSU9iQTU1MFNuSHVrZDl1elgzZUUySnc2WUpLRko0Q0NzRzZJVjhNcENhelJMMlNaa01ZTXNGd1YxSkQtS0RPZDNtcm1BbVdibHRRTVFXVkhBWDRyUG1jeFk?oc=5",
@@ -247,6 +254,13 @@
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xcnF6SGNhXzBIWWE1OW4yUm0ya2VTWXNhSFVUVG5LRDZVVVI3eWFFWGZ2NDdRTjBJanNKNnlsR25UdDB4aXVXSzliRy1CbGZhMWlFRERn?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T10:25:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "自衛官が帰隊時刻になっても戻らず...24歳の陸士長を懲戒処分【陸上自衛隊 善通寺駐屯地】（RSK山陽放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kWl9oVGNIZDgxZGdzaFVWSGRMdWJYTWNBejcycERFT2hGaXFhbm9qMWFBWnZuRUZ4c2ZMQVpXYlhucm1hWU43Wk5pWGF1d2ZfcDQxcGxXZFdBZHdTSTJ1dTFHQl94V2FrVnRkdGdPVFFweDR4aExCNFEyanFOajQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T10:00:33+09:00",
      "cat": "gov"
     },
     {
@@ -416,20 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T05:00:00+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "陸自1万人減・ミサイル部隊増、海自護衛艦8隻減・VLS潜水艦1隻新造、空自戦闘機30機減・無人機増（JSF） - エキスパート - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTThiaGdlLTdZZUNsM3dDTkhTSDZtUE02RWZhRUVqS0xmNzhZMExHWVBXNVVYVVVjcHpmWlRyZUpncGVFU2ptQkZTbjJCMk9ZTjVYdmlvMTNJRkRFa0ZnNWtlVEk1UXo0RDJhSEpONGdmOUo0OWZlOFJhQnU0RF9NZHVzS1VEVUwz?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T04:57:30+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "安保関連・有識者会議に参加の軍需企業・銀行6社、過去4年間に自民党へ計5億2800万円献金 ...",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://tansajp.org/investigativejournal/15925/&ct=ga&cd=CAIyHmY0NTg1OWI1NjAwMmI5OTA6Y28uanA6amE6SlA6Ug&usg=AOvVaw3xMgHknJz1PEVwiuThwFfM",
-     "source": "GA:防衛装備庁/NEC",
-     "dt": "2026-12-19T04:38:38+09:00",
-     "cat": "alert"
     }
    ]
   },
@@ -539,8 +539,22 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-19T10:56:11+09:00",
+   "updated_at": "2026-12-19T11:10:20+09:00",
    "items": [
+    {
+     "title": "外務副大臣が初参加 沖縄市で日米合同パトロール 米軍リバティー制度改訂後で初 - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tTUlPb1NFdjlGSjB2aGtpc0NGQTlUOWJXeE1CT1FRb3BFSVB4cUZTbFFtcHd2QVpIbE81cEhuWmdOOUlveFhnaVRKZk1oSTM4YmtFZkZlLUI0YWt2Qmc?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T11:10:20+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "トランプ氏、韓国大統領に駐留経費の負担増迫る「合意達しなければ米軍は撤退しなければいけなくなる」（読売新聞オンライン） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqS2N4S2YtTmlXNXRoa3dLazYtRGNYV0ZMeHlDYnJ2MkpEbHBrTWR5REJ5S19CSEdVT3p1YXlKQVZkWWxZajVGaEpSTGw3eXBCdVNfYVhmQmp3SDFLbmhFQmpBUS12VTh2RFlsY3daNXJ1cXpKU2pqRnlFMkZlWDA?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T11:01:20+09:00",
+     "cat": "military"
+    },
     {
      "title": "米大統領は韓国からの米軍撤退を示唆し、北朝鮮の指導者と会談する見込み。 - Vietnam.vn",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa0hKTTczcm9TV2lWdkN4YXMzTWt5RXFpc0l0V3pCdWdDX2M5SlZPUDBWbUVTSHV4YzJnZTFQVEFEQ09zX3BJWkxIVHEwVW5JQXNoclppSUJ1bkhXdUpnUzlacXEtNW5GYlp2RURNNjc1cnhCTGkzb0pMT1VObXBBZEdvMHViTjlfVzVCd3QtbEVJOEd0eGF4c3hYNGw3eU0?oc=5",
@@ -549,10 +563,24 @@
      "cat": "military"
     },
     {
+     "title": "沖縄の米兵を酒気帯び運転の疑いで現行犯逮捕、在日米軍が基地外での行動規制を強化した深夜の時間帯に - 読売新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15aWNELUMyaXBKUkdKR1dfWXh5RWZIYllfbUd3TThPdFB3QzdpSmlZV2FXQWNVR3hBMEc0YVFuYzcyLXJYdF81bWFUQWRhVDRWU0RXLVBCUldrTWpETUxpcXllWnlYUQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T10:55:00+09:00",
+     "cat": "military"
+    },
+    {
      "title": "Lawmakers’ inaction, Pentagon’s promises have arms makers in limbo",
      "link": "https://www.defenseone.com/policy/2026/12/lawmakers-pentagon-arms-makers-limbo/417911/",
      "source": "Defense One",
      "dt": "2026-12-19T10:48:54+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米兵を酒気帯び運転容疑で逮捕 新リバティー違反か 19日未明に現行犯 - 琉球新報デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VSWpMbHM0eWtFcFQ2RHRLbUszYXJ2OGNLc0o0VGVYNEpKMFlwbV9KTnpJTmdXOGp2U19fb29Za1hqV3ZJZ0J2QWFaX3pXQ2xlTmtYTGd0SDRpZDh1OWV0VA?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T10:48:34+09:00",
      "cat": "military"
     },
     {
@@ -721,34 +749,6 @@
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPR1puakxSaEtQUUFfSTU3WEFNeVhFWHdxb1FFZkZpeUVkcFlranBfUDM1NkhPeUh1b0VGTEtyOXZwUno5TWVUYXRsejBPQnl3RjNkUlBLeUV0aDF3TjR1UG9NZEdiSWZic2R5bXd3?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-19T07:08:11+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "トランプ氏、韓国に駐留経費負担増を要求 米軍撤退も警告 - Howl.link",
-     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9FZXZUeElGNXN6dUwwY0tDU0RPSjh6YUJxUnlZMmtBeTNLWE9RekRGTDRVcHF3bkhGZVBr?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T07:08:11+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "トランプ氏、韓国に駐留経費負担増を要求 米軍撤退も警告 - ニューズウィーク日本版",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJTUIwX3JnSzIwWE92cDhmQWY4UHhDVWlCYTZvT0FCMGpuVkVkbXdEV0MwVWF1WVhCczd3cXA2d3JqM3J2QjhZV3ZQc3E3UXY5QWItVWZzWEl5Zw?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T07:08:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "安保３文書 閣議決定 日米共同態勢「強化」 米軍基地 自衛隊使用も南西地域 - 琉球新報デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXNV8xRGtUUzdSQS1wNGlTM2FibEFlakxucEhSdzhNajh5LVBGN3VSQ1pwUmlvbXR3QVlLeVRZVVI4eXIxUG5qUWFxQ1lKc0pKNGVDOXowNWFXUWZDME5NSnpn?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T05:00:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "南西防衛 日米態勢を強化 負担軽減へ米軍再編明記 - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLck1fUVdMa3dNWEFzV2JiUjZzb016d1g4eVk0QmhBY3ExVF8wNEhNRVBtSmlITXYtT3didjVCYnMxTGR1Y0NHMGt2N2NvbzBRQWVUUWRiQ1pIQ0JMWUE?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T03:59:00+09:00",
      "cat": "military"
     }
    ]
