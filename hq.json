@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T12:50:02.271722+09:00",
+ "generated_at": "2026-12-19T13:10:02.076948+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,22 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-19T11:53:22+09:00",
+   "updated_at": "2026-12-19T12:26:00+09:00",
    "items": [
+    {
+     "title": "容疑者の押収スマホから「過去の訓練動画」見つかる 数日間にわたる暴行か…「私的訓練」参加後に陸上自衛隊３等陸尉死亡 陸自OBと現役隊員ら５人逮捕 | SBC NEWS | 長野のニュース | SBC信越放送 (1ページ) - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MRGlEYUI2Tk5IdjFIU3A4TDgxYlJJVUR6bXk3NXBwTEk5WU01V2g1T0p0QUtlNnNQblNIWWJ4ZlVKNXo1QndMYks1TVRnVDhKUEpNNkVmZGJwSld1U3BDN2JjUktjZVk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T12:26:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "小泉大臣へ報告はメールで3回「事態わかる情報なかった」 問われる自衛隊の情報伝達 - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YVDJMSlNjdUlvdFZlTzN5bUpNTE1CWVl1aGo1ZUJxcHlGUWMyTm5rcUwwb0sxdVQyN3lreWdNcUFndGU4VHVYc3VSdlc1RGxCQ3BMTXNpZTlvMkFqZFRkdG5wdFIwQkdwcm5Bb0Qya2NKajA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T12:09:31+09:00",
+     "cat": "gov"
+    },
     {
      "title": "スマホから“過去の訓練動画”見つかる 「私的訓練」で自衛隊員が死亡した事件 逮捕された現役自衛官ら5人から押収 - TBS NEWS DIG",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4wYVpDUXo2b2JFOHNPbmZfNzJpWWQ2aXZna253UEl6VEZ6SFdrd005RnNhdXl4U004RHgtQ0lKQkQ0SDVQRzkxNjl3SWhZbnlQbmU1RElrOA?oc=5",
@@ -292,10 +306,31 @@
      "cat": "gov"
     },
     {
+     "title": "自衛官が帰隊時刻になっても戻らず...24歳の陸士長を懲戒処分【陸上自衛隊 善通寺駐屯地】 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAtMXlKb2hCVnFaSDFzQzg4UFlJLTNSOGNqTnk1Nmh0Z1pHX1dUaDlFX1VnMFpOcmZBVTIwZTFyTmJYRTFUcWtGWGt1SmdvNGNNQVFYRHVmbw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T10:00:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "「くず、自衛隊なんてやめちまえ」後輩隊員に暴言 別の隊員は暴行を…陸自・北千歳駐屯地の２人を懲戒処分 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORTVnbDlTMkNfVVkzaUczdDdqNE5oSHZhM2dqRWdiMmhRekF4aVVxU2l1d0pVUjZaQk5fX0lSQ1NZR244YVM4UTA4c0xHbTYzZ2l5UExmZFI3eDhGWFlUUHRiTmFwNEdXanNNUExFWWlWc2EwdkIzajFDMnZfZ0JMVHdtVE9qSmxnamIzYnN3?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T09:43:57+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「くず、自衛隊なんてやめちまえ」後輩隊員に暴言 別の隊員は暴行を…陸自・北千歳駐屯地の２人を懲戒処分 - HTB 北海道テレビ",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBacXR0S1d0eTFkMF9GaEk2UE5YQTY0UjBXa2I3Uk1ub3JpbDhrelV4WVBxbUR1clVwR2VzZEkwMjZDazE1aXF1RGY0cnc0SUlVb1lXRkxrNVhpQQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T09:43:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「私的訓練」で逮捕のＯＢら、暴行を撮影・中継か スマホ押収し動画復元―陸尉死亡：時事ドットコム - 時事ドットコム",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aa0U0V2JUX0RYaVg3a0RmMll5dFhaQTBScHZVZUtualgyWkJNRXI5cjJlYUtLUmNLckxUNlE2ejl6ajI2N1RUcE1IMWpEdjAzREVJZG5BdVJGSXhZNXdWM0lhcw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T09:16:00+09:00",
      "cat": "gov"
     },
     {
@@ -394,41 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51ZHF4cmxwaDhucnhoNHZTVDlTN2k5SEQwZFFlYklaclM2THQ3eW5obGROZlRGR2kzWUNBQldkN3ZPdUFBamk4SWdTV1A0VXZpc3JBYUJHbkZoZGRmeXh0UHNPYVAtUlN6M2I1bnZOUHlIZXlHT0F2UzlfSXphOXc?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T06:08:11+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "〈自衛隊リンチ事件〉逮捕された隊員の母が胸中を明かす「いくら頭を下げても足りない」 「ミリオタ社長」を知る専門家は「まず自分が拷問に耐えるべき」 (デイリー新潮) - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbndveElvNGJMUG8wVTZXbnQxSy11amk3S1NveTU2RzBIZk1LanBTQ093TG5KUFFFTXMzdEsxT2VXSDRfa1hjbkhxOWJSNDNpTnM1aWluanplTGs0Z3B5NkMwbVZsNWxmdmRfWHZSdUpyNlpNclFoVjRyU2QtczMzd09PVHh1LU9JbDVldWtR?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T06:03:53+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "奄美の石材、沖縄辺野古への搬出決定――防衛省 - 南日本新聞",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KYnRwekRWUmNOcENJNC1DN1NoMlF1cVZPRTFqcGxSZWxMbm5fYURQdjJCLWdMT3hOalJzVzhQR0xpSUpCRW5uS1d5Tzhlc1VENTM4TWNTZnU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T06:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自3尉死亡事件、防衛大臣への報告はなぜ遅れたのか？ 自衛隊の体質を方向付けた「ある事件」 - JBpress",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82T1BuZjZRT0UtRWZZeHd6QVlWeXZDYm9TWDdwRFQySWFDYzFoQ0NSTS1XZVBtdDV3WEE4eEJGVk5Na2ZjRFVXbHpvNTk4VXlhWkd5QVZR?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T06:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "協力しながら完歩 - 未来への翼-航空自衛隊幹部候補生学校(8)【60キロ徒歩行進訓練(下)】 - 奈良新聞",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12czZnajc1SlpHQld6VXV0enRuSEJiNFVRRDNSY01uVVhUZzVpb2drS2cwV2JBN0ZoYml0OVhSZjExU0t4dS13VHBWOXE2RWdaa3pVVUpDRGNHZVg3V2Qw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T06:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "高市総理 “事実関係の全容解明が重要” 早期の再発防止策の検討を指示 「私的訓練」に参加の自衛隊員死亡事件 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE54UmNPbVQzdDFIanRnaEJ6YUdPTEtkNW5NaG1SVEJBaE1mU3pYRjVSVEZkT2w1T29YbkRIZFRxTUJxQTNvclc1RTZIeXJXY2JCNmF0alZkVQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T05:44:23+09:00",
      "cat": "gov"
     }
    ]
@@ -539,8 +539,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-19T12:14:18+09:00",
+   "updated_at": "2026-12-19T12:34:13+09:00",
    "items": [
+    {
+     "title": "米軍、キューバでの作戦を計画か―特殊部隊が中心とCNN報道 - 財経新聞",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04NFI4QzN3MVAxVVZJVXlhLW5mc0hJRTFFbTRrSXI5d0VZMVY0aGw5Q3gwcDNwci1GbDl3RWE4WW5Yc00xV1FfcDNHOHVsb1dlN185UjkxalQ3SGZxYzd3RXVOVdIBaEFVX3lxTFB1U3QzN2F1ckx6MHREckVLWDE2d2ZCZXZNTFBZY2ljZV8zaUNYdnhjQi1CM0ROM0FaXzRHdlRsNGFibEZxUWJFNERNUEJLSGFNbXQ1alR2aVdtZzVzNFVpUEcwZUluc1RD?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T12:34:13+09:00",
+     "cat": "military"
+    },
     {
      "title": "マドゥロ氏失脚に賭けて巨利得た米兵、電信詐欺で有罪　拘束作戦に関与 - BBC",
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZbXlvblRaTWx3aVQta2hqUk01bXM1SWpYTnZjbVpiNzB6YW1RTHFPeF9WNWQ2dENHSURZZ2xxYkNTOUk1M3kyTDlnY2NxanF3X25vT3hBRm9SZUtIQzNlatIBZkFVX3lxTE44ZWktSmJnTFNaZjU4bXdrM0U1dmNFOWlBalRPTTB1YmRrNnZuN2dWV3N6Z0l0Nk9xLUozOG1IQ3FIbnFtWUZjZ0ZibHRES0s3cUFXd1lGSElHQS11NVJlWTdGdjdqUQ?oc=5",
@@ -742,13 +749,6 @@
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VRF9FSmdPVzdIZ25tZUs5UXNqMU4xbjNvSjh4TXRPME16djUybEZwUmJrUlg3U1RTMHlfeUxBUFVtVDFNUkszOTRQdG0wSGp6WHAzVmw1eGVqMDRmUUE?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-19T09:00:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "【速報】酒気帯び疑いで在沖縄米兵逮捕、指針違反か - 47NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9jRUxjcF80amdxRXVGQnpaOEJFVWZhaldrbklBbWkwUGVXVXNsZS00ZHFzSmxiNVFJVUFyZGpLNHJ0NC1yeTVRWEpibw?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T08:56:47+09:00",
      "cat": "military"
     }
    ]
