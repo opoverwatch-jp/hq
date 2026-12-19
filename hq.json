@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T07:40:02.344255+09:00",
+ "generated_at": "2026-12-20T08:10:02.460985+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -229,6 +229,13 @@
      "cat": "alert"
     },
     {
+     "title": "安保関連3文書改定、無人戦闘機を80機導入して有人戦闘機を30機削減",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://grandfleet.info/japan-related/revision-of-three-security-related-documents-80-unmanned-combat-aircraft-to-be-acquired-30-manned-combat-aircraft-to-be-cut/&ct=ga&cd=CAIyHmM3YWFiMjQyN2Q1ZGRiOTE6Y28uanA6amE6SlA6Ug&usg=AOvVaw2OCrgc4r84gy6_OTe6Uwg2",
+     "source": "GA:中SAM/能力向上",
+     "dt": "2026-12-20T06:59:31+09:00",
+     "cat": "alert"
+    },
+    {
      "title": "陸上自衛隊松本駐屯地＝19日午後、長野県松本市 - 逮捕の陸自OBら、病院搬送の助言従わず 松本駐屯地で衛生隊員が指摘 - 写真・画像(1/1) - 西日本新聞me",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zLS1NX3lNcUFEalQ0eEtfYTQxel9fV0JXYU1qdTBqRlVuYmpSLU9FZmJBbjNPcG11eng4WV9zU2JmRjdITXRZbGZDZGFvUHE3WWJvTHp1cw?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -255,6 +262,13 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T05:00:00+09:00",
      "cat": "gov"
+    },
+    {
+     "title": "新たな「防衛力整備計画」を閣議決定 “保有すべき防衛力への中長期的計画”（12月18日）",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://j-defense.ikaros.jp/docs/mod/006511.html&ct=ga&cd=CAIyHmM3YWFiMjQyN2Q1ZGRiOTE6Y28uanA6amE6SlA6Ug&usg=AOvVaw1wIs2A2U22A3XBQQ9LAd3Z",
+     "source": "GA:中SAM/能力向上",
+     "dt": "2026-12-20T03:41:50+09:00",
+     "cat": "alert"
     },
     {
      "title": "村上水軍 対 海上自衛隊【生成AI】 - Howl.link",
@@ -318,13 +332,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T22:25:01+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "新たな「防衛力整備計画」を閣議決定 “保有すべき防衛力への中長期的計画”（12月18日）",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://j-defense.ikaros.jp/docs/mod/006511.html&ct=ga&cd=CAIyHjUyMjVhNjlkYzFmMzJkN2U6Y28uanA6amE6SlA6Ug&usg=AOvVaw1wIs2A2U22A3XBQQ9LAd3Z",
-     "source": "GA:高速滑空弾/能力向上",
-     "dt": "2026-12-19T21:41:50+09:00",
-     "cat": "alert"
     },
     {
      "title": "新たな「<b>防衛</b>力整備計画」を閣議決定 “保有すべき<b>防衛</b>力への中長期的計画”（12月18日）",
@@ -422,13 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FUHFwY2JKVFpDQVgzSzBkdzUwRGthM2Y4VkQ1RmJvbW94azJMb0dRRzM2SGZETTRvRS14TDljbEJ6T2FUMEh4Y0xlSS1mYUFZYWxDbGpfWTBJek1rdktN?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T18:57:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "“リンチ訓練”直後の動画入手》「メタルを大音量で流し“両腕タトゥー”で瀕死状態のAさんに中指」主犯格・阿部亮容疑者が被害者“移送中”に見せた不敵な笑顔【自衛隊】（NEWSポストセブン - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82UWlzZXdSOEhXbGlNVHlvM1A4RVhQajc5UUxYOWx4RkZ5YjBMOFJ6M281ZUgwRXNoZUZsY19fR0hTUzRqNWRFNkRUSTVTUy13U2ZTSG13emVuMTlZMVE4TldFZGE1bER1em9mOVVheVV6UGpPX0VjZ2dwOTlBOU0?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T18:45:00+09:00",
      "cat": "gov"
     }
    ]
@@ -537,6 +537,13 @@
     {
      "title": "米軍駐留経費の負担増要求 トランプ氏、撤退警告も 米韓首脳会談 - 山陰中央新報デジタル",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMMUZDNWxkRXhGNVBjd05XSGhMSnV2Yl9jZUxkMnFYc2cxM0ZzRWJvMWpuUFo0YVViaDdVcnZjY1hfeGI5LVJRY2QySGpTMGpuT09BLTBlWW1WOUU?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-20T04:00:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "［「国防」の陰で］第4部 つくられる「最前線」（1）先島展開 日米前のめり 島の受け入れ能力超える懸念 地元「約束違う」反発も 拡大する共同演習 - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RUVJpN2VoZ212QmY4Q0ZoUzhXRElOQnh0VV93eE43cEU3WDlzUjN2eUVJaEpITlpZTXFQOGRyV01fSm4wcmxWY0ZxMVZXTEllSkprNEFEekhXZVNTcnc?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-20T04:00:00+09:00",
      "cat": "military"
@@ -715,32 +722,25 @@
      "source": "GN:米軍",
      "dt": "2026-12-19T11:37:01+09:00",
      "cat": "military"
-    },
-    {
-     "title": "更なる費用負担がなければ“韓国から米軍を撤退させる” 米韓首脳会談でトランプ氏が警告（2026年12月18日掲載） - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeGdaWjlKWlFhakMxS2VfbEhOejZJSnlhbGphNWhLWFRHSVhYbE9JMzN6d3dXWjZjczh5LUxXUVdCWjU5VEpydFlhX01CTUswTVlPRkVHSGc1Q25sbWVVaHJ0M2lYUGNwUUNXNEJKOGFyT0FPMTJFSG0zeURRQWZxSHBjU0c?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T11:37:01+09:00",
-     "cat": "military"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-20T06:34:33+09:00",
+   "updated_at": "2026-12-20T08:00:00+09:00",
    "items": [
+    {
+     "title": "降灰予報（定時）",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261219230031_0_VFVO53_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-20T08:00:00+09:00",
+     "cat": "jma"
+    },
     {
      "title": "震源・震度に関する情報",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261219213433_0_VXSE53_270000.xml",
      "source": "気象庁",
      "dt": "2026-12-20T06:34:33+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261219200030_0_VFVO53_010000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-20T05:00:00+09:00",
      "cat": "jma"
     },
     {
