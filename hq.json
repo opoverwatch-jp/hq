@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T23:20:02.658087+09:00",
+ "generated_at": "2026-12-19T23:40:02.257035+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,22 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-19T22:54:24+09:00",
+   "updated_at": "2026-12-19T23:16:45+09:00",
    "items": [
+    {
+     "title": "27年度の防衛省予算案 全容が判明 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE80bUhROVJFazZSU0F2Qk9YX3NhU3JRM01ZT0R5c09aQUxhQS1PV2ctbDl4NVQyLUYtSmlmSW1RZ18wRGhOWU1TN1VqUG10TUdi?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T23:16:45+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "自衛隊「私的訓練」で隊員死亡 「小泉大臣には踏みとどまって改革を」元防衛大臣の稲田朋美氏 自身も南スーダンPKO日報問題で辞任（福井テレビ） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zSTZsQWI2ZWM2MlZ6U0g4OTNUTUIyQmpjTFRIZXpwNncxbVd0REZRb1VQcU04cFJyejJtZXBITU56ZlZQcnB3TVpWNkhxNFlGRDFoZENrMEYzOEREWDBtNXF0YzRDb1Q2VTgxc01HVk5Bb3hzVnVDOEVEamJrUVE?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T23:05:01+09:00",
+     "cat": "gov"
+    },
     {
      "title": "自衛隊“私的訓練”での隊員死亡 「小泉大臣には踏みとどまって改革を」元防衛大臣の稲田朋美氏 自身もPKO日報問題で辞任 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mWXhnNDVaYUhiVDduU3JIVWwwYThjVVozTmtiU0FhOE1UWEZwWE5xMFA0YTBXWm0tbjkxaU83R295bWc1dzQzOFE4dzlsWldFZHN0S1hjNWxZNEhCLTFSZ3ZTNnJtS0pFaUVLVFdkOXZJUFB1Y0FkWTVJWEUwcnM?oc=5",
@@ -416,20 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T15:00:00+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "契約実績の開示、初年度のみ 従来の<b>防衛</b>力整備計画４３兆円―専門家「負担の全体像見えず」",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.jiji.com/sp/article%3Fk%3D2026121900173%26g%3Dpol%26p%3D20261219at04S%26rel%3Dpv&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3dIaBdeBL90zzX3C17FGGX",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-19T14:39:44+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "【“私的訓練”自衛隊員死亡】昼夜問わず交代で暴行か いたるところに“やけど”のような痕も…【news23】 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wY2xYTUI1TGp1YlFHUkQ0TGdxQldzNkJpckJjc3BVenNJektxWmh1ejZMdTRENHlMWmhqS29oOG5IM1d0SUJfeE9aenRaN3VDVFFVT3ozZ09KbjJzZDhHNHEzLUVBTlNjNkE1cFRONGlSb0ZvRDJxSDgwUjRVVjg?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T14:25:26+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -546,6 +546,13 @@
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTVpNWHhvRndVeUxNaGFiTkJrM0RrYUlZd1ByRzRmUjNLS1o3eXlxRnFIUWIxMnJveFM3Z1ZBTXo1bVkxV1FyNFBUY28yOVh0WVQ1akRnTFNaVWs1UmVrWlprQm9sYnBDMWJyeDRQelJJeTF0LTN2SFkxQ01PSmhTcEZQSUdtbFQwamZCcE5ENFI5bDhPZzctX2lfcDF4OXZFMlZqSy0takV4RjMyQ3QyUA?oc=5",
      "source": "GN:DoD Contracts",
      "dt": "2026-12-19T21:03:02+09:00",
+     "cat": "contracts"
+    },
+    {
+     "title": "Dzyne to Supply Commercial Drone Defenses to US Army Under $500M Deal - The Defense Post",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMERFRW1TQkFfYnNndE5reUJqTU9NZUpZQzJMWGhLalRWY3pZSGFsVUc1WGVVcDlzNUZDYzN0dnhlRHhhaVVjcnpxbnFaVkl3RUlSNjc3NXhxNERVRi1MMTZ5VUFkOV9YT05hOS11bkpXQkpSTHZxNGNKNFpFWEVodGFfcng1eWYyWjFPZVVENGVrUU52NXJoZDVudFZPX0lldGg2MDl2X0pIazQ?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-19T21:02:02+09:00",
      "cat": "contracts"
     },
     {
@@ -742,13 +749,6 @@
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMzVDaG1VNUhtcFNhREdlUXhVNzJvdnNtNlNGcTN1ekFkT3M1cnE4LXllX0dpVHdsWjRMRXRrMW1reWRqVjUxV3lYbV9GMFBJSEtMMDRaUjVPa0RzZ1N3dG1RNGR2ckRJR0VTMTFCeXFuVmp5SV94SVZNOUtOYzh5cw?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-19T10:31:49+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米兵、飲酒運転で指針違反か 沖縄県警が現行犯逮捕 - 47NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02b3ZYWi1fbXRNTExLNFM5Ym96Si1VLWNOeWVJS1h1UnhzTXFvWXV6UlNjZjJJT0NqTHE2eXFucHBoUGI5aFBxdEFTNA?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T10:31:00+09:00",
      "cat": "military"
     }
    ]
