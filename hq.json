@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T10:40:02.007510+09:00",
+ "generated_at": "2026-12-19T11:10:02.688502+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,36 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-19T09:43:57+09:00",
+   "updated_at": "2026-12-19T10:25:15+09:00",
    "items": [
+    {
+     "title": "自衛隊ヘリ2機で上空から情報収集 連絡員を別海町役場などに派遣 - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TMHJRRnJJSXJmenFoMEI2MWRGSU9iQTU1MFNuSHVrZDl1elgzZUUySnc2WUpLRko0Q0NzRzZJVjhNcENhelJMMlNaa01ZTXNGd1YxSkQtS0RPZDNtcm1BbVdibHRRTVFXVkhBWDRyUG1jeFk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T10:25:15+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "自衛隊ヘリ2機で上空から情報収集 連絡員を別海町役場などに派遣（テレビ朝日系（ANN）） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nRjBIczNscXJjcy1wc3pJY2V4ZlVRbGpQNnpHX2VCUnBGaDZ1M2xJckE1alVabkdHc3lSMmtoaFllUUJwa2pWaE1CdGFvNURCbFBzMlRJNTBPNEZQeW9NbmRVc3A3T09vcjdzM0JzZ2FDV2hEYzg5bHhNS2NDcm8?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T10:25:15+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "自衛隊ヘリ2機で上空から情報収集 連絡員を別海町役場などに派遣 – Quebee キュエビー - QAB 琉球朝日放送",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5SNjFSYkpuR253YnJjLVhvY2ZrMTJoVkJKWkVkclI4bTM4XzlsVWttbVhPYWtUNzlxejFMUm1XekR3X0l4Y0hxZXFmV2E0S0ZyaTRxbm90VEI?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T10:25:15+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "自衛隊ヘリ2機で上空から情報収集 連絡員を別海町役場などに派遣 - KAB 熊本朝日放送",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xcnF6SGNhXzBIWWE1OW4yUm0ya2VTWXNhSFVUVG5LRDZVVVI3eWFFWGZ2NDdRTjBJanNKNnlsR25UdDB4aXVXSzliRy1CbGZhMWlFRERn?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T10:25:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "「くず、自衛隊なんてやめちまえ」後輩隊員に暴言 別の隊員は暴行を…陸自・北千歳駐屯地の２人を懲戒処分 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORTVnbDlTMkNfVVkzaUczdDdqNE5oSHZhM2dqRWdiMmhRekF4aVVxU2l1d0pVUjZaQk5fX0lSQ1NZR244YVM4UTA4c0xHbTYzZ2l5UExmZFI3eDhGWFlUUHRiTmFwNEdXanNNUExFWWlWc2EwdkIzajFDMnZfZ0JMVHdtVE9qSmxnamIzYnN3?oc=5",
@@ -402,34 +430,6 @@
      "source": "GA:防衛装備庁/NEC",
      "dt": "2026-12-19T04:38:38+09:00",
      "cat": "alert"
-    },
-    {
-     "title": "南西<b>防衛</b> 日米態勢を強化 負担軽減へ米軍再編明記 | 沖縄タイムス＋プラス",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.okinawatimes.co.jp/articles/-/1992109&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3Wnf2mb6YFtojYh62mi6Yw",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-19T04:07:02+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "拒否力や継戦能力重視 意思決定支援にAI活用 | 沖縄タイムス＋プラス",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.okinawatimes.co.jp/articles/-/1992140&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3hy2TxFDSnywLYmhZ1lJnz",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-19T04:04:34+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "<b>防衛</b>力整備計画の要旨 - 沖縄タイムス＋プラス",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.okinawatimes.co.jp/articles/-/1992216&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw09KDZ_GH3I_GmeSgCwt2Zz",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-19T04:00:33+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "防衛力整備計画の要旨 - 沖縄タイムス＋プラス",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.okinawatimes.co.jp/articles/-/1992216&ct=ga&cd=CAIyHjFlY2RkOGY3YmFhYTc4NzE6Y28uanA6amE6SlA6Ug&usg=AOvVaw09KDZ_GH3I_GmeSgCwt2Zz",
-     "source": "GA:高速滑空弾/研究",
-     "dt": "2026-12-19T04:00:33+09:00",
-     "cat": "alert"
     }
    ]
   },
@@ -539,8 +539,43 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-19T10:07:28+09:00",
+   "updated_at": "2026-12-19T10:56:11+09:00",
    "items": [
+    {
+     "title": "米大統領は韓国からの米軍撤退を示唆し、北朝鮮の指導者と会談する見込み。 - Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa0hKTTczcm9TV2lWdkN4YXMzTWt5RXFpc0l0V3pCdWdDX2M5SlZPUDBWbUVTSHV4YzJnZTFQVEFEQ09zX3BJWkxIVHEwVW5JQXNoclppSUJ1bkhXdUpnUzlacXEtNW5GYlp2RURNNjc1cnhCTGkzb0pMT1VObXBBZEdvMHViTjlfVzVCd3QtbEVJOEd0eGF4c3hYNGw3eU0?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T10:56:11+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "Lawmakers’ inaction, Pentagon’s promises have arms makers in limbo",
+     "link": "https://www.defenseone.com/policy/2026/12/lawmakers-pentagon-arms-makers-limbo/417911/",
+     "source": "Defense One",
+     "dt": "2026-12-19T10:48:54+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "トランプ米大統領は、韓国からの米軍撤退を示唆した。 - Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMzVDaG1VNUhtcFNhREdlUXhVNzJvdnNtNlNGcTN1ekFkT3M1cnE4LXllX0dpVHdsWjRMRXRrMW1reWRqVjUxV3lYbV9GMFBJSEtMMDRaUjVPa0RzZ1N3dG1RNGR2ckRJR0VTMTFCeXFuVmp5SV94SVZNOUtOYzh5cw?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T10:31:49+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米兵、飲酒運転で指針違反か 沖縄県警が現行犯逮捕 - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02b3ZYWi1fbXRNTExLNFM5Ym96Si1VLWNOeWVJS1h1UnhzTXFvWXV6UlNjZjJJT0NqTHE2eXFucHBoUGI5aFBxdEFTNA?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T10:31:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "アメリカ大統領は韓国からの米軍撤退をちらつかせている。 - Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nczVfNjJOYUc1cnUtTTVzalQxeXhVNzhuRDFNZnB5Z2xHSW9fcUs4SmJHREZKdlFvZjNlTnNLcWllMTJTcHNPbDMwbGZnNEwwaUtPWHVHa0tEaTFhencyZ2szb19mSDFzZW01cXcxODROOFFX?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T10:18:44+09:00",
+     "cat": "military"
+    },
     {
      "title": "トランプ氏、韓国に不満 貿易黒字縮小し駐留経費の負担増やさなければ米軍撤退と警告（ＡＦＰ＝時事） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNUnc0OVBVTUd4OXFqblNleV9RaDlXaGVmNnFFZzNhOFdCU3ZOMHkxQjRMNEZiOVdwTnY3T1hpTmRsQnNOTHdFakFWRVdGLVZ0c0REVndSNUF0MER1T0ZyOTUwbE1tVHRmbi1FOG1qR0ZIMlZwSnE4U0dDcTdEak0?oc=5",
@@ -556,10 +591,24 @@
      "cat": "military"
     },
     {
+     "title": "拘束作戦関与の米兵に有罪 賭けサイトで利益 - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xb0phOW9uVTFJcjRmMlpWY1pBbzF0bUJGZ3A2RWdISWFkcG5uYmdrNDVMR3pER3hRenE4bktsZTJCdHlKWU5JY3pxNA?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T10:05:42+09:00",
+     "cat": "military"
+    },
+    {
      "title": "トランプ氏、韓国経費負担に不満 米軍撤退を警告し圧力 (2026年12月19日掲載) - ライブドアニュース",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xbDhmdW81OVRoOXpCb2k1ckRkd3VFR2E3d1pLMXdJV0Q2UHl3azhfYUI4Tm5vY1pIODJMUUNocHNBUGp2Y0FBWFVXLXdWNUR2c3cyZW9KMy1peDVDN2c?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-19T09:33:01+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "トランプ氏、韓国経費負担に不満 米軍撤退を警告し圧力 - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkSk9fMml5T1F0RjRWQWdlMjVKTnBsZ2lGM3hEWDZsMTJYU1AwczdOWE1hTVF6Rkd6TDRNU1pVVUE1ZnpDZ0VZUEJEMA?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T09:33:00+09:00",
      "cat": "military"
     },
     {
@@ -701,74 +750,25 @@
      "source": "GN:米軍",
      "dt": "2026-12-19T03:59:00+09:00",
      "cat": "military"
-    },
-    {
-     "title": "横須賀海軍基地に対する抗議活動が続く - アラブニュース",
-     "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxONENLdUZBWkE3bzJWTjhKUmxYUEVhemR4UDNXUXl6RW14MHRWTWpkbllQRWRqWmNKUlJ0TFZ3b2xXVF9CNERpQ1lsVGNjMV92UDFaNFMxcHA3N0dtLWhJa3FmV2tzbTdXRE9BcXotOWVPbGRPTmxzTEE2b1RBRUR1U1VzOXVIaWRsVkxNVXBhWDZNOG5NSFVvQkFZR1hhRTZTOFZsbXFELWdMWXB3RVFGODZHRV92Zm8yV1N5MHBSdVpGZzZpcVg2YmlyT2xFR0IwdGdRd3JwTzI1YUpmeDJfaGpOUU9vcDlmRXBZSW16UWxuTHpJU1ZWX1lkQ0lHTXMtUmFraE1hTGRXY1g1SHViZGx2a0NMMWZvdDZXUGloTlJSeFM1OTk4?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T03:52:27+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "RTX awards subcontract to GM for Tomahawk missile components - Defense News",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaEVqWVhDV2tadUZma1l4TFhPc1Rpd0cyTnhSRXl4OHloTGlWWGhfczd6RjlpallsdC1vUmYwVWk3VDJ0VFhWalRkTWtTOGdsNXdGdkduc1JJNVppNnlkdEt5aHJqNWlzd0V0cGhOdG1tU1BqdUZWWUdIUjRjbUhraWtETGExZkg2SWUweFRLa2p4b3IzcUlfd3FRN2ZzM1VCZ00zVElKckd6aXNONTYwOV91SlBLVC1wRk1n?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-19T01:10:00+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "U.S. military adding to counter-drone arsenal via $500M contract award to DZYNE - DefenseScoop",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQWljZXY0Q1B0TXJkSUtBaEItWlJlQV9nQjV0Um4xRTJtLUVqUFJGU3FKeHk1UmZzNkVFbWlScGQ2Qjh2UDZpeGRCaFpfcUo4QlN3aXZOREYxNU12dE9uY2Vlb09IbHlteG5icDZuNXZyLVByYjRtSElCcXI0Q2tjMHJmTEtaSWFKZ09YMG5B?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-19T01:07:38+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "U.S. Navy Awards $1.2 Billion Deal for Four McClung-Class Landing Ships for U.S. Marines - Army Recognition",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORVVscWdpbGJKZlpkX2o1VHhicUhGcVNrOEMxVTJqWGNIekIybFdZamtYY1Vvakt2NzQ4VWp0cXdNQ0FNNVAxREJWdE8wTElUVWZjQjI3eXNGX3VvQm9zaWlHd24wVkxMUDROdWwxcFdNdC1VSEJHaGl1RnVZcWtfTWg1UEQ1QmVtTVpobXNLb01Qa2V1VDFsVFhXOTdDOS04VjJ5RjllX3plc25rX2N1X1hBUW90dGRaZVFxLXlqbGpZc19Pdi1ROTdWaEJuU0xzNGx3?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-19T00:31:36+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "RTX awards subcontract to GM for Tomahawk missile components - Reuters",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRVRPT09jaWxLX2dpT241LUxzN21uWXdBNzhfR2VNcjh3cS1jZXlUcG55OFZ6bUY5TmM5cnh4dDRkZGF6WDVDbWVQTEVEdlVuTl85alRDQkt6eUdtTURnZm9YTFJ4SFJ0d1dlZ01KemIxb3diZ0FQcndwTmNkODhXcllGLUNVSVRhc2N3XzBLWUlfMXMta0lMaVM1c1pXLWV6T1hRODlZWndwODBZVGU4UUZ0UGJrWnFnVXhR?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-18T22:52:00+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "「15億円超の給食センターどうなる？」米軍基地交付金の対象外へ（山口・和木町） (2026年12月18日掲載) - ライブドアニュース",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YRnNoamRqWVdXVUFacTJ1WGRNczdZRjVvOFNHNVh3T2dkR0NaUTNHZHpOSE9SY3BQd0ZrajBaRTREWFNRdFVaRDZwWXNmbFJxR0lzOUpCelRTRjBJRWc?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-18T21:16:29+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "和木町、米軍基地交付金打ち切りなら「全事業見直し」 町長が危機感 - 中国新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WQk45ck5nVkR1R05LTXlzVWoxYUxvTjcwbk8zSHEwMzgxUk1nYWFZS3RmQXB1MWVSa3BfRjMxdXVIQ2hXbXRhWlEyMlV3MU1xZ283djBFNVJGdw?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-18T21:03:30+09:00",
-     "cat": "military"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-19T08:30:06+09:00",
+   "updated_at": "2026-12-19T11:00:00+09:00",
    "items": [
+    {
+     "title": "降灰予報（定時）",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261219020034_0_VFVO53_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-19T11:00:00+09:00",
+     "cat": "jma"
+    },
     {
      "title": "震源・震度に関する情報",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261218233006_0_VXSE53_010000.xml",
      "source": "気象庁",
      "dt": "2026-12-19T08:30:06+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218230030_0_VFVO53_010000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-19T08:00:00+09:00",
      "cat": "jma"
     },
     {
