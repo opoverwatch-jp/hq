@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T05:40:02.942196+09:00",
+ "generated_at": "2026-12-20T06:10:02.287043+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-20T05:00:00+09:00",
+   "updated_at": "2026-12-20T05:18:12+09:00",
    "items": [
+    {
+     "title": "巨額な<b>防衛</b>予算、効率的な執行へ高市首相「柔軟な対応」「国産化に力」促す…実効性確保へ問 ...",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.yomiuri.co.jp/politics/20261219-GYT1T00278/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0ZjZx3U5mQlKJUFJk9s-Vh",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-20T05:18:12+09:00",
+     "cat": "alert"
+    },
     {
      "title": "３等陸尉の全身にあざ、防衛省が死亡３日後に把握…危機感見えず情報伝達に疑念 - 読売新聞",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vWjNncW5IWXEyZXVGTWpUNk1qUUloV05xWEp0eEg4SkppcjVaQmJ4YUxKekJOdHRzNXlIWGFkUW9kX2w2RTBCV1BFaU5WLUM5ZmpaTEJiMC02TjEtakszbzFia0prWjBjYTlZbFdnV2xxZw?oc=5",
@@ -423,13 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T17:50:14+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "硫黄島に航空自衛隊の戦闘機拠点を整備、伊豆諸島では移動<b>式</b>の警戒管制レーダー配備を検討",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/article/yomiuri/politics/yomiuri-20261219-GYT1T00124&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0-gJkVz1-5XuK-oWnIS0Rs",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-19T17:49:21+09:00",
-     "cat": "alert"
     }
    ]
   },
@@ -511,8 +511,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-20T05:00:00+09:00",
+   "updated_at": "2026-12-20T05:56:45+09:00",
    "items": [
+    {
+     "title": "A warning from tomorrow",
+     "link": "https://www.defenseone.com/ideas/2026/12/hed-warning-tomorrow/417912/",
+     "source": "Defense One",
+     "dt": "2026-12-20T05:56:45+09:00",
+     "cat": "military"
+    },
     {
      "title": "米軍駐留負担増を要求 トランプ氏、韓国大統領と会談 - 琉球新報デジタル",
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GUlozekFibEpGZXh2NVpTamF3WDQyYm5BSi1rXzVtckRlaHNZMkgyMURGUTVTSTJ6cHVwMGo4Vjc2M2I1eUFyT2VjVXNOdzcxdGdJcnJkc0JXWjFNeW5zSg?oc=5",
@@ -714,13 +721,6 @@
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44QVJ1a1JkdmQ2WmFISFJoSTMyak5VaFFzdlZTWlRfTmhxVnhtVUNGODgyQ01PazhhS09WT19qY1JqSjhlbjM2YTlwdEc4VGZxaHk3MEJ6dHU4MTA?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-19T11:16:02+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "外務副大臣が初参加 沖縄市で日米合同パトロール 米軍リバティー制度改訂後で初 - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tTUlPb1NFdjlGSjB2aGtpc0NGQTlUOWJXeE1CT1FRb3BFSVB4cUZTbFFtcHd2QVpIbE81cEhuWmdOOUlveFhnaVRKZk1oSTM4YmtFZkZlLUI0YWt2Qmc?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T11:10:20+09:00",
      "cat": "military"
     }
    ]
