@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T04:40:02.913052+09:00",
+ "generated_at": "2026-12-20T05:10:02.680193+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -521,6 +521,13 @@
      "cat": "military"
     },
     {
+     "title": "米軍駐留経費の負担増要求 トランプ氏、撤退警告も 米韓首脳会談 - 山陰中央新報デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMMUZDNWxkRXhGNVBjd05XSGhMSnV2Yl9jZUxkMnFYc2cxM0ZzRWJvMWpuUFo0YVViaDdVcnZjY1hfeGI5LVJRY2QySGpTMGpuT09BLTBlWW1WOUU?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-20T04:00:00+09:00",
+     "cat": "military"
+    },
+    {
      "title": "【事件】広島市の風俗店からパソコン盗み逃亡 自称米軍岩国基地所属の米兵を強盗致傷容疑で逮捕 - 47NEWS",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02M2I2dkFfSXFCLWpxUjF3bVFrQ3N5UzI2dVk2QkdxNENwc3plUlN2ZWhzMDV2SHpTaUR3VVZIQzYwcTFMZmgwakVJTQ?oc=5",
      "source": "GN:米軍",
@@ -715,25 +722,18 @@
      "source": "GN:米軍",
      "dt": "2026-12-19T11:01:20+09:00",
      "cat": "military"
-    },
-    {
-     "title": "トランプ氏、韓国大統領に駐留経費の負担増迫る「合意達しなければ米軍は撤退しなければいけなくなる」 - 読売新聞",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yaVNrS2xsMXdsdWwtOS1sd2VBUnZ0RjhGV0NiaDdCZDFsVHdjbDEyblFqbEhmVXVMM3ZtRlRzVFVsMTBBd0JLcV9sRk5FSkp1OUVERG12SzI0aWdqZUtZbHVB?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T11:00:00+09:00",
-     "cat": "military"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-20T02:00:00+09:00",
+   "updated_at": "2026-12-20T05:00:00+09:00",
    "items": [
     {
      "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261219170035_0_VFVO53_010000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261219200030_0_VFVO53_010000.xml",
      "source": "気象庁",
-     "dt": "2026-12-20T02:00:00+09:00",
+     "dt": "2026-12-20T05:00:00+09:00",
      "cat": "jma"
     },
     {
