@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T21:40:02.341292+09:00",
+ "generated_at": "2026-12-19T22:10:02.889876+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,22 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-19T20:51:01+09:00",
+   "updated_at": "2026-12-19T21:34:13+09:00",
    "items": [
+    {
+     "title": "新たな「防衛力整備計画」を閣議決定 “保有すべき防衛力への中長期的計画”（12月18日） - J ディフェンス ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1VHlCbjNOa3haZW4xWXZhRkhwMEZOWFRoMU5UcU5TR2pfTW16TjA5OXFFTFFaUWd2Y05EcGxKQ2E0cWMwSmxheWg5U0tNX0prUk0xSWxyYU9MTUxs?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T21:34:13+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "新たな「国家防衛戦略」を閣議決定 “防衛の目標と達成への手段を示すもの”（12月18日） - J ディフェンス ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03dHdTeTNCeEIwMHlQN3hjTzhBNzlYN19HaHpaM19sVmxlMzM4SXNaa290dWQyaGd6TGZGbHl6SXJyeTFKVXNfU0p4dm9hOXZpdHlIZEFnUUs1SHlO?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T21:34:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "稲田元防衛大臣 自衛隊の組織改革の必要性訴え 陸自の事件受け 大臣への報告「当時と何も変わっておらず強い怒り覚える」 自身は志半ばで辞任 - 日テレNEWS NNN",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdGtaN1ZKYUQ0NkFQMmlibkUwdWgxR0NrM3haRG54T0Frc2s3dXE0RTJhcDZMdUNXYlRQX09qYlJuTE5qdGx5YUZOQWVMZTctWUdNeVZ2SzJBeTc4Vi13aFdVT1A4c09iR0c5cnNRYWJobTVJa1lqTjl1NVFVa2xlNVJONzV4M28?oc=5",
@@ -416,20 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T12:09:31+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "なぜ「傷害致死」ではなく「傷害」容疑なのか…25歳自衛官死亡事件、捜査の焦点はどこにある？（ダイヤモンド・オンライン） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYTEZCREZ2cHRaYkRJbW1TX3VLMDFlNl9fNDRoYzEyX2hOUmhWejZOYUM3S21zWU01Wmtod1h5SFpOdmt6alQ2YlNZdkpwc2tlMWFpak9KZ2tpRHkxdDRzcXhBQUJhYlIwZzJ4WnhTZjJLR2xmODgxU0V4R1Jxdk0?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T12:00:35+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自隊員死亡 長野の松本駐屯地で衛生担当の隊員が容体確認か - NHKニュース",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGalRQX0NYLUN5TGFleEJlN0M4ZUhEZ3o2N3hmdUoxcnFENjBOXy1aZGFoMGJPZTladnpaWEhfWnRWNl82VmQxdXhGUkpxb1lWU3AzcXVyRHpUS3BlaWZJ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T11:58:00+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -598,6 +598,13 @@
      "cat": "military"
     },
     {
+     "title": "［韓米首脳会談］トランプ大統領「貿易赤字を解消できなければ米軍撤退」…李在明大統領「国防費を増額して自ら防衛」 - 中央日報",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zelI5djM2RDdrcGxkRS1TV0hiWjV0eHExdjgxbmZ4MWtxTktnS0NOTmhVUGUxckowaDI5US1BYkVjeHdvSHZUT3BtaEs0YWRWNDNHZA?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T12:24:00+09:00",
+     "cat": "military"
+    },
+    {
      "title": "マドゥロ氏失脚に賭けて巨利得た米兵、電信詐欺で有罪　拘束作戦に関与 - BBC",
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZbXlvblRaTWx3aVQta2hqUk01bXM1SWpYTnZjbVpiNzB6YW1RTHFPeF9WNWQ2dENHSURZZ2xxYkNTOUk1M3kyTDlnY2NxanF3X25vT3hBRm9SZUtIQzNlatIBZkFVX3lxTE44ZWktSmJnTFNaZjU4bXdrM0U1dmNFOWlBalRPTTB1YmRrNnZuN2dWV3N6Z0l0Nk9xLUozOG1IQ3FIbnFtWUZjZ0ZibHRES0s3cUFXd1lGSElHQS11NVJlWTdGdjdqUQ?oc=5",
      "source": "GN:米軍",
@@ -628,6 +635,13 @@
     {
      "title": "トランプ大統領「赤字続けば米軍撤収」…李在明大統領「自ら大韓民国を防衛」（朝鮮日報日本語版） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5haHVjVGMwWWJSS2hjcWJqeTJ3RWdJbG9VUjNyMHFlSE5rOGloMEQxX280eWtpa0NNWk9lUmh0SUQzeWpRRlpGbVN5eTcyUENNbzdWMFU0cDdjUVBZWnlvekpSS2d4QWRpYkMzdVdvWW9MWEptNm1FVm52R3pvdDg?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T11:45:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "トランプ大統領「赤字続けば米軍撤収」…李在明大統領「自ら大韓民国を防衛」 - 朝鮮日報",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOG4wM016aFhOTGY5Wk4xVERHVWxxN09xQnU3MXhnV0N5WTNUb3drekt0NlphbWZOU3NVa0xqcXFnT2F1dHlpZS1OQktqd1pIcVp5Z2p1VTFEdlRrZFN1OGw0azN5ejVIRF9vNWRINjNUQXNfNHg3NndOakhybDUyTmRzY9IBfEFVX3lxTE5iYnpiU3lZb2s5YnZQWkthTjVIRkZOc2Vjbk5vWFpvZk9qVzBWbGxqLUNZWFdSaWkwY05BLTNrdGJpbHJWSnpCTXB5dzJ5a0tjX3dnNlA0Q2Roai1YSHpVXzJpTFdBNDhrN2FHb196MEx5X0tSZGduQ3V6RGs?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-19T11:45:00+09:00",
      "cat": "military"
@@ -735,20 +749,6 @@
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nczVfNjJOYUc1cnUtTTVzalQxeXhVNzhuRDFNZnB5Z2xHSW9fcUs4SmJHREZKdlFvZjNlTnNLcWllMTJTcHNPbDMwbGZnNEwwaUtPWHVHa0tEaTFhencyZ2szb19mSDFzZW01cXcxODROOFFX?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-19T10:18:44+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "トランプ氏、韓国に不満 貿易黒字縮小し駐留経費の負担増やさなければ米軍撤退と警告（ＡＦＰ＝時事） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNUnc0OVBVTUd4OXFqblNleV9RaDlXaGVmNnFFZzNhOFdCU3ZOMHkxQjRMNEZiOVdwTnY3T1hpTmRsQnNOTHdFakFWRVdGLVZ0c0REVndSNUF0MER1T0ZyOTUwbE1tVHRmbi1FOG1qR0ZIMlZwSnE4U0dDcTdEak0?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T10:07:28+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "拘束作戦関与の米兵に有罪 賭けサイトで利益 - ライブドアニュース",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aVGd4T2JFTGl2TU9fWGMyN0k5ZnBDNGRVUk9QeDZiVXJQMG5DWTA3M1JZS1ZiUlNhb29rTjJMc0JVMXdjVmlGZEkxOWdQQUswTWlZVXVER19adS1MWHFZ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T10:05:42+09:00",
      "cat": "military"
     }
    ]
