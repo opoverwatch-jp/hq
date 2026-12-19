@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T07:30:03.573906+09:00",
+ "generated_at": "2026-12-20T07:40:02.344255+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-20T06:20:32+09:00",
+   "updated_at": "2026-12-20T07:14:16+09:00",
    "items": [
+    {
+     "title": "海上自衛隊の護衛艦が大幅削減!? 新「<b>防衛</b>力整備計画」が示した10年後の姿 | Motor Fan",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://motor-fan.jp/article/1711132/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3rG6OqKWxdEycTsbkLBySx",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-20T07:14:16+09:00",
+     "cat": "alert"
+    },
     {
      "title": "陸上自衛隊松本駐屯地＝19日午後、長野県松本市 - 逮捕の陸自OBら、病院搬送の助言従わず 松本駐屯地で衛生隊員が指摘 - 写真・画像(1/1) - 西日本新聞me",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zLS1NX3lNcUFEalQ0eEtfYTQxel9fV0JXYU1qdTBqRlVuYmpSLU9FZmJBbjNPcG11eng4WV9zU2JmRjdITXRZbGZDZGFvUHE3WWJvTHp1cw?oc=5",
@@ -303,6 +310,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mWXhnNDVaYUhiVDduU3JIVWwwYThjVVozTmtiU0FhOE1UWEZwWE5xMFA0YTBXWm0tbjkxaU83R295bWc1dzQzOFE4dzlsWldFZHN0S1hjNWxZNEhCLTFSZ3ZTNnJtS0pFaUVLVFdkOXZJUFB1Y0FkWTVJWEUwcnM?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T22:54:24+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "私的訓練 陸自で死亡通知出されず - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3RDdGbzFVWjk3Ym16alV1amxoYllidTFoV2tHVHVyNE9rRDljNWY4VDNVdGFwdTdHYVN0R21HcWc0VnEyTDhMUzlJYk9TOFFL?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T22:25:01+09:00",
      "cat": "gov"
     },
     {
@@ -416,20 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T18:45:00+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "「私的訓練」 衛生隊員が搬送勧めたが…駐屯地関係者「ショックです」（テレビ朝日系（ANN）） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IdXJVNlJwOXllUVFqSUZ4Q21Wa0RESlN3Z0tzNWdIckQ3THVDUmJ1Ty1sVk54ajZPbHpHTWRDbUhnZk9MWFNUdGc0MkI5Tm9qTWFjV3dXelR4UGNrSGxqMmRXNGRXRm1ESllRUEtuRzhlR2t3clVZejR1Rm14cUE?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T18:14:09+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "傷害の疑いで現役自衛官ら5人逮捕 押収されたスマホから“過去の訓練動画”見つかる 「私的訓練」参加の自衛隊員が死亡した事件 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pREV1OUgzY3RMYmJxTUQ3azFPZWFJbDdkVE1hZVVJQTU3V05md1Bsa1NCOWMwcVAtY2RGWGJvcWtwYVREWUV0bTNQMUxtNmNYWENUS1U4TQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T18:08:22+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -539,6 +539,13 @@
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMMUZDNWxkRXhGNVBjd05XSGhMSnV2Yl9jZUxkMnFYc2cxM0ZzRWJvMWpuUFo0YVViaDdVcnZjY1hfeGI5LVJRY2QySGpTMGpuT09BLTBlWW1WOUU?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-20T04:00:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "韓国側の負担増要求 トランプ氏 米軍駐留経費巡り - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9vS2pBUG1JTDRwTXFIb2FzR1ZjVzdKdk81U2RMcHpIUzZ3RXlwY1J3Mm5oQ1RaaTRSTXBGcTEyemdtd0xiODAxYjh5M3lqNE1YU2xaTW1fa0tBWTNFdkE?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-20T03:57:00+09:00",
      "cat": "military"
     },
     {
@@ -714,13 +721,6 @@
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeGdaWjlKWlFhakMxS2VfbEhOejZJSnlhbGphNWhLWFRHSVhYbE9JMzN6d3dXWjZjczh5LUxXUVdCWjU5VEpydFlhX01CTUswTVlPRkVHSGc1Q25sbWVVaHJ0M2lYUGNwUUNXNEJKOGFyT0FPMTJFSG0zeURRQWZxSHBjU0c?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-19T11:37:01+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍 中南米の麻薬組織攻撃 継続 【アベマ厳選】注目の最新&独自ニュースをチェック! | 厳選 - ABEMA",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44QVJ1a1JkdmQ2WmFISFJoSTMyak5VaFFzdlZTWlRfTmhxVnhtVUNGODgyQ01PazhhS09WT19qY1JqSjhlbjM2YTlwdEc4VGZxaHk3MEJ6dHU4MTA?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T11:16:02+09:00",
      "cat": "military"
     }
    ]
