@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T16:40:02.409457+09:00",
+ "generated_at": "2026-12-19T17:10:02.223279+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-19T15:53:01+09:00",
+   "updated_at": "2026-12-19T16:16:25+09:00",
    "items": [
+    {
+     "title": "酒気を帯びた状態で自家用車を運転、航空自衛隊の空士長を停職３か月（読売新聞オンライン） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XNWFkUzlCelg1dkxBMGpZLVRDQV9zRGtlWlZUcVZ5elYzREQ1cVhDRlY3SGNNTmZqdDZ4Nm1tbllrelFkZDlxcnkzZG1HODgyMW1tS1BITGR6WktMdU1YM2JwQmVtXzVHM0ZwbTlrMlpYSlBmTXBteEhncEQ4QUk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T16:16:25+09:00",
+     "cat": "gov"
+    },
     {
      "title": "米<b>防衛</b>産業は商用向け産業基盤を活用、日本には真似できない事情がある",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://grandfleet.info/japan-related/the-u-s-defense-industry-leverages-its-commercial-industrial-base-a-strategy-japan-cannot-replicate-due-to-specific-circumstances/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1Ziw5pvNvMrTZHWBrliWiY",
@@ -404,6 +411,13 @@
      "cat": "gov"
     },
     {
+     "title": "自衛隊ヘリ2機で上空から情報収集 連絡員を別海町役場などに派遣 - khb東日本放送",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TX0NnM21YNmNaR29wdFVGbnBLSnlaN09aeUN5d0JCNnZneExHWm12LU56SXZBT1VFemlwMUh5bmVrMVE5M2hmSF8zOEJzR28?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T10:25:15+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "自衛隊ヘリ2機で上空から情報収集 連絡員を別海町役場などに派遣 - KAB 熊本朝日放送",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xcnF6SGNhXzBIWWE1OW4yUm0ya2VTWXNhSFVUVG5LRDZVVVI3eWFFWGZ2NDdRTjBJanNKNnlsR25UdDB4aXVXSzliRy1CbGZhMWlFRERn?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -415,20 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Gd01sM1JPcVFEeWxMZXNaSzBhY180SkdJQXg3cV9TYzk4Qnp4MldCWDlISTZmVkN4SHZLTlVaSmJybWg0aEFIaWJzVWNJS1BoTEp5VFZOeFpOZHYxWURvWXp2Y0Etcno3?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T10:25:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛官が帰隊時刻になっても戻らず...24歳の陸士長を懲戒処分【陸上自衛隊 善通寺駐屯地】（RSK山陽放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kWl9oVGNIZDgxZGdzaFVWSGRMdWJYTWNBejcycERFT2hGaXFhbm9qMWFBWnZuRUZ4c2ZMQVpXYlhucm1hWU43Wk5pWGF1d2ZfcDQxcGxXZFdBZHdTSTJ1dTFHQl94V2FrVnRkdGdPVFFweDR4aExCNFEyanFOajQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T10:00:33+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛官が帰隊時刻になっても戻らず...24歳の陸士長を懲戒処分【陸上自衛隊 善通寺駐屯地】 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAtMXlKb2hCVnFaSDFzQzg4UFlJLTNSOGNqTnk1Nmh0Z1pHX1dUaDlFX1VnMFpOcmZBVTIwZTFyTmJYRTFUcWtGWGt1SmdvNGNNQVFYRHVmbw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T10:00:00+09:00",
      "cat": "gov"
     }
    ]
@@ -755,13 +755,13 @@
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-19T14:00:00+09:00",
+   "updated_at": "2026-12-19T17:00:00+09:00",
    "items": [
     {
      "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261219050031_0_VFVO53_010000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261219080046_0_VFVO53_010000.xml",
      "source": "気象庁",
-     "dt": "2026-12-19T14:00:00+09:00",
+     "dt": "2026-12-19T17:00:00+09:00",
      "cat": "jma"
     },
     {
@@ -1034,6 +1034,13 @@
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45Q21ibmVjQ2tURTlxR29tYWkwX1paOVdFVVJUc1owY0g1TC0yaHNCRUpHUFVaLUhTUFJ0RER6b25IbFRqb0FyeEtQVEFsR1A5NElUTg?oc=5",
      "source": "Taiwan News",
      "dt": "2024-03-27T12:48:37+09:00",
+     "cat": "taiwan"
+    },
+    {
+     "title": "China's September incursions into Taiwan ADIZ up by 42% from August - Taiwan News",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WX2VhZUNLWTZwN0ZaS2VWWGxURGcwVHA3VE01YU8zUF9WMTJrRm11emQxOFVwNkphaFIwd1hKRGlkMlA0TUhBcDB4NjZrdFRiaEdNXw?oc=5",
+     "source": "Taiwan News",
+     "dt": "2023-10-02T16:00:00+09:00",
      "cat": "taiwan"
     },
     {
