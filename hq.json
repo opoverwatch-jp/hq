@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-19T14:50:02.000899+09:00",
+ "generated_at": "2026-12-19T15:30:03.953121+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-19T13:56:46.701000+09:00",
+   "updated_at": "2026-12-19T15:03:01.622000+09:00",
    "items": [
+    {
+     "title": "M 5.7 - 252 km SE of Masohi, Indonesia",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j",
+     "source": "USGS",
+     "dt": "2026-12-19T15:03:01.622000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 5.5 - 56 km S of Champerico, Guatemala",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78e",
@@ -207,13 +214,6 @@
      "source": "BBC World",
      "dt": "2026-12-18T20:56:13+09:00",
      "cat": "incident"
-    },
-    {
-     "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-     "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-     "source": "The Hacker News",
-     "dt": "2026-12-18T20:37:38+09:00",
-     "cat": "cyber"
     }
    ]
   },
