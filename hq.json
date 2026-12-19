@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T16:30:03.262699+09:00",
+ "generated_at": "2026-12-19T16:40:02.409457+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,22 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-19T15:12:19+09:00",
+   "updated_at": "2026-12-19T15:53:01+09:00",
    "items": [
+    {
+     "title": "米<b>防衛</b>産業は商用向け産業基盤を活用、日本には真似できない事情がある",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://grandfleet.info/japan-related/the-u-s-defense-industry-leverages-its-commercial-industrial-base-a-strategy-japan-cannot-replicate-due-to-specific-circumstances/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1Ziw5pvNvMrTZHWBrliWiY",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-19T15:53:01+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "契約実績の開示、初年度のみ 従来の<b>防衛</b>力整備計画43兆円 専門家「負担の全体像見えず」 …",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.yahoo.co.jp/articles/a8262517a58fcce9d1563b38143029226cf862af&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1MHAEYZv4ACgvR5a-VA1e1",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-19T15:28:39+09:00",
+     "cat": "alert"
+    },
     {
      "title": "議会での「厳しい追及」はなぜ許されるのか ――自衛隊「私的訓練」死亡事件と憲法51条のルール（志田陽子） - エキスパート - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWFlOUWZFVnpLZ1lsZERKRkUwZDhnVVQzLTZTd2F4THpLYVpFWVZseVdoNXVlYko2clp3RVdnbl9xb25WYmJsWlFyUjRhcExlUXduYTB0YnRUbTBHclN1dzk2U2k0ck95RnQtUnpUMHBVMERHZUN5eUhMX0dpakc4bUpjbEdZRVk3?oc=5",
@@ -234,6 +248,13 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T15:00:00+09:00",
      "cat": "gov"
+    },
+    {
+     "title": "契約実績の開示、初年度のみ 従来の<b>防衛</b>力整備計画４３兆円―専門家「負担の全体像見えず」",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.jiji.com/sp/article%3Fk%3D2026121900173%26g%3Dpol%26p%3D20261219at04S%26rel%3Dpv&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3dIaBdeBL90zzX3C17FGGX",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-19T14:39:44+09:00",
+     "cat": "alert"
     },
     {
      "title": "【“私的訓練”自衛隊員死亡】昼夜問わず交代で暴行か いたるところに“やけど”のような痕も…【news23】 - Yahoo!ニュース",
@@ -409,27 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T10:00:00+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "「くず、自衛隊なんてやめちまえ」後輩隊員に暴言 別の隊員は暴行を…陸自・北千歳駐屯地の２人を懲戒処分 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORTVnbDlTMkNfVVkzaUczdDdqNE5oSHZhM2dqRWdiMmhRekF4aVVxU2l1d0pVUjZaQk5fX0lSQ1NZR244YVM4UTA4c0xHbTYzZ2l5UExmZFI3eDhGWFlUUHRiTmFwNEdXanNNUExFWWlWc2EwdkIzajFDMnZfZ0JMVHdtVE9qSmxnamIzYnN3?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T09:43:57+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「くず、自衛隊なんてやめちまえ」後輩隊員に暴言 別の隊員は暴行を…陸自・北千歳駐屯地の２人を懲戒処分 - HTB 北海道テレビ",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBacXR0S1d0eTFkMF9GaEk2UE5YQTY0UjBXa2I3Uk1ub3JpbDhrelV4WVBxbUR1clVwR2VzZEkwMjZDazE1aXF1RGY0cnc0SUlVb1lXRkxrNVhpQQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T09:43:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「私的訓練」で逮捕のＯＢら、暴行を撮影・中継か スマホ押収し動画復元―陸尉死亡：時事ドットコム - 時事ドットコム",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aa0U0V2JUX0RYaVg3a0RmMll5dFhaQTBScHZVZUtualgyWkJNRXI5cjJlYUtLUmNLckxUNlE2ejl6ajI2N1RUcE1IMWpEdjAzREVJZG5BdVJGSXhZNXdWM0lhcw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T09:16:00+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -567,6 +567,13 @@
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZbXlvblRaTWx3aVQta2hqUk01bXM1SWpYTnZjbVpiNzB6YW1RTHFPeF9WNWQ2dENHSURZZ2xxYkNTOUk1M3kyTDlnY2NxanF3X25vT3hBRm9SZUtIQzNlatIBZkFVX3lxTE44ZWktSmJnTFNaZjU4bXdrM0U1dmNFOWlBalRPTTB1YmRrNnZuN2dWV3N6Z0l0Nk9xLUozOG1IQ3FIbnFtWUZjZ0ZibHRES0s3cUFXd1lGSElHQS11NVJlWTdGdjdqUQ?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-19T12:14:18+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍 中南米の麻薬組織攻撃 継続 - 千葉テレビ放送株式会社",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1odWxXcHlBMlhDZHpCYnR3WUluNnBZV1pWOVhDU2l2QWNvTERfTlFVTnZFbkVjVWZPNUdrSVgyUXZieEd3ekhmVGo2YWJidUZ4cGg0SWZ6cW1WZnoxT2ZF?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T11:57:29+09:00",
      "cat": "military"
     },
     {
@@ -740,13 +747,6 @@
     {
      "title": "トランプ氏、韓国経費負担に不満 米軍撤退を警告し圧力 - 新潟日報",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5LUdyOHRmZFBXU056QUZGRjZUV2JXWl81eDhfX25fa1FtZm1PYkpLbmMzZU1Md29Ea29veDdNZGgzU0wwS3BLd1dSOWdzblJIS1UyOTl5V3NwbzJUMXc?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T09:23:54+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "トランプ氏、韓国経費負担に不満 米軍撤退を警告し圧力 - 琉球新報デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDTGhISlRmRlVTRThxQzFpVHBCRmJUZk5YR1hVdFNWQ1Nub2dsSWhwNE91ZF9YdkdGNExkeXRzdUJWcnpVQ3hPVG9rdmdQZGpHWHdWdnZtcEdyVjE4?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-19T09:23:54+09:00",
      "cat": "military"
