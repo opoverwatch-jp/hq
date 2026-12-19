@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-19T13:10:02.076948+09:00",
+ "generated_at": "2026-12-19T13:20:01.999661+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-19T11:14:00+09:00",
+   "updated_at": "2026-12-19T12:10:23+09:00",
    "items": [
+    {
+     "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+     "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "dt": "2026-12-19T12:10:23+09:00",
+     "cat": "incident"
+    },
     {
      "title": "L3Harris breaks ground on $1B rocket motor campus as defense bill stalls",
      "link": "https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls/",
@@ -206,13 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71r",
      "source": "USGS",
      "dt": "2026-12-18T19:13:23.622000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.9 - 180 km S of Lata, Solomon Islands",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71l",
-     "source": "USGS",
-     "dt": "2026-12-18T17:57:58.713000+09:00",
      "cat": "quake"
     }
    ]
