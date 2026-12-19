@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T14:30:03.704012+09:00",
+ "generated_at": "2026-12-19T14:40:02.029507+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,14 +219,28 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-19T13:54:14+09:00",
+   "updated_at": "2026-12-19T14:25:26+09:00",
    "items": [
+    {
+     "title": "【“私的訓練”自衛隊員死亡】昼夜問わず交代で暴行か いたるところに“やけど”のような痕も…【news23】 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wY2xYTUI1TGp1YlFHUkQ0TGdxQldzNkJpckJjc3BVenNJektxWmh1ejZMdTRENHlMWmhqS29oOG5IM1d0SUJfeE9aenRaN3VDVFFVT3ozZ09KbjJzZDhHNHEzLUVBTlNjNkE1cFRONGlSb0ZvRDJxSDgwUjRVVjg?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T14:25:26+09:00",
+     "cat": "gov"
+    },
     {
      "title": "自衛隊 ヘリ2機で上空から情報収集（ABEMA TIMES） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ieG5YUVdYNWl2Uy1VUlJuRnhvVXQzT0dqbnBzSm13X3A1QVJKWUNPa2pNSVZ3dGU2elFoaEFDTmN3QVVZS3JaUlIweDNwX1pLdzRuZUllNks2Zk5SYXpUNmdUSGlmcDhXQmlGY29BMUN4QTlPOWlENTBQa1lZNWs?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T13:54:14+09:00",
      "cat": "gov"
+    },
+    {
+     "title": "爆弾処理用スーツの世界市場（2026年～2032年）、市場規模（軽量型EODスーツ - アットプレス",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.atpress.ne.jp/news/6354839&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1AoJ0ZlCgKeaVMjdWBiEe0",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-19T13:52:58+09:00",
+     "cat": "alert"
     },
     {
      "title": "「私的な訓練」で陸自隊員死亡、専門家「こんな組織では有事を戦えない」 自衛隊に求められる倫理教育とは（ABEMA TIMES） - Yahoo!ニュース",
@@ -240,6 +254,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2NnYzTW1ZRWFNVFZ4Nm9Rck5DVklnZkR5M2Q0UUlSXzU3NjY0NGhZYkxzUlo1N3ZTbkJ0STJwcEFMMXhGVnI3dlJZUDR2LVFYd3VtcHh6SWZQdG82Z1Qyb0xOM28xQ1JhTjVFMmlkbWQ2R21oZjFnTVRhTDhOaXc?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T13:21:49+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "容疑者の押収スマホから「過去の訓練動画」見つかる 数日間にわたる暴行か…「私的訓練」参加後に陸上自衛隊3等陸尉死亡 陸自OBと現役隊員ら5人逮捕（ＳＢＣ信越放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XWHFxd0EwMTdaZ0ZISmF1UWVpOV9mdUo3SDJQcmZGSkxkVC0xRkFRVFI1NDNTdUwtN3U0UU1LOHZSc3pDUnVkOER5cUxsMGp0WUhJTkFFSmZxMFRWVk5FM1dUU3J6MzRaVE1zdmMybW1lLTc0OEw0TC1ySF95YTg?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T12:27:17+09:00",
      "cat": "gov"
     },
     {
@@ -299,6 +320,13 @@
      "cat": "gov"
     },
     {
+     "title": "逮捕の現役自衛官4人 訓練内容をある程度理解し参加（日テレNEWS NNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9abDNJeGVkbndZNWUtOGdvRFF6V1lPSWVsU2RwVUxSMTcwdzFlMWVMZzBpcmVhYXV5aFNRZDlfQ0Jrb2ZHRERpTjJaYk00SlN6WGhtNmlxMWxEM3JlYkM5VndrMWlBUm9reDZtelBuVVYzUWdFR2tGYk94SW1RWXc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T11:34:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "徳光和夫「抑えきれない憤り」自衛隊員の死亡事件「暴力的な無頼漢によって命を奪われた」 - 日刊スポーツ",
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UU3I0NDBjdV9zVDVhUE1OV2tFR1NqT0hiN3ZRRGcyQmxodjJpY3dqUldpbWppbGRHRWNRWVpFeU1lbXBOOEZnRUJYZTdHWjJ3OEx0Q1FGY2Z5dG5Sa29zR1F2QUFKdGlRREltSXd1a3l3aFhvc1NB0gF_QVVfeXFMUDhxMk54d3RUWElFNG5EWjVNTlhxRktDck91a05HUmJmeHRoeC14ZE16ZXVsWHh0bGNzcWpzdzJ5Nk5hbU5PWkh3MHBFTHp0dG5DaDJpbEFjVGhYbHF4LUVYeUhnRXpBT0g0UXh2NGtyMFEwUmUyN1k2el9NVndtWQ?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -336,6 +364,13 @@
     {
      "title": "自衛隊ヘリ2機で上空から情報収集 連絡員を別海町役場などに派遣 - KAB 熊本朝日放送",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xcnF6SGNhXzBIWWE1OW4yUm0ya2VTWXNhSFVUVG5LRDZVVVI3eWFFWGZ2NDdRTjBJanNKNnlsR25UdDB4aXVXSzliRy1CbGZhMWlFRERn?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T10:25:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "自衛隊ヘリ2機で上空から情報収集 連絡員を別海町役場などに派遣 - HOME広島ホームテレビ",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Gd01sM1JPcVFEeWxMZXNaSzBhY180SkdJQXg3cV9TYzk4Qnp4MldCWDlISTZmVkN4SHZLTlVaSmJybWg0aEFIaWJzVWNJS1BoTEp5VFZOeFpOZHYxWURvWXp2Y0Etcno3?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T10:25:00+09:00",
      "cat": "gov"
@@ -394,41 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZbGptMXJsbDltc01INU9jb0sybTg4SE5hWmVGbUQ0eUlCMl9FUFNHQV9EYU1nUGxOcE5tREVzRWZTZGhXUlhpNkwtdE1LMFdHZjlacmVaZ1BQVnMxU1Z2NnhUVzRzSEstMmc2N3BSa1Z2dw?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T08:39:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自リンチ死〉「こいつ不良だ」訓練に参加するたびに大きくなった“主犯”のタトゥー…特殊部隊初代トップが明かす男の実像、「BBQやバイクの音がうるさい」と近隣トラブルも（集英社オンライン - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4WHZSeUFDYlNFSnhCNHJFUjV6UHZvTHNjNXlsdmQ1X052d09XZzE3SGpNYW9jTVFTR0dPTHZtNVczMTZrQm9Rc0hjRy1pQ2U4emJ3RkRBWjk2Vm9FZWpIU0YtMnhhLTdQa2FpczNsYklMZUdPTGVmQWJnZzRvU2s?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T08:29:35+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "<b>防衛</b>費、３３兆円先送り＝<b>装備</b>品ローン、将来計画も圧迫（時事通信） - ｄメニューニュース",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/article/jiji/politics/jiji-2026121800994&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2Rc4isacur59s4b3is91MM",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-19T07:06:48+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "陸自“私的訓練”死亡事件 メールで「3回」報告…小泉大臣の釈明「気づかなかった」→「無能の証では…非常におかしな対応」瀧波ユカリ氏が指摘（ABEMA TIMES） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnOFR0b1VqTUIxQUdaMlZnb0ZvWlhtbGE2SXp3eGdoSmdzbkV3MWVDeXJab21WVnltQ0dKYWp5LUhjWko3UnpfRzhnUUFoZUZ6SlFFNmY2S29yWC1lTDVtOFRPTWxqWHdYOVE3ejZXS25aVDA4dUtjWGwyVVZxWnM?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T07:00:38+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自隊員死亡 スタンガン押しつける動画 警察が押収 - NHKニュース",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FOGx5dHZ0TGtuVDhnVVh4NVFhcXk1YUt0S09KU2hiZEhXamZyZEVqUEtyNnlPVmNnbTRsemNKWFZVZHFYa1p2cGgyc29Hc0pSZk9vSVo1R2RvLVRxa0hV?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T06:45:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「大臣どころか議員を辞職すべき」『VIVANT』女優が猛批判、自衛隊員死亡事件で小泉防衛相の対応に疑念噴出 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rd0JkUVFEVlkyMElyMkJhQldzU1p5RzhnWXpmZHlWdTVTOWJhYVlBZmZqM3RSUXJfRUJkMHlrRFl0RjR4OTl3c3huZGJSUzJMQTBRbncwc3VtRVR3TWtIeDBoTWhHb0JwclJQZlk0V2lEczNtLXdEM25EZnJDeUU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T06:34:57+09:00",
      "cat": "gov"
     }
    ]
@@ -1041,6 +1041,13 @@
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02YzJkTUhJVEhLS1NNSU5zUmpubFUweUlmU0VBR2NiY3VSUEFVOS1QaGJIUkxEY3cxQmxrVTgwMTFENGxmeVNOekFwS0RUdnJ2MUpjMg?oc=5",
      "source": "Taiwan News",
      "dt": "2023-09-19T16:00:00+09:00",
+     "cat": "taiwan"
+    },
+    {
+     "title": "中国演習「中間線」越え、台湾近海で「常態化」指摘…軍事力「海峡危機」より拡大 - 読売新聞",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85M3NHMFl1c01XdGFLb2VlcTRDWXFVUnR3MWV0U3NxeTByZ0UxcWNNSUNPMlFQZ3A0Q0pPb0FqRjUtMDVKWkljekdsVUJsTktIbG4zS2RRTFlQT3VwZXRaZjN3?oc=5",
+     "source": "読売新聞",
+     "dt": "2022-08-05T16:00:00+09:00",
      "cat": "taiwan"
     }
    ]
