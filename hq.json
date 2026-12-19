@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-19T14:20:02.206836+09:00",
+ "generated_at": "2026-12-19T14:30:03.704012+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-19T13:12:31.922000+09:00",
+   "updated_at": "2026-12-19T13:56:46.701000+09:00",
    "items": [
+    {
+     "title": "M 5.5 - 56 km S of Champerico, Guatemala",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78e",
+     "source": "USGS",
+     "dt": "2026-12-19T13:56:46.701000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 5.3 - 45 km SSE of Champerico, Guatemala",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78b",
@@ -207,13 +214,6 @@
      "source": "The Hacker News",
      "dt": "2026-12-18T20:37:38+09:00",
      "cat": "cyber"
-    },
-    {
-     "title": "After Serbian explosives plant blast, Europe rushes to expand TNT production",
-     "link": "https://www.defensenews.com/global/europe/2026/12/18/after-serbian-explosives-plant-blast-europe-rushes-to-expand-tnt-production/",
-     "source": "Defense News",
-     "dt": "2026-12-18T20:21:06+09:00",
-     "cat": "defense"
     }
    ]
   },
