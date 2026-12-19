@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-20T06:40:03.003003+09:00",
+ "generated_at": "2026-12-20T07:10:02.917456+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-20T05:53:19.061000+09:00",
+   "updated_at": "2026-12-20T06:36:22.332000+09:00",
    "items": [
+    {
+     "title": "M 5.8 - 34 km ESE of Erciş, Turkey",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
+     "source": "USGS",
+     "dt": "2026-12-20T06:36:22.332000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 4.7 - 181 km SSW of Severo-Kuril’sk, Russia",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bi",
@@ -207,13 +214,6 @@
      "source": "The Hacker News",
      "dt": "2026-12-19T02:44:35+09:00",
      "cat": "cyber"
-    },
-    {
-     "title": "President is ‘dead wrong’ for supporting Putin in Ukraine negotiations: senator",
-     "link": "https://www.defensenews.com/video/2026/12/18/president-is-dead-wrong-for-supporting-putin-in-ukraine-negotiations-senator/",
-     "source": "Defense News",
-     "dt": "2026-12-19T02:36:40+09:00",
-     "cat": "defense"
     }
    ]
   },
@@ -255,6 +255,13 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T02:51:56+09:00",
      "cat": "gov"
+    },
+    {
+     "title": "【安保関連3文書、全文と要旨】国家安全保障戦略・国家<b>防衛</b>戦略・<b>防衛</b>力整備計画",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.okinawatimes.co.jp/articles/-/1992056&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1SxfJkBks0Q6at77DmSWGY",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-20T02:12:11+09:00",
+     "cat": "alert"
     },
     {
      "title": "「3カ月で技術は一変」ウクライナ軍を支える“ドローン工房”で見た空中戦の裏側、部品調達に中国 ...",
@@ -422,13 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pREV1OUgzY3RMYmJxTUQ3azFPZWFJbDdkVE1hZVVJQTU3V05md1Bsa1NCOWMwcVAtY2RGWGJvcWtwYVREWUV0bTNQMUxtNmNYWENUS1U4TQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T18:08:22+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "ほんこん「志がなかったら、なんぼ言うたって…」自衛隊の意識改革要求、小泉防衛相にはエール（日刊スポーツ） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9paFU5c04tVURqY0RFbjJOZHI2bnVtb0x5OWdrQjFWQVIybGJ6TU1na3hFUDdSSG1NSjB4XzlsMFRfSTg1X2xMX1dkN1pUYkdFMnprSFdjM1ZiVWExc1o0Q3JHMnotY1hMa1dzTDVtLUpocHpBWXdSTmdLbFQ4NWs?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T17:54:05+09:00",
      "cat": "gov"
     }
    ]
@@ -845,6 +845,13 @@
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BTVFzV3BJeTNZQVN6MlVtdnNydFhiYnhNNkdiVHFsY1EtQU9kYU80QW0wd2pJTEV4UkpHWUs3UWdaWUNSbXFvSE1ZVnRpWGZoZnV0OHVlTHNIZUlxaVVZQ3VMU1NucFlsNnJHWDM4ekx1bkQ5QzE4M3VzcmlYZw?oc=5",
      "source": "日テレNEWS NNN",
      "dt": "2026-12-09T20:14:00+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮弾道ミサイル2発発射いずれも日本のEEZ外に落下か被害確認されず防衛省 - ABCテレビ",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XOWZGMkpxUGo5dUhnRjhGM2tsLTFxNC13ZG1fcWhiUVdGYllxU2lpTDdBaHNsTG13U1ZrTmFUa21YV3NRRWpwYndkZTBfb1I4cUJBUWZVT2xPb1Y5RTN0R19OOWRWWkE?oc=5",
+     "source": "ABCテレビ",
+     "dt": "2026-12-09T17:00:00+09:00",
      "cat": "nk"
     },
     {
