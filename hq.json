@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T15:40:01.995531+09:00",
+ "generated_at": "2026-12-19T16:10:01.863347+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-19T15:00:00+09:00",
+   "updated_at": "2026-12-19T15:12:19+09:00",
    "items": [
+    {
+     "title": "議会での「厳しい追及」はなぜ許されるのか ――自衛隊「私的訓練」死亡事件と憲法51条のルール（志田陽子） - エキスパート - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWFlOUWZFVnpLZ1lsZERKRkUwZDhnVVQzLTZTd2F4THpLYVpFWVZseVdoNXVlYko2clp3RVdnbl9xb25WYmJsWlFyUjRhcExlUXduYTB0YnRUbTBHclN1dzk2U2k0ck95RnQtUnpUMHBVMERHZUN5eUhMX0dpakc4bUpjbEdZRVk3?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T15:12:19+09:00",
+     "cat": "gov"
+    },
     {
      "title": "硫黄島に航空自衛隊の戦闘機拠点を整備、伊豆諸島では移動式の警戒管制レーダー配備を検討 - 読売新聞",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaLXRaWDI2ZExaSmFtNmRzanpLUEdRUkRPblBjSmRWdHMyRWJmM0Q1YnZzTTRqajZSOHpzb2J0OTg2N29aU3UyQ282REhRMFdEWmNXVWUyZjlsV3I0dFNwMXNlVGhrdw?oc=5",
@@ -261,6 +268,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2NnYzTW1ZRWFNVFZ4Nm9Rck5DVklnZkR5M2Q0UUlSXzU3NjY0NGhZYkxzUlo1N3ZTbkJ0STJwcEFMMXhGVnI3dlJZUDR2LVFYd3VtcHh6SWZQdG82Z1Qyb0xOM28xQ1JhTjVFMmlkbWQ2R21oZjFnTVRhTDhOaXc?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T13:21:49+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "12/20 ブルーインパルス展示飛行について – 自衛隊三重地方協力本部 - 防衛省",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WdldqejN3cWdaWU9peVoxZVhDSHdqaW9qQW5GcDUwTjJPc3FZdXFKUVdpUWdRVU5UZ25HbkZNZEs1YURLZkFMQThJdWNGN1JCdXZV?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T13:20:48+09:00",
      "cat": "gov"
     },
     {
@@ -416,20 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T09:16:00+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "専守<b>防衛</b>を逸脱するな／安保3文書決定｜時論 - 東奥日報",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.toonippo.co.jp/articles/-/2427894&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1twfkZeL7cFB8_e6Q3LQdS",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-19T09:05:30+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "安保3文書改定と重なった私的「訓練」事件 防衛省に広がる危機感 - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YZkpZUDdCNW1Pa3ZNeXN6UWUwMGFJT0xHQnYtVGpEejNURVFNT3Z5dl9rdjMycXVLUzRWUkhTU05FcVY0WUhuNWYxaFpzalhaTnRSWTBBWHZ3eDNfbUNKVHRFbXB3Qk0?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T09:00:00+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -539,8 +539,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-19T13:32:01+09:00",
+   "updated_at": "2026-12-19T15:44:48+09:00",
    "items": [
+    {
+     "title": "沖縄 在日米軍の飲酒規制強化後初の日米合同パトロール - NHKニュース",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HTUNISFZZa0tHZFQ3elBicHNHRjNRUXF4M3Q1cHh0a1U3anhXeVVFdkdDVTdHY0dQZHFiWUlBRFYwS0hoam8ySE5scjVOdnpJYjlGbWIyRWVRY2tRUUhj?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T15:44:48+09:00",
+     "cat": "military"
+    },
     {
      "title": "ドナルド・トランプ大統領は、韓国からの米軍撤退と北朝鮮との対話再開の可能性を残している。 - Vietnam.vn",
      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU2tVUWJ5TGZLMDVZVjMtQUlQd3JWQVN3V2NEWERkYXFldnpVcjJzRUVDSlFsUThDOFctTmVUWUhURXRQTlpiTHczeTBXTUZSSlhncWRtWkJfOHN5MzA4SldndlBfd0ZKTlN1ZE44RmVuV0syaFpmN0NiMGdoR1hSc1Y4RFo4cVRlMl9NZk0tdjFOZUlmZEc1ZGV2WjlSNVJ5Qmdad1Flb191bFdqc1hCLTJQSEw0R2djZWVmU3BR?oc=5",
@@ -703,6 +710,20 @@
      "cat": "military"
     },
     {
+     "title": "拘束作戦関与の米兵に有罪 賭けサイトで利益 | | 全国のニュース - 佐賀新聞",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sbGtFNnRmbXNjdm81UzFVbGVpbENaa0VIc2NnOF9YTkZQWmJZZXR3Z0JINC1BTEY1U2ZOVlR1dVlqWUxZYWgwelFJakhIOHRmMVFjYXNR?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T10:05:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "トランプ氏、韓国に不満 貿易黒字縮小し駐留経費の負担増やさなければ米軍撤退と警告 - AFPBB News",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YQzJqVzA1eWRlTE1HbmtBREVEWlp4eVJEYU1sVkpPLVZHY3lIQjZiS2tvX1FkaWtzNGQwcUtXek5LYmRYV2tpY20wdkdFY0VWLVHSAVRBVV95cUxPckJCUDZIX0NQRE9sWDJIc3ItQk1JNFg2UkVUcTQySkR3QTVXSFIxd01RblBCdmRJcVY3VDBPUDRYazVwWmtJWFBVV1RITDA4a09zNTU?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T10:04:00+09:00",
+     "cat": "military"
+    },
+    {
      "title": "トランプ氏、韓国経費負担に不満 米軍撤退を警告し圧力 (2026年12月19日掲載) - ライブドアニュース",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xbDhmdW81OVRoOXpCb2k1ckRkd3VFR2E3d1pLMXdJV0Q2UHl3azhfYUI4Tm5vY1pIODJMUUNocHNBUGp2Y0FBWFVXLXdWNUR2c3cyZW9KMy1peDVDN2c?oc=5",
      "source": "GN:米軍",
@@ -724,32 +745,11 @@
      "cat": "military"
     },
     {
-     "title": "トランプ氏、韓国経費負担に不満 米軍撤退を警告し圧力（共同通信） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHZzhIanVsbTdIdFprVjI1ekJUdV94TVZHblZnYmVpd0pZbk9Lc0lUdWNDWFZmY3o4RWhnNzVJVjNabnVjZzNqZ1hrYTNlQTdEV0I4N0o0czhNTTVYS1ZfOWhYMXk5V2Z5Vk5mZkhyem9rcUFZNnNOUEIwYUVZa3c?oc=5",
+     "title": "トランプ氏、韓国経費負担に不満 米軍撤退を警告し圧力 - 琉球新報デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDTGhISlRmRlVTRThxQzFpVHBCRmJUZk5YR1hVdFNWQ1Nub2dsSWhwNE91ZF9YdkdGNExkeXRzdUJWcnpVQ3hPVG9rdmdQZGpHWHdWdnZtcEdyVjE4?oc=5",
      "source": "GN:米軍",
-     "dt": "2026-12-19T09:23:50+09:00",
+     "dt": "2026-12-19T09:23:54+09:00",
      "cat": "military"
-    },
-    {
-     "title": "トランプ氏、韓国経費負担に不満　米軍撤退を警告し圧力 - ｄメニューニュース",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeXFib21TOTloaEdnWjJZc25YRWwyTnNSSHZLNUZvcERsQ1YtcmJobzhDVHdMR1kwcFRvcERUTTZtczZ5VlYwUEtLM1pyS2JxSzluRkVMdXF6MVI0bnFCS0hPb0ZKcmRaZlJ1RENnZElsVXZuTnhreC1Ta3V3VDkzNlBEWWx3R2JrVmfSAY8BQVVfeXFMTkZQZU1rdTZPTWNoaUhVQVROUkNTZU1oVEdzTjhjTEx5dEdPV2dvZGFCNjI4OGNNdHhHdnR6U1NCSnNNNEY1SzdzZ1pyeDZrZFk5Sk4tUHFBS3M5WThrYmZvQzZhVHZaank5Rk5xRnFKbXJTUTdiN3p2YmZjOEg3OWJsaE9CNHFXN3Axby1Mem8?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T09:23:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米兵、飲酒運転で指針違反か 沖縄県警が現行犯逮捕（共同通信） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10cDZ6bTdVT1J1Tkg2bHBtUDRaWUkwTUdQa0pYSHhYUlNVNi1meThzWTFSM0prQzBmV0c2TkV0aG1jQnNBRHR4VElzQ0EtWUJKQlpNLW92N2hKWV82cEsxV3gtemJ2WnMwU2REU21PcnhlbkJVUDctV3AzS1U0c00?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T09:19:56+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "Google’s deal with U.S. Army grows to nearly $443 million - AL.com",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVElXS0dzVThMOWRmTjEyMnJsWlhSeGlPZDg5eVV2RGVTeFZXajRiaFlERXV0RDl3TFZSeGgxT3ctdXZxcThmZkZqa19tNG9sWmhFWW5nZUh5MDBjWVh3emRBQnA2dXlRd3VJOWQwWWs3NGEwSXM2RlRJcEhUSlVtNG5BYlUxVkI0dmVJOTNUSmNjQ2RE0gGoAUFVX3lxTE8tSnYxVmowdjJkNE1abkNodXRrQUNIcnpjVDFSN0pjTGs1QWFoUEhRSExNdGlJdnpBbUxXSTBtR2IweGtTcHd5aGFsZHpLVGMyalhNTlJoUzc0STdYb25Ga1RScGtKNUxDTERyV2FWUU5PeGFRRFRhVzBCUmFTdE9lNTJLZ2FrUTlfblRXUF9MaTR3RkRla0U5UlJOM1V1ZWkzclEwZ2tUcA?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-19T09:04:00+09:00",
-     "cat": "contracts"
     }
    ]
   },
