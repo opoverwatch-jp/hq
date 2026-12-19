@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T22:40:02.364716+09:00",
+ "generated_at": "2026-12-19T23:10:02.326076+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-19T21:41:50+09:00",
+   "updated_at": "2026-12-19T22:54:24+09:00",
    "items": [
+    {
+     "title": "自衛隊“私的訓練”での隊員死亡 「小泉大臣には踏みとどまって改革を」元防衛大臣の稲田朋美氏 自身もPKO日報問題で辞任 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mWXhnNDVaYUhiVDduU3JIVWwwYThjVVozTmtiU0FhOE1UWEZwWE5xMFA0YTBXWm0tbjkxaU83R295bWc1dzQzOFE4dzlsWldFZHN0S1hjNWxZNEhCLTFSZ3ZTNnJtS0pFaUVLVFdkOXZJUFB1Y0FkWTVJWEUwcnM?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T22:54:24+09:00",
+     "cat": "gov"
+    },
     {
      "title": "新たな「<b>防衛</b>力整備計画」を閣議決定 “保有すべき<b>防衛</b>力への中長期的計画”（12月18日）",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://j-defense.ikaros.jp/docs/mod/006511.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1wIs2A2U22A3XBQQ9LAd3Z",
@@ -247,6 +254,13 @@
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03dHdTeTNCeEIwMHlQN3hjTzhBNzlYN19HaHpaM19sVmxlMzM4SXNaa290dWQyaGd6TGZGbHl6SXJyeTFKVXNfU0p4dm9hOXZpdHlIZEFnUUs1SHlO?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T21:34:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸自3尉死亡、衛生担当者は病院搬送を助言 容疑者ら聞き入れず（毎日新聞） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LYjhyei1EcDdNZDA3aWZla2drZ3VoR1hOLW1vNWhvYTV4cnFZYTg4TkFNcTdLM3NjMnQyYlpCSk5ielQtWC1rTkFnekZkbXpHbWdrcmFkSkJWQWwxZm5MTUIzV0Q4RkJPUGVOSXlkVlFJYXFXQnpoZzQ1Yi00ejA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T21:26:18+09:00",
      "cat": "gov"
     },
     {
@@ -416,20 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T14:25:26+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "自衛隊 ヘリ2機で上空から情報収集（ABEMA TIMES） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ieG5YUVdYNWl2Uy1VUlJuRnhvVXQzT0dqbnBzSm13X3A1QVJKWUNPa2pNSVZ3dGU2elFoaEFDTmN3QVVZS3JaUlIweDNwX1pLdzRuZUllNks2Zk5SYXpUNmdUSGlmcDhXQmlGY29BMUN4QTlPOWlENTBQa1lZNWs?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T13:54:14+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "爆弾処理用スーツの世界市場（2026年～2032年）、市場規模（軽量型EODスーツ - アットプレス",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.atpress.ne.jp/news/6354839&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1AoJ0ZlCgKeaVMjdWBiEe0",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-19T13:52:58+09:00",
-     "cat": "alert"
     }
    ]
   },
@@ -539,8 +539,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-19T20:59:02+09:00",
+   "updated_at": "2026-12-19T21:03:02+09:00",
    "items": [
+    {
+     "title": "US Orders $276M in Long-Lead F-35 Parts, Almost All Paid by Foreign Buyers - The Defense Post",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTVpNWHhvRndVeUxNaGFiTkJrM0RrYUlZd1ByRzRmUjNLS1o3eXlxRnFIUWIxMnJveFM3Z1ZBTXo1bVkxV1FyNFBUY28yOVh0WVQ1akRnTFNaVWs1UmVrWlprQm9sYnBDMWJyeDRQelJJeTF0LTN2SFkxQ01PSmhTcEZQSUdtbFQwamZCcE5ENFI5bDhPZzctX2lfcDF4OXZFMlZqSy0takV4RjMyQ3QyUA?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-19T21:03:02+09:00",
+     "cat": "contracts"
+    },
     {
      "title": "US Army Awards Boeing $255M for Six Remanufactured Apache Helicopters - The Defense Post",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc0lMZ21xVVJrcmdIVVlKVzVzUm5OZm9Ga1lHVElnLTBySFZFbUJOMEhpN0pjQW9mNS1uNW9JWDNNVnlBS2M0eENLdVlxbWFhT1N2RnNTdDRiUVViVUVIR09kTndPUXNhYVltQ2hBV0hmbmJPRTVZSk5UWkVVVzMxN3Jjbzl3R1FqNUQzZjJuNGdTODdvTWlKMzlwYmw0NWttWTNJWHVPa0Z2ZEk?oc=5",
@@ -743,25 +750,18 @@
      "source": "GN:米軍",
      "dt": "2026-12-19T10:31:00+09:00",
      "cat": "military"
-    },
-    {
-     "title": "アメリカ大統領は韓国からの米軍撤退をちらつかせている。 - Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nczVfNjJOYUc1cnUtTTVzalQxeXhVNzhuRDFNZnB5Z2xHSW9fcUs4SmJHREZKdlFvZjNlTnNLcWllMTJTcHNPbDMwbGZnNEwwaUtPWHVHa0tEaTFhencyZ2szb19mSDFzZW01cXcxODROOFFX?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T10:18:44+09:00",
-     "cat": "military"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-19T20:00:00+09:00",
+   "updated_at": "2026-12-19T23:00:00+09:00",
    "items": [
     {
      "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261219110030_0_VFVO53_010000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261219140040_0_VFVO53_010000.xml",
      "source": "気象庁",
-     "dt": "2026-12-19T20:00:00+09:00",
+     "dt": "2026-12-19T23:00:00+09:00",
      "cat": "jma"
     },
     {
