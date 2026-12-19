@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T06:10:02.287043+09:00",
+ "generated_at": "2026-12-20T06:20:03.033402+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -907,8 +907,15 @@
   },
   "kokunai": {
    "label": "国内重大事件",
-   "updated_at": "2026-12-19T20:40:06+09:00",
+   "updated_at": "2026-12-20T05:57:51+09:00",
    "items": [
+    {
+     "title": "「従業員が胸を」 ベトナム料理店で男性が刺される 刺した男は逃走中 神戸・三宮 繁華街のビルの2階 - Infoseek",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdnE5UzdqSnBrWkRoSXNSc1pHNTlLRjYyNTJSQVE1Vk0tRjRyMzZmcmE3VHNBWnFjODJIVVB5MkdZNXVMVnViRXFaT1ZIWlo2QjRrT2UyWGN3cWhSR3Jv0gFkQVVfeXFMUHNWVjlReXdmSGNhRnF1bFpBSk93Y0JobG9DNTBQV1F2Z3AxVVpiRXIzN3FVNHU4U1ZyQ082dzJ2d3hDeHlSR0h5cFJBQUNFVGozeDVsd2QzcE11OHRCd0ZCYTc3Ug?oc=5",
+     "source": "Infoseek",
+     "dt": "2026-12-20T05:57:51+09:00",
+     "cat": "fleeing"
+    },
     {
      "title": "深夜の宝石店に侵入した50代男、市民を刃物で脅迫し20分で逮捕 - 재경일보",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oTkZvUWlfejUyaUo0VWFzZlVnSUc2U052ZC15RlQtUkFfbVpUTkFKVS1tVFBQUWFBT2JhUVJFMmhmUDJEaTFfN2xMVWJyMHJoRlA0MWFHRmRxWnBrR3NFQk5jWQ?oc=5",
