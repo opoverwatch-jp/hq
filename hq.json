@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T15:30:03.953121+09:00",
+ "generated_at": "2026-12-19T15:40:01.995531+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-19T14:25:26+09:00",
+   "updated_at": "2026-12-19T15:00:00+09:00",
    "items": [
+    {
+     "title": "硫黄島に航空自衛隊の戦闘機拠点を整備、伊豆諸島では移動式の警戒管制レーダー配備を検討 - 読売新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaLXRaWDI2ZExaSmFtNmRzanpLUEdRUkRPblBjSmRWdHMyRWJmM0Q1YnZzTTRqajZSOHpzb2J0OTg2N29aU3UyQ282REhRMFdEWmNXVWUyZjlsV3I0dFNwMXNlVGhrdw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T15:00:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "【“私的訓練”自衛隊員死亡】昼夜問わず交代で暴行か いたるところに“やけど”のような痕も…【news23】 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wY2xYTUI1TGp1YlFHUkQ0TGdxQldzNkJpckJjc3BVenNJektxWmh1ejZMdTRENHlMWmhqS29oOG5IM1d0SUJfeE9aenRaN3VDVFFVT3ozZ09KbjJzZDhHNHEzLUVBTlNjNkE1cFRONGlSb0ZvRDJxSDgwUjRVVjg?oc=5",
@@ -422,13 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YZkpZUDdCNW1Pa3ZNeXN6UWUwMGFJT0xHQnYtVGpEejNURVFNT3Z5dl9rdjMycXVLUzRWUkhTU05FcVY0WUhuNWYxaFpzalhaTnRSWTBBWHZ3eDNfbUNKVHRFbXB3Qk0?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T09:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "駐屯地の「指導」で７年間後輩隊員に殴打や足蹴り、２等陸曹を処分…当初は暴行を否定 - 読売新聞",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZbGptMXJsbDltc01INU9jb0sybTg4SE5hWmVGbUQ0eUlCMl9FUFNHQV9EYU1nUGxOcE5tREVzRWZTZGhXUlhpNkwtdE1LMFdHZjlacmVaZ1BQVnMxU1Z2NnhUVzRzSEstMmc2N3BSa1Z2dw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T08:39:00+09:00",
      "cat": "gov"
     }
    ]
