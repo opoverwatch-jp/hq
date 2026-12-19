@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T01:20:02.623357+09:00",
+ "generated_at": "2026-12-20T01:30:03.682060+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -900,8 +900,15 @@
   },
   "kokunai": {
    "label": "国内重大事件",
-   "updated_at": "2026-12-13T21:38:00+09:00",
+   "updated_at": "2026-12-19T20:40:06+09:00",
    "items": [
+    {
+     "title": "深夜の宝石店に侵入した50代男、市民を刃物で脅迫し20分で逮捕 - 재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oTkZvUWlfejUyaUo0VWFzZlVnSUc2U052ZC15RlQtUkFfbVpUTkFKVS1tVFBQUWFBT2JhUVJFMmhmUDJEaTFfN2xMVWJyMHJoRlA0MWFHRmRxWnBrR3NFQk5jWQ?oc=5",
+     "source": "재경일보",
+     "dt": "2026-12-19T20:40:06+09:00",
+     "cat": "fleeing"
+    },
     {
      "title": "【画像】京都のイオンモールで不審物、爆発物処理班が出動し一時騒然…工具類の忘れ物か - ライブドアニュース",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xM3UxTXZVWXoyNmJGTmoyc1dhQWpnazJTTVZIOUp0RjRKNm9qODdQWVc4U19ZZndmelo3M2ZaN3lYVWhWblFVazJWRUJzZGM5Wl9GYW12a3E4RER4bE5TUm15U083VVkyNXI1Zkhqdnl0VGlDNGF5SmhDSko?oc=5",
