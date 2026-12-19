@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-20T01:30:03.682060+09:00",
+ "generated_at": "2026-12-20T01:40:02.525133+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-19T23:43:33.467000+09:00",
+   "updated_at": "2026-12-20T00:59:59+09:00",
    "items": [
+    {
+     "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+     "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "dt": "2026-12-20T00:59:59+09:00",
+     "cat": "incident"
+    },
     {
      "title": "M 4.9 - 294 km E of Levuka, Fiji",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7af",
@@ -207,13 +214,6 @@
      "source": "Defense News",
      "dt": "2026-12-19T01:10:00+09:00",
      "cat": "defense"
-    },
-    {
-     "title": "M 4.5 - 90 km WNW of San Antonio de los Cobres, Argentina",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72r",
-     "source": "USGS",
-     "dt": "2026-12-18T23:24:18.411000+09:00",
-     "cat": "quake"
     }
    ]
   },
@@ -511,8 +511,22 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-19T21:03:02+09:00",
+   "updated_at": "2026-12-20T01:09:40+09:00",
    "items": [
+    {
+     "title": "【事件】広島市の風俗店からパソコン盗み逃亡 自称米軍岩国基地所属の米兵を強盗致傷容疑で逮捕 - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02M2I2dkFfSXFCLWpxUjF3bVFrQ3N5UzI2dVk2QkdxNENwc3plUlN2ZWhzMDV2SHpTaUR3VVZIQzYwcTFMZmgwakVJTQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-20T01:09:40+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "【事件】自称米軍岩国基地所属の米兵を強盗致傷容疑で逮捕 広島市の風俗店からパソコン盗み逃亡 - 中国新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WRVhtOFJFeDhoTVk5ZFo2a2xIV0pCeEZSQllCWlVuZUhZbFMxOEMzdTFCWVZkdk5QMEtFLWI4S0ozb0VmUHpnX3VESENOYlN6M3NVWGFtTWlWQQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-20T01:09:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "US Orders $276M in Long-Lead F-35 Parts, Almost All Paid by Foreign Buyers - The Defense Post",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTVpNWHhvRndVeUxNaGFiTkJrM0RrYUlZd1ByRzRmUjNLS1o3eXlxRnFIUWIxMnJveFM3Z1ZBTXo1bVkxV1FyNFBUY28yOVh0WVQ1akRnTFNaVWs1UmVrWlprQm9sYnBDMWJyeDRQelJJeTF0LTN2SFkxQ01PSmhTcEZQSUdtbFQwamZCcE5ENFI5bDhPZzctX2lfcDF4OXZFMlZqSy0takV4RjMyQ3QyUA?oc=5",
@@ -707,20 +721,6 @@
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa0hKTTczcm9TV2lWdkN4YXMzTWt5RXFpc0l0V3pCdWdDX2M5SlZPUDBWbUVTSHV4YzJnZTFQVEFEQ09zX3BJWkxIVHEwVW5JQXNoclppSUJ1bkhXdUpnUzlacXEtNW5GYlp2RURNNjc1cnhCTGkzb0pMT1VObXBBZEdvMHViTjlfVzVCd3QtbEVJOEd0eGF4c3hYNGw3eU0?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-19T10:56:11+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "沖縄の米兵を酒気帯び運転の疑いで現行犯逮捕、在日米軍が基地外での行動規制を強化した深夜の時間帯に - 読売新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15aWNELUMyaXBKUkdKR1dfWXh5RWZIYllfbUd3TThPdFB3QzdpSmlZV2FXQWNVR3hBMEc0YVFuYzcyLXJYdF81bWFUQWRhVDRWU0RXLVBCUldrTWpETUxpcXllWnlYUQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T10:55:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "沖縄の米兵を酒気帯び運転の疑いで現行犯逮捕、在日米軍が基地外での行動規制を強化した深夜の時間帯に - ライブドアニュース",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0TkhBVkdEd185VVRlRzYtQ05yR1hVQlpPbVJGalR2cUlITGUwQlNyNzhISGJTT0pCUkFXMVZqa0ppbXpnOExOaWdzam1iR25mTUhwYlJ0ekVHUWFQRlE?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T10:55:00+09:00",
      "cat": "military"
     }
    ]
