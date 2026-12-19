@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T17:40:02.633831+09:00",
+ "generated_at": "2026-12-19T18:10:02.468714+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-19T16:16:25+09:00",
+   "updated_at": "2026-12-19T17:54:05+09:00",
    "items": [
+    {
+     "title": "ほんこん「志がなかったら、なんぼ言うたって…」自衛隊の意識改革要求、小泉防衛相にはエール（日刊スポーツ） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9paFU5c04tVURqY0RFbjJOZHI2bnVtb0x5OWdrQjFWQVIybGJ6TU1na3hFUDdSSG1NSjB4XzlsMFRfSTg1X2xMX1dkN1pUYkdFMnprSFdjM1ZiVWExc1o0Q3JHMnotY1hMa1dzTDVtLUpocHpBWXdSTmdLbFQ4NWs?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T17:54:05+09:00",
+     "cat": "gov"
+    },
     {
      "title": "酒気を帯びた状態で自家用車を運転、航空自衛隊の空士長を停職３か月（読売新聞オンライン） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XNWFkUzlCelg1dkxBMGpZLVRDQV9zRGtlWlZUcVZ5elYzREQ1cVhDRlY3SGNNTmZqdDZ4Nm1tbllrelFkZDlxcnkzZG1HODgyMW1tS1BITGR6WktMdU1YM2JwQmVtXzVHM0ZwbTlrMlpYSlBmTXBteEhncEQ4QUk?oc=5",
@@ -420,13 +427,6 @@
     {
      "title": "自衛隊ヘリ2機で上空から情報収集 連絡員を別海町役場などに派遣 - KAB 熊本朝日放送",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xcnF6SGNhXzBIWWE1OW4yUm0ya2VTWXNhSFVUVG5LRDZVVVI3eWFFWGZ2NDdRTjBJanNKNnlsR25UdDB4aXVXSzliRy1CbGZhMWlFRERn?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T10:25:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊ヘリ2機で上空から情報収集 連絡員を別海町役場などに派遣 - HOME広島ホームテレビ",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Gd01sM1JPcVFEeWxMZXNaSzBhY180SkdJQXg3cV9TYzk4Qnp4MldCWDlISTZmVkN4SHZLTlVaSmJybWg0aEFIaWJzVWNJS1BoTEp5VFZOeFpOZHYxWURvWXp2Y0Etcno3?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T10:25:00+09:00",
      "cat": "gov"
