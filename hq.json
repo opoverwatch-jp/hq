@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-20T07:10:02.917456+09:00",
+ "generated_at": "2026-12-20T07:20:02.784054+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-20T06:36:22.332000+09:00",
+   "updated_at": "2026-12-20T06:57:25+09:00",
    "items": [
+    {
+     "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
+     "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
+     "source": "GDACS",
+     "dt": "2026-12-20T06:57:25+09:00",
+     "cat": "disaster"
+    },
     {
      "title": "M 5.8 - 34 km ESE of Erciş, Turkey",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
@@ -207,13 +214,6 @@
      "source": "Defense News",
      "dt": "2026-12-19T02:57:06+09:00",
      "cat": "defense"
-    },
-    {
-     "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-     "source": "The Hacker News",
-     "dt": "2026-12-19T02:44:35+09:00",
-     "cat": "cyber"
     }
    ]
   },
