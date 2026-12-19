@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T11:40:02.372117+09:00",
+ "generated_at": "2026-12-19T12:10:02.103176+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,29 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-19T10:50:36+09:00",
+   "updated_at": "2026-12-19T11:53:22+09:00",
    "items": [
+    {
+     "title": "スマホから“過去の訓練動画”見つかる 「私的訓練」で自衛隊員が死亡した事件 逮捕された現役自衛官ら5人から押収 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4wYVpDUXo2b2JFOHNPbmZfNzJpWWQ2aXZna253UEl6VEZ6SFdrd005RnNhdXl4U004RHgtQ0lKQkQ0SDVQRzkxNjl3SWhZbnlQbmU1RElrOA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T11:53:22+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "スマホから“過去の訓練動画”見つかる 「私的訓練」で自衛隊員が死亡した事件 逮捕された現役自衛官ら5人から押収 - au Webポータル",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAya2YtSy15TUs0alZTR3QySU1IZklaOHZ2TTRhQ0JQWktoWUYzMno1RFRHYWpveGlKR2Uzd19mRGE1dkpTSzRpeWFpZ29Fc0xmcnkzZGl5R0g4UjNSZGN2MGl3Rm45STBUaWIxMlJR?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T11:53:22+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "徳光和夫「抑えきれない憤り」自衛隊員の死亡事件「暴力的な無頼漢によって命を奪われた」 - 日刊スポーツ",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UU3I0NDBjdV9zVDVhUE1OV2tFR1NqT0hiN3ZRRGcyQmxodjJpY3dqUldpbWppbGRHRWNRWVpFeU1lbXBOOEZnRUJYZTdHWjJ3OEx0Q1FGY2Z5dG5Sa29zR1F2QUFKdGlRREltSXd1a3l3aFhvc1NB0gF_QVVfeXFMUDhxMk54d3RUWElFNG5EWjVNTlhxRktDck91a05HUmJmeHRoeC14ZE16ZXVsWHh0bGNzcWpzdzJ5Nk5hbU5PWkh3MHBFTHp0dG5DaDJpbEFjVGhYbHF4LUVYeUhnRXpBT0g0UXh2NGtyMFEwUmUyN1k2el9NVndtWQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T10:58:45+09:00",
+     "cat": "gov"
+    },
     {
      "title": "自衛隊ヘリ2機で上空から情報収集 連絡員を別海町役場などに派遣 - NCC長崎文化放送",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5faFlIU1VIOXk3bnhxZnNCY200Y1hrT1liQ3k4RmMwR1JfYnpwb1NRbmVDb3dxNG96NXhyMGVNLXNscHkzYmdaT1AwSVAtY2o2ZTUxcWVrYzU?oc=5",
@@ -409,27 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T05:03:31+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "安保３文書改定 着実な<b>防衛</b>力強化で国益守れ（読売新聞） - ｄメニューニュース",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/article/yomiuri/nation/yomiuri-20261218-GYT1T00467&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3p4VwDWk2PwmixVmUSLjQf",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-19T05:02:55+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "政府、安保3文書を閣議決定 <b>防衛</b>費5年で66兆円、原潜検討（共同通信） - ｄメニューニュース",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/article/kyodo_nor/politics/kyodo_nor-2026121801001019&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2-KEBnHINnLosQd1hxhdUG",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-19T05:01:49+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "苦しい訓練ほど本物に見える？25歳自衛官の死亡事件が突きつけた、厳しい指導と暴力の決定的な違い - ダイヤモンド・オンライン",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9xY2E3LXJEQ2FQeFdVTTVZdU5QRjVjTF9kSFY3cTVEZS03dGNNZ2pxZHY0eXRySzB3MzRlbDd6dU96NFNjWGdTYzhUc3Q?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T05:00:00+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -539,8 +539,36 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-19T11:10:20+09:00",
+   "updated_at": "2026-12-19T11:46:07+09:00",
    "items": [
+    {
+     "title": "ラインメタル、米海軍向けフリゲート艦建造に向けてフロリダ州に造船所を計画 - 航空万能論GF",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcjNIYUdaUkVkbldEamh0Q1FzY1J1SEd6VUxYSzJiYW1kd3B6aFc1aVhydUlHRlNiOVBMaEREUGVUT2hsUUEwaDZfSWRzclUwQjlONjNFUDZvdW5kYjZpY2ZVa3FrQ1B6bGRKekc3dmJuRjdTeXJJeEpXVEJST1pFYzFUOC0tVDNubktaWUtnZlVHUGVkemRYYzNnSTNMS21NLVk4WmNMTlV5Q1NkdkJwUXB3RnVIdWZFblJZ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T11:46:07+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍 中南米の麻薬組織攻撃 継続（ABEMA TIMES） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OanFId19xTDNkcG9EbDhMQm5WTkZpMXN3aWthWThTMm1tcmhPWDFhLWdsYTNTbVpxVXRFZldWakpra09nb2tvYzdKQkhvUVAxN3NFSXRieUMxbUhxa1JZb3dVcHVObVRIREpiWkQ1V25Eb3VEUUNSTGxkcHJSRzA?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T11:45:31+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "トランプ大統領「赤字続けば米軍撤収」…李在明大統領「自ら大韓民国を防衛」（朝鮮日報日本語版） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5haHVjVGMwWWJSS2hjcWJqeTJ3RWdJbG9VUjNyMHFlSE5rOGloMEQxX280eWtpa0NNWk9lUmh0SUQzeWpRRlpGbVN5eTcyUENNbzdWMFU0cDdjUVBZWnlvekpSS2d4QWRpYkMzdVdvWW9MWEptNm1FVm52R3pvdDg?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T11:45:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "更なる費用負担がなければ“韓国から米軍を撤退させる” 米韓首脳会談でトランプ氏が警告（日テレNEWS NNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RX2h6dzhDZHd3RjBhbjJJcWd5amRoZGhQc0wzdEZzUm1TOUxlMjZkRF9KcFdtdmI0N0dXSFJlU004bWpvanBrb3J3NVVvWjdIRXl4RDZ0SDRIQk15eHNxRnpFcndBb2ZqNjBpb0hOUzBzbkNqRnhKdWdYWDUyb3M?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T11:37:01+09:00",
+     "cat": "military"
+    },
     {
      "title": "外務副大臣が初参加 沖縄市で日米合同パトロール 米軍リバティー制度改訂後で初 - 沖縄タイムス社",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tTUlPb1NFdjlGSjB2aGtpc0NGQTlUOWJXeE1CT1FRb3BFSVB4cUZTbFFtcHd2QVpIbE81cEhuWmdOOUlveFhnaVRKZk1oSTM4YmtFZkZlLUI0YWt2Qmc?oc=5",
@@ -553,6 +581,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqS2N4S2YtTmlXNXRoa3dLazYtRGNYV0ZMeHlDYnJ2MkpEbHBrTWR5REJ5S19CSEdVT3p1YXlKQVZkWWxZajVGaEpSTGw3eXBCdVNfYVhmQmp3SDFLbmhFQmpBUS12VTh2RFlsY3daNXJ1cXpKU2pqRnlFMkZlWDA?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-19T11:01:20+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "トランプ氏、韓国大統領に駐留経費の負担増迫る「合意達しなければ米軍は撤退しなければいけなくなる」 - 読売新聞",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yaVNrS2xsMXdsdWwtOS1sd2VBUnZ0RjhGV0NiaDdCZDFsVHdjbDEyblFqbEhmVXVMM3ZtRlRzVFVsMTBBd0JLcV9sRk5FSkp1OUVERG12SzI0aWdqZUtZbHVB?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T11:00:00+09:00",
      "cat": "military"
     },
     {
@@ -714,41 +749,6 @@
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjQ0x4enI3c3BxWlMyelZwZmRDb2R5WXFuQTlaWEE2Ti1CeXIzT3Rhb1lFNUJ0YjA0eE5EenBSb3BFTGJ2ckltS29WUFlxT2JGTVpvMkNVSDlIbS01cXpURTVsc2pSUQ?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-19T08:01:03+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "トランプ氏、韓国に駐留経費負担増を要求 米軍撤退も警告（ロイター） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lQWhaczB6bnJJVXFLdmdIRFEwYXNqNDROTW5EYjc2SXdmUGtlaGw5WF91NFNRTll3enB6b0lRNk1pSERrT2JpTVhfZjk0dVpHaU9fakw2Tkp2V0ZnSGhBT1FkekJQVk45cTZnNGZJMGNSVy1Cc1JhUDhGRE9ZMjQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T07:38:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "トランプ氏、韓国に駐留経費負担増を要求　米軍撤退も警告 - ｄメニューニュース",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTDdTNk42NkU3RzdkY05zRGFweFYtVWNwQmdsQU5fYjRGa1ItSzRnT1VNZU15X1JQako1THFTYm1hRk1CQnZianl1V2s5R2tKbENqUjBIQzFBMXJJQ1lKaV9fNTVyRnBPeEpnakljLU01UGdLYmw2aVpBQjIzbGVrdndPazFaZDdpT1JuTXlDWDFsaG0yLXU3TzFDR2ZWRERZa0txNnh3ZFhPSGxVUFE5OC1JaVZfUEtoVGwyUjJTYnlpSzlVSk5DTXc3QkE0T3piWDB30gGDAUFVX3lxTFBodnVwQnBfdG9ENFpwbnhqNF84OTBDTUhLSjk5SDBjTUVxbjhlamZfdWdXNzZuUGVfbV9WeGR6WmJFaDRTZ2N1YkZid0lLRGFlQ0pqMGdvejlFN1RKMVZqVjdrN05WaElrZG12VU1UazFFS2tKVTVZS2hXZ3ZhZXhMODJJ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T07:21:38+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "キューバ》フロリダ沖に漂う戦雲＝米軍作戦協議の報に猛反発＝勢力圏再編がはらむ世界リスク（ブラジル日報 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92bGd0ak5vaENJNXlzVFBmdWNVQjgzTTNPcVEtVlRsTFRDcE1KX1VMOG42d3lFeG5jNnh5RHpXcjNuWVJXZ3ZJS0xrdjZUcnlybFRUaHFibHRXMHlraHREbjdwQ1M2Tlk4Vjlual83SjJHWWs3SjM3ZkJDN1N0Zm8?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T07:12:40+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "トランプ氏、韓国に駐留経費負担増を要求 米軍撤退も警告 - Reuters",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS0hMYXh1V3RaYUMzMTQxOXc1RHBScUlzMjVzbVNXSG1tYm9Gd3VEbW5hSngyekFmZlZUMElhM2JOdXl3WnhyODdDQlBKcjRZVjZGQXJfYnlsNmlyQW5CQkdRX1U1U1hfUWxHTUNoYmluQ3g5cW1TZUV3R0FMRGdIdjUzQ2Vjc0k?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T07:08:39+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "トランプ氏、韓国に駐留経費負担増を要求 米軍撤退も警告 - Infoseek",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPR1puakxSaEtQUUFfSTU3WEFNeVhFWHdxb1FFZkZpeUVkcFlranBfUDM1NkhPeUh1b0VGTEtyOXZwUno5TWVUYXRsejBPQnl3RjNkUlBLeUV0aDF3TjR1UG9NZEdiSWZic2R5bXd3?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T07:08:11+09:00",
      "cat": "military"
     }
    ]
