@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T20:40:02.490661+09:00",
+ "generated_at": "2026-12-19T21:10:02.357035+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,29 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-19T18:57:00+09:00",
+   "updated_at": "2026-12-19T20:51:01+09:00",
    "items": [
+    {
+     "title": "稲田元防衛大臣 自衛隊の組織改革の必要性訴え 陸自の事件受け 大臣への報告「当時と何も変わっておらず強い怒り覚える」 自身は志半ばで辞任 - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdGtaN1ZKYUQ0NkFQMmlibkUwdWgxR0NrM3haRG54T0Frc2s3dXE0RTJhcDZMdUNXYlRQX09qYlJuTE5qdGx5YUZOQWVMZTctWUdNeVZ2SzJBeTc4Vi13aFdVT1A4c09iR0c5cnNRYWJobTVJa1lqTjl1NVFVa2xlNVJONzV4M28?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T20:51:01+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "“私的訓練”で自衛隊員死亡 “箝口令”か内部文書独自入手「回答差し控え」指示も “隠蔽体質”現役自衛官が証言【報道特集】 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDbkxWdGMwd2R5R3B0SzhMUHFDQy13QTZHTFRBdDdBZUFuMEZuUC1tUXpsQ3VsZFRDU09UdDk3aE9hckw4aWNKWm1YTi1GV3pqN1VIYzBZTlVtSHRucm9IU2w1VHFUajQ2cVF3Nk1BLW9BaUpUYlA3dVVYRTc5VjA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T20:32:13+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "“私的訓練”で自衛隊員死亡 “箝口令”か内部文書独自入手「回答差し控え」指示も “隠蔽体質”現役自衛官が証言【報道特集】 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1KN3lsV0pXXy1Qc1Bra2xJOVFReEpsRUtJOUdUd1NXSm03LWM3OVZMWHY2THNyUnBMSUdQYzdzWHBMNERsOGVEN0NsZVRMUDhvNGVrMUVhWQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T20:30:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "陸自隊員死亡 運び込まれたのは松本駐屯地内の指導役の部屋 - NHKニュース",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FUHFwY2JKVFpDQVgzSzBkdzUwRGthM2Y4VkQ1RmJvbW94azJMb0dRRzM2SGZETTRvRS14TDljbEJ6T2FUMEh4Y0xlSS1mYUFZYWxDbGpfWTBJek1rdktN?oc=5",
@@ -408,27 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaVzNXQ0s2LW54OHNpMmNxdk1GT1lkQ1hEN0xsRlhOSVVybnNvU21RdWlZOHFOWjNiZm1CYjM4UGYtNnowb0N0YS11cFpta3BYLXZ5OVJEbURRendzazJZbmZEYl8xc2ZQNFpRQThyY3ROY190OWs2SXVrTU9NZlE?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T11:51:48+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "逮捕の現役自衛官4人 訓練内容をある程度理解し参加（2026年12月18日掲載） - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5BSHZLU1NGUXpjV0ZvbDJncTR0aFlubTNsMFU0UURoZml2bVNtZmVuVHl0X21ZeS0wMlh5NFZMaktVT3UydkhZcUlxRHhpS1N0ZXlmTDhURFJZSTJ0dmlrNkREdFdqb3V3ZS1zVjVQZ0wyVndSRjhwbERXaXI?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T11:34:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "逮捕の現役自衛官4人 訓練内容をある程度理解し参加（日テレNEWS NNN） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9abDNJeGVkbndZNWUtOGdvRFF6V1lPSWVsU2RwVUxSMTcwdzFlMWVMZzBpcmVhYXV5aFNRZDlfQ0Jrb2ZHRERpTjJaYk00SlN6WGhtNmlxMWxEM3JlYkM5VndrMWlBUm9reDZtelBuVVYzUWdFR2tGYk94SW1RWXc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T11:34:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "徳光和夫「抑えきれない憤り」自衛隊員の死亡事件「暴力的な無頼漢によって命を奪われた」 - 日刊スポーツ",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UU3I0NDBjdV9zVDVhUE1OV2tFR1NqT0hiN3ZRRGcyQmxodjJpY3dqUldpbWppbGRHRWNRWVpFeU1lbXBOOEZnRUJYZTdHWjJ3OEx0Q1FGY2Z5dG5Sa29zR1F2QUFKdGlRREltSXd1a3l3aFhvc1NB0gF_QVVfeXFMUDhxMk54d3RUWElFNG5EWjVNTlhxRktDck91a05HUmJmeHRoeC14ZE16ZXVsWHh0bGNzcWpzdzJ5Nk5hbU5PWkh3MHBFTHp0dG5DaDJpbEFjVGhYbHF4LUVYeUhnRXpBT0g0UXh2NGtyMFEwUmUyN1k2el9NVndtWQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T10:58:45+09:00",
      "cat": "gov"
     }
    ]
