@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T19:40:02.386196+09:00",
+ "generated_at": "2026-12-19T20:10:02.722278+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-19T18:08:22+09:00",
+   "updated_at": "2026-12-19T18:45:00+09:00",
    "items": [
+    {
+     "title": "“リンチ訓練”直後の動画入手》「メタルを大音量で流し“両腕タトゥー”で瀕死状態のAさんに中指」主犯格・阿部亮容疑者が被害者“移送中”に見せた不敵な笑顔【自衛隊】（NEWSポストセブン - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82UWlzZXdSOEhXbGlNVHlvM1A4RVhQajc5UUxYOWx4RkZ5YjBMOFJ6M281ZUgwRXNoZUZsY19fR0hTUzRqNWRFNkRUSTVTUy13U2ZTSG13emVuMTlZMVE4TldFZGE1bER1em9mOVVheVV6UGpPX0VjZ2dwOTlBOU0?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T18:45:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "傷害の疑いで現役自衛官ら5人逮捕 押収されたスマホから“過去の訓練動画”見つかる 「私的訓練」参加の自衛隊員が死亡した事件 - TBS NEWS DIG",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pREV1OUgzY3RMYmJxTUQ3azFPZWFJbDdkVE1hZVVJQTU3V05md1Bsa1NCOWMwcVAtY2RGWGJvcWtwYVREWUV0bTNQMUxtNmNYWENUS1U4TQ?oc=5",
@@ -233,6 +240,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9paFU5c04tVURqY0RFbjJOZHI2bnVtb0x5OWdrQjFWQVIybGJ6TU1na3hFUDdSSG1NSjB4XzlsMFRfSTg1X2xMX1dkN1pUYkdFMnprSFdjM1ZiVWExc1o0Q3JHMnotY1hMa1dzTDVtLUpocHpBWXdSTmdLbFQ4NWs?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T17:54:05+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "《陸自“私的訓練”事件》亡くなった3尉は何度も「辞めたい」と訴えていた…「これは訓練ではなく、集団暴行」陸自OB・佐藤正久氏が憤慨《週刊文春が総力取材》（文春オンライン） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tMU13NnFtX1ZwWDU3X1NWaGNrd3NxNTNEcUZPbTlqNWNHOFBEMVJzVHVKUUpDVlZuVWQ2Sm9kZEdOTFEyZ09aREFyc0ZQZkhjWmhHRUNtY2F2dkE3Q1kzelRjSnZzczdob0gyZ3ZmUXhUcUVWMER3X2xqSEdUdzA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T17:12:16+09:00",
      "cat": "gov"
     },
     {
@@ -416,20 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T10:46:05+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "自衛隊ヘリ2機で上空から情報収集 連絡員を別海町役場などに派遣 - テレ朝NEWS",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TMHJRRnJJSXJmenFoMEI2MWRGSU9iQTU1MFNuSHVrZDl1elgzZUUySnc2WUpLRko0Q0NzRzZJVjhNcENhelJMMlNaa01ZTXNGd1YxSkQtS0RPZDNtcm1BbVdibHRRTVFXVkhBWDRyUG1jeFk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T10:25:15+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊ヘリ2機で上空から情報収集 連絡員を別海町役場などに派遣（テレビ朝日系（ANN）） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nRjBIczNscXJjcy1wc3pJY2V4ZlVRbGpQNnpHX2VCUnBGaDZ1M2xJckE1alVabkdHc3lSMmtoaFllUUJwa2pWaE1CdGFvNURCbFBzMlRJNTBPNEZQeW9NbmRVc3A3T09vcjdzM0JzZ2FDV2hEYzg5bHhNS2NDcm8?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T10:25:15+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -539,8 +539,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-19T19:00:00+09:00",
+   "updated_at": "2026-12-19T19:30:47+09:00",
    "items": [
+    {
+     "title": "米軍基地が戦争呼び込む 京丹後市・いらんちゃフェスタに500人 ジャーナリスト・布施祐仁氏が講演 - 京都民報Web",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51aklxSWo3X1ktclVhaHhXUmc3clhrZnNpc25mQmRhcXctZVRPQmpVY082VzhGVlNHT3NaM0FGYm81bXNGYl8xNVZQQ1pUaHpvS0NPX1NSSi1hakN3NTg0OGJ4eUVMamtZQTFyc2k1Zw?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-19T19:30:47+09:00",
+     "cat": "military"
+    },
     {
      "title": "米軍戦闘糧食「MRE」のリアル「普通の食事が恋しくなる」元米兵が語る食事事情 - ライブドアニュース",
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1QNGxUVUx6VkVUM1ZIOVNNLVNGQXI2T2l0aDd2OUtDQkhYS2hxVzNyMUpBZHJhS21DM1ZPY2VSanphNVI3Vlk5Rjh2TkJtX3VqZlFBV0JJQ0s1SVptVWowT2g5ZTMxaG93ZUtVeXNKeFVCNGlITlhaeFB3?oc=5",
@@ -743,25 +750,18 @@
      "source": "GN:米軍",
      "dt": "2026-12-19T10:05:00+09:00",
      "cat": "military"
-    },
-    {
-     "title": "トランプ氏、韓国に不満 貿易黒字縮小し駐留経費の負担増やさなければ米軍撤退と警告 - AFPBB News",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YQzJqVzA1eWRlTE1HbmtBREVEWlp4eVJEYU1sVkpPLVZHY3lIQjZiS2tvX1FkaWtzNGQwcUtXek5LYmRYV2tpY20wdkdFY0VWLVHSAVRBVV95cUxPckJCUDZIX0NQRE9sWDJIc3ItQk1JNFg2UkVUcTQySkR3QTVXSFIxd01RblBCdmRJcVY3VDBPUDRYazVwWmtJWFBVV1RITDA4a09zNTU?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T10:04:00+09:00",
-     "cat": "military"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-19T17:00:00+09:00",
+   "updated_at": "2026-12-19T20:00:00+09:00",
    "items": [
     {
      "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261219080046_0_VFVO53_010000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261219110030_0_VFVO53_010000.xml",
      "source": "気象庁",
-     "dt": "2026-12-19T17:00:00+09:00",
+     "dt": "2026-12-19T20:00:00+09:00",
      "cat": "jma"
     },
     {
