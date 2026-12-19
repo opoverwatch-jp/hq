@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T08:20:02.657086+09:00",
+ "generated_at": "2026-12-20T08:40:02.614112+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,29 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-20T07:14:16+09:00",
+   "updated_at": "2026-12-20T08:10:07+09:00",
    "items": [
+    {
+     "title": "契約実績の開示、初年度のみ＝従来の<b>防衛</b>力整備計画４３兆円―専門家「負担の全体像見えず」",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.nippon.com/ja/articles/-/59256&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3hIEQje0b2Of-2CCRQs64h",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-20T08:10:07+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "【国会報告】小川敦也さん（衆院・民改）「自衛隊員の不本意な死亡事件、真相究明と再発防止が重要」（RSK山陽放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94ZFdGeTUzems1ZnlwN0RyWi1OUVZQSGpkVjkxdTZWTkFLci1DaWZjRG00UWNveHpLUkFrUXQycUxNNVhLMTRMTDNJQ1dZSmlEMFB3WGdVaFZmQ0Fya1pqWkdnaUgwUkdPRkxROHJ2azRsWXMwY2hqTlA1VGhLeEk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T08:00:36+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【国会報告】小川敦也さん（衆院・民改）「自衛隊員の不本意な死亡事件、真相究明と再発防止が重要」 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80RzNTM2JKTTJtVjNrWGhaMFNmNkgwLTVpUVpIZVBUTmdISGNIWlFyaElKMnI5QS0zQ3BNblBJZ1p2aThQVWtKNXNpdTRtdC1QQnpPRWthYw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T08:00:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "海上自衛隊の護衛艦が大幅削減!? 新「<b>防衛</b>力整備計画」が示した10年後の姿 | Motor Fan",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://motor-fan.jp/article/1711132/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3rG6OqKWxdEycTsbkLBySx",
@@ -240,6 +261,13 @@
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zLS1NX3lNcUFEalQ0eEtfYTQxel9fV0JXYU1qdTBqRlVuYmpSLU9FZmJBbjNPcG11eng4WV9zU2JmRjdITXRZbGZDZGFvUHE3WWJvTHp1cw?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T06:20:32+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸自隊員死亡事件「主催者側は責任負わない」同意書出させたか - NHKニュース",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kbFZLdFViZG9RMjRUeHhBQk90bExFZXZLUVUwaFFXU1psWUNMWjZ5Z0QtMjdXeDJWUjIzZXhPUXZ6VDQxYS1ud1F5WTZLN0xiVVFDUUdNR0U1eWhOYkxz?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T05:41:00+09:00",
      "cat": "gov"
     },
     {
@@ -401,34 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GOGFPY3EzNlU1TVNsYTVVdlZpTEw3eTA2MDNtSkpzbVlibl96aEF3SE1Lc0lVMm8xWWpVVXZtbmE1cUNiOUZrVTFlM1dvcnZKQV9QNjJZckllRzVLRUJnUg?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T20:30:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "初代「しらせ」進水から45周年！ なぜこの船名に？ 海上自衛隊の命名規則に隠された由来とは",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.infoseek.co.jp/article/trafficnews_737971/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1-2FsVFIMc3k4iDE0rvdOy",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-19T20:18:37+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "小泉防衛相の対応、何が問題だったのか 危機管理広報のプロが指摘する「一番やってはいけないパターン」（J-CASTニュース） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9remR1WEVieGhIZXFSdU5iSU4wRThfdnR2ZUdseDAyYXVibzJOb1ZwcEp6dXZ1dGZ2dXNmRUZXV0hoUmNnLTZzeV9qNGRFdHJhUzNYZ29ZcnAxOF9kNl9TNHJqeE5UbURLUkFsSlpMZTBVcG1PeWtKck95d3pIYk0?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T20:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "《4人死傷・自衛隊戦車事故》「すでに『解決済み』のはずが…」最新鋭の10<b>式</b>戦車でなぜ暴発 ...",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://bunshun.jp/articles/photo_front/94183%3Futm_source%3Darticle.auone.jp%26utm_medium%3Dreferral%26utm_campaign%3DpartnerLink%26pn%3D2&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2hMFmHdf1FOT-TbkJEyp-Z",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-19T19:33:53+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "陸自隊員死亡 運び込まれたのは松本駐屯地内の指導役の部屋 - NHKニュース",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FUHFwY2JKVFpDQVgzSzBkdzUwRGthM2Y4VkQ1RmJvbW94azJMb0dRRzM2SGZETTRvRS14TDljbEJ6T2FUMEh4Y0xlSS1mYUFZYWxDbGpfWTBJek1rdktN?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T18:57:00+09:00",
      "cat": "gov"
     }
    ]
