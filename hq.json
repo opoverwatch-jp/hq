@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T02:00:02.787498+09:00",
+ "generated_at": "2026-12-20T02:10:02.294083+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -727,20 +727,20 @@
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-20T01:53:39+09:00",
+   "updated_at": "2026-12-20T02:00:00+09:00",
    "items": [
+    {
+     "title": "降灰予報（定時）",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261219170035_0_VFVO53_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-20T02:00:00+09:00",
+     "cat": "jma"
+    },
     {
      "title": "震源・震度に関する情報",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261219165339_0_VXSE53_010000.xml",
      "source": "気象庁",
      "dt": "2026-12-20T01:53:39+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261219140040_0_VFVO53_010000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-19T23:00:00+09:00",
      "cat": "jma"
     },
     {
@@ -866,6 +866,13 @@
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kUlRTcVVUcjZ1bnRyOUZsbk1Kdnc4RGFwM1h0dGk5enVnUXk0YUtyekd5VEFrQW1NZWMyVHFjN1dhN1Y4N3pkMHlvR2NGZkp6ZXdRcW1PbHd5aHd0?oc=5",
      "source": "J ディフェンス ニュース",
      "dt": "2026-11-09T17:00:00+09:00",
+     "cat": "china"
+    },
+    {
+     "title": "中国海軍情報収集艦が沖縄本島－宮古島間を南進（10月17日、ドンディアオ級） - J ディフェンス ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kZFo2SmVILW82eXpnRUtqMnhhNGdLNDMtODhJUUhYWUJIMTJZckxib2RfdzVFM3BUbEtkakxDRmJmM3ZmX1JMdmFvT0NUNmtKMUthOEVoOHZxSWtM?oc=5",
+     "source": "J ディフェンス ニュース",
+     "dt": "2026-10-20T16:00:00+09:00",
      "cat": "china"
     },
     {
