@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-19T18:10:02.468714+09:00",
+ "generated_at": "2026-12-19T18:40:02.481313+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-19T16:27:23+09:00",
+   "updated_at": "2026-12-19T17:30:45.439000+09:00",
    "items": [
+    {
+     "title": "M 4.6 - 43 km SE of Astypálaia, Greece",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u79f",
+     "source": "USGS",
+     "dt": "2026-12-19T17:30:45.439000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "US says thousands of Somali refugees could be deported",
      "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
@@ -207,25 +214,32 @@
      "source": "Defense News",
      "dt": "2026-12-18T21:57:56+09:00",
      "cat": "defense"
-    },
-    {
-     "title": "M 7.1 - 75 km ENE of Shikotan, Russia",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
-     "source": "USGS",
-     "dt": "2026-12-18T21:54:45.853000+09:00",
-     "cat": "quake"
     }
    ]
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-19T17:54:05+09:00",
+   "updated_at": "2026-12-19T18:08:22+09:00",
    "items": [
+    {
+     "title": "傷害の疑いで現役自衛官ら5人逮捕 押収されたスマホから“過去の訓練動画”見つかる 「私的訓練」参加の自衛隊員が死亡した事件 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pREV1OUgzY3RMYmJxTUQ3azFPZWFJbDdkVE1hZVVJQTU3V05md1Bsa1NCOWMwcVAtY2RGWGJvcWtwYVREWUV0bTNQMUxtNmNYWENUS1U4TQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T18:08:22+09:00",
+     "cat": "gov"
+    },
     {
      "title": "ほんこん「志がなかったら、なんぼ言うたって…」自衛隊の意識改革要求、小泉防衛相にはエール（日刊スポーツ） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9paFU5c04tVURqY0RFbjJOZHI2bnVtb0x5OWdrQjFWQVIybGJ6TU1na3hFUDdSSG1NSjB4XzlsMFRfSTg1X2xMX1dkN1pUYkdFMnprSFdjM1ZiVWExc1o0Q3JHMnotY1hMa1dzTDVtLUpocHpBWXdSTmdLbFQ4NWs?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T17:54:05+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "松本駐屯地の衛生自衛官が男性の容体を確認か - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84VUFxaTBjQ0hwbTRGMVFDOHhOSFl1c3QwYnlRY2djbGZHdERiWHJpVU5OX19yaG1uMkpwaUc1V3dDbGU0NXN6U2tVR29pRTAxc3pUYXctZDlKeTV4eUFmNU14Mi1ITHlZVDlQakxYdEZWdVU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T16:28:05+09:00",
      "cat": "gov"
     },
     {
@@ -397,6 +411,13 @@
      "cat": "gov"
     },
     {
+     "title": "陸尉死亡事件「私的訓練」 長野県松本市内田の現場付近に追悼の花束（市民タイムスWEB） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uYzEwUUNmUjhfTjR2ZFpJeGE4Zlk4NExqOWRBVkwyTzF3cnZUaW5jbWVxNnRsd3NVejZRS0hmcTdwLVFRRXJTbDE3czZpZ0Z3amgzbHRVdXFxYjJkeEVjamlabmkzak1scVFnazJrcTB3cGxNNm9vbzc5NkpKbjA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T10:46:05+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "自衛隊ヘリ2機で上空から情報収集 連絡員を別海町役場などに派遣 - テレ朝NEWS",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TMHJRRnJJSXJmenFoMEI2MWRGSU9iQTU1MFNuSHVrZDl1elgzZUUySnc2WUpLRko0Q0NzRzZJVjhNcENhelJMMlNaa01ZTXNGd1YxSkQtS0RPZDNtcm1BbVdibHRRTVFXVkhBWDRyUG1jeFk?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -408,27 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nRjBIczNscXJjcy1wc3pJY2V4ZlVRbGpQNnpHX2VCUnBGaDZ1M2xJckE1alVabkdHc3lSMmtoaFllUUJwa2pWaE1CdGFvNURCbFBzMlRJNTBPNEZQeW9NbmRVc3A3T09vcjdzM0JzZ2FDV2hEYzg5bHhNS2NDcm8?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T10:25:15+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊ヘリ2機で上空から情報収集 連絡員を別海町役場などに派遣 – Quebee キュエビー - QAB 琉球朝日放送",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5SNjFSYkpuR253YnJjLVhvY2ZrMTJoVkJKWkVkclI4bTM4XzlsVWttbVhPYWtUNzlxejFMUm1XekR3X0l4Y0hxZXFmV2E0S0ZyaTRxbm90VEI?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T10:25:15+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊ヘリ2機で上空から情報収集 連絡員を別海町役場などに派遣 - khb東日本放送",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TX0NnM21YNmNaR29wdFVGbnBLSnlaN09aeUN5d0JCNnZneExHWm12LU56SXZBT1VFemlwMUh5bmVrMVE5M2hmSF8zOEJzR28?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T10:25:15+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊ヘリ2機で上空から情報収集 連絡員を別海町役場などに派遣 - KAB 熊本朝日放送",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xcnF6SGNhXzBIWWE1OW4yUm0ya2VTWXNhSFVUVG5LRDZVVVI3eWFFWGZ2NDdRTjBJanNKNnlsR25UdDB4aXVXSzliRy1CbGZhMWlFRERn?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T10:25:00+09:00",
      "cat": "gov"
     }
    ]
