@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T22:10:02.889876+09:00",
+ "generated_at": "2026-12-19T22:40:02.364716+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,22 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-19T21:34:13+09:00",
+   "updated_at": "2026-12-19T21:41:50+09:00",
    "items": [
+    {
+     "title": "新たな「<b>防衛</b>力整備計画」を閣議決定 “保有すべき<b>防衛</b>力への中長期的計画”（12月18日）",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://j-defense.ikaros.jp/docs/mod/006511.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1wIs2A2U22A3XBQQ9LAd3Z",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-19T21:41:50+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "新たな「国家安全保障戦略」を閣議決定 “国家安全保障に関する最上位の政策文書”（12月18日）",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://j-defense.ikaros.jp/docs/mod/006509.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0Tob0WJNxx5oPrOQg4cJOR",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-19T21:37:04+09:00",
+     "cat": "alert"
+    },
     {
      "title": "新たな「防衛力整備計画」を閣議決定 “保有すべき防衛力への中長期的計画”（12月18日） - J ディフェンス ニュース",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1VHlCbjNOa3haZW4xWXZhRkhwMEZOWFRoMU5UcU5TR2pfTW16TjA5OXFFTFFaUWd2Y05EcGxKQ2E0cWMwSmxheWg5U0tNX0prUk0xSWxyYU9MTUxs?oc=5",
@@ -243,6 +257,13 @@
      "cat": "gov"
     },
     {
+     "title": "稲田元防衛大臣 自衛隊の組織改革の必要性訴え 陸自の事件受け 大臣への報告「当時と何も変わっておらず強い怒り覚える」 自身は志半ばで辞任（FBC 福井放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KRUJmVDE3X0lYLWhqYXpHYUM0WTZMT0pIZll1MzVEYng1bjZmZ245dGx3bFhxdXFSSU0ybFN0eVhqOVJJOWM5UDQ2cHRCVmpDRGlBYVhTR20xaDQ2UXBjVG96QUFXeGdnSjhpQmt4RFVibll2SE94a1d6THducUU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T20:51:01+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "“私的訓練”で自衛隊員死亡 “箝口令”か内部文書独自入手「回答差し控え」指示も “隠蔽体質”現役自衛官が証言【報道特集】 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDbkxWdGMwd2R5R3B0SzhMUHFDQy13QTZHTFRBdDdBZUFuMEZuUC1tUXpsQ3VsZFRDU09UdDk3aE9hckw4aWNKWm1YTi1GV3pqN1VIYzBZTlVtSHRucm9IU2w1VHFUajQ2cVF3Nk1BLW9BaUpUYlA3dVVYRTc5VjA?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -255,6 +276,27 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T20:30:00+09:00",
      "cat": "gov"
+    },
+    {
+     "title": "初代「しらせ」進水から45周年！ なぜこの船名に？ 海上自衛隊の命名規則に隠された由来とは",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.infoseek.co.jp/article/trafficnews_737971/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1-2FsVFIMc3k4iDE0rvdOy",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-19T20:18:37+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "小泉防衛相の対応、何が問題だったのか 危機管理広報のプロが指摘する「一番やってはいけないパターン」（J-CASTニュース） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9remR1WEVieGhIZXFSdU5iSU4wRThfdnR2ZUdseDAyYXVibzJOb1ZwcEp6dXZ1dGZ2dXNmRUZXV0hoUmNnLTZzeV9qNGRFdHJhUzNYZ29ZcnAxOF9kNl9TNHJqeE5UbURLUkFsSlpMZTBVcG1PeWtKck95d3pIYk0?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T20:00:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "《4人死傷・自衛隊戦車事故》「すでに『解決済み』のはずが…」最新鋭の10<b>式</b>戦車でなぜ暴発 ...",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://bunshun.jp/articles/photo_front/94183%3Futm_source%3Darticle.auone.jp%26utm_medium%3Dreferral%26utm_campaign%3DpartnerLink%26pn%3D2&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2hMFmHdf1FOT-TbkJEyp-Z",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-19T19:33:53+09:00",
+     "cat": "alert"
     },
     {
      "title": "陸自隊員死亡 運び込まれたのは松本駐屯地内の指導役の部屋 - NHKニュース",
@@ -297,6 +339,13 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T17:50:14+09:00",
      "cat": "gov"
+    },
+    {
+     "title": "硫黄島に航空自衛隊の戦闘機拠点を整備、伊豆諸島では移動<b>式</b>の警戒管制レーダー配備を検討",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/article/yomiuri/politics/yomiuri-20261219-GYT1T00124&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0-gJkVz1-5XuK-oWnIS0Rs",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-19T17:49:21+09:00",
+     "cat": "alert"
     },
     {
      "title": "衛生隊員、病院搬送を助言 3尉重篤、逮捕者ら従わず（共同通信） - Yahoo!ニュース",
@@ -381,55 +430,6 @@
      "source": "GA:式/装備/防衛",
      "dt": "2026-12-19T13:52:58+09:00",
      "cat": "alert"
-    },
-    {
-     "title": "自衛隊 ヘリ2機で上空から情報収集 - ABEMA TIMES",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5WY0JjNGVXWk12Nl9rY01JWmotS2lER0tTYTk0UUFPbDJOMmZiNklwdkc5Vy1XMlpqVUhna2V1QXM1c0ViUUtHN1NWTmRHUTlMUUJ6aQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T13:52:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「私的な訓練」で陸自隊員死亡、専門家「こんな組織では有事を戦えない」 自衛隊に求められる倫理教育とは（ABEMA TIMES） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Jck45cnBFY2RIZ3kzdGg1VGNfZ0Q4d0hVMzJJMkh5SHBmeXBNQm1pQ2llOXk2dkRZYW92MVl3OXZlUnA4aTBxYnVlLUpmODdFdHRKcFc0bmNJSm1YQVVrb054cHE2LVV3S2M2cEFtcEViTzZmdGFXME1WUG82cm8?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T13:51:16+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "航空自衛隊芦屋基地の新司令・原田理空将補が着任「地元に近い基地に勤務でき光栄だ。職責を果たしたい」 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2NnYzTW1ZRWFNVFZ4Nm9Rck5DVklnZkR5M2Q0UUlSXzU3NjY0NGhZYkxzUlo1N3ZTbkJ0STJwcEFMMXhGVnI3dlJZUDR2LVFYd3VtcHh6SWZQdG82Z1Qyb0xOM28xQ1JhTjVFMmlkbWQ2R21oZjFnTVRhTDhOaXc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T13:21:49+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "12/20 ブルーインパルス展示飛行について – 自衛隊三重地方協力本部 - 防衛省",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WdldqejN3cWdaWU9peVoxZVhDSHdqaW9qQW5GcDUwTjJPc3FZdXFKUVdpUWdRVU5UZ25HbkZNZEs1YURLZkFMQThJdWNGN1JCdXZV?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T13:20:48+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "容疑者の押収スマホから「過去の訓練動画」見つかる 数日間にわたる暴行か…「私的訓練」参加後に陸上自衛隊3等陸尉死亡 陸自OBと現役隊員ら5人逮捕（ＳＢＣ信越放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XWHFxd0EwMTdaZ0ZISmF1UWVpOV9mdUo3SDJQcmZGSkxkVC0xRkFRVFI1NDNTdUwtN3U0UU1LOHZSc3pDUnVkOER5cUxsMGp0WUhJTkFFSmZxMFRWVk5FM1dUU3J6MzRaVE1zdmMybW1lLTc0OEw0TC1ySF95YTg?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T12:27:17+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "容疑者の押収スマホから「過去の訓練動画」見つかる 数日間にわたる暴行か…「私的訓練」参加後に陸上自衛隊３等陸尉死亡 陸自OBと現役隊員ら５人逮捕 | SBC NEWS | 長野のニュース | SBC信越放送 (1ページ) - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MRGlEYUI2Tk5IdjFIU3A4TDgxYlJJVUR6bXk3NXBwTEk5WU01V2g1T0p0QUtlNnNQblNIWWJ4ZlVKNXo1QndMYks1TVRnVDhKUEpNNkVmZGJwSld1U3BDN2JjUktjZVk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T12:26:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "小泉大臣へ報告はメールで3回「事態わかる情報なかった」 問われる自衛隊の情報伝達 - テレ朝NEWS",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YVDJMSlNjdUlvdFZlTzN5bUpNTE1CWVl1aGo1ZUJxcHlGUWMyTm5rcUwwb0sxdVQyN3lreWdNcUFndGU4VHVYc3VSdlc1RGxCQ3BMTXNpZTlvMkFqZFRkdG5wdFIwQkdwcm5Bb0Qya2NKajA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T12:09:31+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -897,6 +897,13 @@
      "cat": "taiwan"
     },
     {
+     "title": "北朝鮮、短距離弾数発＝平壌から日本海に連日 - iJAMPポータル",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sdnJvOTYzVXlBVkwtZ0x0U2MyTDNTYW9lVFEwcjFVOEpUU0Z4SFoxUzNLX1g0Sk15Sl84QTc4bEFWaTh2TWdnTkJKd19RWS1tR0g2ZDRwU1ROZ0c4Q2s1VmJia3ZWb084a0o4VnBlZw?oc=5",
+     "source": "iJAMPポータル",
+     "dt": "2026-12-10T19:03:00+09:00",
+     "cat": "nk"
+    },
+    {
      "title": "北朝鮮が弾道ミサイルの可能性があるものを発射 EEZ外に落下か 変則軌道で飛翔の可能性も 防衛省（FNNプライムオンライン） - ｄメニューニュース",
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CRXh2X3Y3Ujl3cE9XR25HM0szWW5OSG0wOVZiVjFWc1VmcmhLMmFsV0xDYTZtZUhLSWtYc3lQMzloVGZIbFBhTUJneTBZX21sWjh5VUdCNExYU3RIdkxURWNmU0VScnhCTVpsaGk4SQ?oc=5",
      "source": "ｄメニューニュース",
@@ -1055,13 +1062,6 @@
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02YzJkTUhJVEhLS1NNSU5zUmpubFUweUlmU0VBR2NiY3VSUEFVOS1QaGJIUkxEY3cxQmxrVTgwMTFENGxmeVNOekFwS0RUdnJ2MUpjMg?oc=5",
      "source": "Taiwan News",
      "dt": "2023-09-19T16:00:00+09:00",
-     "cat": "taiwan"
-    },
-    {
-     "title": "中国演習「中間線」越え、台湾近海で「常態化」指摘…軍事力「海峡危機」より拡大 - 読売新聞",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85M3NHMFl1c01XdGFLb2VlcTRDWXFVUnR3MWV0U3NxeTByZ0UxcWNNSUNPMlFQZ3A0Q0pPb0FqRjUtMDVKWkljekdsVUJsTktIbG4zS2RRTFlQT3VwZXRaZjN3?oc=5",
-     "source": "読売新聞",
-     "dt": "2022-08-05T16:00:00+09:00",
      "cat": "taiwan"
     }
    ]
