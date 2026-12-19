@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T20:10:02.722278+09:00",
+ "generated_at": "2026-12-19T20:40:02.490661+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-19T18:45:00+09:00",
+   "updated_at": "2026-12-19T18:57:00+09:00",
    "items": [
+    {
+     "title": "陸自隊員死亡 運び込まれたのは松本駐屯地内の指導役の部屋 - NHKニュース",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FUHFwY2JKVFpDQVgzSzBkdzUwRGthM2Y4VkQ1RmJvbW94azJMb0dRRzM2SGZETTRvRS14TDljbEJ6T2FUMEh4Y0xlSS1mYUFZYWxDbGpfWTBJek1rdktN?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T18:57:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "“リンチ訓練”直後の動画入手》「メタルを大音量で流し“両腕タトゥー”で瀕死状態のAさんに中指」主犯格・阿部亮容疑者が被害者“移送中”に見せた不敵な笑顔【自衛隊】（NEWSポストセブン - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82UWlzZXdSOEhXbGlNVHlvM1A4RVhQajc5UUxYOWx4RkZ5YjBMOFJ6M281ZUgwRXNoZUZsY19fR0hTUzRqNWRFNkRUSTVTUy13U2ZTSG13emVuMTlZMVE4TldFZGE1bER1em9mOVVheVV6UGpPX0VjZ2dwOTlBOU0?oc=5",
@@ -320,6 +327,13 @@
      "cat": "alert"
     },
     {
+     "title": "自衛隊 ヘリ2機で上空から情報収集 - ABEMA TIMES",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5WY0JjNGVXWk12Nl9rY01JWmotS2lER0tTYTk0UUFPbDJOMmZiNklwdkc5Vy1XMlpqVUhna2V1QXM1c0ViUUtHN1NWTmRHUTlMUUJ6aQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-19T13:52:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "「私的な訓練」で陸自隊員死亡、専門家「こんな組織では有事を戦えない」 自衛隊に求められる倫理教育とは（ABEMA TIMES） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Jck45cnBFY2RIZ3kzdGg1VGNfZ0Q4d0hVMzJJMkh5SHBmeXBNQm1pQ2llOXk2dkRZYW92MVl3OXZlUnA4aTBxYnVlLUpmODdFdHRKcFc0bmNJSm1YQVVrb054cHE2LVV3S2M2cEFtcEViTzZmdGFXME1WUG82cm8?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -415,20 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UU3I0NDBjdV9zVDVhUE1OV2tFR1NqT0hiN3ZRRGcyQmxodjJpY3dqUldpbWppbGRHRWNRWVpFeU1lbXBOOEZnRUJYZTdHWjJ3OEx0Q1FGY2Z5dG5Sa29zR1F2QUFKdGlRREltSXd1a3l3aFhvc1NB0gF_QVVfeXFMUDhxMk54d3RUWElFNG5EWjVNTlhxRktDck91a05HUmJmeHRoeC14ZE16ZXVsWHh0bGNzcWpzdzJ5Nk5hbU5PWkh3MHBFTHp0dG5DaDJpbEFjVGhYbHF4LUVYeUhnRXpBT0g0UXh2NGtyMFEwUmUyN1k2el9NVndtWQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T10:58:45+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊ヘリ2機で上空から情報収集 連絡員を別海町役場などに派遣 - NCC長崎文化放送",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5faFlIU1VIOXk3bnhxZnNCY200Y1hrT1liQ3k4RmMwR1JfYnpwb1NRbmVDb3dxNG96NXhyMGVNLXNscHkzYmdaT1AwSVAtY2o2ZTUxcWVrYzU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T10:50:36+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸尉死亡事件「私的訓練」 長野県松本市内田の現場付近に追悼の花束（市民タイムスWEB） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uYzEwUUNmUjhfTjR2ZFpJeGE4Zlk4NExqOWRBVkwyTzF3cnZUaW5jbWVxNnRsd3NVejZRS0hmcTdwLVFRRXJTbDE3czZpZ0Z3amgzbHRVdXFxYjJkeEVjamlabmkzak1scVFnazJrcTB3cGxNNm9vbzc5NkpKbjA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T10:46:05+09:00",
      "cat": "gov"
     }
    ]
