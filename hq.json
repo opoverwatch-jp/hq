@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T14:40:02.029507+09:00",
+ "generated_at": "2026-12-19T14:50:02.000899+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -1069,6 +1069,13 @@
      "source": "日本経済新聞",
      "dt": "2026-12-17T02:00:00+09:00",
      "cat": "arson"
+    },
+    {
+     "title": "【画像】京都のイオンモールで不審物、爆発物処理班が出動し一時騒然…工具類の忘れ物か - ライブドアニュース",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xM3UxTXZVWXoyNmJGTmoyc1dhQWpnazJTTVZIOUp0RjRKNm9qODdQWVc4U19ZZndmelo3M2ZaN3lYVWhWblFVazJWRUJzZGM5Wl9GYW12a3E4RER4bE5TUm15U083VVkyNXI1Zkhqdnl0VGlDNGF5SmhDSko?oc=5",
+     "source": "ライブドアニュース",
+     "dt": "2026-12-13T21:38:00+09:00",
+     "cat": "suspicious"
     },
     {
      "title": "京都のイオンモールで不審物、爆発物処理班が出動し一時騒然…工具類の忘れ物か (2026年12月13日掲載) - ライブドアニュース",
