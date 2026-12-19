@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T07:20:02.784054+09:00",
+ "generated_at": "2026-12-20T07:30:03.573906+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -11,6 +11,13 @@
      "source": "GDACS",
      "dt": "2026-12-20T06:57:25+09:00",
      "cat": "disaster"
+    },
+    {
+     "title": "M 4.5 - 105 km SSE of Lata, Solomon Islands",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bu",
+     "source": "USGS",
+     "dt": "2026-12-20T06:56:15.341000+09:00",
+     "cat": "quake"
     },
     {
      "title": "M 5.8 - 34 km ESE of Erciş, Turkey",
@@ -207,13 +214,6 @@
      "source": "USGS",
      "dt": "2026-12-19T03:03:22.303000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "Ukraine unveils rifle sight that lets soldiers see around corners",
-     "link": "https://www.defensenews.com/industry/techwatch/2026/12/18/ukraine-unveils-rifle-sight-that-lets-soldiers-see-around-corners/",
-     "source": "Defense News",
-     "dt": "2026-12-19T02:57:06+09:00",
-     "cat": "defense"
     }
    ]
   },
