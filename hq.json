@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T05:10:02.680193+09:00",
+ "generated_at": "2026-12-20T05:40:02.942196+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,22 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-20T02:51:56+09:00",
+   "updated_at": "2026-12-20T05:00:00+09:00",
    "items": [
+    {
+     "title": "３等陸尉の全身にあざ、防衛省が死亡３日後に把握…危機感見えず情報伝達に疑念 - 読売新聞",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vWjNncW5IWXEyZXVGTWpUNk1qUUloV05xWEp0eEg4SkppcjVaQmJ4YUxKekJOdHRzNXlIWGFkUW9kX2w2RTBCV1BFaU5WLUM5ZmpaTEJiMC02TjEtakszbzFia0prWjBjYTlZbFdnV2xxZw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T05:00:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「けがしても責任ない」と念書、逮捕の元自衛官が説明 陸自3尉死亡 - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzS1ZQdkNvZ1FENXJXNjNYejR5LVk5WWYzY2hHVDFsd2FFQ2dvOXFxNDRNQmJBTDNYRXpIcmxPQU1veUxYTXk0ci12Q1UxM2xVTlNXSGtEYVJ0ZklCVmFyd1BGU2taNTA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T05:00:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "村上水軍 対 海上自衛隊【生成AI】 - Howl.link",
      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB2SUFVcmNYME5kM1RaMi0wc3g5OG9FdFJGTk5PN0k2QkpBRkJRRDYxcU93elJxUmJMOFAw?oc=5",
@@ -416,20 +430,6 @@
      "source": "GA:式/装備/防衛",
      "dt": "2026-12-19T17:49:21+09:00",
      "cat": "alert"
-    },
-    {
-     "title": "衛生隊員、病院搬送を助言 3尉重篤、逮捕者ら従わず（共同通信） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14UXc2NTF3c2F3SHdWa3NoRkZWbXlaYmRabTVmZ2NtcVZNZ2hNbVRCa0p5OXhpSktVLWdLM0h6QnhGTGFyajUydWdXN2hWV0hoS1lZTGZtOXhYR3hWUUhvUDZ6N1dUUndNYlBJT1BpSTJ5MWd6M2JYQTlwd01HYlU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T17:29:06+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "《陸自“私的訓練”事件》亡くなった3尉は何度も「辞めたい」と訴えていた…「これは訓練ではなく、集団暴行」陸自OB・佐藤正久氏が憤慨《週刊文春が総力取材》（文春オンライン） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tMU13NnFtX1ZwWDU3X1NWaGNrd3NxNTNEcUZPbTlqNWNHOFBEMVJzVHVKUUpDVlZuVWQ2Sm9kZEdOTFEyZ09aREFyc0ZQZkhjWmhHRUNtY2F2dkE3Q1kzelRjSnZzczdob0gyZ3ZmUXhUcUVWMER3X2xqSEdUdzA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T17:12:16+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -511,8 +511,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-20T04:00:00+09:00",
+   "updated_at": "2026-12-20T05:00:00+09:00",
    "items": [
+    {
+     "title": "米軍駐留負担増を要求 トランプ氏、韓国大統領と会談 - 琉球新報デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GUlozekFibEpGZXh2NVpTamF3WDQyYm5BSi1rXzVtckRlaHNZMkgyMURGUTVTSTJ6cHVwMGo4Vjc2M2I1eUFyT2VjVXNOdzcxdGdJcnJkc0JXWjFNeW5zSg?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-20T05:00:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "［「国防」の陰で］第4部つくられる「最前線」（1） 島民慣れさせ軍拡推進 民間施設を次々使用 米軍、与那国連動に期待 拡大する共同演習 （1面から続く） - 沖縄タイムス社",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WczJibGlRemo3cndrRW1abEI2cmxLUm9aZTNleHhlR0xKRUxYVzR4VTRCT2JHSUFTbTFoUUphV3JfeUktVlZjeVR2QzRMQ0JiVUg1dkY5QVhGTW9XQUE?oc=5",
@@ -714,13 +721,6 @@
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tTUlPb1NFdjlGSjB2aGtpc0NGQTlUOWJXeE1CT1FRb3BFSVB4cUZTbFFtcHd2QVpIbE81cEhuWmdOOUlveFhnaVRKZk1oSTM4YmtFZkZlLUI0YWt2Qmc?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-19T11:10:20+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "トランプ氏、韓国大統領に駐留経費の負担増迫る「合意達しなければ米軍は撤退しなければいけなくなる」（読売新聞オンライン） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqS2N4S2YtTmlXNXRoa3dLazYtRGNYV0ZMeHlDYnJ2MkpEbHBrTWR5REJ5S19CSEdVT3p1YXlKQVZkWWxZajVGaEpSTGw3eXBCdVNfYVhmQmp3SDFLbmhFQmpBUS12VTh2RFlsY3daNXJ1cXpKU2pqRnlFMkZlWDA?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T11:01:20+09:00",
      "cat": "military"
     }
    ]
