@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T22:40:02.520592+09:00",
+ "generated_at": "2026-12-20T23:10:03.168662+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,11 +219,25 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-20T22:00:00+09:00",
+   "updated_at": "2026-12-20T22:28:22+09:00",
    "items": [
+    {
+     "title": "「現場にとってとてもありがたい」部外活動の参加見合わせ指示受け、内倉浩昭統合幕僚長（産経新聞） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfeV9NY1pWc015cHFpazBkREJhaDVMYm9kM2RQUXFWWlNUbHAweEthdnR0b2M5aDJSenVEdHhGZXQxOFNkUG9zbTZmelBWNU1kZHRuclJHcGZYZmpHUkNqTE5qclJIMmxQeWhmbUkxcmxmSEsxLVJFUFV2T25rQjA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T22:28:22+09:00",
+     "cat": "gov"
+    },
     {
      "title": "小泉防衛相、自衛隊を「統制できていない」63% 朝日世論調査（朝日新聞） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjdnFKTEpmYkZXQmZ5TGVaR3pvUC1FUjFKcTlJSEh1cENlWGQ2QWo4eS1vTVpsN2h0YU4tM3NBemp4SHpOWjJicUQ1YXhlY01rcjZqcE1wTmhWeTBKN0QwNWVnZ2V0ZmJLZHdMNmN0cTZJWWppVEotSG04TkpfMGs?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T22:00:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "小泉防衛相、自衛隊を「統制できていない」63% 朝日世論調査 [高市早苗首相 自民党総裁] - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fWDlzRVRpVzktNFY4cFdHT0NhN0JUYTZoY3BIdlQ3TmtoV24xa3VSRlpySml4MXJZUklBcFRYaXdoSUY1MzRUdlJlejhYM0dTZ29Vb09TanNmUGdhQUMwb2cteFQ5TzA?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T22:00:00+09:00",
      "cat": "gov"
@@ -266,6 +280,13 @@
     {
      "title": "陸上自衛隊の「私的な訓練」 男性隊員はすぐに病院に搬送されず死亡 一部の容疑者「拒否されたので、すぐに病院に運ばなかった」（ＳＢＣ信越放送） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkOTVQTUp6a1lRUFlJZ2U4MEdRQnRsMlJLVGZzSjNIalN4bE1ianp1Sm12N2JFWFVwdEdtekR5enhkUmlzYU1fM3FzRzZOanFnd1FzQ0hmZTJaaHdYUnZxdHh6QW9WVFg0ay1ZdTJsa3RTbkxNS2Z0MDFtRXNSN0E?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T18:52:13+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸上自衛隊の「私的な訓練」 男性隊員はすぐに病院に搬送されず死亡 一部の容疑者「拒否されたので、すぐに病院に運ばなかった」 (ＳＢＣ信越放送) - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOald4ODA1bHY3SFBqclhCQUJndlpYNFUxSE0xVVVJa3pzWElIMnlyaWR3ckJhMnpDNUFSMHNhN05WV0FmVzRmRUVDQk9uZkVuWF9ralRZby1CNDJVRmE2T2FHU1R0QTYxSDBoSnpsYk8zQ3BRd09kUU5kRmRVNlpqU0NmM2RpOHlVUU5WRGF3?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T18:52:13+09:00",
      "cat": "gov"
@@ -408,27 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMFhsUHp5S25xaERMUXVhQ1N0X1JacTB2VnVRd1NTenk5Z2Y5RWlzVGRiVlNqZEh1bVJia2dBUlpTY295T3J0dTRHV3ZOSjZiclJsLXJKeF9KNUNqRFlmR3JsWXRKbW8yZmJ6SExnRm5ubjZsdmM0emRzc21xdmxucjd6bDNHTDlRODdxaXFB?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T12:37:15+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "《不定期連載》安保の勉強会 #02 海自のスリム化・省人化・無人化計画① - J ディフェンス ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuS1NyWlVsZ2wyVXlnb3BORXJCYjd5bmxuUDNOWjlRX2ZLdE5SVUxoQ054d2YwcVJrMWhzZzA3VndHM1Q4RzZfNmx5VkxJQml4cmI0Qm1mNDAxc3czMzRJNUlB?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T12:36:32+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "記録的大雨で陸上自衛隊佐賀駐屯地の一時貯留池があふれ、周辺の農地に…収穫時期を迎えた大豆農地など冠水 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01TFUzRWdaUmE5dk1sNlhweF9MUG9Za3BOMXlSVmptV2JVWlk5cTdWM2M4U0pPOGVZVDRxWmxia1E3NnB0OUIwVTl1SXlVRWZIcFVELV8tSko2VnRCdllWYWpfN19BRHlKM3FiM3cwUXYwWW1IUFRvTUtZenJvZmM?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T12:31:08+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "記録的大雨で陸上自衛隊佐賀駐屯地の一時貯留池があふれ、周辺の農地に…収穫時期を迎えた大豆農地など冠水 - 読売新聞",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ROGQxYnp0QXpKQVRubEY4RjVXSEgtbnBCanZyYzZlSzBNcUt4azV5d05ZaGV6UFo1QnRlMU1FMExHT0JoV3NGOTNzbk4tY1BmNWZ1eG51T0kwNElrTDFYXzcwc2E5eEF0RjJobmdjMjNSUQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T12:30:00+09:00",
      "cat": "gov"
     }
    ]
@@ -727,13 +727,13 @@
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-20T20:00:00+09:00",
+   "updated_at": "2026-12-20T23:00:00+09:00",
    "items": [
     {
      "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261220110030_0_VFVO53_010000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261220140035_0_VFVO53_010000.xml",
      "source": "気象庁",
-     "dt": "2026-12-20T20:00:00+09:00",
+     "dt": "2026-12-20T23:00:00+09:00",
      "cat": "jma"
     },
     {
