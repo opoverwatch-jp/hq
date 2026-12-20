@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T06:40:03.308227+09:00",
+ "generated_at": "2026-12-21T07:00:05.128956+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -11,6 +11,13 @@
      "source": "BBC World",
      "dt": "2026-12-21T01:23:27+09:00",
      "cat": "incident"
+    },
+    {
+     "title": "M 4.5 - 101 km W of El Aguilar, Argentina",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7fm",
+     "source": "USGS",
+     "dt": "2026-12-20T23:41:03.591000+09:00",
+     "cat": "quake"
     },
     {
      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
