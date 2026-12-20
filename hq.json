@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T07:00:05.128956+09:00",
+ "generated_at": "2026-12-21T07:10:02.663606+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-21T06:04:00+09:00",
+   "updated_at": "2026-12-21T06:48:21+09:00",
    "items": [
+    {
+     "title": "自衛隊員リンチ事件〉 「報告がなかった」は言い訳に過ぎない 「現場の嘘」を見抜けない小泉大臣の資質（デイリー新潮 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OS0xCWFRxM0EzQ1Y1Zkczck0xdGw1b3MyMmtLUExYME5EMktxUXB4SE9OSVRNTktsNWtxR2RsS3liT21jY2NQbjhMUTI3ekZqTVhCRGw2ZFJQczI1MzM0eWE3TFlrNzgxV09wZEh1ajJrdFhHelFkNDN5VzFsbE0?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T06:48:21+09:00",
+     "cat": "gov"
+    },
     {
      "title": "自衛官死亡「捜査協力は逃げ口上。自衛隊自身が検証すべき」北沢俊美･元防衛相インタビュー - 信濃毎日新聞デジタル",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xMzRXMWdLb1NNbHlZQm8talA2YlJjT0tMNUR4enh5ZEhQVk9rYUZzTGh1b1MyYzVfcGU5amNLVEhTYXFFV3JIUnlLV3lIUnBXYnR4blpzMS1VWXdRQ3ZYclk5RkVjTkZMSXBUTE9BZGk?oc=5",
@@ -280,6 +287,13 @@
     {
      "title": "共同訓練 自衛隊、豪軍も 提供外・西崎漁港も使用 村「詳細な情報求める」 米軍伊江飛行場 - 琉球新報デジタル",
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42cWRiWHViSGN2dFBXZEp4YVhLQXJLZnpNeDFlZGx3UUw0azVKb3NHUjFwdnNRZW1rXzRBUkZvOGlzMjV5UTlMNnRhbzFrbUZRZU5NeXpzSVJGbEgySW1rZA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T05:00:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "“共同訓練”自衛隊、豪軍も 提供外の西崎漁港も使用 村「詳細な情報求める」 米軍伊江飛行場 - 琉球新報デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FZnFFNUJrb1NKQWZKQXhFbUNhbzVpMUdiaG9NZWFCbS1HTlUtZjNJay1za0sySVhQMXBpQWVYTVB0TFF1d1FKUGZpb2U3UFF5QUFzOGJKRnM1TDgwZ1R3WQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T05:00:00+09:00",
      "cat": "gov"
@@ -415,20 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOald4ODA1bHY3SFBqclhCQUJndlpYNFUxSE0xVVVJa3pzWElIMnlyaWR3ckJhMnpDNUFSMHNhN05WV0FmVzRmRUVDQk9uZkVuWF9ralRZby1CNDJVRmE2T2FHU1R0QTYxSDBoSnpsYk8zQ3BRd09kUU5kRmRVNlpqU0NmM2RpOHlVUU5WRGF3?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T18:52:13+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸上自衛隊の「私的な訓練」 男性隊員はすぐに病院に搬送されず死亡 一部の容疑者「拒否されたので、すぐに病院に運ばなかった」 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1sVlhWdGcwcUdCZkRXVWZWYUNyTEQzWWdkdmgwdjN0b2ZiMUNaMnloY3BOUC02ZTZnakM4VnQwcWo5TFRnaGtES1E4ZFBCam5oVTN3QkJhNA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T18:51:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸上自衛隊の「私的な訓練」 男性隊員はすぐに病院に搬送されず死亡 一部の容疑者「拒否されたので、すぐに病院に運ばなかった」 | SBC NEWS | 長野のニュース | SBC信越放送 (1ページ) - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tY3lCRzJlY0ZWZGFzSVp4eXJCTFYxN0JYR0lIR3p6bTVXbmo1MEJHTUlvS3QtNFJHYXUzS2FkOWt1VXhSeEdHekNBbW5SMFR5SzMwMWt1a0JuVEp2d1FoVDhfR295c0k?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T18:51:00+09:00",
      "cat": "gov"
     }
    ]
@@ -1019,8 +1019,15 @@
   },
   "kokunai": {
    "label": "国内重大事件",
-   "updated_at": "2026-12-20T12:07:30+09:00",
+   "updated_at": "2026-12-20T21:47:01+09:00",
    "items": [
+    {
+     "title": "包丁突き刺し逃走のベトナム人技能実習生（２４）を殺人未遂で逮捕 神戸三宮駅近くのベトナム料理店で 「身を守るために包丁を振り回した」と容疑を否認（関西テレビ） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SaVI1Mmt4TWp5cGhwUkNNc2V6bXNtZEN0cnc3TWVpck5zMll6NUU4aVVpWXVMVkhteGRHNE5ZZW1mWnRNdDM0UVFpN3gtNTkzQ0d3TktfdW1IQXpoeW8yTS1sVWlJeE5SbVJ0SUk4Z1plSlZOejlVNHUwaGRPZEU?oc=5",
+     "source": "Yahoo!ニュース",
+     "dt": "2026-12-20T21:47:01+09:00",
+     "cat": "station"
+    },
     {
      "title": "ベトナム料理店で「従業員が刺された」外国人とみられる男が逃走中…現場には凶器とみられる包丁 神戸・中央区 - TBS NEWS DIG",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PeGxXTk5PS3lyTjVQcFB3MmVQUURHMlp3d0FZMTU4eUF4aC0xRVlTX1E1WVBrb1VRZmRWMm1wSEJfV3dNTndmUmp3U0dYRjQxY3FCd0tQWTJ5dw?oc=5",
