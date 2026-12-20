@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-20T17:10:03.456650+09:00",
+ "generated_at": "2026-12-20T17:30:03.822626+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-20T14:48:14.452000+09:00",
+   "updated_at": "2026-12-20T17:01:10.839000+09:00",
    "items": [
+    {
+     "title": "M 4.9 - southeast of Easter Island",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7e2",
+     "source": "USGS",
+     "dt": "2026-12-20T17:01:10.839000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 4.9 - 6 km E of Corinto, Nicaragua",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7dn",
@@ -206,13 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u77a",
      "source": "USGS",
      "dt": "2026-12-19T08:21:32.707000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 5.0 - central Mid-Atlantic Ridge",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u775",
-     "source": "USGS",
-     "dt": "2026-12-19T08:00:13.875000+09:00",
      "cat": "quake"
     }
    ]
