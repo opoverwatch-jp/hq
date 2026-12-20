@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T17:50:02.545115+09:00",
+ "generated_at": "2026-12-20T18:10:02.713805+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-20T16:29:52+09:00",
+   "updated_at": "2026-12-20T17:50:33+09:00",
    "items": [
+    {
+     "title": "「家族に心配かけるので病院に行きたくない」死亡した陸上自衛隊員に言われ“すぐ搬送しなかった”一部容疑者が逮捕前の調べで説明 陸自”私的な訓練”死亡事件（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zYVZyV214YTUyZkgzRGZ6N21USTZxVEFMRTMxaGtxel9uUzh2UXRweWlSYzNzZnlLMG51cE1PdHNaYWJwUjZlenZCcWxEdHJYMkJUZ0JNTTE5ZDRYMTY2dFQ2LU9uc2U4cjE3RDFsQ01jOTQ0RG5xVFJrR1ZqMjA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T17:50:33+09:00",
+     "cat": "gov"
+    },
     {
      "title": "小川彩佳、自衛隊員死亡事件巡り小泉大臣以外なら踏み込めていたのかと質問 ヒゲの隊長が回答（日刊スポーツ） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKZTJQZkZrVmFIOGtQSGJYN3JOMFZzYk1qMHR5RG1Ta0U1ZWREQU91Zi1QRk1SNTNtQkIxcjY4cFh0M3M4d3BmazdjdnRWWVhGTXFmWDBUSm5tejE0cVY5enlwYmFJSnBIcEpER3ZBSUR5eThRZTZtT1JhclJhQXc?oc=5",
@@ -423,13 +430,6 @@
      "source": "GA:高速滑空弾/研究",
      "dt": "2026-12-20T09:22:12+09:00",
      "cat": "alert"
-    },
-    {
-     "title": "05_あさぎり | Motor Fan｜自動車情報のモーターファン - Motor Fan",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZElTVzVUaTk0ZlZ4NEZILXQ2ZkI3M0ZRbG1pM3BSaVJHVExKd1pIN1YwYlRrSW1xM3J5ZmJxMkpSaDkyUk5ubmRrZzNmOXFUQnhXOXVqUXdtQUkzQWtjTXljNmpBVS12eHlJM0JYc2lNaXRlUUlxNG1OS1lUY3Y3U2owQQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T09:14:32+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -511,8 +511,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-20T15:33:44+09:00",
+   "updated_at": "2026-12-20T17:31:18+09:00",
    "items": [
+    {
+     "title": "カリブ海で麻薬密輸船とみられる船舶に対する米軍の最新の空爆で、さらに4人が死亡した。 - Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdUJKYkN6TWJrZGo5ZmNaaXBGY3dOYmRSV21TQnd0MHphWmtZcDBzVFBzTjlmdjlsMmQtd09mMjBCYUw5bHg1Z1hqazl3NnlnVk52U3NPdmFOTmpjbHF2bGVuNmNxa3ZyaWNFUHhidUczX1g0dDVlV0t3UDNvM3Awc3RXSlFweHc1T1JDd05ONVpjZnpFV0RlTEprcHA0X0xkU3RHS3ZuR2RORzc3aWlmWVh5MEl3SmJZ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-20T17:31:18+09:00",
+     "cat": "military"
+    },
     {
      "title": "米軍、東太平洋で船舶攻撃 麻薬の密輸に関与と主張 - Reuters",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYldyby04VXFOQm42R0UzeUZJemNhZHRodlNFNUMzSkxrVWUtVGpwLUJFNTlSRk4wRmRNcFM4RjdrSEx5RVUwQVZpeE45MEhoME9nSEdnSlZ4OVREM0dPSWZORGdRclZ2TEh4MkY3d0doR3NpNmktSkJrQlZnRm8xUDBiSHVLRUU?oc=5",
@@ -712,13 +719,6 @@
     {
      "title": "US Air Force Pays GE Aerospace $44.8M to Speed Up F-15EX Engine Output - The Defense Post",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTHlLSDhsUElxTjI4NXlqSTBZMjFZdWNpS21HLVVaUXZVdzJuQTJXQ0hGZHJZX0lYRnRoWVNwU0FjekdHcDVNc1FqV1FMZk56MWxpYTd0OHdTVVdVU0NqT25YRV9FeEZTUXJ3dXJ0blA0QU5xZDdQVUVLSk9XQXBnUnl2M1prSXVrdmpNZm5jRW5fSDJHX3RoQU90RFBiRzdrbmJKMmtsRm1hc0Y1?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-19T20:59:02+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "US Army Awards Boeing $255M for Six Remanufactured Apache Helicopters - The Defense Post",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc0lMZ21xVVJrcmdIVVlKVzVzUm5OZm9Ga1lHVElnLTBySFZFbUJOMEhpN0pjQW9mNS1uNW9JWDNNVnlBS2M0eENLdVlxbWFhT1N2RnNTdDRiUVViVUVIR09kTndPUXNhYVltQ2hBV0hmbmJPRTVZSk5UWkVVVzMxN3Jjbzl3R1FqNUQzZjJuNGdTODdvTWlKMzlwYmw0NWttWTNJWHVPa0Z2ZEk?oc=5",
      "source": "GN:DoD Contracts",
      "dt": "2026-12-19T20:59:02+09:00",
      "cat": "contracts"
