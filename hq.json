@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T20:30:04.630161+09:00",
+ "generated_at": "2026-12-20T20:40:02.437656+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-20T18:52:13+09:00",
+   "updated_at": "2026-12-20T20:00:00+09:00",
    "items": [
+    {
+     "title": "自衛官は傘をささない？ 雨中の演説でずぶぬれの候補 佐賀県知事選 - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZOUV6N3BqeEFVZUhIcm5wTW1HcU5vY0xrNHFEdF81d09yZEpsUmNDNERzVnpCYV9KN2xFRHZ5TG05a000VU1vZ0lJOHJqN2huSUdYSmVHVUJ5dVF4YTR0TnZnTTJ3am8?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T20:00:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "陸上自衛隊の「私的な訓練」 男性隊員はすぐに病院に搬送されず死亡 一部の容疑者「拒否されたので、すぐに病院に運ばなかった」（ＳＢＣ信越放送） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkOTVQTUp6a1lRUFlJZ2U4MEdRQnRsMlJLVGZzSjNIalN4bE1ianp1Sm12N2JFWFVwdEdtekR5enhkUmlzYU1fM3FzRzZOanFnd1FzQ0hmZTJaaHdYUnZxdHh6QW9WVFg0ay1ZdTJsa3RTbkxNS2Z0MDFtRXNSN0E?oc=5",
@@ -238,6 +245,13 @@
     {
      "title": "陸上自衛隊の「私的な訓練」 男性隊員はすぐに病院に搬送されず死亡 一部の容疑者「拒否されたので、すぐに病院に運ばなかった」 | SBC NEWS | 長野のニュース | SBC信越放送 (1ページ) - TBS NEWS DIG",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tY3lCRzJlY0ZWZGFzSVp4eXJCTFYxN0JYR0lIR3p6bTVXbmo1MEJHTUlvS3QtNFJHYXUzS2FkOWt1VXhSeEdHekNBbW5SMFR5SzMwMWt1a0JuVEp2d1FoVDhfR295c0k?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T18:51:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸上自衛隊の「私的な訓練」 男性隊員はすぐに病院に搬送されず死亡 一部の容疑者「拒否されたので、すぐに病院に運ばなかった」 | SBC NEWS | 長野のニュース | SBC信越放送 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55WGNHdFh6OFNIZ2xGaEItSVdMdXltVl9DQW00VFFYWHQtRmxSLTN5dlc3bWVHSG1RdkU1NGJrSUJWMzNwWU9vWXZrRDVLcFg5YklCLWtMM0NCZw?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T18:51:00+09:00",
      "cat": "gov"
@@ -415,20 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03Z29Ga295SFZVa1Q2TUdsQmRBeURMNTNjYmpZdXNQRThYUHBXT0tnU1NSVnhEOTVzRHViUzRMeXZ3Q3RDTnM1Y3BJc0xWbDJ4SWQ4?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T12:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "プレスリリース：［新商品］SUBARU公式ライセンス商品「RETRO CLASSICS」Tシャツが登場！SUBARUのクラシックカーをレトロなイラストで、やさしいオートミールカラーの一枚に（PR TIMES） - 毎日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kQUpYR19WSDBNNzRFQ2diN2FRSjNBQnN4c2g3c1BvWk55dmZLeUh1MzJjd3RtekphOTVTYXVhMmVEbGRkQ3lJd3QwWTlaS1ZtR0dSc0dKYUloT3ZELWVnVGRUM1NRTENy?oc=5",
-     "source": "GN:SUBARU",
-     "dt": "2026-12-20T11:52:28+09:00",
-     "cat": "corp"
-    },
-    {
-     "title": "伊沢拓司「防衛大学校の教育からすでに問題点が指摘」陸自死亡で危機感「文民統制の無自覚」（日刊スポーツ） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52RS1IXy1jSExvME1HWlRrOWVGN0Rza21iZ2xEWWJOdFpJOF9TcHJZMFFGZmVqQldUU2E3YVhSaHJqcHBxaGlpUWR6a3BSbDVJbHpQaUQxRUhYLXQ2SVpwbV9NeUpmYjJTZUg1Vkk3OXZFQ3gzVTA4UW4wOW9vbWc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T11:45:07+09:00",
      "cat": "gov"
     }
    ]
