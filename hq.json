@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-20T13:30:03.374991+09:00",
+ "generated_at": "2026-12-20T13:40:02.538249+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-20T12:54:51.634000+09:00",
+   "updated_at": "2026-12-20T13:01:03.646000+09:00",
    "items": [
+    {
+     "title": "M 4.9 - Southwest Indian Ridge",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7da",
+     "source": "USGS",
+     "dt": "2026-12-20T13:01:03.646000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 4.5 - 15 km SSE of Shūsh, Iran",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7d7",
@@ -207,20 +214,20 @@
      "source": "USGS",
      "dt": "2026-12-19T07:11:23.794000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "M 4.5 - 123 km SW of Puerto Madero, Mexico",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76a",
-     "source": "USGS",
-     "dt": "2026-12-19T07:05:27.314000+09:00",
-     "cat": "quake"
     }
    ]
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-20T12:40:45+09:00",
+   "updated_at": "2026-12-20T12:41:20+09:00",
    "items": [
+    {
+     "title": "防衛省、“私的な訓練”参加隊員の死後3日「外傷性ショック死の疑い」一部で把握 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1uelVUeXJyZ21VdkNXZkxGUWVOV1ZtRkVQNUl6azlseXkxYjZ5ZWZSX0M4dFBDY1hoTHpwMkhyQ0FqZmx1bXVxRWpKUEZqdVM4WnN1czlENA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T12:41:20+09:00",
+     "cat": "gov"
+    },
     {
      "title": "防衛省、“私的な訓練”参加隊員の死後3日「外傷性ショック死の疑い」一部で把握（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RLVRHLTdTd09mWDJNNmkxUEpLZzZtZmdoN2ZkWWxxWnloVnllaFFfemRjME1iOXA2ZzZSR2VqRHZCdU9wRU5TYjNBMXNBZ184X0Q3d194MmVzaGZIb3lMRlBuVE52NTUxaXFvbE5iemFfV2ZMck1qSHUwOUhYY2M?oc=5",
@@ -247,6 +254,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zZnhacUNXNkVhRG9pOFNFaGZWRFhhUmVBYjNETE1BXzhiaDJPUDJxV3FLZGtxaVIyTEVwMU5OcHo4TFEtUGFLa0FrMnhXVjVrMDNZb1V0WnM1VXo3amEta0hIZ1ZKVzB4Y0xibUhmUnE3WVA4NmE1MG13LXZMVTg?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T12:03:13+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "衛生隊員が駐屯地で病院搬送を勧めるも自宅へ 25歳自衛官死亡 - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBnbWhNUUxxOWF2eW5pXzZlZmgxR25mLVNlU05nVnJpcWtKRzh1LWJ6VGQxelEwRVc1VXNxWGVIcGdXV19lMXBvT2pVU0Q3RjVDbXhlajhGLW1US3FzdzV6UjdLS1Vlb2FqRTZEWFhVZFlJZw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T12:01:00+09:00",
      "cat": "gov"
     },
     {
@@ -285,10 +299,52 @@
      "cat": "gov"
     },
     {
+     "title": "海上自衛隊の護衛艦が大幅削減!? 新「防衛力整備計画」が示した10年後の姿 - Motor Fan",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZZXJpVXBsRnhXeVFvc0gzcVlBX1JJTEFpZW1INV9UU0NTMGFpWW85YjRyb0tMRThmSjRXTkZ2VExNZUZYdU01cjliY1A0aFJnTTFkenNaS2ZvZ19fZ3hxWmtoUjkwZDh4SEZhVlVaY1dpcVM2Zllv?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T10:02:32+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "03_こんごう | Motor Fan｜自動車情報のモーターファン - Motor Fan",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZzM4VzMyT250aVJBZ3M2a01PZEIzYTJfbFZLcFFlR004SDJMbjJHY21rRlBJNnJVckNUc0pMTVFzM3FnQ1RwVjR4M2ZzR050N3htVS16alpPZWNtSlY1Mmk5UGtiaUt3ZVE0d3Z4UXR1WUtlZFFVNjN3bXRTcXBCOXBSMA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T10:02:32+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "海上自衛隊の護衛艦が大幅削減!? 新「防衛力整備計画」が示した10年後の姿【写真・4枚目】 - Motor Fan",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MdnpjaXF0Y2ktRGFFQjRPX3paVENtQ1luQW5LcVpCVXJPWkxRNDFaMjhwTWpRQUE2UHZUT3NsU2I2TnRWeU9DS2hhcUZrSmZ3VlUtR3h4RQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T10:02:31+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "02_表 | Motor Fan｜自動車情報のモーターファン - Motor Fan",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UN0tFd2pSRDBKa0trZ1o4Tl8tSjVtWFdPMlowN2FnSW0wZldfbnhYUF91QXVuRldTNlJ0b2owTHBHX2pFc1FUeTJIUXJDbDFEYURfUjdLRUQ4NkljdG9R?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T09:54:28+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "日本の軍事力増強の具体例、中国の「台湾方面」への影響とは―香港誌 - ｄメニューニュース",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/article/recordchina/business/recordchina-RC_1001568&ct=ga&cd=CAIyHjFlY2RkOGY3YmFhYTc4NzE6Y28uanA6amE6SlA6Ug&usg=AOvVaw1NWXJtUN9rWMosfQ2ORopf",
+     "source": "GA:高速滑空弾/研究",
+     "dt": "2026-12-20T09:22:12+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "05_あさぎり | Motor Fan｜自動車情報のモーターファン - Motor Fan",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZElTVzVUaTk0ZlZ4NEZILXQ2ZkI3M0ZRbG1pM3BSaVJHVExKd1pIN1YwYlRrSW1xM3J5ZmJxMkpSaDkyUk5ubmRrZzNmOXFUQnhXOXVqUXdtQUkzQWtjTXljNmpBVS12eHlJM0JYc2lNaXRlUUlxNG1OS1lUY3Y3U2owQQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T09:14:32+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "膳場貴子アナ 陸自3尉死亡事件に「シビリアンコントロールができなかったことが明らかになってきた」（スポニチアネックス） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5Z1pXX2FHZjJ0RjdhUW8ta0tRdWRvSVlBT2VxeVYxVmIzOFYwaExkSEZqU2traTl1aFV2YkZqOTlrMEVIVFF6N2ZVNEoxVHdpQXJmUXRuTkRjd2toUnBDdlJyOVBVMGpuZWFDaHlBNWt1b1E4SnZWdlNJOFhXVkk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T08:45:48+09:00",
      "cat": "gov"
     },
     {
@@ -348,13 +404,6 @@
      "cat": "alert"
     },
     {
-     "title": "海上自衛隊の護衛艦が大幅削減!? 新「防衛力整備計画」が示した10年後の姿 - Motor Fan",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0yQXB3ZzZyQlh0ZTF4QXoxV0JHWjBTTWNqUTdLMlFoelBzM21hMUhjWmFRTXRaeHlFNWRsZF9SdGhqdkRhRXhObG0yVGlFQQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T07:10:00+09:00",
-     "cat": "gov"
-    },
-    {
      "title": "安保関連3文書改定、無人戦闘機を80機導入して有人戦闘機を30機削減",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://grandfleet.info/japan-related/revision-of-three-security-related-documents-80-unmanned-combat-aircraft-to-be-acquired-30-manned-combat-aircraft-to-be-cut/&ct=ga&cd=CAIyHmM3YWFiMjQyN2Q1ZGRiOTE6Y28uanA6amE6SlA6Ug&usg=AOvVaw2OCrgc4r84gy6_OTe6Uwg2",
      "source": "GA:中SAM/能力向上",
@@ -381,55 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T05:41:00+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "防衛省予算案 2027年度は過去最大13兆円 海自に無人機部隊を新設 極超音速ミサイル開発も着手 - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CQ3RGNm9XRjNsNU9xMTVDZDRJU3V3QzJyckdiNUE5ZjhPMnN5SzhraXNtZWlhTnk0VjdVeFZLcGZHNF9ESkRVUFpxdE1YUENhNXN2VS1va3VsRVpQQ0E?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T05:30:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "巨額な<b>防衛</b>予算、効率的な執行へ高市首相「柔軟な対応」「国産化に力」促す…実効性確保へ問 ...",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.yomiuri.co.jp/politics/20261219-GYT1T00278/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0ZjZx3U5mQlKJUFJk9s-Vh",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-20T05:18:12+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "陸自3等陸尉はいつ、どこで死亡したのか？事件の真相を左右する「空白の時間」（ダイヤモンド・オンライン） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBR0hRc25HenZ0VWZVOVE4VnE3Vlk4Y1JUbUN1cDVOQVFycGNFblNhY2VDb0huWVZpRjFRUWJEYU9zUGd4M3BsVjBIRTFVSzlVVlR1R0dKLUhGUWRvR1g1RzBNQUxybFprSHFIOHBRUjFEMEJLX0lOWHhLZkNaUDA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T05:01:35+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "３等陸尉の全身にあざ、防衛省が死亡３日後に把握…危機感見えず情報伝達に疑念（読売新聞オンライン） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOUJoTUxRUlQ3MnFXV0M0R3BOLU9MaktHa1FrY1Y3aUh6cHVpRWdFNUFGNUk1WkhCR3V2SlQxRXBtUHNGUU8xUkN6OHRHWnh4TmM5cUtqQzVFN2ZXbFkzdTRjd2NTU2pFejljU0Y3UjRKTTA2NXFmOHJsVXR0V211bFByM01ZcW4x?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T05:00:40+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "３等陸尉の全身にあざ、防衛省が死亡３日後に把握…危機感見えず情報伝達に疑念 - 読売新聞",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vWjNncW5IWXEyZXVGTWpUNk1qUUloV05xWEp0eEg4SkppcjVaQmJ4YUxKekJOdHRzNXlIWGFkUW9kX2w2RTBCV1BFaU5WLUM5ZmpaTEJiMC02TjEtakszbzFia0prWjBjYTlZbFdnV2xxZw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T05:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「けがしても責任ない」と念書、逮捕の元自衛官が説明 陸自3尉死亡 - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzS1ZQdkNvZ1FENXJXNjNYejR5LVk5WWYzY2hHVDFsd2FFQ2dvOXFxNDRNQmJBTDNYRXpIcmxPQU1veUxYTXk0ci12Q1UxM2xVTlNXSGtEYVJ0ZklCVmFyd1BGU2taNTA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T05:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "新たな「防衛力整備計画」を閣議決定 “保有すべき防衛力への中長期的計画”（12月18日）",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://j-defense.ikaros.jp/docs/mod/006511.html&ct=ga&cd=CAIyHmM3YWFiMjQyN2Q1ZGRiOTE6Y28uanA6amE6SlA6Ug&usg=AOvVaw1wIs2A2U22A3XBQQ9LAd3Z",
-     "source": "GA:中SAM/能力向上",
-     "dt": "2026-12-20T03:41:50+09:00",
-     "cat": "alert"
     }
    ]
   },
