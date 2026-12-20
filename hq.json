@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T00:10:03.456804+09:00",
+ "generated_at": "2026-12-21T00:40:02.924146+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -198,8 +198,22 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-20T22:28:22+09:00",
+   "updated_at": "2026-12-21T00:16:02+09:00",
    "items": [
+    {
+     "title": "「自衛隊特殊部隊「別班」の乃木と公安の野崎は核融合技術情報の取得に成...」VIVANT あつしさんの映画レビュー（感想・評価） - 映画.com",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qbjJZQ0FsV0NQRE41amlLYmJRSUV0SG0wS0d2WUFqa19UTE1QdUpuODdicjRaNlBjU1l4RVZPMS1FaU5kbnhwRm1fRVItVUU5RnhvSGwyMTFCZw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T00:16:02+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸上自衛隊の定員「１万人減」へ、充足率の落ち込み受け１０年程度で…「４方面隊・１４師団」に再編 - 読売新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jcDk5QVVzbkRjeUV5aEJISXY2M1JZVndYalhFYUI1VTd1c1E3V3ZsRGFxOElpQmI0SHVaaGxrUmJvQ3MtTkZrWEQ4VW5CdGJUa1ZGWEpaSnJydnFBd016OXVHQW9CQQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T00:00:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "「現場にとってとてもありがたい」部外活動の参加見合わせ指示受け、内倉浩昭統合幕僚長（産経新聞） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfeV9NY1pWc015cHFpazBkREJhaDVMYm9kM2RQUXFWWlNUbHAweEthdnR0b2M5aDJSenVEdHhGZXQxOFNkUG9zbTZmelBWNU1kZHRuclJHcGZYZmpHUkNqTE5qclJIMmxQeWhmbUkxcmxmSEsxLVJFUFV2T25rQjA?oc=5",
@@ -394,20 +408,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sbXJLbkJDWTZYS2lIV2JPMVZJUDdtWGxTaXBqRktlcG8zdGJGdk5lblRkcGJnUlF2ODdoZGxjY0t4OUlSUWlKTS1BemdwY3ZFLTA4b2trdXllcXdia3BBRW15R2VxVEJ2ODdGM1NrbzRab3ZYNWxHVWNydEZSZ2M?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T13:12:16+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「報道特集」山本恵里伽アナ「自衛隊は内部から変わることが難しい」現役隊員の声伝える（日刊スポーツ） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wT0JYT1dlVVZ1cWZ3T1AzekRSa1VOVzlTdEpQb1FDVU5qQ1VmQUdEUDBPRWVpelQ1a0JGZTVfLVZkZnZRT3ExdWVDNGplZzc5NHNCdm41aHZ2UTJYSHZoVmVlc2dVVkFLYkJtU2Q0T2MycnY5ZDZFb3dlZUlwakE?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T12:41:21+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "防衛省、“私的な訓練”参加隊員の死後3日「外傷性ショック死の疑い」一部で把握 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1uelVUeXJyZ21VdkNXZkxGUWVOV1ZtRkVQNUl6azlseXkxYjZ5ZWZSX0M4dFBDY1hoTHpwMkhyQ0FqZmx1bXVxRWpKUEZqdVM4WnN1czlENA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T12:41:20+09:00",
      "cat": "gov"
     }
    ]
