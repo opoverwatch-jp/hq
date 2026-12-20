@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T04:10:02.701638+09:00",
+ "generated_at": "2026-12-21T04:40:02.516541+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -404,17 +404,17 @@
      "cat": "alert"
     },
     {
+     "title": "次期防衛力整備計画 | 黒潮会・海鷲便（うみわしだより）",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://ameblo.jp/torakyojin88/entry-12987975216.html&ct=ga&cd=CAIyHjUyMjVhNjlkYzFmMzJkN2U6Y28uanA6amE6SlA6Ug&usg=AOvVaw0MTYOydTT-AWbLxVfMQixk",
+     "source": "GA:高速滑空弾/能力向上",
+     "dt": "2026-12-20T16:42:02+09:00",
+     "cat": "alert"
+    },
+    {
      "title": "小川彩佳、自衛隊員死亡事件巡り小泉大臣以外なら踏み込めていたのかと質問 ヒゲの隊長が回答（日刊スポーツ） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKZTJQZkZrVmFIOGtQSGJYN3JOMFZzYk1qMHR5RG1Ta0U1ZWREQU91Zi1QRk1SNTNtQkIxcjY4cFh0M3M4d3BmazdjdnRWWVhGTXFmWDBUSm5tejE0cVY5enlwYmFJSnBIcEpER3ZBSUR5eThRZTZtT1JhclJhQXc?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T16:29:52+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「呑気に寝てるので殺してきます」陸自“私的訓練”死亡 阿部容疑者が送ったメッセージの中身《右腕には天照大神のタトゥーを入れ…》（文春オンライン） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GTDdBcXJQSkl5b25RN3Y5Y28wT3lrc0NHLVFoUE13UXBGODJKbTNRaUZSbjhkd3hwR2xyOUduTW1vX1pCc2E2dnhIZllLMUtCVzJleTdVNDBUS2QyZnFtVTFEWmM5SklnZUp4U2ptN0pQanpqTTZBYW5HSGtRT1k?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T15:36:16+09:00",
      "cat": "gov"
     }
    ]
@@ -637,8 +637,22 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-20T22:59:46+09:00",
+   "updated_at": "2026-12-21T04:00:00+09:00",
    "items": [
+    {
+     "title": "米軍へ抵抗 市民誇る コザ騒動56年 募る憤り代弁 民衆に共感宮城松栄さん（97） 事件事故続く現状憂う當眞嗣盛さん（90） - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56RngxM2daWjlTb293SXVSQl9oRGx4NzhCeHhHd0tLanF0aVRITlRNenF6Q043c2JWRU5OTlpHWWJfc2Y2VjFwcUF0MnpEZFIxUDQxRUw1TW80d1pMU0E?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T04:00:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "［「国防」の陰で］第4部つくられる「最前線」（2） 米軍拠点化 条件は「水」 自衛隊、島々の資源調査 港の寸法 体育館の広さも 有事の水源確保 （1面から続く） - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14SlM2dmZPVTUxR1hFamkyZjRYN0tMS2JYMzhBTlZJUnJGX0JsVUR4UzVkMk1GQ1lnRHoydTJqTTlsZ05PNl82aGdFV3JrY0UxVk9xTU9GTVJYZkUwcXc?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T04:00:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "Boeing (BA) Secures $255 Million U.S. Army Apache Helicopter Award as Defense Business Gains Momentum - TipRanks",
      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQN2t1TzBfMW5oQUpCYy1mQ213ZmlpXzZuYUk5LWw2TC1oS1U3WUl2MUg1Q2plZk1obldac1lUT00yMlR2OTBnbGVIU3hNbnB1WlNWNFdIWjBhenRTXzU4cUZGLTlqNmt1Z2gxcWswX0xDR1lmRTYtX3dQcWhTcHFxNHBWbTNfZzNOMjR0b3pHV25Xa2gyeEJ4ekpFcE5BTWhTbzF0QllHcWN4WE40elBZR0YtRzZpWFhPOXFKdHRIczZtYm9kMHc?oc=5",
@@ -833,20 +847,6 @@
      "link": "https://www.defenseone.com/ideas/2026/12/hed-warning-tomorrow/417912/",
      "source": "Defense One",
      "dt": "2026-12-20T05:56:45+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍駐留負担増を要求 トランプ氏、韓国大統領と会談 - 琉球新報デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GUlozekFibEpGZXh2NVpTamF3WDQyYm5BSi1rXzVtckRlaHNZMkgyMURGUTVTSTJ6cHVwMGo4Vjc2M2I1eUFyT2VjVXNOdzcxdGdJcnJkc0JXWjFNeW5zSg?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-20T05:00:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "酒気帯び運転疑い、米兵逮捕 外出禁止「リバティー制度」に違反か 沖縄署 - 琉球新報デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIdGxXMUdDY0g2MGwzRjFSanJOZEZuMkQ2NlBYcG8yaEVKdVpzMWdfdy05SkxiQWN0NGVnM01hRTkwa2kyNFpjeWwyYUVnQ0xoRkJVLWs1QkxBMkQ2ckN6VDZ3?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-20T05:00:00+09:00",
      "cat": "military"
     }
    ]
