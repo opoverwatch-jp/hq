@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T20:40:02.437656+09:00",
+ "generated_at": "2026-12-20T21:10:03.276633+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,13 +219,27 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-20T20:00:00+09:00",
+   "updated_at": "2026-12-20T20:30:00+09:00",
    "items": [
+    {
+     "title": "自衛隊の中で次々「女性初」 佐賀県知事選、挑んだ異色候補の17日 - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42ZGVmSlB1YTdreDBGMEtpTm03RDU0TkxkODFIdm1kdVl2MFpLalNObTA1bFFFak9fN0RVOTd2TDlLNUJ2MkF6Q3k0Z2o3d1NURkVLdzZsRExzM1pmVjZwYWNmdWhPRWxNN0tleUdKbUtoRDV2Q1ZFX1l3?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T20:30:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "自衛官は傘をささない？ 雨中の演説でずぶぬれの候補 佐賀県知事選 - 朝日新聞",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZOUV6N3BqeEFVZUhIcm5wTW1HcU5vY0xrNHFEdF81d09yZEpsUmNDNERzVnpCYV9KN2xFRHZ5TG05a000VU1vZ0lJOHJqN2huSUdYSmVHVUJ5dVF4YTR0TnZnTTJ3am8?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T20:00:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「息子は殺されたと思っている」自衛官死亡で遺族が悲痛な訴え ムチ・スタンガンで暴行か 「口外した」数百万円要求か 御殿場の隊員含む5人逮捕（静岡朝日テレビ） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qVWpNdUNVWkVJaWQzdjczVVVkay1MWlBRLUgwT1hWekVDNXpPclBGankyNmRBdHF4ZDE2TUNyajhmNnlUdlhLRVlQRE1EV1pyU25sT2NFWXJMV2J4Wl9DeGZURkpOd05FTjZvYzJ5bjFXNmpuTHZuVzQ0b09Bcms?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T19:25:39+09:00",
      "cat": "gov"
     },
     {
@@ -415,20 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zZnhacUNXNkVhRG9pOFNFaGZWRFhhUmVBYjNETE1BXzhiaDJPUDJxV3FLZGtxaVIyTEVwMU5OcHo4TFEtUGFLa0FrMnhXVjVrMDNZb1V0WnM1VXo3amEta0hIZ1ZKVzB4Y0xibUhmUnE3WVA4NmE1MG13LXZMVTg?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T12:03:13+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "衛生隊員が駐屯地で病院搬送を勧めるも自宅へ 25歳自衛官死亡 - テレ朝NEWS",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBnbWhNUUxxOWF2eW5pXzZlZmgxR25mLVNlU05nVnJpcWtKRzh1LWJ6VGQxelEwRVc1VXNxWGVIcGdXV19lMXBvT2pVU0Q3RjVDbXhlajhGLW1US3FzdzV6UjdLS1Vlb2FqRTZEWFhVZFlJZw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T12:01:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "〈本音のコラム〉自衛隊の暴力性 前川喜平（現代教育行政研究会代表） - 東京新聞",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03Z29Ga295SFZVa1Q2TUdsQmRBeURMNTNjYmpZdXNQRThYUHBXT0tnU1NSVnhEOTVzRHViUzRMeXZ3Q3RDTnM1Y3BJc0xWbDJ4SWQ4?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T12:00:00+09:00",
      "cat": "gov"
     }
    ]
