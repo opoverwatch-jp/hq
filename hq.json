@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T10:10:02.438421+09:00",
+ "generated_at": "2026-12-20T10:20:03.059307+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -943,6 +943,13 @@
      "source": "ライブドアニュース",
      "dt": "2026-12-13T21:38:00+09:00",
      "cat": "suspicious"
+    },
+    {
+     "title": "【続報】刺されたのは駐輪場で勤務する男性 病院で死亡を確認 身長170センチくらいの男が逃走中 刃物のようなものを所持 福岡 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05R0FWb2hEb0s2YUkyb0ZSWGViRE5VbENjLWtRMU1CeTcxZmo5RTVPbDVhdFI3U0x4bUNMZXBkMkpTRXNMS1hLOHB1ZHVlQjRqc2wySkdWS3NucmVoUFYwOEtoWk5qOGpqRVNFd1ZSbzBORnhfWDE1S2w4ZHdWUnM?oc=5",
+     "source": "Yahoo!ニュース",
+     "dt": "2026-12-02T17:00:00+09:00",
+     "cat": "fleeing"
     },
     {
      "title": "コロンビアのスーパー立てこもり事件、人質全員を救出 治安部隊が突入 - 時事通信ニュース",
