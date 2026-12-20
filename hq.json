@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T06:10:02.983878+09:00",
+ "generated_at": "2026-12-21T06:40:03.308227+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -18,6 +18,13 @@
      "source": "BBC World",
      "dt": "2026-12-20T23:38:23+09:00",
      "cat": "incident"
+    },
+    {
+     "title": "M 4.6 - 117 km SSE of Kūh Sefīd, Iran",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7fl",
+     "source": "USGS",
+     "dt": "2026-12-20T23:37:03.001000+09:00",
+     "cat": "quake"
     },
     {
      "title": "M 5.2 - 185 km NE of Neiafu, Tonga",
@@ -205,8 +212,29 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-21T05:36:10+09:00",
+   "updated_at": "2026-12-21T06:04:00+09:00",
    "items": [
+    {
+     "title": "自衛官死亡「捜査協力は逃げ口上。自衛隊自身が検証すべき」北沢俊美･元防衛相インタビュー - 信濃毎日新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xMzRXMWdLb1NNbHlZQm8talA2YlJjT0tMNUR4enh5ZEhQVk9rYUZzTGh1b1MyYzVfcGU5amNLVEhTYXFFV3JIUnlLV3lIUnBXYnR4blpzMS1VWXdRQ3ZYclk5RkVjTkZMSXBUTE9BZGk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T06:04:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "メール報告3回受けた小泉防衛相 なぜ私的「訓練」に気づけなかった - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiTGM2ZkRkNUZhc2JNOWVLTWhiWXZKWTVwZzhEazFLSW41XzZ2RnZ5RzdzTGhRZ3BnV3REVFdDNGRLOGc0LVFyY2xIWTFuV2ZQcUdqV2dGYVdhSlh4ZHdHa3o0ZVQ0blU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T06:00:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "｢使えなければ意味が…｣防衛費大幅増、兆円単位のコスパに見合う？ [高市政権の安保見直し][安全保障関連3文書] - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pVU9fb3ZaUkRsc21CWHlwVGhXa3JqNkZxcnJqWjlXYkF4MjhBbF9LTm5Tb3RTMFlGeVRfdEZ6QTNQMG14d3JBenhMc0l0RGZObjZQR0V6cW1GYVgxa0FfV2lRTGhvS1E?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T06:00:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "沖縄 反発のなか全島エイサー参加の自衛隊グループに謝礼金 - NHKニュース",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kT1RWRFBsei03b1M5eWxITzJiODhFYUdhVWpLZUlKX21qM1VHNlhqMV9JRDBzdmNmUXJlOE1vMF9MN2Jrd2RNLTJEcFZNRmZMWVppdEVjOV9ycUIzczg0?oc=5",
@@ -394,27 +422,6 @@
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tY3lCRzJlY0ZWZGFzSVp4eXJCTFYxN0JYR0lIR3p6bTVXbmo1MEJHTUlvS3QtNFJHYXUzS2FkOWt1VXhSeEdHekNBbW5SMFR5SzMwMWt1a0JuVEp2d1FoVDhfR295c0k?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T18:51:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸上自衛隊の「私的な訓練」 男性隊員はすぐに病院に搬送されず死亡 一部の容疑者「拒否されたので、すぐに病院に運ばなかった」 | SBC NEWS | 長野のニュース | SBC信越放送 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55WGNHdFh6OFNIZ2xGaEItSVdMdXltVl9DQW00VFFYWHQtRmxSLTN5dlc3bWVHSG1RdkU1NGJrSUJWMzNwWU9vWXZrRDVLcFg5YklCLWtMM0NCZw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T18:51:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自隊員死亡事件 「私的な訓練」で背後から集中的に暴行か - NHKニュース",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0weGhCRVI3a21iZWtJb3ROYVRUbU1tcllEbVZVSlhhamQxbVgzcE82cXA5X1NYblFGSF9LQ3VzT002MHgxaGVVVVd0SERfc0k0RTNVZjJmamlUaGZadVdJ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T18:43:07+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "死亡陸尉に暴行集中、制裁か 秘密保持に違反と逮捕のOBら 「私的訓練」事件（時事通信） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VZE9SSHB6cVUtZ2dweVRYckVKTzBHYjVEU2VRd3ZtdXQ5U0lyTFN0YXNPRVQtWlJ3WDQwX0I0ZEJ5cURaSUJwZ3FXWjNTNW15S3Bnek9aQ2JMaTJHUFhKMEw4N1JUOTVNWEg2Y2RpQ00xSTlvLTRPVEYwNEJPakU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T18:20:57+09:00",
      "cat": "gov"
     }
    ]
@@ -637,8 +644,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-21T04:00:00+09:00",
+   "updated_at": "2026-12-21T06:20:00+09:00",
    "items": [
+    {
+     "title": "トランプ氏、韓国に米軍撤退を警告 駐留経費負担巡り不満 - 世界日報DIGITAL",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96NTRaeHZqVEdBbkE3cTZSdk9TeEF6RWNsUzJFVDZRVXdZMUFhTXdqczIxMXJqR0lBb2Y1cm5Hb2ZLUlZaaWJJN2ZvM3Q3a2xyNkVDZC1HTm9IZzRYbnlaVl9tMXA2NFZnVkQyMDlKQzFNeFY0?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T06:20:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "米軍へ抵抗 市民誇る コザ騒動56年 募る憤り代弁 民衆に共感宮城松栄さん（97） 事件事故続く現状憂う當眞嗣盛さん（90） - 沖縄タイムス社",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56RngxM2daWjlTb293SXVSQl9oRGx4NzhCeHhHd0tLanF0aVRITlRNenF6Q043c2JWRU5OTlpHWWJfc2Y2VjFwcUF0MnpEZFIxUDQxRUw1TW80d1pMU0E?oc=5",
@@ -840,13 +854,6 @@
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zTy1idWRDUU15SEZGcEpzQkE2UXZzSTZvMDRpUGJ0R1RmTVVNbWVwZWJJSTRDWlZVLUhadmIwcUZEMVU0T3R6aW43OUI2a0V6UmRZam1McmxyZnNfWVlqdy0wRHRZUU1MYWxSSEtYaWpRQdIBd0FVX3lxTE92MkRuSmp5OC11X1pscTVObGRJSnhWX1dKLW9pbWhVaGFoaXZTamlfVTdId2RjUG1FbTBWWnAtSGhNWHhxc1N2UVhHMHp3UzNnaDBQc2hyUFlDU1F4SlJpQ1hMSFc1d2tBNWhVMUVwRzhTZHk1NHU4?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-20T10:00:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "沖縄 日米合同繁華街パトロール/犯罪防止 実効性に疑問 | しんぶん赤旗 - 日本共産党",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oTW82SFdrd1ZreFFDTnN5My1wU2hLblJacEdTZW5QbkxNbC03S2hBMVhsbEY3RTNERFJmQWRFRmJEZ3BpQ2YzYmtuTEduN2FhRHZhbjg3WThVVkM3NjJhNUpTbTE0UzhoMUpHSHkwdTNaMlV3?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-20T09:03:20+09:00",
      "cat": "military"
     }
    ]
