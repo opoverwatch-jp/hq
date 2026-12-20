@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-20T18:10:02.713805+09:00",
+ "generated_at": "2026-12-20T18:30:03.623783+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-20T17:16:55.179000+09:00",
+   "updated_at": "2026-12-20T17:56:45.246000+09:00",
    "items": [
+    {
+     "title": "M 5.4 - northern Mid-Atlantic Ridge",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ea",
+     "source": "USGS",
+     "dt": "2026-12-20T17:56:45.246000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 4.9 - 146 km WSW of Ternate, Indonesia",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7e5",
@@ -207,13 +214,6 @@
      "source": "BBC World",
      "dt": "2026-12-19T12:10:23+09:00",
      "cat": "incident"
-    },
-    {
-     "title": "L3Harris breaks ground on $1B rocket motor campus as defense bill stalls",
-     "link": "https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls/",
-     "source": "Defense News",
-     "dt": "2026-12-19T11:14:00+09:00",
-     "cat": "defense"
     }
    ]
   },
