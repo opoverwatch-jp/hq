@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-20T17:40:02.276058+09:00",
+ "generated_at": "2026-12-20T17:50:02.545115+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-20T17:01:10.839000+09:00",
+   "updated_at": "2026-12-20T17:16:55.179000+09:00",
    "items": [
+    {
+     "title": "M 4.9 - 146 km WSW of Ternate, Indonesia",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7e5",
+     "source": "USGS",
+     "dt": "2026-12-20T17:16:55.179000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 4.9 - southeast of Easter Island",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7e2",
@@ -207,13 +214,6 @@
      "source": "Defense News",
      "dt": "2026-12-19T11:14:00+09:00",
      "cat": "defense"
-    },
-    {
-     "title": "M 4.9 - 17 km WSW of Charikar, Afghanistan",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u77a",
-     "source": "USGS",
-     "dt": "2026-12-19T08:21:32.707000+09:00",
-     "cat": "quake"
     }
    ]
   },
