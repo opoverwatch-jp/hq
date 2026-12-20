@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T05:10:02.831526+09:00",
+ "generated_at": "2026-12-21T05:40:03.412133+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -205,8 +205,43 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-21T00:29:36+09:00",
+   "updated_at": "2026-12-21T05:04:51+09:00",
    "items": [
+    {
+     "title": "自衛隊員死亡の情報連絡、小泉防衛相への不十分な報告以上に深刻な現状…防衛省の組織立て直しに必要なこと - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xYTdpZjNhb0pVNmlqLXNwUDN2bmFGZ3VrbGJ0QjJCYWVtTkl6ZEZram5heE5keUppa21xWDE0SzFOUlBYNG9WY0hUV2VwdWF5VTRWaV9SVDdtNV80ME5hSy1OSVRFUzRhRWs1eloyN0M3MlVjQ2RWNzFaZERxSEU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T05:04:51+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸上自衛隊の「私的訓練」死亡事件、問われる長年の黙認と隠蔽の疑い シビリアンコントロールは機能していたのか - 合同会社ロケットボーイズ",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTEN4ZjliQTg1M0tKT3RpTi05bFBSMXh2Z0hWdDBLU1F0b0pVREQydmxrYk5aY2l5eUQ3R2FwRms4LWUwTlkwSTF4andmNDZPZnF2MTc3b1JBRFAybUhBNmRhU2FiTWh1Qk5ad3dZcmk2OEViUGVvWjZDUXJLUGZFNlNIa0tVQ1ZETnJaUWt0MzBpYjdkdnFFWDdmejBEUnNaV1pZLTJLVXB4UQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T05:00:29+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「私的訓練」で死亡の自衛隊員に百数十万円要求、逮捕の陸自ＯＢら…口外の「示談金」や「精算金」口実に - 読売新聞",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xODhRcnZlZ3JKbTZ4Ny02WU9UeUFFb2RTZTNiX1lkUTg1UTF3N0E4MlBNYVUtcm11UDJVTGU3OThRUGtzUDRYcXV1SlNTTmdUWEc5SHhZbVhpM3pDQnN6eU1zMDlpa1I2N2hnLW94cWVOUQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T05:00:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "自衛隊員死亡の情報連絡、小泉防衛相への不十分な報告以上に深刻な現状…防衛省の組織立て直しに必要なこと - Wedge ONLINE(ウェッジ・オンライン)",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oYlV3VFg3blN2d3Q2RkJNVW9NQURnTFYxT2xGbk5WOHdNVktJMnFvTlFIaElKNS1hU1kwOXAyRjAwSnl0TUN4YjNLMHQyOVRZMjZ3?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T05:00:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "共同訓練 自衛隊、豪軍も 提供外・西崎漁港も使用 村「詳細な情報求める」 米軍伊江飛行場 - 琉球新報デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42cWRiWHViSGN2dFBXZEp4YVhLQXJLZnpNeDFlZGx3UUw0azVKb3NHUjFwdnNRZW1rXzRBUkZvOGlzMjV5UTlMNnRhbzFrbUZRZU5NeXpzSVJGbEgySW1rZA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T05:00:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "陸上自衛隊の定員「１万人減」へ、充足率の落ち込み受け１０年程度で…「４方面隊・１４師団」に再編 (読売新聞オンライン) - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONEk4dVRGdk9hZGx4cE1TZkt0ZUVKamNzQ0hqWElBNHpKQldFY1R4TjNzSDRMNzJjQmNMOGEzOEJ6U1FodkZrdE9XVndlTWtDMWpFV1h0Ti1WY3NKdDNxbXRmRVJvOU1aczMtS3RrYll4TmFsM2FsclF4bEhjdXVIZlNpYjdfQllubG01YnJ3?oc=5",
@@ -381,41 +416,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T18:13:13+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "航空宇宙自衛隊の馬毛島基地、来年度に開設 新部隊を配置へ 鹿児島・西之表市 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jVHhwZkVIUFlfZW51TWJoYjNMWnlWdXlYeHlKazIyS1d2V0pQN0Vmb0NRTzdmR3RXWkxweFd3Mm1CY0dOR1h4eF9mQ1FmMVJ0WXNZSEdLaw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T18:12:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「家族に心配かけるので病院に行きたくない」死亡した陸上自衛隊員に言われ“すぐ搬送しなかった”一部容疑者が逮捕前の調べで説明 陸自”私的な訓練”死亡事件 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LRHR1YzhCTGJqT1gtb2owMzljdDNEdExhZ3NIZThYMEVmeUlIUXBYSDh2ME5SMTh1QW5UR1VrUGRPQUxSaVg2Q19xc01qMUJyOFUxNEdzaw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T17:55:41+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「家族に心配かけるので病院に行きたくない」死亡した陸上自衛隊員に言われ“すぐ搬送しなかった”一部容疑者が逮捕前の調べで説明 陸自”私的な訓練”死亡事件（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zYVZyV214YTUyZkgzRGZ6N21USTZxVEFMRTMxaGtxel9uUzh2UXRweWlSYzNzZnlLMG51cE1PdHNaYWJwUjZlenZCcWxEdHJYMkJUZ0JNTTE5ZDRYMTY2dFQ2LU9uc2U4cjE3RDFsQ01jOTQ0RG5xVFJrR1ZqMjA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T17:50:33+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "日本が新たな「安保3文書」を閣議決定 専門家「アジアの安全保障環境に影響を及ぼす」 - Infoseek",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.infoseek.co.jp/article/recordchina_RC_1001597/&ct=ga&cd=CAIyHjUyMjVhNjlkYzFmMzJkN2U6Y28uanA6amE6SlA6Ug&usg=AOvVaw198iR-RTnqIcWvDpd9IYqb",
-     "source": "GA:高速滑空弾/能力向上",
-     "dt": "2026-12-20T17:21:17+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "次期防衛力整備計画 | 黒潮会・海鷲便（うみわしだより）",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://ameblo.jp/torakyojin88/entry-12987975216.html&ct=ga&cd=CAIyHjUyMjVhNjlkYzFmMzJkN2U6Y28uanA6amE6SlA6Ug&usg=AOvVaw0MTYOydTT-AWbLxVfMQixk",
-     "source": "GA:高速滑空弾/能力向上",
-     "dt": "2026-12-20T16:42:02+09:00",
-     "cat": "alert"
     }
    ]
   },
@@ -960,11 +960,25 @@
      "cat": "taiwan"
     },
     {
+     "title": "Taiwan Tracks Nine Chinese Ships as Military Pressure Persists - ClashReport",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRFdxTjZyTDhtaDVEcnRNSUhVTWJsekN0REhVRTFXbWFlMlJpZW9vT2VWZ3VqMmdjZDUwb2dNMmJIMWJYcXdWcGI1clc1bGx1MDJwS0J0cUdJSFJJa3pjenRkN2pJWUFJTXdHY0RXWVA0VU4yMG92S192Zkx0ZDBrXzk1YjY2MXVaMWZkLWVpMW0xRmdXYUZPY0NRRVZuSFdla1h4Y1hVa1pBVTN5ZzlLRVdURQ?oc=5",
+     "source": "ClashReport",
+     "dt": "2026-12-13T10:23:00+09:00",
+     "cat": "taiwan"
+    },
+    {
      "title": "北朝鮮弾道ミサイル2発発射いずれも日本のEEZ外に落下か被害確認されず防衛省 - ABCテレビ",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XOWZGMkpxUGo5dUhnRjhGM2tsLTFxNC13ZG1fcWhiUVdGYllxU2lpTDdBaHNsTG13U1ZrTmFUa21YV3NRRWpwYndkZTBfb1I4cUJBUWZVT2xPb1Y5RTN0R19OOWRWWkE?oc=5",
      "source": "ABCテレビ",
      "dt": "2026-12-09T17:00:00+09:00",
      "cat": "nk"
+    },
+    {
+     "title": "Japan Reports Airspace Breach, Taiwan Tracks Russian Planes - Kyiv Post",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBtM1Q0ZkVTUm53YzhFMi1ibXRRZ2x2cC1zUkRLblBvaWJSS1FqV2VDa3ZuLW5sRC1KNEh1ZnhCbER6eDBISHcySkdQQQ?oc=5",
+     "source": "Kyiv Post",
+     "dt": "2026-11-17T17:00:00+09:00",
+     "cat": "taiwan"
     },
     {
      "title": "ロシア機か…航空機2機が日本の領空侵犯 空自の戦闘機が緊急発進 福岡・沖ノ島周辺（2026年11月16日掲載） - 日テレNEWS NNN",
