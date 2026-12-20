@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T16:30:03.451213+09:00",
+ "generated_at": "2026-12-20T17:10:03.456650+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -264,6 +264,13 @@
      "cat": "gov"
     },
     {
+     "title": "太田光「自衛隊に限らず…」３等陸尉死亡事件で「通報者制度があるにもかかわらず…」問いかけ (日刊スポーツ) - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMFhsUHp5S25xaERMUXVhQ1N0X1JacTB2VnVRd1NTenk5Z2Y5RWlzVGRiVlNqZEh1bVJia2dBUlpTY295T3J0dTRHV3ZOSjZiclJsLXJKeF9KNUNqRFlmR3JsWXRKbW8yZmJ6SExnRm5ubjZsdmM0emRzc21xdmxucjd6bDNHTDlRODdxaXFB?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T12:37:15+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "《不定期連載》安保の勉強会 #02 海自のスリム化・省人化・無人化計画① - J ディフェンス ニュース",
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuS1NyWlVsZ2wyVXlnb3BORXJCYjd5bmxuUDNOWjlRX2ZLdE5SVUxoQ054d2YwcVJrMWhzZzA3VndHM1Q4RzZfNmx5VkxJQml4cmI0Qm1mNDAxc3czMzRJNUlB?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -422,13 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzbHZNSkVOelZuZTVYSVVKeGZYMVBkaFVxTUVjRnZwWF80OXk4T3hkREdwbWNaWURTVUtxWXR1cE41VlhhdjlSX3ZOQmcyNGV0TkxOcm13RldSWGJaX2ZOLXdmNTcweFh6cXZHSUR1NXB5akFtb0M2SjVpZXJRbEE?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T08:26:55+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "内閣府副大臣の今井絵理子氏、自衛隊員死亡事件に言及「かけがえのない命が失われたことが、残念でなりません」 (オリコン) - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQazJXcVlZQ0l1TWpfU1RDazU3ZTBiZENEMDdESWh0UXNqejJpY2I1LWprdzM2ay04blRZU1V6S2FUdUl5NG44V1VYM0JzUm5ld3dpYjNWdzFVazZLWlhTMWZxbkhfa08xMnc5VjNzUjI1T2tuVWJ0MXhLWk00bGxWZnZDNGNFdzlPTm8zLUhB?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T08:24:08+09:00",
      "cat": "gov"
     }
    ]
@@ -727,20 +727,20 @@
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-20T16:22:26+09:00",
+   "updated_at": "2026-12-20T17:00:00+09:00",
    "items": [
+    {
+     "title": "降灰予報（定時）",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261220080039_0_VFVO53_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-20T17:00:00+09:00",
+     "cat": "jma"
+    },
     {
      "title": "震源・震度に関する情報",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261220072226_0_VXSE53_010000.xml",
      "source": "気象庁",
      "dt": "2026-12-20T16:22:26+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261220050039_0_VFVO53_010000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-20T14:00:00+09:00",
      "cat": "jma"
     },
     {
