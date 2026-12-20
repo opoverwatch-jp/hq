@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-20T22:10:03.221684+09:00",
+ "generated_at": "2026-12-20T22:40:02.520592+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-20T19:57:22+09:00",
+   "updated_at": "2026-12-20T22:09:25.881000+09:00",
    "items": [
+    {
+     "title": "M 5.2 - 185 km NE of Neiafu, Tonga",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7f6",
+     "source": "USGS",
+     "dt": "2026-12-20T22:09:25.881000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "Jordan executes three men over deadly church shooting",
      "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
@@ -207,20 +214,20 @@
      "source": "USGS",
      "dt": "2026-12-19T14:42:53.637000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "M 5.5 - 56 km S of Champerico, Guatemala",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78e",
-     "source": "USGS",
-     "dt": "2026-12-19T13:56:46.701000+09:00",
-     "cat": "quake"
     }
    ]
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-20T20:48:52+09:00",
+   "updated_at": "2026-12-20T22:00:00+09:00",
    "items": [
+    {
+     "title": "小泉防衛相、自衛隊を「統制できていない」63% 朝日世論調査（朝日新聞） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjdnFKTEpmYkZXQmZ5TGVaR3pvUC1FUjFKcTlJSEh1cENlWGQ2QWo4eS1vTVpsN2h0YU4tM3NBemp4SHpOWjJicUQ1YXhlY01rcjZqcE1wTmhWeTBKN0QwNWVnZ2V0ZmJLZHdMNmN0cTZJWWppVEotSG04TkpfMGs?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T22:00:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "KAI、低コスト自爆ドローン「K-LUCAS」公開 量産前提で調達加速狙う - BigGo ファイナンス",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.jp/news/6c8c4233-9b85-4643-aec2-8d179c51b4bb&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0WjsxCWCDh1ip94NS1jM06",
@@ -233,6 +240,13 @@
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42ZGVmSlB1YTdreDBGMEtpTm03RDU0TkxkODFIdm1kdVl2MFpLalNObTA1bFFFak9fN0RVOTd2TDlLNUJ2MkF6Q3k0Z2o3d1NURkVLdzZsRExzM1pmVjZwYWNmdWhPRWxNN0tleUdKbUtoRDV2Q1ZFX1l3?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T20:30:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【“男の素顔”】逮捕の元自衛官と「同じ合宿に参加」証言 知人ら語る“素顔” “訓練を主催”...男のLOGを追跡 『追跡取材 news LOG』（日テレNEWS NNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IZjNCcG1mVHhnQ2Jwa3FpRHJmNUtHYTNXRFNFaVZIbTJ2eUp1d1BuM05DT3YySmFsNk1TX0dFa19hWmdZUnFlc2UycGQ3V1dieWFXOFlPOWc4YkNyQW5WNnhBN2dkMTVsWWNBNEVsa2VQVDM0RXgzVlB5cE9SU28?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T20:21:28+09:00",
      "cat": "gov"
     },
     {
@@ -416,20 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T12:30:00+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "暴行する様子を動画で撮影 “私的訓練”で逮捕の元自衛官ら - テレ朝NEWS",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5oazM5TlM2NFRWVHFCT0ZtTFZ4Y29aa2hMX0FtOEtpcV8yVkJqdFM5UlB2OHlQVW92RnV4Y1VzLURsRzRYcFVXUF91ekQxekM4Z005QlNWbEFWb2ZYdnN6TWZGR0t6Mlp6cERlb05YVHJSYjQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T12:04:06+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "暴行する様子を動画で撮影 “私的訓練”で逮捕の元自衛官ら（テレビ朝日系（ANN）） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HZG1oWXFkUXFnYl9ueE5aMlFjck5VeUt6Q2huaFZkXzBBX0R2VjRTWGpUb0JxdHltNEhaSUwtMG5XSmVyZDN1NElDaUFjOWNPS1dJOFc2cVFYeDZZN0NaWFRFRWQ3NWYwVHJ1NkRtdGZ5cWh6djV4cldjcDg1M28?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T12:04:06+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -532,6 +532,13 @@
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOXozaFhoSDhNbEktZGFkWkhYanliX1FydjBQdmJZenlEVWd1OTNub3hJNWpXLTczWnY1R2NRUVZrSHo3NUJnQUh1dWZOclhMNDR0Zm85WF9BNTJxeW44Rk9iT3FMLWhLQzhYNWV6bGpXR1JRaUxhR01BcHVMblZ4aFdsSUhBM1VCZ2tFdmViTmtiVDBGczlvTQ?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-20T18:31:07+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "画像ギャラリー | 生産終了した米軍の「無人攻撃機」が復活へ！ メーカーが最大900億円投じ生産再開 実戦での損失受け - 乗りものニュース",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5NRlJGM1dsWWpyYllyd1ZLekNfT0FzLUpJelR0TWxMVmM0QU1mOU56RHBQakZsSFN1Slc4eS1oWEJoUDlCenFLenRJSQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-20T18:29:31+09:00",
      "cat": "military"
     },
     {
@@ -712,13 +719,6 @@
     {
      "title": "「徹底されてないんじゃないか」古謝知事 米兵酒気帯び逮捕に懸念 - 琉球新報デジタル",
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YQXhsSWt2Rlk5cy1qdDBjbGJXSDFCYmZXTDJjUGpyVHM3U3p1aWVrV19GcUdNV3djU1N6SWpNZkVIMlZtd1pLQkRvcXBwY1JNajc1bXE1RGpKbkNRN0FvZQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-20T05:00:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "韓国に米軍負担増要求 トランプ氏、撤退ちらつかせ 首脳会談 - 岐阜新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Gb3BGWENkdHBoSWJRY1FpbjA3S3h2OUdHazF5b0Zrd1JaZERPME9rUzdla095TUpGWkhQVGJtTnNCc1JlVWVEdzFVWTROdmdZRk1CMEh3?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-20T05:00:00+09:00",
      "cat": "military"
