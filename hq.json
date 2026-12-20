@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T17:30:03.822626+09:00",
+ "generated_at": "2026-12-20T17:40:02.276058+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,22 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-20T14:54:32+09:00",
+   "updated_at": "2026-12-20T16:29:52+09:00",
    "items": [
+    {
+     "title": "小川彩佳、自衛隊員死亡事件巡り小泉大臣以外なら踏み込めていたのかと質問 ヒゲの隊長が回答（日刊スポーツ） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKZTJQZkZrVmFIOGtQSGJYN3JOMFZzYk1qMHR5RG1Ta0U1ZWREQU91Zi1QRk1SNTNtQkIxcjY4cFh0M3M4d3BmazdjdnRWWVhGTXFmWDBUSm5tejE0cVY5enlwYmFJSnBIcEpER3ZBSUR5eThRZTZtT1JhclJhQXc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T16:29:52+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「呑気に寝てるので殺してきます」陸自“私的訓練”死亡 阿部容疑者が送ったメッセージの中身《右腕には天照大神のタトゥーを入れ…》（文春オンライン） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GTDdBcXJQSkl5b25RN3Y5Y28wT3lrc0NHLVFoUE13UXBGODJKbTNRaUZSbjhkd3hwR2xyOUduTW1vX1pCc2E2dnhIZllLMUtCVzJleTdVNDBUS2QyZnFtVTFEWmM5SklnZUp4U2ptN0pQanpqTTZBYW5HSGtRT1k?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T15:36:16+09:00",
+     "cat": "gov"
+    },
     {
      "title": "｢訓練｣現場に”指導役”らが松本駐屯地の衛生担当隊員を呼び出す 気を失った自衛官の手当てをさせるため - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yMWJqM3dUb0VZYlVXRFFvNGFnWWhkMG45TV83azBJRldKSnhXdmxiS2U1N1BKbHVTUENyOVMyWXVWNnBXS0hnNmlzZkVocF90X1dxeXpoZUFfUi10R3BBWDAzd25KU0ZPR2NoMXNIQnVjWUlYLVlIVmxuMVF3VW8?oc=5",
@@ -415,20 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZElTVzVUaTk0ZlZ4NEZILXQ2ZkI3M0ZRbG1pM3BSaVJHVExKd1pIN1YwYlRrSW1xM3J5ZmJxMkpSaDkyUk5ubmRrZzNmOXFUQnhXOXVqUXdtQUkzQWtjTXljNmpBVS12eHlJM0JYc2lNaXRlUUlxNG1OS1lUY3Y3U2owQQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T09:14:32+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "膳場貴子アナ 陸自3尉死亡事件に「シビリアンコントロールができなかったことが明らかになってきた」（スポニチアネックス） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5Z1pXX2FHZjJ0RjdhUW8ta0tRdWRvSVlBT2VxeVYxVmIzOFYwaExkSEZqU2traTl1aFV2YkZqOTlrMEVIVFF6N2ZVNEoxVHdpQXJmUXRuTkRjd2toUnBDdlJyOVBVMGpuZWFDaHlBNWt1b1E4SnZWdlNJOFhXVkk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T08:45:48+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "内閣府副大臣の今井絵理子氏、自衛隊員死亡事件に言及「かけがえのない命が失われたことが、残念でなりません」（オリコン） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzbHZNSkVOelZuZTVYSVVKeGZYMVBkaFVxTUVjRnZwWF80OXk4T3hkREdwbWNaWURTVUtxWXR1cE41VlhhdjlSX3ZOQmcyNGV0TkxOcm13RldSWGJaX2ZOLXdmNTcweFh6cXZHSUR1NXB5akFtb0M2SjVpZXJRbEE?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T08:26:55+09:00",
      "cat": "gov"
     }
    ]
@@ -640,6 +640,20 @@
      "cat": "military"
     },
     {
+     "title": "米軍嘉手納基地パラシュート訓練、強行に抗議決議可決 北谷町議会 沖縄 - 琉球新報デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tcFpVYjBHbkJ6ajNybkFCSFJmM0pMd2Y1ME9BbmtBbUN2UUJJODkwUktIbEp5NFRObGdNM051eGt1MEZjeWxjdll4VFJqZ2ZsMkNfZU9JamZ5VlBMN0Z2Sg?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-20T05:00:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "「徹底されてないんじゃないか」古謝知事 米兵酒気帯び逮捕に懸念 - 琉球新報デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YQXhsSWt2Rlk5cy1qdDBjbGJXSDFCYmZXTDJjUGpyVHM3U3p1aWVrV19GcUdNV3djU1N6SWpNZkVIMlZtd1pLQkRvcXBwY1JNajc1bXE1RGpKbkNRN0FvZQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-20T05:00:00+09:00",
+     "cat": "military"
+    },
+    {
      "title": "［「国防」の陰で］第4部つくられる「最前線」（1） 島民慣れさせ軍拡推進 民間施設を次々使用 米軍、与那国連動に期待 拡大する共同演習 （1面から続く） - 沖縄タイムス社",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WczJibGlRemo3cndrRW1abEI2cmxLUm9aZTNleHhlR0xKRUxYVzR4VTRCT2JHSUFTbTFoUUphV3JfeUktVlZjeVR2QzRMQ0JiVUg1dkY5QVhGTW9XQUE?oc=5",
      "source": "GN:米軍",
@@ -708,20 +722,6 @@
      "source": "GN:DoD Contracts",
      "dt": "2026-12-19T20:59:02+09:00",
      "cat": "contracts"
-    },
-    {
-     "title": "米軍基地が戦争呼び込む 京丹後市・いらんちゃフェスタに500人 ジャーナリスト・布施祐仁氏が講演 - 京都民報Web",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51aklxSWo3X1ktclVhaHhXUmc3clhrZnNpc25mQmRhcXctZVRPQmpVY082VzhGVlNHT3NaM0FGYm81bXNGYl8xNVZQQ1pUaHpvS0NPX1NSSi1hakN3NTg0OGJ4eUVMamtZQTFyc2k1Zw?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T19:30:47+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍戦闘糧食「MRE」のリアル「普通の食事が恋しくなる」元米兵が語る食事事情 - ライブドアニュース",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1QNGxUVUx6VkVUM1ZIOVNNLVNGQXI2T2l0aDd2OUtDQkhYS2hxVzNyMUpBZHJhS21DM1ZPY2VSanphNVI3Vlk5Rjh2TkJtX3VqZlFBV0JJQ0s1SVptVWowT2g5ZTMxaG93ZUtVeXNKeFVCNGlITlhaeFB3?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T19:00:00+09:00",
-     "cat": "military"
     }
    ]
   },
@@ -895,6 +895,13 @@
      "source": "Taiwan News",
      "dt": "2026-09-28T16:00:00+09:00",
      "cat": "taiwan"
+    },
+    {
+     "title": "「経験値不足で危険な行動」 中国軍のレーダー照射、杉山元空幕長 - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96enZBblZpNU11TC05M2ZMdW9qRExGeGlub1BrMFZ3c1c5eXQ5cnJDWGVvQ1F4ckJKR1hrZ1doaDFKbDFaSDBsTl8wejB6NjlBR0RUdkJLb0FWZG9nTnVNcG8xVW54blk?oc=5",
+     "source": "朝日新聞",
+     "dt": "2025-12-08T17:00:00+09:00",
+     "cat": "airspace"
     },
     {
      "title": "China's September incursions into Taiwan ADIZ up by 42% from August - Taiwan News",
