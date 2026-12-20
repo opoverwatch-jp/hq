@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-20T13:40:02.538249+09:00",
+ "generated_at": "2026-12-20T13:50:03.002295+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-20T13:01:03.646000+09:00",
+   "updated_at": "2026-12-20T13:03:16.056000+09:00",
    "items": [
+    {
+     "title": "M 4.7 - Southwest Indian Ridge",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7db",
+     "source": "USGS",
+     "dt": "2026-12-20T13:03:16.056000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 4.9 - Southwest Indian Ridge",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7da",
@@ -206,13 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76p",
      "source": "USGS",
      "dt": "2026-12-19T07:28:12.078000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 5.0 - 57 km WSW of Puerto Madero, Mexico",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76d",
-     "source": "USGS",
-     "dt": "2026-12-19T07:11:23.794000+09:00",
      "cat": "quake"
     }
    ]
