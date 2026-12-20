@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T13:50:03.002295+09:00",
+ "generated_at": "2026-12-20T14:10:02.803992+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-20T12:41:20+09:00",
+   "updated_at": "2026-12-20T13:26:00+09:00",
    "items": [
+    {
+     "title": "“私的な訓練”で陸上自衛隊員死亡 現職自衛官含む5人が傷害容疑で逮捕「参加口外しない」誓約書も 陸自から小泉大臣への報告は? 問われる「情報共有」【サンデーモーニング】 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84NXd5QUE1SGoyMUJpRVhIa1NVWkVmLUt1MVA0bTNyWE8wNlhtLXNDTm1ZTGR3b3VMbDV0bUU4eVRGVUhtR0w5Wjh5VFR1cjNJRFBPYTJhSQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T13:26:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "防衛省、“私的な訓練”参加隊員の死後3日「外傷性ショック死の疑い」一部で把握 - TBS NEWS DIG",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1uelVUeXJyZ21VdkNXZkxGUWVOV1ZtRkVQNUl6azlseXkxYjZ5ZWZSX0M4dFBDY1hoTHpwMkhyQ0FqZmx1bXVxRWpKUEZqdVM4WnN1czlENA?oc=5",
@@ -247,6 +254,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01TFUzRWdaUmE5dk1sNlhweF9MUG9Za3BOMXlSVmptV2JVWlk5cTdWM2M4U0pPOGVZVDRxWmxia1E3NnB0OUIwVTl1SXlVRWZIcFVELV8tSko2VnRCdllWYWpfN19BRHlKM3FiM3cwUXYwWW1IUFRvTUtZenJvZmM?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T12:31:08+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "暴行する様子を動画で撮影 “私的訓練”で逮捕の元自衛官ら - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5oazM5TlM2NFRWVHFCT0ZtTFZ4Y29aa2hMX0FtOEtpcV8yVkJqdFM5UlB2OHlQVW92RnV4Y1VzLURsRzRYcFVXUF91ekQxekM4Z005QlNWbEFWb2ZYdnN6TWZGR0t6Mlp6cERlb05YVHJSYjQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T12:04:06+09:00",
      "cat": "gov"
     },
     {
@@ -292,6 +306,13 @@
      "cat": "gov"
     },
     {
+     "title": "巨額な<b>防衛</b>予算、効率的な執行へ高市首相「柔軟な対応」「国産化に力」促す…実効性確保へ問 ...",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.livedoor.com/article/detail/33104940/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1Kwtv-w7bg3h3_yOJcWdJ7",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-20T11:41:57+09:00",
+     "cat": "alert"
+    },
+    {
      "title": "沖縄県・北大東島に航空自衛隊のレーダー基地、本体工事に来年着手の見通し…２０２８年春にも一部供用方針 - 読売新聞",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sN1dZUkJMVGFfNS1FSHRtZUhpNUttR2dKdnk1R19BTmV6Z3UyUVlQUGpVaU1RVFROZk5UNzV1cW50UFhmNGR0VUNJTGR5d1E0VEU1NkJrOWdyY25XRlJXdW5pSnc2elZqZlB1VDJ2NnB1Zw?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -325,6 +346,13 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T09:54:28+09:00",
      "cat": "gov"
+    },
+    {
+     "title": "「<b>防衛</b>産業基盤戦略」を策定 <b>防衛</b>省・経産省が三文書にあわせ公開（12月18日）",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://j-defense.ikaros.jp/docs/mod/006508.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0S0arJpa3_kj3LdJY2WQ0W",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-20T09:37:05+09:00",
+     "cat": "alert"
     },
     {
      "title": "日本の軍事力増強の具体例、中国の「台湾方面」への影響とは―香港誌 - ｄメニューニュース",
@@ -402,34 +430,6 @@
      "source": "GA:式/装備/防衛",
      "dt": "2026-12-20T07:14:16+09:00",
      "cat": "alert"
-    },
-    {
-     "title": "安保関連3文書改定、無人戦闘機を80機導入して有人戦闘機を30機削減",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://grandfleet.info/japan-related/revision-of-three-security-related-documents-80-unmanned-combat-aircraft-to-be-acquired-30-manned-combat-aircraft-to-be-cut/&ct=ga&cd=CAIyHmM3YWFiMjQyN2Q1ZGRiOTE6Y28uanA6amE6SlA6Ug&usg=AOvVaw2OCrgc4r84gy6_OTe6Uwg2",
-     "source": "GA:中SAM/能力向上",
-     "dt": "2026-12-20T06:59:31+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "陸上自衛隊松本駐屯地＝19日午後、長野県松本市 - 逮捕の陸自OBら、病院搬送の助言従わず 松本駐屯地で衛生隊員が指摘 - 写真・画像(1/1) - 西日本新聞me",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zLS1NX3lNcUFEalQ0eEtfYTQxel9fV0JXYU1qdTBqRlVuYmpSLU9FZmJBbjNPcG11eng4WV9zU2JmRjdITXRZbGZDZGFvUHE3WWJvTHp1cw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T06:20:32+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【独自】「訓練」現場に松本駐屯地所属の衛生担当呼び出す 気を失った自衛官の手当てのため - 信濃毎日新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NdVVEZk44YjEyRm5qVDk0MktXeWZ4UzcwUGZTWGFGSEVpT3RjVjR2U2VCa1lYTGxpc1FPSUNHWmY5Nzl2d1J5Y3Y2ZktxQXNNV1dZTEYwQjEzSDhlRFQzMmU1SWc3aEd3VVVqUW9tOXk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T06:05:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自隊員死亡事件「主催者側は責任負わない」同意書出させたか - NHKニュース",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kbFZLdFViZG9RMjRUeHhBQk90bExFZXZLUVUwaFFXU1psWUNMWjZ5Z0QtMjdXeDJWUjIzZXhPUXZ6VDQxYS1ud1F5WTZLN0xiVVFDUUdNR0U1eWhOYkxz?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T05:41:00+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -511,8 +511,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-20T12:15:29+09:00",
+   "updated_at": "2026-12-20T13:41:42+09:00",
    "items": [
+    {
+     "title": "「麻薬密輸船」攻撃で4人殺害 米軍、カリブ海で これまで250人以上殺害 - 産経ニュース",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00NFhJQkF3aENmTmM4Rk84T0ZJN01ISzlCVUxyeFZSRXlFSDN0ODlBM3ZLMmlHSGF2V2FPRGRveHQ5Yk9NNlZRcUVXZDlEcGtJZ0JyLTVUYWsxWm4zN0JYNHQ4T0dXZUJIa0kxeTJFdWdkQ041Tmc?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-20T13:41:42+09:00",
+     "cat": "military"
+    },
     {
      "title": "米軍岩国基地所属の海兵隊員男（22） 広島市内の風俗店でパソコン盗み店員にけが負わせたか 強盗傷害容疑で緊急逮捕 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uR2trVnRBMUl6UjIxR3ExSmZIRERIeUhOQVlTVk1JRkZLWHlQR2V4S1F2cDl5aS1UZTd1QlBfdnNpa0MzQkp3WVdUZF9sQnFib1BMTS1nMWZUYXg3YmNNMGI0WVgzTko5ckgwRl9NRElIaEpjenRYTVBkZFdEcjQ?oc=5",
@@ -715,25 +722,18 @@
      "source": "GN:米軍",
      "dt": "2026-12-19T13:18:25+09:00",
      "cat": "military"
-    },
-    {
-     "title": "米軍、キューバでの作戦を計画か―特殊部隊が中心とCNN報道 - 財経新聞",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04NFI4QzN3MVAxVVZJVXlhLW5mc0hJRTFFbTRrSXI5d0VZMVY0aGw5Q3gwcDNwci1GbDl3RWE4WW5Yc00xV1FfcDNHOHVsb1dlN185UjkxalQ3SGZxYzd3RXVOVdIBaEFVX3lxTFB1U3QzN2F1ckx6MHREckVLWDE2d2ZCZXZNTFBZY2ljZV8zaUNYdnhjQi1CM0ROM0FaXzRHdlRsNGFibEZxUWJFNERNUEJLSGFNbXQ1alR2aVdtZzVzNFVpUEcwZUluc1RD?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T12:34:13+09:00",
-     "cat": "military"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-20T11:00:00+09:00",
+   "updated_at": "2026-12-20T14:00:00+09:00",
    "items": [
     {
      "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261220020043_0_VFVO53_010000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261220050039_0_VFVO53_010000.xml",
      "source": "気象庁",
-     "dt": "2026-12-20T11:00:00+09:00",
+     "dt": "2026-12-20T14:00:00+09:00",
      "cat": "jma"
     },
     {
