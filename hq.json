@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T10:30:03.852319+09:00",
+ "generated_at": "2026-12-20T10:40:02.880297+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -236,6 +236,13 @@
      "cat": "alert"
     },
     {
+     "title": "一体化進む自衛隊・米軍 民間施設使い「軍民連携」 与那国で軍拡推進 自衛隊誘致した島民「こうなるとは思わなかった」 - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WczJibGlRemo3cndrRW1abEI2cmxLUm9aZTNleHhlR0xKRUxYVzR4VTRCT2JHSUFTbTFoUUphV3JfeUktVlZjeVR2QzRMQ0JiVUg1dkY5QVhGTW9XQUE?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T08:10:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "【国会報告】小川敦也さん（衆院・民改）「自衛隊員の不本意な死亡事件、真相究明と再発防止が重要」（RSK山陽放送） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94ZFdGeTUzems1ZnlwN0RyWi1OUVZQSGpkVjkxdTZWTkFLci1DaWZjRG00UWNveHpLUkFrUXQycUxNNVhLMTRMTDNJQ1dZSmlEMFB3WGdVaFZmQ0Fya1pqWkdnaUgwUkdPRkxROHJ2azRsWXMwY2hqTlA1VGhLeEk?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -282,6 +289,13 @@
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kbFZLdFViZG9RMjRUeHhBQk90bExFZXZLUVUwaFFXU1psWUNMWjZ5Z0QtMjdXeDJWUjIzZXhPUXZ6VDQxYS1ud1F5WTZLN0xiVVFDUUdNR0U1eWhOYkxz?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T05:41:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "防衛省予算案 2027年度は過去最大13兆円 海自に無人機部隊を新設 極超音速ミサイル開発も着手 - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CQ3RGNm9XRjNsNU9xMTVDZDRJU3V3QzJyckdiNUE5ZjhPMnN5SzhraXNtZWlhTnk0VjdVeFZLcGZHNF9ESkRVUFpxdE1YUENhNXN2VS1va3VsRVpQQ0E?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T05:30:00+09:00",
      "cat": "gov"
     },
     {
@@ -415,20 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LYjhyei1EcDdNZDA3aWZla2drZ3VoR1hOLW1vNWhvYTV4cnFZYTg4TkFNcTdLM3NjMnQyYlpCSk5ielQtWC1rTkFnekZkbXpHbWdrcmFkSkJWQWwxZm5MTUIzV0Q4RkJPUGVOSXlkVlFJYXFXQnpoZzQ1Yi00ejA?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T21:26:18+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "稲田元防衛大臣 自衛隊の組織改革の必要性訴え 陸自の事件受け 大臣への報告「当時と何も変わっておらず強い怒り覚える」 自身は志半ばで辞任 (FBC 福井放送) - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWmtjU1ZmaHFZY2U1VmszSTJoN1gxNDZuclhsdzlyVjFtaVJac1l2MjBBUlZIS3JxS3IwQkE1bzVJNW9tbU5xQ1UwWVpIOHBXY3NYRTNwM2lmbThxUzRUUVV4T3R5TWd1N3FkcjlvNzZqWlFXaWFtZjhKMjhtVURXNjhpdE9PdUxSTVdKb3NR?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T20:51:01+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "稲田元防衛大臣 自衛隊の組織改革の必要性訴え 陸自の事件受け 大臣への報告「当時と何も変わっておらず強い怒り覚える」 自身は志半ばで辞任 - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdGtaN1ZKYUQ0NkFQMmlibkUwdWgxR0NrM3haRG54T0Frc2s3dXE0RTJhcDZMdUNXYlRQX09qYlJuTE5qdGx5YUZOQWVMZTctWUdNeVZ2SzJBeTc4Vi13aFdVT1A4c09iR0c5cnNRYWJobTVJa1lqTjl1NVFVa2xlNVJONzV4M28?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T20:51:01+09:00",
      "cat": "gov"
     }
    ]
