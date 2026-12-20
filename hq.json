@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T12:10:02.715806+09:00",
+ "generated_at": "2026-12-20T12:30:04.313425+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -914,8 +914,15 @@
   },
   "kokunai": {
    "label": "国内重大事件",
-   "updated_at": "2026-12-20T08:00:56+09:00",
+   "updated_at": "2026-12-20T12:06:03+09:00",
    "items": [
+    {
+     "title": "ベトナム料理店で「従業員が刺された」外国人とみられる男が逃走中…現場には凶器とみられる包丁 神戸・中央区 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JbkUxZmxkOW5HUktZQlE1SnBwMlkwUWJwUnplTm1lLTQtU1VnRVlxejRhcm1GRWRiMmlYMERua0JJcUNuRFFDZXMwNmNpeHNZNi1QQVY3bmVONGZLQktKR2MzTGdVU2ZqRTRRN3dublUxWUxuQTdzQlZ0MjNMams?oc=5",
+     "source": "Yahoo!ニュース",
+     "dt": "2026-12-20T12:06:03+09:00",
+     "cat": "fleeing"
+    },
     {
      "title": "ベトナム料理店で男性が刃物で脇腹を刺される 刺した男は現場から逃走 警察が行方を追う （関西テレビ） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LVGxwT2p0NlR5RC14U0pBN1pwVnZrNXlWU3B2VmlsX1hNQk85YzFtcWR6RUdreUZuWnA1cjk5STk4NWdlNVl0WWl5YU9uUHh4ZThiOUdfVTV6Y2x0cnJpX2k1ZnYyWUhjdE00MFdnVXFQbnozZmVrdG5HajY1SGM?oc=5",
@@ -936,6 +943,13 @@
      "source": "Infoseek",
      "dt": "2026-12-20T05:57:51+09:00",
      "cat": "fleeing"
+    },
+    {
+     "title": "「従業員が胸を刺された」神戸三宮駅近くの繁華街 ベトナム料理店で殺人未遂事件発生か 現場に包丁 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XYXFvcUpaSDc3LWhaZ3h6WE9LNXZySHRTOE5wSkFHQjc4RnZOREQyNzI5RXd0NXk5emFVT3RhM1NyVUNkZ3lOdThQRFVJeWg2bUNkS2l0clk3VDI1ZTF3SlJ2cGVtV1pmbnB0VjR5OE9qVGxTRkpSdmZwbmR2eGs?oc=5",
+     "source": "Yahoo!ニュース",
+     "dt": "2026-12-20T05:27:50+09:00",
+     "cat": "station"
     },
     {
      "title": "深夜の宝石店に侵入した50代男、市民を刃物で脅迫し20分で逮捕 - 재경일보",
