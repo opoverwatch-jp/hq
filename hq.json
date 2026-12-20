@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T09:10:02.722017+09:00",
+ "generated_at": "2026-12-20T09:40:02.690976+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-20T08:10:07+09:00",
+   "updated_at": "2026-12-20T08:26:55+09:00",
    "items": [
+    {
+     "title": "内閣府副大臣の今井絵理子氏、自衛隊員死亡事件に言及「かけがえのない命が失われたことが、残念でなりません」（オリコン） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzbHZNSkVOelZuZTVYSVVKeGZYMVBkaFVxTUVjRnZwWF80OXk4T3hkREdwbWNaWURTVUtxWXR1cE41VlhhdjlSX3ZOQmcyNGV0TkxOcm13RldSWGJaX2ZOLXdmNTcweFh6cXZHSUR1NXB5akFtb0M2SjVpZXJRbEE?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T08:26:55+09:00",
+     "cat": "gov"
+    },
     {
      "title": "契約実績の開示、初年度のみ＝従来の<b>防衛</b>力整備計画４３兆円―専門家「負担の全体像見えず」",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.nippon.com/ja/articles/-/59256&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3hIEQje0b2Of-2CCRQs64h",
@@ -261,6 +268,13 @@
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zLS1NX3lNcUFEalQ0eEtfYTQxel9fV0JXYU1qdTBqRlVuYmpSLU9FZmJBbjNPcG11eng4WV9zU2JmRjdITXRZbGZDZGFvUHE3WWJvTHp1cw?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T06:20:32+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【独自】「訓練」現場に松本駐屯地所属の衛生担当呼び出す 気を失った自衛官の手当てのため - 信濃毎日新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NdVVEZk44YjEyRm5qVDk0MktXeWZ4UzcwUGZTWGFGSEVpT3RjVjR2U2VCa1lYTGxpc1FPSUNHWmY5Nzl2d1J5Y3Y2ZktxQXNNV1dZTEYwQjEzSDhlRFQzMmU1SWc3aEd3VVVqUW9tOXk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T06:05:00+09:00",
      "cat": "gov"
     },
     {
@@ -416,20 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T20:51:01+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "稲田元防衛大臣 自衛隊の組織改革の必要性訴え 陸自の事件受け 大臣への報告「当時と何も変わっておらず強い怒り覚える」 自身は志半ばで辞任（FBC 福井放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KRUJmVDE3X0lYLWhqYXpHYUM0WTZMT0pIZll1MzVEYng1bjZmZ245dGx3bFhxdXFSSU0ybFN0eVhqOVJJOWM5UDQ2cHRCVmpDRGlBYVhTR20xaDQ2UXBjVG96QUFXeGdnSjhpQmt4RFVibll2SE94a1d6THducUU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T20:51:01+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "“私的訓練”で自衛隊員死亡 “箝口令”か内部文書独自入手「回答差し控え」指示も “隠蔽体質”現役自衛官が証言【報道特集】 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDbkxWdGMwd2R5R3B0SzhMUHFDQy13QTZHTFRBdDdBZUFuMEZuUC1tUXpsQ3VsZFRDU09UdDk3aE9hckw4aWNKWm1YTi1GV3pqN1VIYzBZTlVtSHRucm9IU2w1VHFUajQ2cVF3Nk1BLW9BaUpUYlA3dVVYRTc5VjA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T20:32:13+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -511,8 +511,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-20T05:56:45+09:00",
+   "updated_at": "2026-12-20T09:03:20+09:00",
    "items": [
+    {
+     "title": "沖縄 日米合同繁華街パトロール/犯罪防止 実効性に疑問 | しんぶん赤旗 - 日本共産党",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oTW82SFdrd1ZreFFDTnN5My1wU2hLblJacEdTZW5QbkxNbC03S2hBMVhsbEY3RTNERFJmQWRFRmJEZ3BpQ2YzYmtuTEduN2FhRHZhbjg3WThVVkM3NjJhNUpTbTE0UzhoMUpHSHkwdTNaMlV3?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-20T09:03:20+09:00",
+     "cat": "military"
+    },
     {
      "title": "A warning from tomorrow",
      "link": "https://www.defenseone.com/ideas/2026/12/hed-warning-tomorrow/417912/",
@@ -712,13 +719,6 @@
     {
      "title": "米軍 中南米の麻薬組織攻撃 継続 (2026年12月19日掲載) - ライブドアニュース",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WSUVNTDZTd1RqbkpYUzM0VVdnZDVyaTZ0czNUOHRZVUh3MjI1Ynk3QUZEekFUWGp1R3QtY3lGQ0w2Q2lCMmcyNUhudTFZM2pVV01ycWdGUkxyb2JWSFE?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T11:44:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍 中南米の麻薬組織攻撃 継続 - ABEMA TIMES",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zdU51QWhQSlI1amM1YmxpVEF1aEh0VkhhY0ppRVhYd2c4MVlIYWJFMlhMT2F3UU9rS2g0R1M2VHNUeGlacVl2Y1FtaUtkVGROdTRPZw?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-19T11:44:00+09:00",
      "cat": "military"
