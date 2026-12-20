@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T07:40:03.515598+09:00",
+ "generated_at": "2026-12-21T08:10:03.338076+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -651,8 +651,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-21T06:20:00+09:00",
+   "updated_at": "2026-12-21T07:30:08+09:00",
    "items": [
+    {
+     "title": "米バージニア級原子力潜水艦「アーカンソー」、HIIが米海軍へ引き渡し 同級27番艦 - Funeco",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5IaWhCUm1kR0l2Y08zYnc0aFdrZkRsRFJLQ2pNREh5YWVRYjBFc3ZqbS1RSHduUHlzR2FCM0UwdTFFdmw5NG02b1pR?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T07:30:08+09:00",
+     "cat": "military"
+    },
     {
      "title": "トランプ氏、韓国に米軍撤退を警告 駐留経費負担巡り不満 - 世界日報DIGITAL",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96NTRaeHZqVEdBbkE3cTZSdk9TeEF6RWNsUzJFVDZRVXdZMUFhTXdqczIxMXJqR0lBb2Y1cm5Hb2ZLUlZaaWJJN2ZvM3Q3a2xyNkVDZC1HTm9IZzRYbnlaVl9tMXA2NFZnVkQyMDlKQzFNeFY0?oc=5",
@@ -855,25 +862,18 @@
      "source": "GN:米軍",
      "dt": "2026-12-20T10:30:00+09:00",
      "cat": "military"
-    },
-    {
-     "title": "米軍納入実績を誇るアメリカの老舗ソックスメーカー「Fox River（フォックスリバー）」が日本国内で正規取り扱い開始 - ｄメニューニュース",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zTy1idWRDUU15SEZGcEpzQkE2UXZzSTZvMDRpUGJ0R1RmTVVNbWVwZWJJSTRDWlZVLUhadmIwcUZEMVU0T3R6aW43OUI2a0V6UmRZam1McmxyZnNfWVlqdy0wRHRZUU1MYWxSSEtYaWpRQdIBd0FVX3lxTE92MkRuSmp5OC11X1pscTVObGRJSnhWX1dKLW9pbWhVaGFoaXZTamlfVTdId2RjUG1FbTBWWnAtSGhNWHhxc1N2UVhHMHp3UzNnaDBQc2hyUFlDU1F4SlJpQ1hMSFc1d2tBNWhVMUVwRzhTZHk1NHU4?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-20T10:00:00+09:00",
-     "cat": "military"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-21T05:00:00+09:00",
+   "updated_at": "2026-12-21T08:00:00+09:00",
    "items": [
     {
      "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261220200030_0_VFVO53_010000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261220230030_0_VFVO53_010000.xml",
      "source": "気象庁",
-     "dt": "2026-12-21T05:00:00+09:00",
+     "dt": "2026-12-21T08:00:00+09:00",
      "cat": "jma"
     },
     {
