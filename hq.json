@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-20T09:40:02.690976+09:00",
+ "generated_at": "2026-12-20T10:10:02.438421+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-20T07:17:53.262000+09:00",
+   "updated_at": "2026-12-20T09:32:44.682000+09:00",
    "items": [
+    {
+     "title": "M 4.8 - 43 km S of Guisa, Cuba",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7cg",
+     "source": "USGS",
+     "dt": "2026-12-20T09:32:44.682000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 4.7 - 57 km SW of Port-Vila, Vanuatu",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bx",
@@ -206,13 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75j",
      "source": "USGS",
      "dt": "2026-12-19T05:02:02.834000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 5.5 - central Mid-Atlantic Ridge",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75e",
-     "source": "USGS",
-     "dt": "2026-12-19T04:42:55.555000+09:00",
      "cat": "quake"
     }
    ]
