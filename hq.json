@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-20T13:20:03.005015+09:00",
+ "generated_at": "2026-12-20T13:30:03.374991+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-20T11:00:53+09:00",
+   "updated_at": "2026-12-20T12:54:51.634000+09:00",
    "items": [
+    {
+     "title": "M 4.5 - 15 km SSE of Shūsh, Iran",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7d7",
+     "source": "USGS",
+     "dt": "2026-12-20T12:54:51.634000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "Serbia seeks international help to investigate factory explosion",
      "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
@@ -207,13 +214,6 @@
      "source": "USGS",
      "dt": "2026-12-19T07:05:27.314000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-     "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "dt": "2026-12-19T05:23:54+09:00",
-     "cat": "incident"
     }
    ]
   },
