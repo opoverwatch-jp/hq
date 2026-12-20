@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T21:40:02.601710+09:00",
+ "generated_at": "2026-12-20T22:10:03.221684+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -528,6 +528,13 @@
      "cat": "contracts"
     },
     {
+     "title": "米国がラテンアメリカ発の麻薬密輸容疑船を攻撃。生存者3名。 - Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOXozaFhoSDhNbEktZGFkWkhYanliX1FydjBQdmJZenlEVWd1OTNub3hJNWpXLTczWnY1R2NRUVZrSHo3NUJnQUh1dWZOclhMNDR0Zm85WF9BNTJxeW44Rk9iT3FMLWhLQzhYNWV6bGpXR1JRaUxhR01BcHVMblZ4aFdsSUhBM1VCZ2tFdmViTmtiVDBGczlvTQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-20T18:31:07+09:00",
+     "cat": "military"
+    },
+    {
      "title": "生産終了した米軍の「無人攻撃機」が復活へ！ メーカーが最大900億円投じ生産再開 実戦での損失受け - au Webポータル",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiejlELTkzU05IZHFaMlNCd3VoUWtTODBjeXJlZTVVQjI2dVFTTlVYMjE0YUpjTjN3bTRRZ2xTSTZ1NGNUek5pZGl1X1VMZjdxMmQ1RDcwZ2d4VVVQbVpCSlh0cFcxOGJlTkpxWFhB?oc=5",
      "source": "GN:米軍",
@@ -710,17 +717,10 @@
      "cat": "military"
     },
     {
-     "title": "［「国防」の陰で］第4部つくられる「最前線」（1） 島民慣れさせ軍拡推進 民間施設を次々使用 米軍、与那国連動に期待 拡大する共同演習 （1面から続く） - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WczJibGlRemo3cndrRW1abEI2cmxLUm9aZTNleHhlR0xKRUxYVzR4VTRCT2JHSUFTbTFoUUphV3JfeUktVlZjeVR2QzRMQ0JiVUg1dkY5QVhGTW9XQUE?oc=5",
+     "title": "韓国に米軍負担増要求 トランプ氏、撤退ちらつかせ 首脳会談 - 岐阜新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Gb3BGWENkdHBoSWJRY1FpbjA3S3h2OUdHazF5b0Zrd1JaZERPME9rUzdla095TUpGWkhQVGJtTnNCc1JlVWVEdzFVWTROdmdZRk1CMEh3?oc=5",
      "source": "GN:米軍",
-     "dt": "2026-12-20T04:00:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍駐留経費の負担増要求 トランプ氏、撤退警告も 米韓首脳会談 - 山陰中央新報デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMMUZDNWxkRXhGNVBjd05XSGhMSnV2Yl9jZUxkMnFYc2cxM0ZzRWJvMWpuUFo0YVViaDdVcnZjY1hfeGI5LVJRY2QySGpTMGpuT09BLTBlWW1WOUU?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-20T04:00:00+09:00",
+     "dt": "2026-12-20T05:00:00+09:00",
      "cat": "military"
     }
    ]
