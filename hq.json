@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-20T14:30:04.062676+09:00",
+ "generated_at": "2026-12-20T14:40:03.109938+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-20T13:03:16.056000+09:00",
+   "updated_at": "2026-12-20T13:49:09.350000+09:00",
    "items": [
+    {
+     "title": "M 4.6 - 264 km W of Tual, Indonesia",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7df",
+     "source": "USGS",
+     "dt": "2026-12-20T13:49:09.350000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 4.7 - Southwest Indian Ridge",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7db",
@@ -207,13 +214,6 @@
      "source": "USGS",
      "dt": "2026-12-19T07:38:17.823000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "M 5.6 - 244 km N of Saipan, Northern Mariana Islands",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76p",
-     "source": "USGS",
-     "dt": "2026-12-19T07:28:12.078000+09:00",
-     "cat": "quake"
     }
    ]
   },
@@ -254,6 +254,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01TFUzRWdaUmE5dk1sNlhweF9MUG9Za3BOMXlSVmptV2JVWlk5cTdWM2M4U0pPOGVZVDRxWmxia1E3NnB0OUIwVTl1SXlVRWZIcFVELV8tSko2VnRCdllWYWpfN19BRHlKM3FiM3cwUXYwWW1IUFRvTUtZenJvZmM?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T12:31:08+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "記録的大雨で陸上自衛隊佐賀駐屯地の一時貯留池があふれ、周辺の農地に…収穫時期を迎えた大豆農地など冠水 - 読売新聞",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ROGQxYnp0QXpKQVRubEY4RjVXSEgtbnBCanZyYzZlSzBNcUt4azV5d05ZaGV6UFo1QnRlMU1FMExHT0JoV3NGOTNzbk4tY1BmNWZ1eG51T0kwNElrTDFYXzcwc2E5eEF0RjJobmdjMjNSUQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T12:30:00+09:00",
      "cat": "gov"
     },
     {
@@ -341,6 +348,13 @@
      "cat": "gov"
     },
     {
+     "title": "【新商品】SUBARU公式ライセンス商品「RETRO CLASSICS」Tシャツが登場！SUBARUのクラシックカーをレトロなイラストで、やさしいオートミールカラーの一枚に - PR TIMES",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtMmRzQU54U3daY1VtXzQxVXR5bkhVZWhKdGxRbUVwWFhid0dGQVpPS19GcmJhaVRXbmhGUVNHYVRnVEVPQzdLLVotMXdIemhETlg4bVdEOUdRMXJreE1TYlRiVjNxdUVYVWZR?oc=5",
+     "source": "GN:SUBARU",
+     "dt": "2026-12-20T10:00:02+09:00",
+     "cat": "corp"
+    },
+    {
      "title": "02_表 | Motor Fan｜自動車情報のモーターファン - Motor Fan",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UN0tFd2pSRDBKa0trZ1o4Tl8tSjVtWFdPMlowN2FnSW0wZldfbnhYUF91QXVuRldTNlJ0b2owTHBHX2pFc1FUeTJIUXJDbDFEYURfUjdLRUQ4NkljdG9R?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -416,20 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T08:00:00+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "訓練直後の動画で信じがたい笑顔》「むごたらしい訓練動画に“ハイジのBGM”」阿部亮容疑者ら“指導役”にみえる“暴力のエンタメ化”（NEWSポストセブン - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBseHZ6aDRiZl9nWDdoMjBVWUxCVXZtbW9yUllXWDBzclQzSkpqdjhlbjJDczVuZllfOEN1VXlOSjN1bDA5S2lOSUUzM2ZoVTNucklqYWJ5dVZzUTllQWdSV0pXWTU4cnhkRDFfMFYtQXVtVi1wVUJGY0drMF92ZFU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T07:15:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "海上自衛隊の護衛艦が大幅削減!? 新「<b>防衛</b>力整備計画」が示した10年後の姿 | Motor Fan",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://motor-fan.jp/article/1711132/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3rG6OqKWxdEycTsbkLBySx",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-20T07:14:16+09:00",
-     "cat": "alert"
     }
    ]
   },
@@ -521,6 +521,13 @@
      "cat": "military"
     },
     {
+     "title": "「麻薬密輸船」攻撃で4人殺害　米軍、カリブ海で　これまで250人以上殺害 - イザ！",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWS2ttaVRtRG9tRjlLRE1CQ3AtdnJOT25VT2hMUDZlT3dDcnB4WVF3SXlQU3F3TnF0WVdRVGlDbGVGVTlpekdxNnNSRE1Sd2YtTkxOYnhhcmtvRVdSeVpBengwU0p6cGN5QnVPY2dLQnhzRlY40gGIAUFVX3lxTE8yNnZrZXFqZlVtLXlVR1Q0V21EQURmbkIyZm9jT0c2RDZpcHBaVm9IZWxSX2h5YnVDMVJRVXlUTnRDaW5kU3BiRWRWUGFTSjRPYnVFOFpKeG10aUI5Z1hPU19ienNTYmtzM3BxYVdUMW1jS2k3eHZzci0yS0VUVng2SGxxSnd0RVk?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-20T13:41:42+09:00",
+     "cat": "military"
+    },
+    {
      "title": "米軍岩国基地所属の海兵隊員男（22） 広島市内の風俗店でパソコン盗み店員にけが負わせたか 強盗傷害容疑で緊急逮捕 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uR2trVnRBMUl6UjIxR3ExSmZIRERIeUhOQVlTVk1JRkZLWHlQR2V4S1F2cDl5aS1UZTd1QlBfdnNpa0MzQkp3WVdUZF9sQnFib1BMTS1nMWZUYXg3YmNNMGI0WVgzTko5ckgwRl9NRElIaEpjenRYTVBkZFdEcjQ?oc=5",
      "source": "GN:米軍",
@@ -565,6 +572,13 @@
     {
      "title": "強盗致傷容疑で米兵逮捕＝風俗店でＰＣ盗み逃走―広島県警 - 時事通信ニュース",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hYVBWUkR4QXY2YXVmdVNLLTB0TFREamJ5dWdzVWg2Y3JvYmlkREJXVzVIVGZfS2hRRjRiRG5QVkl4S0Y0MUJMNXp1RTg1bjgyZURjUA?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-20T10:51:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米兵が風俗店でパソコン盗み逃走、店員にけが 強盗致傷容疑で逮捕―広島県警 - 時事ドットコム",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TbG5xc2R2YW9QU2JNcVVybFM3MTF3LVI5OVNGdGJUczRpRWdIcXpObDR5MUtIaElHaGdFVjc3elFCempvS0luSFY4SG41Vm1ZcGRZdWxsX2l3cVdWdFNaSDdfNA?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-20T10:51:00+09:00",
      "cat": "military"
@@ -707,20 +721,6 @@
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HTUNISFZZa0tHZFQ3elBicHNHRjNRUXF4M3Q1cHh0a1U3anhXeVVFdkdDVTdHY0dQZHFiWUlBRFYwS0hoam8ySE5scjVOdnpJYjlGbWIyRWVRY2tRUUhj?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-19T15:44:48+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "ドナルド・トランプ大統領は、韓国からの米軍撤退と北朝鮮との対話再開の可能性を残している。 - Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU2tVUWJ5TGZLMDVZVjMtQUlQd3JWQVN3V2NEWERkYXFldnpVcjJzRUVDSlFsUThDOFctTmVUWUhURXRQTlpiTHczeTBXTUZSSlhncWRtWkJfOHN5MzA4SldndlBfd0ZKTlN1ZE44RmVuV0syaFpmN0NiMGdoR1hSc1Y4RFo4cVRlMl9NZk0tdjFOZUlmZEc1ZGV2WjlSNVJ5Qmdad1Flb191bFdqc1hCLTJQSEw0R2djZWVmU3BR?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T13:32:01+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "更なる費用負担がなければ“韓国から米軍を撤退させる” 米韓首脳会談でトランプ氏が警告 - TVer",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQRFh1LXNWbFRRVjVWMGhqc0dOWThPS2N5cmp2cDBzcmpkU1ZkTXdyRW4xcU90cFVyajVLNTB3M2kzMk02NUwzczFTNA?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T13:18:25+09:00",
      "cat": "military"
     }
    ]
