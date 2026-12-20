@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T19:10:02.879992+09:00",
+ "generated_at": "2026-12-20T19:40:02.269587+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,36 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-20T18:13:13+09:00",
+   "updated_at": "2026-12-20T18:52:13+09:00",
    "items": [
+    {
+     "title": "陸上自衛隊の「私的な訓練」 男性隊員はすぐに病院に搬送されず死亡 一部の容疑者「拒否されたので、すぐに病院に運ばなかった」（ＳＢＣ信越放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkOTVQTUp6a1lRUFlJZ2U4MEdRQnRsMlJLVGZzSjNIalN4bE1ianp1Sm12N2JFWFVwdEdtekR5enhkUmlzYU1fM3FzRzZOanFnd1FzQ0hmZTJaaHdYUnZxdHh6QW9WVFg0ay1ZdTJsa3RTbkxNS2Z0MDFtRXNSN0E?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T18:52:13+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸上自衛隊の「私的な訓練」 男性隊員はすぐに病院に搬送されず死亡 一部の容疑者「拒否されたので、すぐに病院に運ばなかった」 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1sVlhWdGcwcUdCZkRXVWZWYUNyTEQzWWdkdmgwdjN0b2ZiMUNaMnloY3BOUC02ZTZnakM4VnQwcWo5TFRnaGtES1E4ZFBCam5oVTN3QkJhNA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T18:51:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸自隊員死亡事件 「私的な訓練」で背後から集中的に暴行か - NHKニュース",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0weGhCRVI3a21iZWtJb3ROYVRUbU1tcllEbVZVSlhhamQxbVgzcE82cXA5X1NYblFGSF9LQ3VzT002MHgxaGVVVVd0SERfc0k0RTNVZjJmamlUaGZadVdJ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T18:43:07+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "死亡陸尉に暴行集中、制裁か 秘密保持に違反と逮捕のOBら 「私的訓練」事件（時事通信） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VZE9SSHB6cVUtZ2dweVRYckVKTzBHYjVEU2VRd3ZtdXQ5U0lyTFN0YXNPRVQtWlJ3WDQwX0I0ZEJ5cURaSUJwZ3FXWjNTNW15S3Bnek9aQ2JMaTJHUFhKMEw4N1JUOTVNWEg2Y2RpQ00xSTlvLTRPVEYwNEJPakU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T18:20:57+09:00",
+     "cat": "gov"
+    },
     {
      "title": "航空宇宙自衛隊の馬毛島基地、来年度に開設 新部隊を配置へ 鹿児島・西之表市（MBC南日本放送） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hV0JZLWZ2b1pQeERnSnhFendUdGo5b1FQU0M3WEtSLXIxTzBKeG9yTjVuc3lHc25oUzFvOEFJbk43dm92ZE5XNXR1bC1ZeWlBUm9xTnF2cTlyeElJMDFCcnJOOWVScnVzMElMSlVIdW1jZVQ4ZXV5VE1kUW9NTUU?oc=5",
@@ -355,6 +383,13 @@
      "cat": "gov"
     },
     {
+     "title": "暴行する様子を動画で撮影 “私的訓練”で逮捕の元自衛官ら（テレビ朝日系（ANN）） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HZG1oWXFkUXFnYl9ueE5aMlFjck5VeUt6Q2huaFZkXzBBX0R2VjRTWGpUb0JxdHltNEhaSUwtMG5XSmVyZDN1NElDaUFjOWNPS1dJOFc2cVFYeDZZN0NaWFRFRWQ3NWYwVHJ1NkRtdGZ5cWh6djV4cldjcDg1M28?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T12:04:06+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "衛生隊員が駐屯地で病院搬送を勧めるも自宅へ 25歳自衛官死亡（テレビ朝日系（ANN）） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zZnhacUNXNkVhRG9pOFNFaGZWRFhhUmVBYjNETE1BXzhiaDJPUDJxV3FLZGtxaVIyTEVwMU5OcHo4TFEtUGFLa0FrMnhXVjVrMDNZb1V0WnM1VXo3amEta0hIZ1ZKVzB4Y0xibUhmUnE3WVA4NmE1MG13LXZMVTg?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -394,41 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQTQyT0tpOWZhTGRHcXF1U3RMMVhpSnotdFlzbmF2RFBESl9QQzJhRUM1aFRYZkVYWTBRU0x5Y3VjdHVlcHdEbjNKWFNsdnRoMXJpVVdNeXZySUpXUGdZYnRLWkp4MHRIQnYzOThTXzA2ZkNhS25PUTE3emxGczZqbE9HQmxGSHEt?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T11:42:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "海上自衛隊に「新たな潜水艦」導入へ “無尽蔵の動力”も検討 たいげい型から大変化！ - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJRXdpQ1pzRG5pQ0NMaE5WVkdnMnFtUWdxRmZZQ2ZRYS15NFNIcU9UMFJSUkJadXZRUnlTNDB5bGJ2RlIxZUVCQ2hSOVN0TXo4MlJ1eHE3V1F6N3BXQUFNWXl1UkFkZ0dmOGhhRkxONkJLN0Z4aU9sUm9IbEY3NVE?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T11:42:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "巨額な<b>防衛</b>予算、効率的な執行へ高市首相「柔軟な対応」「国産化に力」促す…実効性確保へ問 ...",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.livedoor.com/article/detail/33104940/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1Kwtv-w7bg3h3_yOJcWdJ7",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-20T11:41:57+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "沖縄県・北大東島に航空自衛隊のレーダー基地、本体工事に来年着手の見通し…２０２８年春にも一部供用方針 - 読売新聞",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sN1dZUkJMVGFfNS1FSHRtZUhpNUttR2dKdnk1R19BTmV6Z3UyUVlQUGpVaU1RVFROZk5UNzV1cW50UFhmNGR0VUNJTGR5d1E0VEU1NkJrOWdyY25XRlJXdW5pSnc2elZqZlB1VDJ2NnB1Zw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T10:28:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "海上自衛隊の護衛艦が大幅削減!? 新「防衛力整備計画」が示した10年後の姿 - Motor Fan",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZZXJpVXBsRnhXeVFvc0gzcVlBX1JJTEFpZW1INV9UU0NTMGFpWW85YjRyb0tMRThmSjRXTkZ2VExNZUZYdU01cjliY1A0aFJnTTFkenNaS2ZvZ19fZ3hxWmtoUjkwZDh4SEZhVlVaY1dpcVM2Zllv?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T10:02:32+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "03_こんごう | Motor Fan｜自動車情報のモーターファン - Motor Fan",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZzM4VzMyT250aVJBZ3M2a01PZEIzYTJfbFZLcFFlR004SDJMbjJHY21rRlBJNnJVckNUc0pMTVFzM3FnQ1RwVjR4M2ZzR050N3htVS16alpPZWNtSlY1Mmk5UGtiaUt3ZVE0d3Z4UXR1WUtlZFFVNjN3bXRTcXBCOXBSMA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T10:02:32+09:00",
      "cat": "gov"
     }
    ]
@@ -511,8 +511,22 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-20T18:12:00+09:00",
+   "updated_at": "2026-12-20T19:06:05+09:00",
    "items": [
+    {
+     "title": "米軍納入実績を誇るアメリカの老舗ソックスメーカー「Fox River（フォックスリバー）」が日本国内で正規取り扱い開始 - Dig-it [ディグ・イット]",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jRU9WX2VkMWhfYVpKTmYyc01wMG1tb29rVUEzY2V3bzk0Y2pTNXVjQzlzcXRlZUl3Z0FaM0REMDA5RHNGR2tQWm1kV2hvNnhXczQ5MDA2WkkyZw?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-20T19:06:05+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "DIU Awards Hermeus $921M Contract for High-Speed Aircraft Work - Israel Defense",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TTXRUMXVBNW4yS2ZwbmlHZU51bjcta0VwQkVremJ3V3JmVG5VTk81S0NEcEJGUnFSWTNfaGZMblljQU83Sm5GNjh0RVdadWZnY1hxOFNQMHU?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-20T19:00:27+09:00",
+     "cat": "contracts"
+    },
     {
      "title": "生産終了した米軍の「無人攻撃機」が復活へ！ メーカーが最大900億円投じ生産再開 実戦での損失受け - au Webポータル",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiejlELTkzU05IZHFaMlNCd3VoUWtTODBjeXJlZTVVQjI2dVFTTlVYMjE0YUpjTjN3bTRRZ2xTSTZ1NGNUek5pZGl1X1VMZjdxMmQ1RDcwZ2d4VVVQbVpCSlh0cFcxOGJlTkpxWFhB?oc=5",
@@ -612,6 +626,13 @@
      "cat": "military"
     },
     {
+     "title": "【山口】米軍海兵隊の男が広島市で強盗致傷で逮捕 自称・岩国市在住 - ｄメニューニュース",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1mSXJMemxzc0k5NXlIaXZjVXJCMEhOOWhBRWZNemtaRlpwVzJxSGNxbWdvUTZiX21WeVNsbzRrdHp0M3lyUE9JaUtYZ3BiZENqdWRHd0gzMmg2SkZfaHNNY0dVMHMxTURIc3Z4MTZUb2FnSlUzX2IycWJIYVLSAYIBQVVfeXFMTlg1WnkzYm5rQ1BQQ0dpZmw0YzloMjQ0ZzJkdmhiUlo1Ykhzb1llUjFFVWhQYm1FRkJreHUxVl9nV3ZtYlhHaXJWNTVqTkpQQTFhbkdudnh0bFdENW40QlZxdzNsOTgtanhLeUQ5UFJCb0t6RXB0QnZ4NnlJak9pelNMdw?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-20T11:06:00+09:00",
+     "cat": "military"
+    },
+    {
      "title": "強盗致傷容疑で米兵逮捕＝風俗店でＰＣ盗み逃走―広島県警 - 時事通信ニュース",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hYVBWUkR4QXY2YXVmdVNLLTB0TFREamJ5dWdzVWg2Y3JvYmlkREJXVzVIVGZfS2hRRjRiRG5QVkl4S0Y0MUJMNXp1RTg1bjgyZURjUA?oc=5",
      "source": "GN:米軍",
@@ -701,27 +722,6 @@
      "source": "GN:米軍",
      "dt": "2026-12-20T03:57:00+09:00",
      "cat": "military"
-    },
-    {
-     "title": "【事件】広島市の風俗店からパソコン盗み逃亡 自称米軍岩国基地所属の米兵を強盗致傷容疑で逮捕 - 47NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02M2I2dkFfSXFCLWpxUjF3bVFrQ3N5UzI2dVk2QkdxNENwc3plUlN2ZWhzMDV2SHpTaUR3VVZIQzYwcTFMZmgwakVJTQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-20T01:09:40+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "【事件】自称米軍岩国基地所属の米兵を強盗致傷容疑で逮捕 広島市の風俗店からパソコン盗み逃亡 - 中国新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WRVhtOFJFeDhoTVk5ZFo2a2xIV0pCeEZSQllCWlVuZUhZbFMxOEMzdTFCWVZkdk5QMEtFLWI4S0ozb0VmUHpnX3VESENOYlN6M3NVWGFtTWlWQQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-20T01:09:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "US Orders $276M in Long-Lead F-35 Parts, Almost All Paid by Foreign Buyers - The Defense Post",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTVpNWHhvRndVeUxNaGFiTkJrM0RrYUlZd1ByRzRmUjNLS1o3eXlxRnFIUWIxMnJveFM3Z1ZBTXo1bVkxV1FyNFBUY28yOVh0WVQ1akRnTFNaVWs1UmVrWlprQm9sYnBDMWJyeDRQelJJeTF0LTN2SFkxQ01PSmhTcEZQSUdtbFQwamZCcE5ENFI5bDhPZzctX2lfcDF4OXZFMlZqSy0takV4RjMyQ3QyUA?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-19T21:03:02+09:00",
-     "cat": "contracts"
     }
    ]
   },
