@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T03:00:04.248914+09:00",
+ "generated_at": "2026-12-21T04:10:02.701638+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -293,7 +293,7 @@
     },
     {
      "title": "自衛隊の中で次々「女性初」 佐賀県知事選、挑んだ異色候補の17日 - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42ZGVmSlB1YTdreDBGMEtpTm03RDU0TkxkODFIdm1kdVl2MFpLalNObTA1bFFFak9fN0RVOTd2TDlLNUJ2MkF6Q3k0Z2o3d1NURkVLdzZsRExzM1pmVjZwYWNmdWhPRWxNN0tleUdKbUtoRDV2Q1ZFX1l3?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FbU9zZmVuT3F5RGo5UUNFZGxtN2ZQSUFxYnlsNmRHaXlJOGZQLUVpQjRka08yREozQ2FrSUNJVHhscDh1ZDN2LWZ2NHljTllaS2Z2ZVViQXdpUll5UnBraXc0SzFMWVdUd1RSTU93?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T20:30:00+09:00",
      "cat": "gov"
@@ -689,6 +689,13 @@
      "cat": "military"
     },
     {
+     "title": "U.S. military adds six domestic chipmakers in $500M secure chip deal - The Defence Blog",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc0RPREViM1pyc3lMeFFSLWxfd2wtRTBHZmo3WlBncWo0XzBhWjZEU1JKV1BYUl9TZkJ1NUROaXRtTVlHb2dZMW9ZVTlCSVpUTk53d3I2LWpPdzR6NmNDWFZmYm11aHJmOWdCMTE1bFQwc0VieGtQQVlFQnZ3d0NqVno0NXBtWHhtVGNiMFB5WWNHeXNzeC1B0gGcAUFVX3lxTE9JczBZaHNBZk5BTGZsNVBPbklLcXBVemhhelJwQTBWZzVLcGNVT3JlOW0tWGg3Q2hWWVhXRGpmeF94eFExR0dVMEJ1U3YtaXhUR1pWUGZCbVZVbl9GVFFrT0xXMTZ4NUZiRFJkNWFFbzkzVDR0NlNnb1Myd2tnVmg0eWg2UXVsZXQ5QVFmcEJfWG5GUTZuaXZsaVdjOQ?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-20T17:57:49+09:00",
+     "cat": "contracts"
+    },
+    {
      "title": "カリブ海で麻薬密輸船とみられる船舶に対する米軍の最新の空爆で、さらに4人が死亡した。 - Vietnam.vn",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdUJKYkN6TWJrZGo5ZmNaaXBGY3dOYmRSV21TQnd0MHphWmtZcDBzVFBzTjlmdjlsMmQtd09mMjBCYUw5bHg1Z1hqazl3NnlnVk52U3NPdmFOTmpjbHF2bGVuNmNxa3ZyaWNFUHhidUczX1g0dDVlV0t3UDNvM3Awc3RXSlFweHc1T1JDd05ONVpjZnpFV0RlTEprcHA0X0xkU3RHS3ZuR2RORzc3aWlmWVh5MEl3SmJZ?oc=5",
      "source": "GN:米軍",
@@ -838,13 +845,6 @@
     {
      "title": "酒気帯び運転疑い、米兵逮捕 外出禁止「リバティー制度」に違反か 沖縄署 - 琉球新報デジタル",
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIdGxXMUdDY0g2MGwzRjFSanJOZEZuMkQ2NlBYcG8yaEVKdVpzMWdfdy05SkxiQWN0NGVnM01hRTkwa2kyNFpjeWwyYUVnQ0xoRkJVLWs1QkxBMkQ2ckN6VDZ3?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-20T05:00:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍嘉手納基地パラシュート訓練、強行に抗議決議可決 北谷町議会 沖縄 - 琉球新報デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tcFpVYjBHbkJ6ajNybkFCSFJmM0pMd2Y1ME9BbmtBbUN2UUJJODkwUktIbEp5NFRObGdNM051eGt1MEZjeWxjdll4VFJqZ2ZsMkNfZU9JamZ5VlBMN0Z2Sg?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-20T05:00:00+09:00",
      "cat": "military"
