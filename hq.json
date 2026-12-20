@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-20T14:40:03.109938+09:00",
+ "generated_at": "2026-12-20T15:20:01.999474+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-20T13:49:09.350000+09:00",
+   "updated_at": "2026-12-20T14:48:14.452000+09:00",
    "items": [
+    {
+     "title": "M 4.9 - 6 km E of Corinto, Nicaragua",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7dn",
+     "source": "USGS",
+     "dt": "2026-12-20T14:48:14.452000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 4.6 - 264 km W of Tual, Indonesia",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7df",
@@ -206,13 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u775",
      "source": "USGS",
      "dt": "2026-12-19T08:00:13.875000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 5.1 - 100 km W of El Aguilar, Argentina",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76t",
-     "source": "USGS",
-     "dt": "2026-12-19T07:38:17.823000+09:00",
      "cat": "quake"
     }
    ]
@@ -928,6 +928,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JbkUxZmxkOW5HUktZQlE1SnBwMlkwUWJwUnplTm1lLTQtU1VnRVlxejRhcm1GRWRiMmlYMERua0JJcUNuRFFDZXMwNmNpeHNZNi1QQVY3bmVONGZLQktKR2MzTGdVU2ZqRTRRN3dublUxWUxuQTdzQlZ0MjNMams?oc=5",
      "source": "Yahoo!ニュース",
      "dt": "2026-12-20T12:06:03+09:00",
+     "cat": "fleeing"
+    },
+    {
+     "title": "ベトナム料理店で男性が刃物で脇腹を刺される 刺した男は現場から逃走 警察が行方を追う | 関西のニュース | ニュース - ktv.jp",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43eDZFX1drZTBpRkxpRDF0Z3o4QkdvTjF6dHU0VXdDUkttNHA2V1hPQ0F0MURRbVJDWjJZSjJHSkZiMUtZS0FQTFNScnVpajhFbVZ1UA?oc=5",
+     "source": "ktv.jp",
+     "dt": "2026-12-20T08:33:35+09:00",
      "cat": "fleeing"
     },
     {
