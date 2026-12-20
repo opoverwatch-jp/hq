@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-20T20:10:02.966764+09:00",
+ "generated_at": "2026-12-20T20:30:04.630161+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-20T18:44:15.524000+09:00",
+   "updated_at": "2026-12-20T19:57:22+09:00",
    "items": [
+    {
+     "title": "Jordan executes three men over deadly church shooting",
+     "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "dt": "2026-12-20T19:57:22+09:00",
+     "cat": "incident"
+    },
     {
      "title": "M 4.7 - southern Mid-Atlantic Ridge",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7eh",
@@ -206,13 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78b",
      "source": "USGS",
      "dt": "2026-12-19T13:12:31.922000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.6 - 16 km S of Nyaungdon, Burma (Myanmar)",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u789",
-     "source": "USGS",
-     "dt": "2026-12-19T13:00:35.529000+09:00",
      "cat": "quake"
     }
    ]
