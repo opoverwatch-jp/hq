@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T05:40:03.412133+09:00",
+ "generated_at": "2026-12-21T06:10:02.983878+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -205,8 +205,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-21T05:04:51+09:00",
+   "updated_at": "2026-12-21T05:36:10+09:00",
    "items": [
+    {
+     "title": "沖縄 反発のなか全島エイサー参加の自衛隊グループに謝礼金 - NHKニュース",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kT1RWRFBsei03b1M5eWxITzJiODhFYUdhVWpLZUlKX21qM1VHNlhqMV9JRDBzdmNmUXJlOE1vMF9MN2Jrd2RNLTJEcFZNRmZMWVppdEVjOV9ycUIzczg0?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T05:36:10+09:00",
+     "cat": "gov"
+    },
     {
      "title": "自衛隊員死亡の情報連絡、小泉防衛相への不十分な報告以上に深刻な現状…防衛省の組織立て直しに必要なこと - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xYTdpZjNhb0pVNmlqLXNwUDN2bmFGZ3VrbGJ0QjJCYWVtTkl6ZEZram5heE5keUppa21xWDE0SzFOUlBYNG9WY0hUV2VwdWF5VTRWaV9SVDdtNV80ME5hSy1OSVRFUzRhRWs1eloyN0M3MlVjQ2RWNzFaZERxSEU?oc=5",
@@ -408,13 +415,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VZE9SSHB6cVUtZ2dweVRYckVKTzBHYjVEU2VRd3ZtdXQ5U0lyTFN0YXNPRVQtWlJ3WDQwX0I0ZEJ5cURaSUJwZ3FXWjNTNW15S3Bnek9aQ2JMaTJHUFhKMEw4N1JUOTVNWEg2Y2RpQ00xSTlvLTRPVEYwNEJPakU?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T18:20:57+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "航空宇宙自衛隊の馬毛島基地、来年度に開設 新部隊を配置へ 鹿児島・西之表市（MBC南日本放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hV0JZLWZ2b1pQeERnSnhFendUdGo5b1FQU0M3WEtSLXIxTzBKeG9yTjVuc3lHc25oUzFvOEFJbk43dm92ZE5XNXR1bC1ZeWlBUm9xTnF2cTlyeElJMDFCcnJOOWVScnVzMElMSlVIdW1jZVQ4ZXV5VE1kUW9NTUU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T18:13:13+09:00",
      "cat": "gov"
     }
    ]
