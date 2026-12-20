@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T23:50:02.616947+09:00",
+ "generated_at": "2026-12-21T00:00:03.527375+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -23,7 +23,7 @@
      "title": "Jordan executes three men over deadly church shooting",
      "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
-     "dt": "2026-12-20T19:57:22+09:00",
+     "dt": "2026-12-20T20:32:25+09:00",
      "cat": "incident"
     },
     {
@@ -181,20 +181,6 @@
      "cat": "quake"
     },
     {
-     "title": "M 4.6 - 43 km SE of Astypálaia, Greece",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u79f",
-     "source": "USGS",
-     "dt": "2026-12-19T17:30:45.439000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.5 - 170 km ESE of Kimbe, Papua New Guinea",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u79d",
-     "source": "USGS",
-     "dt": "2026-12-19T17:22:59.141000+09:00",
-     "cat": "quake"
-    },
-    {
      "title": "US says thousands of Somali refugees could be deported",
      "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
@@ -202,17 +188,10 @@
      "cat": "incident"
     },
     {
-     "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-     "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-     "source": "The Hacker News",
-     "dt": "2026-12-19T15:49:06+09:00",
-     "cat": "cyber"
-    },
-    {
-     "title": "M 5.7 - 252 km SE of Masohi, Indonesia",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j",
+     "title": "M 4.6 - 117 km SSW of Labuan, Indonesia",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75j",
      "source": "USGS",
-     "dt": "2026-12-19T15:03:01.622000+09:00",
+     "dt": "2026-12-19T05:02:02.834000+09:00",
      "cat": "quake"
     }
    ]
@@ -435,8 +414,15 @@
   },
   "cyber": {
    "label": "サイバー監視",
-   "updated_at": "2026-12-18T00:00:00+09:00",
+   "updated_at": "2026-12-18T15:31:00+09:00",
    "items": [
+    {
+     "title": "注意喚起: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起  (公開)",
+     "link": "https://www.jpcert.or.jp/at/2026/at260041.html",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-18T15:31:00+09:00",
+     "cat": "jpcert"
+    },
     {
      "title": "CVE-2026-152070: Acronis Acronis Backup — Acronis Backup Improper Authorization Vulnerability",
      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -506,6 +492,139 @@
      "source": "CISA KEV",
      "dt": "2026-12-18T00:00:00+09:00",
      "cat": "kev"
+    },
+    {
+     "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起  (公開)",
+     "link": "https://www.jpcert.or.jp/at/2026/at260040.html",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-17T15:50:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "CVE-2026-151754: Barracuda Networks Email Security Gateway (ESG) — Barracuda Email Security Gateway OS Command Injection Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-17T00:00:00+09:00",
+     "cat": "kev"
+    },
+    {
+     "title": "CVE-2026-154269: Drupal Core — Drupal Core Missing Authorization Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-17T00:00:00+09:00",
+     "cat": "kev"
+    },
+    {
+     "title": "CVE-2026-133146: Ping Identity PingAM — Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-17T00:00:00+09:00",
+     "cat": "kev"
+    },
+    {
+     "title": "Weekly Report: Sambaに複数の脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#1",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: MongoDBに複数の脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#2",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: PaperCut NG/MFに複数の脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#3",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: Citrix NetScaler ADC、GatewayおよびSVMに複数の脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#4",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: Apache HTTP Serverに複数の脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#5",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: Unboundに複数の脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#6",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: 複数のFortinet製品に脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#7",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: Cisco Secure Email Gatewayに任意のOSコマンド実行につながる脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#8",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: 複数のAtlassian製品に脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#9",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: PowerCMSにOSコマンドインジェクションの脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#10",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: 複数のMozilla製品に脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#11",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: 複数のWatchGuard製品に脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#12",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: Google Chromeに複数の脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#13",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: 複数のIvanti製品に脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#14",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: 複数のSAP製品に脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#15",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-16T09:09:00+09:00",
+     "cat": "jpcert"
     }
    ]
   },
@@ -784,6 +903,41 @@
      "source": "気象庁",
      "dt": "2026-12-19T00:15:17+09:00",
      "cat": "jma"
+    },
+    {
+     "title": "北海道東方沖 M7.2 最大震度5强 深さ40km",
+     "link": "https://www.jma.go.jp/bosai/map.html#contents=earthquake_map",
+     "source": "P2P地震情報",
+     "dt": "2026-12-18T22:12:02.309933+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "長周期地震動に関する観測情報",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218130508_0_VXSE62_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-18T22:05:08+09:00",
+     "cat": "jma"
+    },
+    {
+     "title": "津波警報・注意報・予報a",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218130055_0_VTSE41_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-18T22:00:55+09:00",
+     "cat": "jma"
+    },
+    {
+     "title": "最大震度5强の地震（震源情報なし）",
+     "link": "https://www.jma.go.jp/bosai/map.html#contents=earthquake_map",
+     "source": "P2P地震情報",
+     "dt": "2026-12-18T22:00:05.092078+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "火山の状況に関する解説情報",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218070500_0_VFVO51_400000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-18T16:05:00+09:00",
+     "cat": "jma"
     }
    ]
   },
@@ -799,74 +953,11 @@
      "cat": "taiwan"
     },
     {
-     "title": "Taiwan tracks 2 Chinese military planes and 6 ships - Taiwan News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BRk9XdEVOVEY0OHpNdHNBcHhOUDNkU0hTbFpzbnFobUN3ekNtVHNhSGJDV1ZHUTBmQ19qY3RZLVA2VWowa1ptcEpwbEU1R0J0ZDNhMzFoYVU?oc=5",
-     "source": "Taiwan News",
-     "dt": "2026-12-19T12:04:00+09:00",
-     "cat": "taiwan"
-    },
-    {
-     "title": "北朝鮮 黄海へ弾道ミサイル数発発射＝米中・韓米の動きに軍事力誇示か - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WVVh2Y25pQmVPUDRxWHdLWVNmQjItWmVaVENZN25Fa0xIemhSUjBxR0MyQTB5azVsZTBZYnU5LWhMbS0ydGdkSUI4VnNiYWpWSVZucE5EOV9QMVo3V1ZqTEx6WTdCYU5xbDFlT2pqZXdyNDFyekRPbHExOEp4M2s?oc=5",
-     "source": "Yahoo!ニュース",
-     "dt": "2026-12-16T18:47:57+09:00",
-     "cat": "nk"
-    },
-    {
-     "title": "北朝鮮、西岸沖へ短距離弾道ミサイル数発発射＝韓国軍（ロイター） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkZzhtdkhjTkk4cGIxSjR5NHVGZnNSdjA0VHNYRmtRV3NqWnJTaVI0WUsxQ3VVTVVmc1dYNjdWakFfYlc4TldvQXZHbXBZX0hfdWJBRlNUVTd5bktNdF9WYTU4LWJ1NVZDYkFscDZyMXo4MTc0QzVKOExWbzZSZUE?oc=5",
-     "source": "Yahoo!ニュース",
-     "dt": "2026-12-16T18:44:40+09:00",
-     "cat": "nk"
-    },
-    {
-     "title": "北朝鮮が弾道ミサイル発射 北西部・定州から黄海に - 北海道新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmcFRVOUk1cXUtaHY3dWxvRDFKVzNsOF9WNEx3aEl5YVpMR3ZNcHNTMk5wNjhUQzRfMmh5cm5OczQ3cC1mV0R5cm8xN2xCTndSNkpiSkdhWG5hQQ?oc=5",
-     "source": "北海道新聞デジタル",
-     "dt": "2026-12-16T18:17:12+09:00",
-     "cat": "nk"
-    },
-    {
-     "title": "北朝鮮が弾道ミサイル発射 - 下野新聞社",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aam02ZklEZjV5Nk5GeUIwSmxENm95Ti1UaUQwQWRtSFR4NlcyUzFCbXFxb2NBT1JyTTM5Y1RNRVZQaGZZbG1rV1pDY2pUUmdvWGI5ZFdHNnBhVWM?oc=5",
-     "source": "下野新聞社",
-     "dt": "2026-12-16T18:08:41+09:00",
-     "cat": "nk"
-    },
-    {
-     "title": "北朝鮮、短距離弾数発＝平壌から日本海に連日 - iJAMPポータル",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sdnJvOTYzVXlBVkwtZ0x0U2MyTDNTYW9lVFEwcjFVOEpUU0Z4SFoxUzNLX1g0Sk15Sl84QTc4bEFWaTh2TWdnTkJKd19RWS1tR0g2ZDRwU1ROZ0c4Q2s1VmJia3ZWb084a0o4VnBlZw?oc=5",
-     "source": "iJAMPポータル",
-     "dt": "2026-12-10T19:03:00+09:00",
-     "cat": "nk"
-    },
-    {
-     "title": "北朝鮮が弾道ミサイルの可能性があるものを発射 EEZ外に落下か 変則軌道で飛翔の可能性も 防衛省（FNNプライムオンライン） - ｄメニューニュース",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CRXh2X3Y3Ujl3cE9XR25HM0szWW5OSG0wOVZiVjFWc1VmcmhLMmFsV0xDYTZtZUhLSWtYc3lQMzloVGZIbFBhTUJneTBZX21sWjh5VUdCNExYU3RIdkxURWNmU0VScnhCTVpsaGk4SQ?oc=5",
-     "source": "ｄメニューニュース",
-     "dt": "2026-12-10T16:10:00+09:00",
-     "cat": "nk"
-    },
-    {
-     "title": "北朝鮮が少なくとも2発の弾道ミサイル発射…既に落下とみられる 政府、厳重に抗議し強く非難 - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BTVFzV3BJeTNZQVN6MlVtdnNydFhiYnhNNkdiVHFsY1EtQU9kYU80QW0wd2pJTEV4UkpHWUs3UWdaWUNSbXFvSE1ZVnRpWGZoZnV0OHVlTHNIZUlxaVVZQ3VMU1NucFlsNnJHWDM4ekx1bkQ5QzE4M3VzcmlYZw?oc=5",
-     "source": "日テレNEWS NNN",
-     "dt": "2026-12-09T20:14:00+09:00",
-     "cat": "nk"
-    },
-    {
      "title": "北朝鮮弾道ミサイル2発発射いずれも日本のEEZ外に落下か被害確認されず防衛省 - ABCテレビ",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XOWZGMkpxUGo5dUhnRjhGM2tsLTFxNC13ZG1fcWhiUVdGYllxU2lpTDdBaHNsTG13U1ZrTmFUa21YV3NRRWpwYndkZTBfb1I4cUJBUWZVT2xPb1Y5RTN0R19OOWRWWkE?oc=5",
      "source": "ABCテレビ",
      "dt": "2026-12-09T17:00:00+09:00",
      "cat": "nk"
-    },
-    {
-     "title": "中国海軍ミサイル駆逐艦「拉薩」「西寧」とフリゲート「塩城」、対馬海峡を南西進し東シナ海へ ミサイル艇「しらたか」等が警戒監視 - Funeco",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA5cUNDRDVBdWFLSGtsNHhpNHNTOUVFVHZiQWN4clZ3Z0E3c20wMUFGWDNmRXNRczlHaUZweFNfeUEwSDl2VzVXOUhR?oc=5",
-     "source": "Funeco",
-     "dt": "2026-12-03T08:14:20+09:00",
-     "cat": "china"
     },
     {
      "title": "ロシア機か…航空機2機が日本の領空侵犯 空自の戦闘機が緊急発進 福岡・沖ノ島周辺（2026年11月16日掲載） - 日テレNEWS NNN",
@@ -876,13 +967,6 @@
      "cat": "airspace"
     },
     {
-     "title": "中国海軍ミサイル駆逐艦1隻が沖縄本島・宮古島間を通過し東シナ海へ（11月4日、ルーヤンⅢ級） - J ディフェンス ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kUlRTcVVUcjZ1bnRyOUZsbk1Kdnc4RGFwM1h0dGk5enVnUXk0YUtyekd5VEFrQW1NZWMyVHFjN1dhN1Y4N3pkMHlvR2NGZkp6ZXdRcW1PbHd5aHd0?oc=5",
-     "source": "J ディフェンス ニュース",
-     "dt": "2026-11-09T17:00:00+09:00",
-     "cat": "china"
-    },
-    {
      "title": "中国海軍情報収集艦が沖縄本島－宮古島間を南進（10月17日、ドンディアオ級） - J ディフェンス ニュース",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kZFo2SmVILW82eXpnRUtqMnhhNGdLNDMtODhJUUhYWUJIMTJZckxib2RfdzVFM3BUbEtkakxDRmJmM3ZmX1JMdmFvT0NUNmtKMUthOEVoOHZxSWtM?oc=5",
      "source": "J ディフェンス ニュース",
@@ -890,39 +974,11 @@
      "cat": "china"
     },
     {
-     "title": "Taiwan tracks 9 Chinese ships, 3 military aircraft - Taiwan News",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NUGxGeUdDVDRLcWJiQTZ0NUJqNm9lZ3dlTTVxUmdNUEJreGlBZVc2NlRqOHhUc1ZxcWJibm5PLTFsZ0szaENORkxxUFhWZjhsQUNQdA?oc=5",
-     "source": "Taiwan News",
-     "dt": "2026-09-28T16:00:00+09:00",
-     "cat": "taiwan"
-    },
-    {
      "title": "「経験値不足で危険な行動」 中国軍のレーダー照射、杉山元空幕長 - 朝日新聞",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96enZBblZpNU11TC05M2ZMdW9qRExGeGlub1BrMFZ3c1c5eXQ5cnJDWGVvQ1F4ckJKR1hrZ1doaDFKbDFaSDBsTl8wejB6NjlBR0RUdkJLb0FWZG9nTnVNcG8xVW54blk?oc=5",
      "source": "朝日新聞",
      "dt": "2025-12-08T17:00:00+09:00",
      "cat": "airspace"
-    },
-    {
-     "title": "China's September incursions into Taiwan ADIZ up by 42% from August - Taiwan News",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WX2VhZUNLWTZwN0ZaS2VWWGxURGcwVHA3VE01YU8zUF9WMTJrRm11emQxOFVwNkphaFIwd1hKRGlkMlA0TUhBcDB4NjZrdFRiaEdNXw?oc=5",
-     "source": "Taiwan News",
-     "dt": "2023-10-02T16:00:00+09:00",
-     "cat": "taiwan"
-    },
-    {
-     "title": "Infographic shows Chinese incursions into Taiwan's ADIZ over past week - Taiwan News",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02YzJkTUhJVEhLS1NNSU5zUmpubFUweUlmU0VBR2NiY3VSUEFVOS1QaGJIUkxEY3cxQmxrVTgwMTFENGxmeVNOekFwS0RUdnJ2MUpjMg?oc=5",
-     "source": "Taiwan News",
-     "dt": "2023-09-19T16:00:00+09:00",
-     "cat": "taiwan"
-    },
-    {
-     "title": "中国演習「中間線」越え、台湾近海で「常態化」指摘…軍事力「海峡危機」より拡大 - 読売新聞",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85M3NHMFl1c01XdGFLb2VlcTRDWXFVUnR3MWV0U3NxeTByZ0UxcWNNSUNPMlFQZ3A0Q0pPb0FqRjUtMDVKWkljekdsVUJsTktIbG4zS2RRTFlQT3VwZXRaZjN3?oc=5",
-     "source": "読売新聞",
-     "dt": "2022-08-05T16:00:00+09:00",
-     "cat": "taiwan"
     }
    ]
   },
@@ -994,13 +1050,6 @@
      "cat": "fleeing"
     },
     {
-     "title": "【画像】京都のイオンモールで不審物、爆発物処理班が出動し一時騒然…工具類の忘れ物か - ライブドアニュース",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xM3UxTXZVWXoyNmJGTmoyc1dhQWpnazJTTVZIOUp0RjRKNm9qODdQWVc4U19ZZndmelo3M2ZaN3lYVWhWblFVazJWRUJzZGM5Wl9GYW12a3E4RER4bE5TUm15U083VVkyNXI1Zkhqdnl0VGlDNGF5SmhDSko?oc=5",
-     "source": "ライブドアニュース",
-     "dt": "2026-12-13T21:38:00+09:00",
-     "cat": "suspicious"
-    },
-    {
      "title": "【続報】刺されたのは駐輪場で勤務する男性 病院で死亡を確認 身長170センチくらいの男が逃走中 刃物のようなものを所持 福岡 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05R0FWb2hEb0s2YUkyb0ZSWGViRE5VbENjLWtRMU1CeTcxZmo5RTVPbDVhdFI3U0x4bUNMZXBkMkpTRXNMS1hLOHB1ZHVlQjRqc2wySkdWS3NucmVoUFYwOEtoWk5qOGpqRVNFd1ZSbzBORnhfWDE1S2w4ZHdWUnM?oc=5",
      "source": "Yahoo!ニュース",
@@ -1008,25 +1057,11 @@
      "cat": "fleeing"
     },
     {
-     "title": "コロンビアのスーパー立てこもり事件、人質全員を救出 治安部隊が突入 - 時事通信ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52RDR4cEREa3d1Y096czRjb2xVZUhvZWoyU0t3UWlUTVl1bWE0UEQ2MWJ0ckFzTVdmSUZUWXkxc0JaZXczUndtNlJpVHVhYTJXRndMUQ?oc=5",
-     "source": "時事通信ニュース",
-     "dt": "2026-11-25T17:00:00+09:00",
-     "cat": "barricade"
-    },
-    {
      "title": "【速報】住宅に“刃物男”人質を取って立てこもり 愛知・東海市（2026年11月1日掲載） - 日テレNEWS NNN",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lTUkzV2NkTllnU1lhOW9RRjdnVlItMmhRcmRleHY2aTVxdy0yaTJQS3hwQmpUeVpXaGdZbHRWa3gxb1BMUW80cHoxa2RJbFEyS2lIb2Ridm1ucTUwSzVuSENZMnhELVBGcGFGVzRCRUpUWlZHNXRwX0g1Rko?oc=5",
      "source": "日テレNEWS NNN",
      "dt": "2026-11-01T16:00:00+09:00",
      "cat": "barricade"
-    },
-    {
-     "title": "間宮祥太朗主演の死因逆算ミステリー「神のクイズ」ティザー予告公開！少女誘拐犯役に古川雄大、通り魔殺人犯役に吉村界人 - Ameba News [アメーバニュース]",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aaXBuRlgwMjMwd3NXRW1RR3o0aDR0TG1yM1ViTnp4ZlpVUnJMaG13eGx6S3lBcDV1dERYQzcydUxIa0lZVXpLMUo4S1RjbXVkNTJJX2lWRF8?oc=5",
-     "source": "Ameba News [アメーバニュース]",
-     "dt": "2026-10-26T16:00:00+09:00",
-     "cat": "attack"
     },
     {
      "title": "朝日新聞社での立てこもり事件では説得役に 「公安警察のエース」として活躍した宮崎忠さんが逝去（デイリー新潮） - Yahoo!ニュース",
@@ -1040,20 +1075,6 @@
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ERmpIaHZMYkhTZEZaVFJFTTVtZFVaQmRzN2RVcG5fNEVrRzU5bFhja29GZGUydGlDZ2JXNUF5UUJiU3pQbHVfZ0I2dTMzTjFhNUVmdFpnRHh0M1JYdXc?oc=5",
      "source": "沖縄タイムス社",
      "dt": "2026-09-17T16:00:00+09:00",
-     "cat": "arson"
-    },
-    {
-     "title": "2人死亡のグループホーム火災は放火 当時入居していた61歳の男を逮捕…自室に放火したか 静岡・富士市 - LOOK 静岡朝日テレビ",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBV3JPMWRFVVFIOThkWENUZ3hIakh0Uk1hbjRlQkJrc1dHZDRFVF96YmQ5NG1XSTBnZmptLXFNNnVieW5DVTJDVnpSOUllNHNUMjMxUi1vMThZbVlPY1VGaw?oc=5",
-     "source": "LOOK 静岡朝日テレビ",
-     "dt": "2026-07-15T16:00:00+09:00",
-     "cat": "arson"
-    },
-    {
-     "title": "「反移民」感情高まる アイルランド 放火や暴動 - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10ZDFYLUZWc0MyZWM4aGU4TU1RbWZFNmxOR25IbXFTVXNWeVg2R1pXYXdCNXRHeTlmWWVoajh6ZkpfUXFrVzdHMFA0VURDMkI1Ylk4TVE1b2tQdWhoR2c?oc=5",
-     "source": "沖縄タイムス社",
-     "dt": "2023-12-19T17:00:00+09:00",
      "cat": "arson"
     }
    ]
