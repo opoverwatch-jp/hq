@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T18:40:02.837486+09:00",
+ "generated_at": "2026-12-20T19:10:02.879992+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-20T18:12:00+09:00",
+   "updated_at": "2026-12-20T18:13:13+09:00",
    "items": [
+    {
+     "title": "航空宇宙自衛隊の馬毛島基地、来年度に開設 新部隊を配置へ 鹿児島・西之表市（MBC南日本放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hV0JZLWZ2b1pQeERnSnhFendUdGo5b1FQU0M3WEtSLXIxTzBKeG9yTjVuc3lHc25oUzFvOEFJbk43dm92ZE5XNXR1bC1ZeWlBUm9xTnF2cTlyeElJMDFCcnJOOWVScnVzMElMSlVIdW1jZVQ4ZXV5VE1kUW9NTUU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T18:13:13+09:00",
+     "cat": "gov"
+    },
     {
      "title": "航空宇宙自衛隊の馬毛島基地、来年度に開設 新部隊を配置へ 鹿児島・西之表市 - TBS NEWS DIG",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jVHhwZkVIUFlfZW51TWJoYjNMWnlWdXlYeHlKazIyS1d2V0pQN0Vmb0NRTzdmR3RXWkxweFd3Mm1CY0dOR1h4eF9mQ1FmMVJ0WXNZSEdLaw?oc=5",
@@ -275,6 +282,13 @@
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ydEZFRFR4NjBqOWV3NklKYmZ4N05FZHFJMlBvR2tGSEdKTDVYVGp3NlBPWmhhVVBkWW9qWHVuRTBTbjNfSm5zZTYyUldFek9sTV9LU09sUGlTeFZEd19RXzQ2ZFdrdFVNaDItMlBTQnVnZjJPbm040gF_QVVfeXFMT0JHQ2N1c01mZmtJVGctVDFRa0xDdlVKaUFsZFJMY1lZakxsbVVqQ1BPZlpmb2x0NVFmbVQ2ZUZhRTFPNU9MMkR4MDNJcTEwaUJ4LV8tdVVNTGNaaHd4TU1DT080ZzhOYVNJUGhDSlI3T3c1dGROYVc0ZFJJa0ViVQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T14:42:05+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "“私的な訓練”で陸上自衛隊員死亡 現職自衛官含む5人が傷害容疑で逮捕「参加口外しない」誓約書も 陸自から小泉大臣への報告は? 問われる「情報共有」【サンデーモーニング】（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83UlY2d29OQ0Nhd2ZINkxreVNqSzJRcmJlWnFZeUdCVHpYWUNXcE1ZalAyQUE2RkcwcXV2SkEtblkxVUNqZ0xmOHFSdndNc2U3MC0tM2VvTVh2a2dvSmNTOGRiWnVqTDZIZHowZHRpWmZfbjI4MWVRZmx6VXdRMkE?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T13:27:16+09:00",
      "cat": "gov"
     },
     {
@@ -416,20 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T10:02:32+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "海上自衛隊の護衛艦が大幅削減!? 新「防衛力整備計画」が示した10年後の姿【写真・4枚目】 - Motor Fan",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MdnpjaXF0Y2ktRGFFQjRPX3paVENtQ1luQW5LcVpCVXJPWkxRNDFaMjhwTWpRQUE2UHZUT3NsU2I2TnRWeU9DS2hhcUZrSmZ3VlUtR3h4RQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T10:02:31+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【新商品】SUBARU公式ライセンス商品「RETRO CLASSICS」Tシャツが登場！SUBARUのクラシックカーをレトロなイラストで、やさしいオートミールカラーの一枚に - PR TIMES",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtMmRzQU54U3daY1VtXzQxVXR5bkhVZWhKdGxRbUVwWFhid0dGQVpPS19GcmJhaVRXbmhGUVNHYVRnVEVPQzdLLVotMXdIemhETlg4bVdEOUdRMXJreE1TYlRiVjNxdUVYVWZR?oc=5",
-     "source": "GN:SUBARU",
-     "dt": "2026-12-20T10:00:02+09:00",
-     "cat": "corp"
     }
    ]
   },
@@ -516,6 +516,13 @@
     {
      "title": "生産終了した米軍の「無人攻撃機」が復活へ！ メーカーが最大900億円投じ生産再開 実戦での損失受け - au Webポータル",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiejlELTkzU05IZHFaMlNCd3VoUWtTODBjeXJlZTVVQjI2dVFTTlVYMjE0YUpjTjN3bTRRZ2xTSTZ1NGNUek5pZGl1X1VMZjdxMmQ1RDcwZ2d4VVVQbVpCSlh0cFcxOGJlTkpxWFhB?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-20T18:12:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "生産終了した米軍の「無人攻撃機」が復活へ！ メーカーが最大900億円投じ生産再開 実戦での損失受け - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PQ184TWdSUThtbm1IUS1uNEhtTGptYi13T0tKQ3B0bXpqTjJJUDNjeWYwMUdYR3g2X3dEelFSaVBtTlM2bDYyUzVkQjdTS2RVdU42S0Mzb0lpektaQk9jZHBJckFMeHY5MFpFSElGT3pFT0d5dUg2anpFbko1NmM?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-20T18:12:00+09:00",
      "cat": "military"
@@ -714,13 +721,6 @@
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTVpNWHhvRndVeUxNaGFiTkJrM0RrYUlZd1ByRzRmUjNLS1o3eXlxRnFIUWIxMnJveFM3Z1ZBTXo1bVkxV1FyNFBUY28yOVh0WVQ1akRnTFNaVWs1UmVrWlprQm9sYnBDMWJyeDRQelJJeTF0LTN2SFkxQ01PSmhTcEZQSUdtbFQwamZCcE5ENFI5bDhPZzctX2lfcDF4OXZFMlZqSy0takV4RjMyQ3QyUA?oc=5",
      "source": "GN:DoD Contracts",
      "dt": "2026-12-19T21:03:02+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "Dzyne to Supply Commercial Drone Defenses to US Army Under $500M Deal - The Defense Post",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMERFRW1TQkFfYnNndE5reUJqTU9NZUpZQzJMWGhLalRWY3pZSGFsVUc1WGVVcDlzNUZDYzN0dnhlRHhhaVVjcnpxbnFaVkl3RUlSNjc3NXhxNERVRi1MMTZ5VUFkOV9YT05hOS11bkpXQkpSTHZxNGNKNFpFWEVodGFfcng1eWYyWjFPZVVENGVrUU52NXJoZDVudFZPX0lldGg2MDl2X0pIazQ?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-19T21:02:02+09:00",
      "cat": "contracts"
     }
    ]
