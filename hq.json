@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-20T19:40:02.269587+09:00",
+ "generated_at": "2026-12-20T20:00:03.832664+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-20T17:56:45.246000+09:00",
+   "updated_at": "2026-12-20T18:44:15.524000+09:00",
    "items": [
+    {
+     "title": "M 4.7 - southern Mid-Atlantic Ridge",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7eh",
+     "source": "USGS",
+     "dt": "2026-12-20T18:44:15.524000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 5.4 - northern Mid-Atlantic Ridge",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ea",
@@ -207,13 +214,6 @@
      "source": "USGS",
      "dt": "2026-12-19T13:00:35.529000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-     "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "dt": "2026-12-19T12:10:23+09:00",
-     "cat": "incident"
     }
    ]
   },
