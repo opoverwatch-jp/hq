@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T12:30:04.313425+09:00",
+ "generated_at": "2026-12-20T12:40:03.509507+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-20T11:42:00+09:00",
+   "updated_at": "2026-12-20T12:00:00+09:00",
    "items": [
+    {
+     "title": "〈本音のコラム〉自衛隊の暴力性 前川喜平（現代教育行政研究会代表） - 東京新聞",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03Z29Ga295SFZVa1Q2TUdsQmRBeURMNTNjYmpZdXNQRThYUHBXT0tnU1NSVnhEOTVzRHViUzRMeXZ3Q3RDTnM1Y3BJc0xWbDJ4SWQ4?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T12:00:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "海上自衛隊に「新たな潜水艦」導入へ “無尽蔵の動力”も検討 たいげい型から大変化！ - carview!",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQTQyT0tpOWZhTGRHcXF1U3RMMVhpSnotdFlzbmF2RFBESl9QQzJhRUM1aFRYZkVYWTBRU0x5Y3VjdHVlcHdEbjNKWFNsdnRoMXJpVVdNeXZySUpXUGdZYnRLWkp4MHRIQnYzOThTXzA2ZkNhS25PUTE3emxGczZqbE9HQmxGSHEt?oc=5",
@@ -247,6 +254,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzbHZNSkVOelZuZTVYSVVKeGZYMVBkaFVxTUVjRnZwWF80OXk4T3hkREdwbWNaWURTVUtxWXR1cE41VlhhdjlSX3ZOQmcyNGV0TkxOcm13RldSWGJaX2ZOLXdmNTcweFh6cXZHSUR1NXB5akFtb0M2SjVpZXJRbEE?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T08:26:55+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "内閣府副大臣の今井絵理子氏、自衛隊員死亡事件に言及「かけがえのない命が失われたことが、残念でなりません」 (オリコン) - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQazJXcVlZQ0l1TWpfU1RDazU3ZTBiZENEMDdESWh0UXNqejJpY2I1LWprdzM2ay04blRZU1V6S2FUdUl5NG44V1VYM0JzUm5ld3dpYjNWdzFVazZLWlhTMWZxbkhfa08xMnc5VjNzUjI1T2tuVWJ0MXhLWk00bGxWZnZDNGNFdzlPTm8zLUhB?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-20T08:24:08+09:00",
      "cat": "gov"
     },
     {
@@ -416,20 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-19T23:02:00+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "オーストラリアと米国、防衛研究用衛星の開発で提携 - Indo-Pacific Defense FORUM",
-     "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQY2dOMXpRZmktTG9CYkRoVnc1NHBTSzdIZmdqSzFRNmNTdWVNbWUwWklsNk9obGRodDdhZ2N3eHliRnpIYzVHUXFXZkJub2hVN3ZTQ0hLQ1dGVkkwMkFRbkJYNjBVWGFsOGFqb2loRElvb1RmWU1RR2p2c3pOQ2Z1MUcwS29vWnpPVFNHcUR6WFg5MU9pN2ZKUkoycm5mQzlYUHY3UzFLdHRWcU96TXdDX2V0dFVrOEpvdU5ISFdKRC1CeEh2MmVaWXhfcmhGOXJ2dl9iamx0YUo2azN4QkZTREFVanVRUHVSZFBMVnQyWFEtd3Q1M29hMzd1U1g3Yjg2LW1QV3pDRElvVUxneVItbEsyektZbGNHLUY1cFFQVEJ1d1d0X1FFY0ZLTmdEYV9na211dTJSWDhrRC11VS1FSHBFd0pELUViS3hsUGtnZ050a0Zsc21MUA?oc=5",
-     "source": "GN:防衛研究所",
-     "dt": "2026-12-19T23:00:39+09:00",
-     "cat": "rd"
-    },
-    {
-     "title": "自衛隊“私的訓練”での隊員死亡 「小泉大臣には踏みとどまって改革を」元防衛大臣の稲田朋美氏 自身もPKO日報問題で辞任 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mWXhnNDVaYUhiVDduU3JIVWwwYThjVVozTmtiU0FhOE1UWEZwWE5xMFA0YTBXWm0tbjkxaU83R295bWc1dzQzOFE4dzlsWldFZHN0S1hjNWxZNEhCLTFSZ3ZTNnJtS0pFaUVLVFdkOXZJUFB1Y0FkWTVJWEUwcnM?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-19T22:54:24+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -511,8 +511,29 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-20T11:10:32+09:00",
+   "updated_at": "2026-12-20T12:15:29+09:00",
    "items": [
+    {
+     "title": "米軍岩国基地所属の海兵隊員男（22） 広島市内の風俗店でパソコン盗み店員にけが負わせたか 強盗傷害容疑で緊急逮捕 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uR2trVnRBMUl6UjIxR3ExSmZIRERIeUhOQVlTVk1JRkZLWHlQR2V4S1F2cDl5aS1UZTd1QlBfdnNpa0MzQkp3WVdUZF9sQnFib1BMTS1nMWZUYXg3YmNNMGI0WVgzTko5ckgwRl9NRElIaEpjenRYTVBkZFdEcjQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-20T12:15:29+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍岩国基地 海兵隊員の男を逮捕 事後強盗か ノートパソコンを盗み店員にケガ（テレビ新広島） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2eFl4Z3Fteng1S1RDaVBQTG9jNDg1SXhZSTZJZHV3eTlvbDRSV2JKOVhvbmNoUnR6RjZleHVQeWxfUUJFcUpGRzZ6UXRlQ0tINUo4dEcxU3VZNGpWT010dEpHUDhBSWhwckFjcFA4R3AtNGM1OThwUk83LTJBZTQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-20T12:15:01+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "アメリカ兵の男を強盗傷害容疑で逮捕 風俗店でノートパソコン盗み店員にけがさせたか 米軍・岩国基地所属の海兵隊員 広島 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8wZGR1a2JRQkdvUzVFQ0JZT1J0UXgtWE5VWTY3c29CTGpsdHl0QTJqWFVPc21xX3pBa00tVTQ3LUlZYzRtaGZMSWFueEZjMmRiLUYtT3drQQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-20T12:05:45+09:00",
+     "cat": "military"
+    },
     {
      "title": "【山口】米軍海兵隊の男が広島市で強盗致傷で逮捕 自称・岩国市在住 - yab｜山口朝日放送",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IMF8wR1FMXzh5QllzdkRWb1NBbEppaWxtS1VaS1NCWFBBejJvRC1NNVBHWWFTaFJNTms3bDc4bjlJSVRBMllhMzBNU0t3OU9WY3VfLVZtdw?oc=5",
@@ -700,27 +721,6 @@
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZbXlvblRaTWx3aVQta2hqUk01bXM1SWpYTnZjbVpiNzB6YW1RTHFPeF9WNWQ2dENHSURZZ2xxYkNTOUk1M3kyTDlnY2NxanF3X25vT3hBRm9SZUtIQzNlatIBZkFVX3lxTE44ZWktSmJnTFNaZjU4bXdrM0U1dmNFOWlBalRPTTB1YmRrNnZuN2dWV3N6Z0l0Nk9xLUozOG1IQ3FIbnFtWUZjZ0ZibHRES0s3cUFXd1lGSElHQS11NVJlWTdGdjdqUQ?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-19T12:14:18+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍 中南米の麻薬組織攻撃 継続 - 千葉テレビ放送株式会社",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1odWxXcHlBMlhDZHpCYnR3WUluNnBZV1pWOVhDU2l2QWNvTERfTlFVTnZFbkVjVWZPNUdrSVgyUXZieEd3ekhmVGo2YWJidUZ4cGg0SWZ6cW1WZnoxT2ZF?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T11:57:29+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "ラインメタル、米海軍向けフリゲート艦建造に向けてフロリダ州に造船所を計画 - 航空万能論GF",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcjNIYUdaUkVkbldEamh0Q1FzY1J1SEd6VUxYSzJiYW1kd3B6aFc1aVhydUlHRlNiOVBMaEREUGVUT2hsUUEwaDZfSWRzclUwQjlONjNFUDZvdW5kYjZpY2ZVa3FrQ1B6bGRKekc3dmJuRjdTeXJJeEpXVEJST1pFYzFUOC0tVDNubktaWUtnZlVHUGVkemRYYzNnSTNMS21NLVk4WmNMTlV5Q1NkdkJwUXB3RnVIdWZFblJZ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T11:46:07+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍 中南米の麻薬組織攻撃 継続（ABEMA TIMES） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OanFId19xTDNkcG9EbDhMQm5WTkZpMXN3aWthWThTMm1tcmhPWDFhLWdsYTNTbVpxVXRFZldWakpra09nb2tvYzdKQkhvUVAxN3NFSXRieUMxbUhxa1JZb3dVcHVObVRIREpiWkQ1V25Eb3VEUUNSTGxkcHJSRzA?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-19T11:45:31+09:00",
      "cat": "military"
     }
    ]
