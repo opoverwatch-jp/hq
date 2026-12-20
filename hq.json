@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T21:10:03.276633+09:00",
+ "generated_at": "2026-12-20T21:40:02.601710+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -11,6 +11,13 @@
      "source": "BBC World",
      "dt": "2026-12-20T19:57:22+09:00",
      "cat": "incident"
+    },
+    {
+     "title": "M 4.7 - 60 km E of Madang, Papua New Guinea",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ep",
+     "source": "USGS",
+     "dt": "2026-12-20T19:40:22.785000+09:00",
+     "cat": "quake"
     },
     {
      "title": "M 4.7 - southern Mid-Atlantic Ridge",
@@ -207,20 +214,20 @@
      "source": "USGS",
      "dt": "2026-12-19T13:56:46.701000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "M 5.3 - 45 km SSE of Champerico, Guatemala",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78b",
-     "source": "USGS",
-     "dt": "2026-12-19T13:12:31.922000+09:00",
-     "cat": "quake"
     }
    ]
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-20T20:30:00+09:00",
+   "updated_at": "2026-12-20T20:48:52+09:00",
    "items": [
+    {
+     "title": "KAI、低コスト自爆ドローン「K-LUCAS」公開 量産前提で調達加速狙う - BigGo ファイナンス",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.jp/news/6c8c4233-9b85-4643-aec2-8d179c51b4bb&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0WjsxCWCDh1ip94NS1jM06",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-20T20:48:52+09:00",
+     "cat": "alert"
+    },
     {
      "title": "自衛隊の中で次々「女性初」 佐賀県知事選、挑んだ異色候補の17日 - 朝日新聞",
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42ZGVmSlB1YTdreDBGMEtpTm03RDU0TkxkODFIdm1kdVl2MFpLalNObTA1bFFFak9fN0RVOTd2TDlLNUJ2MkF6Q3k0Z2o3d1NURkVLdzZsRExzM1pmVjZwYWNmdWhPRWxNN0tleUdKbUtoRDV2Q1ZFX1l3?oc=5",
@@ -422,13 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HZG1oWXFkUXFnYl9ueE5aMlFjck5VeUt6Q2huaFZkXzBBX0R2VjRTWGpUb0JxdHltNEhaSUwtMG5XSmVyZDN1NElDaUFjOWNPS1dJOFc2cVFYeDZZN0NaWFRFRWQ3NWYwVHJ1NkRtdGZ5cWh6djV4cldjcDg1M28?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T12:04:06+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "衛生隊員が駐屯地で病院搬送を勧めるも自宅へ 25歳自衛官死亡（テレビ朝日系（ANN）） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zZnhacUNXNkVhRG9pOFNFaGZWRFhhUmVBYjNETE1BXzhiaDJPUDJxV3FLZGtxaVIyTEVwMU5OcHo4TFEtUGFLa0FrMnhXVjVrMDNZb1V0WnM1VXo3amEta0hIZ1ZKVzB4Y0xibUhmUnE3WVA4NmE1MG13LXZMVTg?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T12:03:13+09:00",
      "cat": "gov"
     }
    ]
@@ -633,6 +633,13 @@
      "cat": "military"
     },
     {
+     "title": "米兵が風俗店でパソコン盗み逃走、店員にけが 強盗致傷容疑で逮捕 広島県警（時事通信） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MSVlvUFgtSTdJa1Z4OTJTakFnVzRGRTFvRDhPUWdIOWJSMzM4ckhjU0Z4VHdSQ1U5akN4dkRHcDM1Rm5WM0tOOE9icXFwX3oybVFoRll0OVBsMENxM2NfOXJWY2QtMTdhS3NweG9seUs3RVUwR2Rmd0RRamlSRXc?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-20T10:51:41+09:00",
+     "cat": "military"
+    },
+    {
      "title": "強盗致傷容疑で米兵逮捕＝風俗店でＰＣ盗み逃走―広島県警 - 時事通信ニュース",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hYVBWUkR4QXY2YXVmdVNLLTB0TFREamJ5dWdzVWg2Y3JvYmlkREJXVzVIVGZfS2hRRjRiRG5QVkl4S0Y0MUJMNXp1RTg1bjgyZURjUA?oc=5",
      "source": "GN:米軍",
@@ -712,13 +719,6 @@
     {
      "title": "米軍駐留経費の負担増要求 トランプ氏、撤退警告も 米韓首脳会談 - 山陰中央新報デジタル",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMMUZDNWxkRXhGNVBjd05XSGhMSnV2Yl9jZUxkMnFYc2cxM0ZzRWJvMWpuUFo0YVViaDdVcnZjY1hfeGI5LVJRY2QySGpTMGpuT09BLTBlWW1WOUU?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-20T04:00:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "［「国防」の陰で］第4部 つくられる「最前線」（1）先島展開 日米前のめり 島の受け入れ能力超える懸念 地元「約束違う」反発も 拡大する共同演習 - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RUVJpN2VoZ212QmY4Q0ZoUzhXRElOQnh0VV93eE43cEU3WDlzUjN2eUVJaEpITlpZTXFQOGRyV01fSm4wcmxWY0ZxMVZXTEllSkprNEFEekhXZVNTcnc?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-20T04:00:00+09:00",
      "cat": "military"
@@ -928,8 +928,15 @@
   },
   "kokunai": {
    "label": "国内重大事件",
-   "updated_at": "2026-12-20T12:06:03+09:00",
+   "updated_at": "2026-12-20T12:07:30+09:00",
    "items": [
+    {
+     "title": "ベトナム料理店で「従業員が刺された」外国人とみられる男が逃走中…現場には凶器とみられる包丁 神戸・中央区 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PeGxXTk5PS3lyTjVQcFB3MmVQUURHMlp3d0FZMTU4eUF4aC0xRVlTX1E1WVBrb1VRZmRWMm1wSEJfV3dNTndmUmp3U0dYRjQxY3FCd0tQWTJ5dw?oc=5",
+     "source": "TBS NEWS DIG",
+     "dt": "2026-12-20T12:07:30+09:00",
+     "cat": "fleeing"
+    },
     {
      "title": "ベトナム料理店で「従業員が刺された」外国人とみられる男が逃走中…現場には凶器とみられる包丁 神戸・中央区 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JbkUxZmxkOW5HUktZQlE1SnBwMlkwUWJwUnplTm1lLTQtU1VnRVlxejRhcm1GRWRiMmlYMERua0JJcUNuRFFDZXMwNmNpeHNZNi1QQVY3bmVONGZLQktKR2MzTGdVU2ZqRTRRN3dublUxWUxuQTdzQlZ0MjNMams?oc=5",
