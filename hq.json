@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T04:40:02.516541+09:00",
+ "generated_at": "2026-12-21T05:10:02.831526+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -205,8 +205,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-21T00:16:02+09:00",
+   "updated_at": "2026-12-21T00:29:36+09:00",
    "items": [
+    {
+     "title": "陸上自衛隊の定員「１万人減」へ、充足率の落ち込み受け１０年程度で…「４方面隊・１４師団」に再編 (読売新聞オンライン) - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONEk4dVRGdk9hZGx4cE1TZkt0ZUVKamNzQ0hqWElBNHpKQldFY1R4TjNzSDRMNzJjQmNMOGEzOEJ6U1FodkZrdE9XVndlTWtDMWpFV1h0Ti1WY3NKdDNxbXRmRVJvOU1aczMtS3RrYll4TmFsM2FsclF4bEhjdXVIZlNpYjdfQllubG01YnJ3?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T00:29:36+09:00",
+     "cat": "gov"
+    },
     {
      "title": "「自衛隊特殊部隊「別班」の乃木と公安の野崎は核融合技術情報の取得に成...」VIVANT あつしさんの映画レビュー（感想・評価） - 映画.com",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qbjJZQ0FsV0NQRE41amlLYmJRSUV0SG0wS0d2WUFqa19UTE1QdUpuODdicjRaNlBjU1l4RVZPMS1FaU5kbnhwRm1fRVItVUU5RnhvSGwyMTFCZw?oc=5",
@@ -409,13 +416,6 @@
      "source": "GA:高速滑空弾/能力向上",
      "dt": "2026-12-20T16:42:02+09:00",
      "cat": "alert"
-    },
-    {
-     "title": "小川彩佳、自衛隊員死亡事件巡り小泉大臣以外なら踏み込めていたのかと質問 ヒゲの隊長が回答（日刊スポーツ） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKZTJQZkZrVmFIOGtQSGJYN3JOMFZzYk1qMHR5RG1Ta0U1ZWREQU91Zi1QRk1SNTNtQkIxcjY4cFh0M3M4d3BmazdjdnRWWVhGTXFmWDBUSm5tejE0cVY5enlwYmFJSnBIcEpER3ZBSUR5eThRZTZtT1JhclJhQXc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T16:29:52+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -654,6 +654,13 @@
      "cat": "military"
     },
     {
+     "title": "［「国防」の陰で］第4部 つくられる「最前線」（2）船浮浄水場に陸自隊員 西表西部の集落 私服で何度も 米軍 臨時拠点の計画 有事の水源確保 - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LTUFkdE10X3huZGM1YXJlandjaGdGQjJGeU90MDg4QlhWSHV2eGtGUWtMS1VfZXlZLW9hT05OaHoxZDdNY0RxenE4S2JBeXp0MlM0RklQdjZqeFQwaVE?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T04:00:00+09:00",
+     "cat": "military"
+    },
+    {
      "title": "Boeing (BA) Secures $255 Million U.S. Army Apache Helicopter Award as Defense Business Gains Momentum - TipRanks",
      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQN2t1TzBfMW5oQUpCYy1mQ213ZmlpXzZuYUk5LWw2TC1oS1U3WUl2MUg1Q2plZk1obldac1lUT00yMlR2OTBnbGVIU3hNbnB1WlNWNFdIWjBhenRTXzU4cUZGLTlqNmt1Z2gxcWswX0xDR1lmRTYtX3dQcWhTcHFxNHBWbTNfZzNOMjR0b3pHV25Xa2gyeEJ4ekpFcE5BTWhTbzF0QllHcWN4WE40elBZR0YtRzZpWFhPOXFKdHRIczZtYm9kMHc?oc=5",
      "source": "GN:DoD Contracts",
@@ -841,32 +848,25 @@
      "source": "GN:米軍",
      "dt": "2026-12-20T09:03:20+09:00",
      "cat": "military"
-    },
-    {
-     "title": "A warning from tomorrow",
-     "link": "https://www.defenseone.com/ideas/2026/12/hed-warning-tomorrow/417912/",
-     "source": "Defense One",
-     "dt": "2026-12-20T05:56:45+09:00",
-     "cat": "military"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-21T02:54:06+09:00",
+   "updated_at": "2026-12-21T05:00:00+09:00",
    "items": [
+    {
+     "title": "降灰予報（定時）",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261220200030_0_VFVO53_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-21T05:00:00+09:00",
+     "cat": "jma"
+    },
     {
      "title": "震源・震度に関する情報",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261220175406_0_VXSE53_010000.xml",
      "source": "気象庁",
      "dt": "2026-12-21T02:54:06+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261220170039_0_VFVO53_010000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-21T02:00:00+09:00",
      "cat": "jma"
     },
     {
