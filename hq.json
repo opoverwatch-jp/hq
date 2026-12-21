@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-22T02:00:03.462016+09:00",
+ "generated_at": "2026-12-22T02:10:02.812001+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-22T01:47:55+09:00",
+   "updated_at": "2026-12-22T01:50:03+09:00",
    "items": [
+    {
+     "title": "US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
+     "link": "https://www.defensenews.com/news/2026/12/21/us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker-says/",
+     "source": "Defense News",
+     "dt": "2026-12-22T01:50:03+09:00",
+     "cat": "defense"
+    },
     {
      "title": "Defense bill stalls in Senate, leaving it for Democratic-controlled Congress",
      "link": "https://www.defensenews.com/congress/budget/2026/12/21/defense-bill-stalls-in-senate-leaving-it-for-democratic-controlled-congress/",
@@ -163,6 +170,13 @@
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1T19ZY2dXM3JRRE5VcXR5ek5oZTNVR0F4ZGVYd29DWGxrLXpVQnhUV2tQeVhuQmRQSVdjWE5EQVFPbnlZWDdfcHF0ZlNDQUp0XzFFUlkxdklYQ1ctOVdJNmtiMlRjMVk?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T21:10:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸自OBの阿部亮容疑者と自衛隊が「3件取引」 荒井陸上幕僚長が臨時の記者会見 阿部容疑者経営の会社が“ヘルメットに装着する耐衝撃性カメラ”などを納品 “私的訓練”参加した自衛官が死亡（FNNプライムオンライン） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oY1pxcUFTYTZVNWFzZzlOYnZ4ZFh1anBvaUhpY216bzBhbzhyRnpKNDFaY21wcUxZUm1tSTA1VU5JdjN6bWNXY25WdTBJWmtuMWV0UWJjc1ZnRXR2S3MtU25GMnN3Y05OR1g4cnJYZEprX2FlWU8wM2ZGdXlWMmc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T20:36:24+09:00",
      "cat": "gov"
     },
     {
@@ -345,13 +359,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10QWp3S21fS2stSC1HYmRsNUJzYm1XTlhWR0d5SVg5bWtiRW9uaUoxVlJwVDZCaWxNUEVBenRUOHlrS0FtV29yekttY3I5azl1eDJwOUJtc05ZM0tYMXJqOFNxQzB3cWl3eU9sNUgzc0czQXJ2V0hkODlDQlZ0VUk?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T19:05:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "３等陸尉死亡の「私的訓練」、衛生科隊員が現場に呼ばれ目撃・終了後に血圧計測も…陸自が調査組織設置 - 読売新聞",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5PUjRMTmoza1lNaGJMZHF5X1NxcEZiLVBvUFE0ZFh0YW90TjV5WnRDZkhORzZBYjZSMG5TS0gtYld2dll2eHdkWlRrU0NFZDVOZnlHUXh2dFNNbERnbk1pZEE1NFR3UDJQUk1vZ3FrTjVoZw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T19:02:00+09:00",
      "cat": "gov"
     }
    ]
@@ -574,8 +581,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-22T00:07:25+09:00",
+   "updated_at": "2026-12-22T00:22:24+09:00",
    "items": [
+    {
+     "title": "Marcurius Wins $28M Award to Build Production USVs for USSOCOM - Naval News",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeTd6a3phXzQ3b0oxUVhTbUVHay1mR2xyMU9RcDhBbm9ibGd6YV85UnBLYzJKSUVqczA4aHBfa0VfMDBxWk1zQnNodXFyZUhxRHYtbjVhVGJIZ2l4T3pwN1loc3JlTG56dWQ1TjZxY0FXOV9iWi1Sb05NQjAtaHlsS0U0d2xCa05SVUNfcA?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-22T00:22:24+09:00",
+     "cat": "contracts"
+    },
     {
      "title": "グリーンランド総督はかつて、マドゥロ大統領のように米軍に逮捕されることを恐れていた。 - Vietnam.vn",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdzctVlNmZFZ0ZC1nWTA3cHNRSmVqUEw2TFR4VVFSS25vZjFwWHNnWWtyaE9fQWtySENldTJnSnNJZ0dUTC0wT0M5VTY0VVdDdWxLNTBoUkYyTV85Q0lpTlZtcTJTN1k3d2gxSDU0eE1keVh4bTdKTDVJZTBrM0kxZFo3Wko4Tjg3bm8zeXU0STF1NEhHZk93ZWhoR0cyQQ?oc=5",
@@ -778,25 +792,18 @@
      "source": "GN:米軍",
      "dt": "2026-12-21T14:51:02+09:00",
      "cat": "military"
-    },
-    {
-     "title": "PFAS汚染の米軍基地立ち入り調査 県議会が求める意見書可決 沖縄 - 琉球新報デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jNHRUWHo2TlYyZ0JyaVc5NG4td0lpV2lSX0I1OXAwYUZzVlBMU1FPSTZzTGoxR1NVNUMyaEZVLVJ3MFFablJidTBtaVZRcWNXRzUtbExhMUNzMUE?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T14:18:25+09:00",
-     "cat": "military"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-21T23:00:00+09:00",
+   "updated_at": "2026-12-22T02:00:00+09:00",
    "items": [
     {
      "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261221140030_0_VFVO53_010000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261221170039_0_VFVO53_010000.xml",
      "source": "気象庁",
-     "dt": "2026-12-21T23:00:00+09:00",
+     "dt": "2026-12-22T02:00:00+09:00",
      "cat": "jma"
     },
     {
