@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T00:10:03.946398+09:00",
+ "generated_at": "2026-12-22T00:40:03.620235+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -32,6 +32,13 @@
      "source": "Defense News",
      "dt": "2026-12-21T23:34:42+09:00",
      "cat": "defense"
+    },
+    {
+     "title": "M 4.5 - 20 km SE of Ōfunato, Japan",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lr",
+     "source": "USGS",
+     "dt": "2026-12-21T22:15:54.068000+09:00",
+     "cat": "quake"
     },
     {
      "title": "Pentagon embraces generative AI but results remain unclear, review says",
@@ -138,11 +145,25 @@
      "cat": "gov"
     },
     {
+     "title": "広島・呉市が<b>防衛</b>省に“複合<b>防衛</b>拠点” を早期整備要望 - ｄメニューニュース - NTTドコモ",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/article/htv/region/htv-2026122109663216&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw13mmB51fEc2ulZH022Wm5F",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-21T21:27:59+09:00",
+     "cat": "alert"
+    },
+    {
      "title": "逮捕の元自衛官側に100万円超支払いか 3尉、「訓練」口外理由に - 朝日新聞",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1T19ZY2dXM3JRRE5VcXR5ek5oZTNVR0F4ZGVYd29DWGxrLXpVQnhUV2tQeVhuQmRQSVdjWE5EQVFPbnlZWDdfcHF0ZlNDQUp0XzFFUlkxdklYQ1ctOVdJNmtiMlRjMVk?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T21:10:00+09:00",
      "cat": "gov"
+    },
+    {
+     "title": "裏切られた信頼と事故の教訓…相次ぐ公務員不祥事や重大事故に揺れた1年 青森の2026年 ...",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.ntv.co.jp/n/rab/category/society/ra02c473b86e0e4cde955b247dd0145894&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1L3cB6DiZt9iB7117rPKoD",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-21T20:35:09+09:00",
+     "cat": "alert"
     },
     {
      "title": "宮古に自衛隊新型装甲車配備／安保3文書改定で古謝知事「非核三原則は必要」 沖縄 - Yahoo!ニュース",
@@ -324,20 +345,6 @@
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBRTHM1WHd1a2RXRGNUSHl2aGl3ZXVHZlpHV3YyWEVIQ25jVUdwWW1OWmFwUkRPU3l4Q0ItcVdWWUtiM1otcTR5SS1mUkY5TU9PeHBnWWlCM1laUHBLX0dOdndERQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T18:46:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "宮古に自衛隊新型装甲車配備／安保３文書改定で古謝知事「非核三原則は必要」｜Quebee キュエビー - QAB 琉球朝日放送",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DRzBHQUI5Nk9hQ2ZqenlEa2NLZ3ltZnpSQ3FIYmQxbDFxRHFHYmY2alNRN2plbzlFMEZtY1NUWWIzbjdURXRrMGg3cHFxdHUtOVlxNGQweWFOdVk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T18:45:57+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "防衛省、管理職隊員の再就職状況を公表 令和8年7～9月分（12月18日） - J ディフェンス ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9tb242T2FhRWJJdmhodEMxQ05fazM0alNXOFJWVXhDdUZkS01GRVB3QVdvVmtpX1hDVmkxN2FzdVJSM2lObWtCMl9fN3llZDNsUVYwenAybGhyTGhi?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T18:45:01+09:00",
      "cat": "gov"
     }
    ]
@@ -560,8 +567,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-21T23:09:10+09:00",
+   "updated_at": "2026-12-22T00:07:25+09:00",
    "items": [
+    {
+     "title": "グリーンランド総督はかつて、マドゥロ大統領のように米軍に逮捕されることを恐れていた。 - Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdzctVlNmZFZ0ZC1nWTA3cHNRSmVqUEw2TFR4VVFSS25vZjFwWHNnWWtyaE9fQWtySENldTJnSnNJZ0dUTC0wT0M5VTY0VVdDdWxLNTBoUkYyTV85Q0lpTlZtcTJTN1k3d2gxSDU0eE1keVh4bTdKTDVJZTBrM0kxZFo3Wko4Tjg3bm8zeXU0STF1NEhHZk93ZWhoR0cyQQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-22T00:07:25+09:00",
+     "cat": "military"
+    },
     {
      "title": "米軍がキューバでの作戦を計画と報道―キューバ議長「侵略者には地獄」と警告 - 財経新聞",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtRFQ4T0N1RE1fcTRIOGNSdnpiZ1d2dU1nd21Db1VDRWFINDFhY1Q5LURlWkdyYnA4ZzIxQjRDTzBQa3prcFdLSG9yUlBFdzFjU0hhaVRnRUk3dmhQMEx3WExsb9IBaEFVX3lxTE5DdmFxbl9rZzl6enFscnpjYTh4dVYzMXdtdHoxNTVhWUlNNzFLeG9hSW5BMkg3cGp6cnRubXlOVFI3RlcyYUE0V2lDQVRKQ05yRjYzSkhCVTlyUGtMMXVVRnVCNFlqa25C?oc=5",
@@ -763,13 +777,6 @@
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jNHRUWHo2TlYyZ0JyaVc5NG4td0lpV2lSX0I1OXAwYUZzVlBMU1FPSTZzTGoxR1NVNUMyaEZVLVJ3MFFablJidTBtaVZRcWNXRzUtbExhMUNzMUE?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-21T14:18:25+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "韓国は、米軍撤退の可能性について米国と協議しているとの報道を否定した。 - Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRG5raXBPbENUUTBrRnROekFONVR0ZXN5Wkt3RUtNMkR0bFVLTzgtLXh1V2pTdE9TaWFyY0RONUo0NXdHMzFiaUZNclR0ZUpNNm5OY3k4VnJ1eHRldm14TFhPbnlWRWl0Qy0yQjJTSnVwNFJ6M2JUX3cwbC1aeG1XSFlwYnJtd1huOGpfVHVR?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T13:36:23+09:00",
      "cat": "military"
     }
    ]
