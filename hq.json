@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T10:10:03.203338+09:00",
+ "generated_at": "2026-12-21T10:40:03.542319+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -271,6 +271,13 @@
      "cat": "alert"
     },
     {
+     "title": "米軍の拠点化、条件の一つは「水」 自衛隊が島々の資源調査 港の寸法や体育館の広さも 日米共同作戦計画の内容 - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14SlM2dmZPVTUxR1hFamkyZjRYN0tMS2JYMzhBTlZJUnJGX0JsVUR4UzVkMk1GQ1lnRHoydTJqTTlsZ05PNl82aGdFV3JrY0UxVk9xTU9GTVJYZkUwcXc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T06:21:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "自衛官死亡「捜査協力は逃げ口上。自衛隊自身が検証すべき」北沢俊美･元防衛相インタビュー - 信濃毎日新聞デジタル",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xMzRXMWdLb1NNbHlZQm8talA2YlJjT0tMNUR4enh5ZEhQVk9rYUZzTGh1b1MyYzVfcGU5amNLVEhTYXFFV3JIUnlLV3lIUnBXYnR4blpzMS1VWXdRQ3ZYclk5RkVjTkZMSXBUTE9BZGk?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -422,13 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fWDlzRVRpVzktNFY4cFdHT0NhN0JUYTZoY3BIdlQ3TmtoV24xa3VSRlpySml4MXJZUklBcFRYaXdoSUY1MzRUdlJlejhYM0dTZ29Vb09TanNmUGdhQUMwb2cteFQ5TzA?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T22:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "死亡陸尉 主催OBに違約金支払う - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Makk4YTJZTHowQWJpbV9YWG4xenpFMGNwR3VYTFE4LTZid2hTYngyQmVsSV85eDVSeWVMY1FJcF9vTlg3WkJVdXVqX2VJUVZJ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T21:53:58+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,22 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-21T09:39:53+09:00",
+   "updated_at": "2026-12-21T10:05:00+09:00",
    "items": [
+    {
+     "title": "米海軍で働く妻のため、夫が朝5時から“日本のお弁当”を作ったら…… 「主夫の鑑」「とても上手で驚いています」（ねとらぼ） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qVDNXRlV3RHpkOGVRNmFYRWlzYjRublhQMFp3OU1zM194T1lwTUp5amRhSklPZWZqeXY0bWNRMmdPVWZ2OWdGSjhqazA4T0tMTXBXd1RvWVc5ZFJfME1uT1drVGZ6RmVmdHd6X0M0T2Z2MzA0M0RnQ1BmeGRMQ0E?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T10:05:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍岩国基地の海兵隊員を強盗致傷容疑で逮捕…風俗店でノートパソコン盗み、追いかける店員を蹴った疑い - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LbmlpelcwOE9uZnhDSUVua3hHYy14T2NMenJvLW1kNS1RZEg4VmQ1akQydV9ORFJlVldWM3lFblMyN2NwWWlna19ETWxrdUw3ZFdheTlRd1QxSzI0eTAzM1A1QmtUanMwOUhBeU82UTlWclZSdUFLWlZ2NDRBdnc?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T10:02:38+09:00",
+     "cat": "military"
+    },
     {
      "title": "トランプ大統領は、韓国からの米軍撤退をちらつかせている。 - Vietnam.vn",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOXJOT1JBSVByOHVPNkxNYjRPeFNQSmg3T1BIbGo4THFsQjRzSy1Za1BFbGlJQ0Jib0o0aUhwTU5ad0dKbERaaXB5TkN0Y0llWXhpYkVQM0NrZ0dOZzJEZm54cXpUSy02N25jVVJpRWZtbm9NVTdnTElaSnVSQU5ncQ?oc=5",
@@ -848,20 +862,6 @@
      "source": "GN:米軍",
      "dt": "2026-12-20T11:10:32+09:00",
      "cat": "military"
-    },
-    {
-     "title": "【山口】米軍海兵隊の男が広島市で強盗致傷で逮捕 自称・岩国市在住 - ｄメニューニュース",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1mSXJMemxzc0k5NXlIaXZjVXJCMEhOOWhBRWZNemtaRlpwVzJxSGNxbWdvUTZiX21WeVNsbzRrdHp0M3lyUE9JaUtYZ3BiZENqdWRHd0gzMmg2SkZfaHNNY0dVMHMxTURIc3Z4MTZUb2FnSlUzX2IycWJIYVLSAYIBQVVfeXFMTlg1WnkzYm5rQ1BQQ0dpZmw0YzloMjQ0ZzJkdmhiUlo1Ykhzb1llUjFFVWhQYm1FRkJreHUxVl9nV3ZtYlhHaXJWNTVqTkpQQTFhbkdudnh0bFdENW40QlZxdzNsOTgtanhLeUQ5UFJCb0t6RXB0QnZ4NnlJak9pelNMdw?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-20T11:06:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米兵が風俗店でパソコン盗み逃走、店員にけが 強盗致傷容疑で逮捕 広島県警（時事通信） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MSVlvUFgtSTdJa1Z4OTJTakFnVzRGRTFvRDhPUWdIOWJSMzM4ckhjU0Z4VHdSQ1U5akN4dkRHcDM1Rm5WM0tOOE9icXFwX3oybVFoRll0OVBsMENxM2NfOXJWY2QtMTdhS3NweG9seUs3RVUwR2Rmd0RRamlSRXc?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-20T10:51:41+09:00",
-     "cat": "military"
     }
    ]
   },
@@ -1030,6 +1030,13 @@
    "items": [
     {
      "title": "包丁突き刺し逃走のベトナム人技能実習生（２４）を殺人未遂で逮捕 神戸三宮駅近くのベトナム料理店で 「身を守るために包丁を振り回した」と容疑を否認（関西テレビ） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SaVI1Mmt4TWp5cGhwUkNNc2V6bXNtZEN0cnc3TWVpck5zMll6NUU4aVVpWXVMVkhteGRHNE5ZZW1mWnRNdDM0UVFpN3gtNTkzQ0d3TktfdW1IQXpoeW8yTS1sVWlJeE5SbVJ0SUk4Z1plSlZOejlVNHUwaGRPZEU?oc=5",
+     "source": "Yahoo!ニュース",
+     "dt": "2026-12-20T21:47:01+09:00",
+     "cat": "station"
+    },
+    {
+     "title": "包丁突き刺し逃走のベトナム人技能実習生（24）を殺人未遂で逮捕 神戸三宮駅近くのベトナム料理店で 「身を守るために包丁を振り回した」と容疑を否認（関西テレビ） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SaVI1Mmt4TWp5cGhwUkNNc2V6bXNtZEN0cnc3TWVpck5zMll6NUU4aVVpWXVMVkhteGRHNE5ZZW1mWnRNdDM0UVFpN3gtNTkzQ0d3TktfdW1IQXpoeW8yTS1sVWlJeE5SbVJ0SUk4Z1plSlZOejlVNHUwaGRPZEU?oc=5",
      "source": "Yahoo!ニュース",
      "dt": "2026-12-20T21:47:01+09:00",
