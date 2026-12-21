@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T20:30:04.269441+09:00",
+ "generated_at": "2026-12-21T20:40:03.107209+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,13 +219,27 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-21T19:54:02+09:00",
+   "updated_at": "2026-12-21T20:04:01+09:00",
    "items": [
+    {
+     "title": "陸上自衛隊 德永勝彦西部方面新総監の着任式｢任務を確実に遂行できる強い西部方面隊に｣（ＫＫＴ熊本県民テレビ） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBaW1rZzUtWDJVcHU3UGhCNGxuTDVLTnlKU3JtLUJUNk1WZHRxWmFSclBGZF81OEFKVUNJRFpiZEtyakNPckhycHNfWXpRb1FJaTVqeE01QnplMnZZaTM4dFZQQ3BURGlfXzRVX2p0Y0JRTVViQzVBSGFDaVVNYjQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T20:04:01+09:00",
+     "cat": "gov"
+    },
     {
      "title": "陸自OBの阿部亮容疑者と自衛隊が「3件取引」 荒井陸上幕僚長が明らかに “ヘルメットに装着する耐衝撃性カメラ”などを阿部容疑者経営の会社が納品 “私的訓練”参加した自衛官が死亡（NBS長野放送） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfUUo5TUVRV0dtTWtRSWowZ1dXTFprSGZ2a3pZUjBzQ1pBZ1Y0dk8wTjRhcHdheHdaLW1EUS1hYl9wMnJWbkVRbHJxQ0xHeURJNGs3LTdYTmNpWkxTUXBrcnVraENwdnpEN09QUXBxWHQxZHVmZ0luV3lZMWdJWFU?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T19:54:02+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸自OBの阿部亮容疑者と自衛隊が「3件取引」 荒井陸上幕僚長が明らかに “ヘルメットに装着する耐衝撃性カメラ”などを阿部容疑者経営の会社が納品 “私的訓練”参加した自衛官が死亡 - FNNプライムオンライン",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BNFMzQ290MG5EUnhaNHA2Q1RyNk9HdHA2UF96QWh3Y3JEdUswd2N5TS12MkUwQkRUZmVyaEZMTlJaRS1BamxFMHQ5dDcxQQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T19:52:00+09:00",
      "cat": "gov"
     },
     {
@@ -248,6 +262,13 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T19:24:02+09:00",
      "cat": "gov"
+    },
+    {
+     "title": "広島・呉市が<b>防衛</b>省に“複合<b>防衛</b>拠点” を早期整備要望 - ライブドアニュース",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.livedoor.com/article/detail/33117590/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2oqx8g-VoPECbtZMsK3dWG",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-21T19:20:18+09:00",
+     "cat": "alert"
     },
     {
      "title": "空自、米主催の宇宙状況把握多国間演習「アポロ・センチネル2026」に参加（12月1日～3日） - J ディフェンス ニュース",
@@ -341,6 +362,20 @@
      "cat": "gov"
     },
     {
+     "title": "【速報】防衛省人事教育局は防衛相への３回目の報告を、「現在、警察捜査中」として関係者限定の扱いで行っていた - 時事ドットコム",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5UW5lYmVya013V1JiTHdCVVFCRldsUktNYlA1OGxGbWJ0WkNnZi04T2taNE9SVkUtaWdXVjVwbGFtY3Nqa0NzMDRiVG5iYVVwVWQ4WGxteFlWVHdDQ0ZNMm9SNUFWdw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T18:33:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "文民統制がなくなったら自衛隊は存続できない──いま読み返す「10年前の指摘」｜じんぶん堂 - 好書好日",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yelRjeWIzaVpuNXlLcjZ2SmUydWFNTzZzWGtvdjZWYXRncEFtSkd0OXM4c0swUWw4ZXptMG9jcV83andBSzN0Q1pURWtlSkV0ZzJiQzdRaG5BQQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T18:31:55+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "「隊員の命・安全を守ること最優先に」陸上自衛隊西部方面総監が着任（熊本ニュース KAB ONLINE） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51aWZfRkppZmxXb0EyWXIwOEdpR3h5aEFhUnpjZVJfdG9mTmswbkVvaDFJdUpiZVNUMy1ocURZemVfbUNveVB3T0hUMUhZZVpHNUFGdmFKalN3UFdnb2xFVlEwNWxtanBQSURjZm1JLWtrZUJ5NlJfUndOU2Fwa1U?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -394,41 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aemZtMGZQd1RSbXpxd3VRbmZHbjZPdTFJcGNQNEhsMUZsOHY4NDZUZWUtZnF4cXUtMGhoTWwweFNJRGhnMGxWbUZKTjZaV3Iwd0hQVTdoNkVJZ0wzQlVyekw0VDN6anZVeFhnLVo5emEyY0VJVWc?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T17:28:14+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「全身に無数のあざ」防衛省内で小泉大臣の秘書官などに報告メール（テレビ朝日系（ANN）） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ONHVJZnYwdG12bUVheWdoSzhZNlZ4OXdTT05Vbnl0dzVQT2VMMWc2bGpqd2JkdEVJXzVjOFc5TWkyY2ZOMURRRmlkWEZTMXBheC1BajliLUhpa1lUNXNBRFc1S2JURGtOS0ZNVFBHaVliRThoR0tVT0Y1Z1A4dWc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T17:23:18+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「全身に無数のあざ」防衛省内で小泉大臣の秘書官などに報告メール - テレ朝NEWS",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHSmtiUTVsRXF2Q0Q4UE5SemgtWElLV19JQ3g4RGRmV18xakxjWUxWa2tpcnFxYzRwRWFFR0dZeS04RVRnQWgzNUxDZGUtd1JoYWJtWVNyQTFtREZEM29BWjFmaWFkZzVLVzlqbW1TQWI3VUk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T17:23:18+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「全身に無数のあざ」防衛省内で小泉大臣の秘書官などに報告メール - HOME広島ホームテレビ",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MUXRxMG5mc2RMZUdwdGQzc3Q0NnFXXzZTcld4Qm10ZUdCbmJVZDV3Z29yNjBWaWQtd1N1Qk01ZncyY1hMTVNkdlFwOW5Obmxyajd0RW9fVlljRnVvemN6djFhREQ1ZWo4?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T17:23:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「全身に無数のあざ」 小泉防衛相への報告メール、一部判明 - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2b3FDZFFieEtXdVFOUDRfa0tPUVNvdTZpZUJFcUtIY2dYdUlsTVlwVzFueVhva2N6UFJQbVgzV1pLUDBCMHdQdFUwZXozSlp0UDR2bjJvWmhmaDVxTUgxM3A4bE5XRkE?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T17:22:44+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「全身に無数のあざ」 防衛省内で小泉大臣の秘書官などに報告メール（テレビ朝日系（ANN）） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WV1RHT240azdzSjFSQk5sNjN5YmdnMEw3dVFCZ3hFdzhGRks1aFcyNng0Z0E1OGVBOEVia255czI2dEdOME5uaUlleWF0MXZ5ZFhtY2FOR0FUNk56ejUwN21QREdnanFzMnBDaGJiR0lhZGNlNC01engxeGpoLVk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T17:21:35+09:00",
      "cat": "gov"
     }
    ]
