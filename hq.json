@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T03:40:03.094727+09:00",
+ "generated_at": "2026-12-22T04:10:03.144417+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -11,6 +11,13 @@
      "source": "Defense News",
      "dt": "2026-12-22T03:02:39+09:00",
      "cat": "defense"
+    },
+    {
+     "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+     "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-22T02:56:57+09:00",
+     "cat": "cyber"
     },
     {
      "title": "US troops on frontline with China step up training to repair runways under fire",
@@ -236,6 +243,13 @@
      "cat": "gov"
     },
     {
+     "title": "陸自OBの阿部亮容疑者と自衛隊が「3件取引」 荒井陸上幕僚長が臨時の記者会見 阿部容疑者経営の会社が“ヘルメットに装着する耐衝撃性カメラ”などを納品 “私的訓練”参加した自衛官が死亡 (FNNプライムオンライン) - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZENScEFmZnpza3VVSVFVcUtVOUI2YlI2aFVaX0dKNzJvUUR4Yzh6NjY4ODAyZ0U0cUVuc1dLMHpfZGFyRVNpWGJfdUhrSU04QzVSUmlRZUl6SzlvZ3Y0Z2F5dTA5dGNzbEItWkNPbmtoNk1wdmtQclNzTVdMdld0UGpsdFA0VnA4VzdJak93?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T20:36:24+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "裏切られた信頼と事故の教訓…相次ぐ公務員不祥事や重大事故に揺れた1年 青森の2026年 ...",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.ntv.co.jp/n/rab/category/society/ra02c473b86e0e4cde955b247dd0145894&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1L3cB6DiZt9iB7117rPKoD",
      "source": "GA:式/装備/防衛",
@@ -380,13 +394,6 @@
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10d1MyOVVsbXdWbU1QRWI4NFNXME0zdTRpRldyc3BBc19rTXd1VldmU042WkRlTVZmc3Z3bDB2amNBRXptb0ZEVW5YcmY1S3QxQzhDUnc4RDFCNjcz?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T19:20:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【全容】小泉防衛大臣に報告された3回のメール「無数のアザ」「現在、警察捜査中」などの記載 「私的訓練」で陸上自衛官が死亡事件（FNNプライムオンライン（フジテレビ系）） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PeTNGeTBXNXc4VFYyMlVVNXFtWXo0eDBuVFZmbW1raFZtc1JiY3E0MWl6Vng3U0FIdkxqU205blRPUi1iaHozajN6MWtwb1FsSGowTF95b293dWJaR1BPajRFSnZZeWd5ZHZkdm85dUI4YU5TUm1QbHFfNW5NZ0U?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T19:17:20+09:00",
      "cat": "gov"
     }
    ]
@@ -626,6 +633,13 @@
      "cat": "contracts"
     },
     {
+     "title": "US Army awards Boeing $255m Apache helicopter modification - Army Technology",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5VUxEd0Z4RFZNVF9oc04wWmh1S0YwQ1g4MHZ3MFg1VU9UUm5rRWRIRFR3czdhNEpyRHlqSjh4VUJBY3JEU2NkdXd2Yi1YNnZxVFA0S1RwUlg2N3FTUDJzTzdoRGd0WV9TdHEtZXl3bXEtbGRRWU5GU0lyRG0?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-22T00:32:42+09:00",
+     "cat": "contracts"
+    },
+    {
      "title": "Marcurius Wins $28M Award to Build Production USVs for USSOCOM - Naval News",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeTd6a3phXzQ3b0oxUVhTbUVHay1mR2xyMU9RcDhBbm9ibGd6YV85UnBLYzJKSUVqczA4aHBfa0VfMDBxWk1zQnNodXFyZUhxRHYtbjVhVGJIZ2l4T3pwN1loc3JlTG56dWQ1TjZxY0FXOV9iWi1Sb05NQjAtaHlsS0U0d2xCa05SVUNfcA?oc=5",
      "source": "GN:DoD Contracts",
@@ -813,25 +827,18 @@
      "source": "GN:米軍",
      "dt": "2026-12-21T15:58:17+09:00",
      "cat": "military"
-    },
-    {
-     "title": "【写真】合意守られず「信頼崩壊」 米軍訓練強行で沖縄県議会 - 南日本新聞",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hSkVkZlZXT0VPQkdpbXJlNk5GLWVXdWNZQWl5VUNHMVF3WkxZRk9sSUNWWWdTN0JhZ3ZyZU1rVHczRFdkQUFyNHRsOUdMU2cyOWlRbjlKUzhNWHREd1VGdnJGdlhnTGlD?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T15:50:31+09:00",
-     "cat": "military"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-22T03:07:20+09:00",
+   "updated_at": "2026-12-22T04:01:35+09:00",
    "items": [
     {
      "title": "震源・震度に関する情報",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261221180720_0_VXSE53_010000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261221190135_0_VXSE53_010000.xml",
      "source": "気象庁",
-     "dt": "2026-12-22T03:07:20+09:00",
+     "dt": "2026-12-22T04:01:35+09:00",
      "cat": "jma"
     },
     {
