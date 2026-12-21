@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T07:30:03.414126+09:00",
+ "generated_at": "2026-12-22T07:40:02.913261+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,22 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-22T06:37:32+09:00",
+   "updated_at": "2026-12-22T07:18:45+09:00",
    "items": [
+    {
+     "title": "自衛隊の訓練は本当に厳しい？レンジャー密着と戦国自衛隊をU-NEXTで見る - BANGER!!!（バンガー!!!）映画評論・情報サイト",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBZWklyTkJEaHUwakhFY1FVay00Wko0Y1o3N1BJZ2hERHY5MFBTUzl1SmIzQVRXYjlrdGpEVlFZN3F1NlNYaTVDY0NB?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T07:18:45+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "ＮＡＴＯ加盟国、ルーマニアに対ドローン<b>装備</b> 黒海の商船攻撃受け＝政府筋 - Infoseek",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.infoseek.co.jp/article/21reutersJAPAN_KBN3XQ298/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw23-yLwglj7t6eUt93AQnFo",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-22T06:56:42+09:00",
+     "cat": "alert"
+    },
     {
      "title": "小泉防衛相へのメールで「全身アザ」「捜査実施」「逮捕も」詳細報告 自衛官死亡巡り22日質疑へ（日刊スポーツ） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tYm5ydXJQZ0tKdXR6ekhzczM4d3I0MExoOHphUGlpUEhEdlFZcFJ4NUVNU1VpaEE4b1Vxa1RYVE84aG80Y3k2LUU4VXB2UzV2RVRyNFhScU1MeUhReUl1UVNGcWV3VVM2NTJBR1pnRmpCWWNxZTFOWk1jRHpkNVk?oc=5",
@@ -248,6 +262,13 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T05:28:21+09:00",
      "cat": "gov"
+    },
+    {
+     "title": "<b>防衛装備</b>品75%国産化 35年度 <b>防衛</b>省が産業基盤戦略 - 日刊工業新聞",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.nikkan.co.jp/articles/view/800322&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0g9Q_nNp0HQynyUo1ZVNhn",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-22T05:02:36+09:00",
+     "cat": "alert"
     },
     {
      "title": "陸上自衛隊 德永勝彦西部方面新総監の着任式｢任務を確実に遂行できる強い西部方面隊に｣ - TVer",
@@ -408,27 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfUUo5TUVRV0dtTWtRSWowZ1dXTFprSGZ2a3pZUjBzQ1pBZ1Y0dk8wTjRhcHdheHdaLW1EUS1hYl9wMnJWbkVRbHJxQ0xHeURJNGs3LTdYTmNpWkxTUXBrcnVraENwdnpEN09QUXBxWHQxZHVmZ0luV3lZMWdJWFU?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T19:54:02+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自OBの阿部亮容疑者と自衛隊が「3件取引」 荒井陸上幕僚長が明らかに “ヘルメットに装着する耐衝撃性カメラ”などを阿部容疑者経営の会社が納品 “私的訓練”参加した自衛官が死亡 - FNNプライムオンライン",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BNFMzQ290MG5EUnhaNHA2Q1RyNk9HdHA2UF96QWh3Y3JEdUswd2N5TS12MkUwQkRUZmVyaEZMTlJaRS1BamxFMHQ5dDcxQQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T19:52:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "グアム<b>防衛</b>システムの統合防空戦闘管理、ロッキード マーティンが<b>試作</b>開発契約（12月18日）",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://j-defense.ikaros.jp/docs/mod/006521.html&ct=ga&cd=CAIyHjljMjc2OGQxODcyOGQ4ZWE6Y28uanA6amE6SlA6Ug&usg=AOvVaw2kUVKLBKabPXurFisL7but",
-     "source": "GA:防衛装備庁/試作",
-     "dt": "2026-12-21T19:47:05+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "防衛省から小泉防衛相側への“メール報告文面”明らかに - NHKニュース",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MdnJsbmZmZldiRzF0TXhCbkIxNjdkQ2c2Uk1pUlpuY1FLR2hwZkdWSFByRGUxckRtTDVNOUM0Umhlc0VRZURwUG9kTWtheEpqMTBCNW9hREphd1hLWWlr?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T19:35:23+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-22T06:57:25+09:00",
+   "updated_at": "2026-12-22T07:13:21+09:00",
    "items": [
+    {
+     "title": "米軍がイラク南部で空爆か イラン人ら死亡 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1iM1dfYVNNaWY5OE41S1pMUnhiQW1WdDctckxtMGVka3lUYTFkQnJDOTJneWZ4YnRJbEVkQ1VNVmZIWXpxM1FjUGtVaXlweDdwYlJXQXMxbw?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-22T07:13:21+09:00",
+     "cat": "military"
+    },
     {
      "title": "トランプ氏の「米軍撤収」発言よりも困惑させられる米議会の沈黙（中央日報日本語版） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0RXpzTmR3cDFpLXcwYktJMExjQ1BNTll1NmVqODJTYkkyMHlNRUxiaWphc2tkT3pEOTNtOGJtdGdxM040T0RTbkdyU2RZYWZXUDNvb0loRl80OENTLUZad3dncTU3dTZzSnVLMG0xZjhiblg0NS1iYjliNFNjRkU?oc=5",
@@ -855,13 +862,6 @@
      "source": "GN:米軍",
      "dt": "2026-12-21T18:04:00+09:00",
      "cat": "military"
-    },
-    {
-     "title": "米軍岩国基地へ綱紀保持と再発防止を要請 海兵隊員の強盗致傷事件受け関係自治体 - 47NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxRXk5c1RGTi0yWm5xcUs0LWdfUFJIMXFtQThrLWFfLWRoYi1DVUdFS2NTNGZOZV84VXR5ckJic0pOMjRoOEVOVl93OA?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T18:04:00+09:00",
-     "cat": "military"
     }
    ]
   },
@@ -932,6 +932,13 @@
      "cat": "taiwan"
     },
     {
+     "title": "北朝鮮弾道ミサイル2発発射いずれも日本のEEZ外に落下か被害確認されず防衛省 - 朝日放送テレビ",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XOWZGMkpxUGo5dUhnRjhGM2tsLTFxNC13ZG1fcWhiUVdGYllxU2lpTDdBaHNsTG13U1ZrTmFUa21YV3NRRWpwYndkZTBfb1I4cUJBUWZVT2xPb1Y5RTN0R19OOWRWWkE?oc=5",
+     "source": "朝日放送テレビ",
+     "dt": "2026-12-09T17:00:00+09:00",
+     "cat": "nk"
+    },
+    {
      "title": "北朝鮮“ミサイル”発射 高市首相「情報収集・分析に全力」など指示（2026年12月9日掲載）｜日テレNEWS NNN - 日テレNEWS NNN",
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwcGpQNUZ1dGVXd0x0cXFJaVl0dlh3Y0NTMDl0RnNnc1V4WGJrZ2cxUERWMGRZNGdkbjlCc2ViTXVlaHRfR0R1V0xSZE9DWVFDYkx1cE0tVlJVSlhvNkQ2cmo0RmRVUk1Id1BRcHFhUkpHWHFoQVlWWmZVZTJrQQ?oc=5",
      "source": "日テレNEWS NNN",
@@ -977,8 +984,15 @@
   },
   "kokunai": {
    "label": "国内重大事件",
-   "updated_at": "2026-12-21T19:00:01+09:00",
+   "updated_at": "2026-12-21T19:13:21+09:00",
    "items": [
+    {
+     "title": "「男性を殺しに来た」 10代少女を殺人未遂容疑で逮捕 名鉄鳴海駅の刃物切り付け事件 名古屋 - ライブドアニュース",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41MGlsNWc1OXd2SXl1d3ZUUk54VnBpVFFHQ3B2VDF0Q1ZyOHl5ZzlRZkdqRWZGSFc3VHozVUZzenlkOW92Z0MwNnZWX2ZaMmZ6TFhpM0JKZXU5LVVGbnBr?oc=5",
+     "source": "ライブドアニュース",
+     "dt": "2026-12-21T19:13:21+09:00",
+     "cat": "station"
+    },
     {
      "title": "「包丁で頭を…」名鉄鳴海駅で男性を切り付けか 女を殺人未遂の疑いで現行犯逮捕 名古屋・緑区 - 日テレNEWS NNN",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fbmd0ZENUSnZINERZYnplUS1ZeWozLW9JdlFnOGxaY1dVT0I4V1hLTkRfWlVfOEFoc1p3OW9TdEN1NThOTjdma3JXSnpmMW9ZTng3MVZLQ0FHUnQ0TVJ2Mk1obVhEMmpCd1d2OEdFTk1GWUtFNWNFU0VVdmFzWkk?oc=5",
@@ -998,6 +1012,13 @@
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RcjE1cHZhZnRKNmhmeFF0ZTN0clZEMFNnUC1KLVpIZVRsaXlYcmpHczFITW9HbFowcHpkTzlQMnAwcUc1Um0tMlJhZVFncVQtU2fSAWRBVV95cUxPUmpfUi15bWdzQjdncUExYWduSXBkeHh1RVZwc2lEREE2MmtaOHpRQjRXLXVaclZ1SERMM2NPbFZUNGNYMFJydGVzdHZtdUlBQURGcUhtdDlHREpWZGNpUVFTcVA3?oc=5",
      "source": "名古屋テレビ【メ～テレ】",
      "dt": "2026-12-21T18:56:00+09:00",
+     "cat": "station"
+    },
+    {
+     "title": "駅構内で10代半ばとみられる少女が20代男性の頭を切りつけ 現場から包丁1本を押収 名古屋市の名鉄鳴海駅 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IWlRnTDIxZmRONzk0Xzl5TGIxNm1mUUJqenhmVzViZnZtdkJQY01iSVhlTTRweHhhZTRvM0RFaDdjSFI1c2ozT1JBcUhjRE5WTk9zNGFNM3F5Q010ZjlWME0wQzluN3FNM2Z0SUc0MnlvVlVrc3c0Z1VUaUFFYVU?oc=5",
+     "source": "Yahoo!ニュース",
+     "dt": "2026-12-21T18:54:23+09:00",
      "cat": "station"
     },
     {
@@ -1174,20 +1195,6 @@
      "source": "梅田経済新聞",
      "dt": "2026-11-13T17:00:00+09:00",
      "cat": "arson"
-    },
-    {
-     "title": "愛知・立てこもり事件 元暴力団員が人質を取って立…：人質・籠城事件 写真特集：時事ドットコム - 時事ドットコム",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lcjhSUGtXWDFVYVZzMW9HTVpBaXZjWGRQS19HZVpMT1ROSXQ1bGJhSGs3T1JGOVRqSTZMbXppaXBwZkszaGowZFY2cm10QVpSMTM5aGNva1VjUnJvdHM1eEpyUklua2NTdmdVVzBB?oc=5",
-     "source": "時事ドットコム",
-     "dt": "2026-11-11T07:49:36+09:00",
-     "cat": "barricade"
-    },
-    {
-     "title": "佐賀大学に爆破予告 学生や職員が避難 不審物見つからず午後2時に避難を解除 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92bTZFQTRXRTFxeGdBUS1kLWFrZGlKQzVGV2hsMEMxR2lKVFRCdk1pR0hUTTdWQ251LTlJYl9hbV9IWEN6a2pNbWwxelp3RDRwbzhlUGJjSXYxMjM5VzFfRDZuekRELU0?oc=5",
-     "source": "TBS NEWS DIG",
-     "dt": "2026-10-26T16:00:00+09:00",
-     "cat": "suspicious"
     }
    ]
   }
