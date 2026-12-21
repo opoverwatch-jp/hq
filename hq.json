@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T06:50:03.651710+09:00",
+ "generated_at": "2026-12-22T07:00:05.992862+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -1148,6 +1148,13 @@
      "cat": "suspicious"
     },
     {
+     "title": "JR京都駅近くのイオンモールで不審物騒ぎ 爆発物処理班が出動 - Infoseek",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KcXB5SXJCZnFrUjRWeDc5M1hWdDhmNzdwNi1CX3hQNjBxb3BCWjBHck9ybmVGeU5fQVVxdlBSTVNwWnZjSEViemc2WVBtNDBrNkdjSEwtTEg2Sk1UeVBRVTVjSWxwYU1r0gFuQVVfeXFMTnFaR3FWQzNpZ2FFMjRQZklsYTVFc3ItRllYTW5KTG9DTGR0OVlSajA1dmlfdVVwQkw3bVM1VWV6WnQzSkpjR1ZfSmVWYV95ZER0NHFCbGVJLXViRko4VTF3a3FCQm5TXzdMZGpiWXc?oc=5",
+     "source": "Infoseek",
+     "dt": "2026-12-13T19:30:00+09:00",
+     "cat": "suspicious"
+    },
+    {
      "title": "生きやすい社会、時間必要 北新地放火事件の遺族訴え - 47NEWS",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBqRi1EVC1tekh5YU44TnZwX1BVUFJfNThfVnlSRHNSemREb29GT1J1TnlIcTA3V1Y2Q1RWYW95cTB5OTJVbXZMWlgxcw?oc=5",
      "source": "47NEWS",
@@ -1181,13 +1188,6 @@
      "source": "TBS NEWS DIG",
      "dt": "2026-10-26T16:00:00+09:00",
      "cat": "suspicious"
-    },
-    {
-     "title": "北谷町ホテル火災 米国籍の男を放火と殺人未遂容疑で逮捕 沖縄県警 - 琉球新報デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YWTM4d21Uc2hxRHd3d0R0d3pGV3dTMFh5M2J4aVFqWGtQczZmQnF0blJ5TUprUlhLYm5xZDFZSzFNSC1RQnZsOHJmSGxucE5EWlBHZGFrZVFwalE?oc=5",
-     "source": "琉球新報デジタル",
-     "dt": "2026-09-01T16:00:00+09:00",
-     "cat": "arson"
     }
    ]
   }
