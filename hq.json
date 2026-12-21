@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T21:20:03.121812+09:00",
+ "generated_at": "2026-12-21T21:40:02.976182+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-21T20:32:13+09:00",
+   "updated_at": "2026-12-21T21:10:00+09:00",
    "items": [
+    {
+     "title": "逮捕の元自衛官側に100万円超支払いか 3尉、「訓練」口外理由に - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1T19ZY2dXM3JRRE5VcXR5ek5oZTNVR0F4ZGVYd29DWGxrLXpVQnhUV2tQeVhuQmRQSVdjWE5EQVFPbnlZWDdfcHF0ZlNDQUp0XzFFUlkxdklYQ1ctOVdJNmtiMlRjMVk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T21:10:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "宮古に自衛隊新型装甲車配備／安保3文書改定で古謝知事「非核三原則は必要」 沖縄 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HVWJfUVNkYmxaZTJSSlI5QWo1NEM5dzgxcml0UkFsNzY4clJIWHI5S0tRNG5MdWFaTkdvTlV6V2ZET1hqa2xFMm1qS1RRTzd2clViYndTaWpwTjdIYU5wV2JFOW5OTWhfQ3diYm1hZWpMLXBpUDd1b05KT3FudE0?oc=5",
@@ -306,6 +313,13 @@
      "cat": "gov"
     },
     {
+     "title": "【小泉大臣への報告メール(1)全文】『「体調不良のため、休ませてもらいたい」旨を部隊に報告し、休暇を取得していた』隊員が死亡した翌日9/25に報告メール（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wWUNDNlBnY3ZOU1dJRnB4dXZ1R0tMLXM2dHQySnJXQVg0ZU16c3dQT19VWTZMSjliMHZWczAtWGtTSW1TLWp5dzFqNlBxWW1vRXBPVGhhYk83WFlOSnF2YnMxc2ZwemRlcE02OWZyMzNJZnpORW1pX3E0YkRVcVk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T19:30:32+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "陸自OB阿部亮容疑者は「教える技術なかった」 “私的訓練”参加した自衛官が死亡 容疑者を知る元自衛隊員「知識、経験もない」「自衛隊に装備品を売る会社の人」 新井容疑者は「情熱があり真面目なあいつが…」（NBS長野放送） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IYVNoM3RZUlJDdjhuSWpIcW0tRkZXczhIbTBBa3NMREtmVENtT1FLVGNiSFBveUVqVUlLb05BbnlZTG5hRlc0Mk5UU0dXV1NNYjhQLWF3eWNmZlRaYW1vekRySXBkUGg4RjVDZzdWaHA3NjNXZ0pBWHNNTkQ0dUE?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -327,10 +341,24 @@
      "cat": "gov"
     },
     {
+     "title": "【全容】小泉防衛大臣に報告された3回のメール「無数のアザ」「現在、警察捜査中」などの記載 「私的訓練」で陸上自衛官が死亡事件（FNNプライムオンライン（フジテレビ系）） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PeTNGeTBXNXc4VFYyMlVVNXFtWXo0eDBuVFZmbW1raFZtc1JiY3E0MWl6Vng3U0FIdkxqU205blRPUi1iaHozajN6MWtwb1FsSGowTF95b293dWJaR1BPajRFSnZZeWd5ZHZkdm85dUI4YU5TUm1QbHFfNW5NZ0U?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T19:17:20+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "宮古に自衛隊新型装甲車配備／安保３文書改定で古謝知事「非核三原則は必要」 - QAB 琉球朝日放送",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IWTJjTkRJdzE2UzY4MVJVZ05iQmgwWFFYY2x1bWVDYTRRMUtpX3B1UVgwRTJNazVhR3ZFWldKWkNBWHBlLXFoZkR0SUZwTkpNd0dseDJ6QjVRZw?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T19:10:29+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「特別速報」「無数のアザ等」小泉防衛相への報告メール3通入手 “私的訓練”で陸自隊員死亡（日テレNEWS NNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LbkV3THdtZ1psZTU0N2ppY1c5RmpDSjhGYmI5M1ZrbFRxNHVfaFZuLTJpTjB4bkpjdnVZb2ZESEc4c0VYVWY2c1ZJM2ZhVXpPLTNudEtMNTl2ZEU2RDVIaWQxQTk3UEhTTGZpTHBNQnRBT3lMV1JJMFlON1FuRmM?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T19:08:01+09:00",
      "cat": "gov"
     },
     {
@@ -341,10 +369,24 @@
      "cat": "gov"
     },
     {
+     "title": "広島・呉市が防衛省に“複合防衛拠点” を早期整備要望 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10QWp3S21fS2stSC1HYmRsNUJzYm1XTlhWR0d5SVg5bWtiRW9uaUoxVlJwVDZCaWxNUEVBenRUOHlrS0FtV29yekttY3I5azl1eDJwOUJtc05ZM0tYMXJqOFNxQzB3cWl3eU9sNUgzc0czQXJ2V0hkODlDQlZ0VUk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T19:05:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "馬毛島に航空宇宙自衛隊の基地開設へ、2027年度予算案に盛り込む 防衛省予算案は13兆円超で過去最大の見通し - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWRHhtV2M2Y1RodGxkZWpBMGRscnF3NXZCMG5jXzRfQm1oNzVEVV80aEdQaDN2LVRxczl3bTEwY0kyd3JRYUdjTTNTYXRuMV9DZW1OeFBEUzhZNjdBQTlGNHhOS25lMXBTMEh4bngwQS1XVVk3OU5aS3RIYnlWbjQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T18:46:01+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸自事件、重大事案扱い 「人為的な行為」小泉氏へ報告：時事ドットコム - 時事ドットコム",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBRTHM1WHd1a2RXRGNUSHl2aGl3ZXVHZlpHV3YyWEVIQ25jVUdwWW1OWmFwUkRPU3l4Q0ItcVdWWUtiM1otcTR5SS1mUkY5TU9PeHBnWWlCM1laUHBLX0dOdndERQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T18:46:00+09:00",
      "cat": "gov"
     },
     {
@@ -387,48 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE42T0hlLVZWemtBa0VSa1ViUWhoTzFCWGdKdDJZU0JfaUtzRjhrUXpIY2NMa3dJNXM5WU1pbkhlbnJPb1NCcTJaOGxYUWV3SVZ3VnEyWXpQWQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T18:42:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸上自衛隊東北方面隊の青木新総監 死亡した弘前駐屯地３等陸尉の上官「死亡当日に報告」 - khb東日本放送",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4yUkFfRGZjdWlOemdubldwb0w5SEJScU9uWHA3TmVScjNjdTVwdG1fb180UjJwWW9vdFMxbEJnMzZJWHNCdHA0V2hTUjVINGs?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T18:40:05+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸上自衛隊、令和8年10月の逮捕・送致実績を公開 書類送致22件（12月18日） - J ディフェンス ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZSjhOd1JlalpxVjg3aEZPM2o1R2M2b1h2bDh1emU0cFZSSElSRXdwbkg4SmRQT09hVF93MmdDUEp0VXVCVmt6V0NHekpSaE8xRWxoRjhqRU5OZzNQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T18:40:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸上自衛隊東北方面隊の青木新総監 死亡した弘前駐屯地３等陸尉の上官「死亡当日に報告」（khb東日本放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50SjlLQzd3YWRDM1FUemdIUG1UWkcweTBJVGRwWTR2eEhGM0lteTZ4RXpSdE9mOVJMUXFSaWNqM3ExcTAwNTd0QnkxNE96Wkg2Vi1rYjhaX0U3Z2dpd2wxYW9sRlBxaWZ1UjdLN2I5T0JnSV82Q0dDYThlRVdPQ00?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T18:36:30+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【速報】防衛省人事教育局は防衛相への３回目の報告を、「現在、警察捜査中」として関係者限定の扱いで行っていた - 時事ドットコム",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5UW5lYmVya013V1JiTHdCVVFCRldsUktNYlA1OGxGbWJ0WkNnZi04T2taNE9SVkUtaWdXVjVwbGFtY3Nqa0NzMDRiVG5iYVVwVWQ4WGxteFlWVHdDQ0ZNMm9SNUFWdw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T18:33:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "文民統制がなくなったら自衛隊は存続できない──いま読み返す「10年前の指摘」｜じんぶん堂 - 好書好日",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yelRjeWIzaVpuNXlLcjZ2SmUydWFNTzZzWGtvdjZWYXRncEFtSkd0OXM4c0swUWw4ZXptMG9jcV83andBSzN0Q1pURWtlSkV0ZzJiQzdRaG5BQQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T18:31:55+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「隊員の命・安全を守ること最優先に」陸上自衛隊西部方面総監が着任（熊本ニュース KAB ONLINE） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51aWZfRkppZmxXb0EyWXIwOEdpR3h5aEFhUnpjZVJfdG9mTmswbkVvaDFJdUpiZVNUMy1ocURZemVfbUNveVB3T0hUMUhZZVpHNUFGdmFKalN3UFdnb2xFVlEwNWxtanBQSURjZm1JLWtrZUJ5NlJfUndOU2Fwa1U?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T18:25:50+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,36 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-21T20:48:24+09:00",
+   "updated_at": "2026-12-21T21:10:34+09:00",
    "items": [
+    {
+     "title": "【独自】米軍駐留費の負担1兆円台後半 27年度から5年間、過去最大に - 北海道新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tV3EwZUF3Ym4xaGRYN0pnNkYwYTNKTlhfb2lCdnJaQ3dndVJuMV9LZV9xMDlpMVptSXo1U3JQQk1SZEU2ME1oMldKZXBocVppZnBYZFdwRG5LUQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T21:10:34+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "【独自】米軍駐留費の負担１兆円台後半 ２７年度から５年間、過去最大に - 日本海新聞",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBIaXVZZ3VwN19XRm54bVRSMXJSS1d2clM4ekhNVmRuWnRVT0FQSmZmQ3hwbk9zS3hBeVRaZGhCWkdObVZVY3AxQmczYk9HTm5u?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T21:00:01+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "【独自】米軍駐留費の負担1兆円台後半 27年度から5年間、過去最大に - NEWSjp",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9jb19yR0pmMkpSUkZ2SzVEYTIxWlAzNEtvZUgtYW5lNUszSmlZbDF4Mm5KYlRodmdyMHVFNmRFa1dLZEVOZ3IwSWJMUXgxZw?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T21:00:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "【写真】【独自】米軍駐留費の負担１兆円台後半 ２７年度から５年間、過去最大に - 南日本新聞",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xdmtzVllDUFU1U1VUN0M2Rkdka1NJNjhfdklKS2o2QWowLUFLMzVFZUZ3ZndBX3M4OEtMNGM1QXNMS2RTMGp1T0VMeEVLeVUxa0VZd21mU3JYQ1hHVU5CV0pYT1hYMnhJ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T21:00:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "韓国は、米軍削減に関して米国と交渉したことはないと主張している。 - Vietnam.vn",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWmhTc0hQZGxMaXFJM0Vjc1BuTmdYQ3lyOEpZVE90ZlhVSThKV3htTThSdkJXa3EtOEtDd0pKOGctT1hYSlVmR0JFWnZLU2JzRjFNZDA1Wl9lYXhWQzQyNC1taDYwbFhoTkVOSFNSazU0cUVRNXVmUUpOQTlNYmdQV0l6M1B4T254aWc?oc=5",
@@ -833,34 +861,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wNUZmN2lDQ2VjQWl6UHo1Y0R1RDdrZXRZSHU3cTdiWGhlTTFRTjZZc1ZMc0Y4LW93d1lPcFJWc2g1cWdaZjZzSF9SeWUzY2pZU1V2MXg3azdhSngxbEVwdHpZYWVMOTV6VUFZM2gyMGFXc0VuckQxYzBFbDgtNms?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-21T11:46:44+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍岩国基地周辺の防音工事の助成対象区域が縮小「市民の負担感と著しく乖離」…市民団体が説明会求める - 読売新聞",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wMUZLOTF3M0kzTHBGbEN0Z2JzOUlYZVE2UVIza3JRRDlKbHFpbmxQeS1UY3AzNmRLSDF3Vmd0QWwxX1JNcy1zWm5tSm53eHRTalQ0WUt1cDhBNVRhdk1DY3pNOWlLTVdBZllBaHExVUNqQQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T11:46:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "核の再持ち込み危ぶむ 安保3文書改定 沖縄に不安 - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJbzdIMGxTTnc3RmE4Z1ZIdzJnN1JCeUtFZXpJOHhrR3dXQk1OU2FvUWZjaVU1VWU5QTFHTTFPVkYyZ3k1QXNYcnVMS0hzcHQ2WHV0blRnbWxweEFKQ1E?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T11:38:20+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "広島 風俗店で強盗傷害か 米軍岩国基地海兵隊員を逮捕 - NHKニュース",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHQWpGVHB2S0puN0ItS1dTa1BMQ3dRTUtrbUZQeVV6WHo1ODR5TEZzN2VzTlZ2N0EwZkR6SUMySHBzMzE5NkFwUWxHZkQ3d1QxeVVZZjdnQkZMSXJLTjhR?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T11:11:33+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "不安広がる「基地の島」 沖縄、米軍核の再持ち込み - 福島民報デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9veVBuY0NpeDZ0VWhybWRoeDFENGJJRnlPc2Zlb0Q1ZzV0aFVjT1hXSExlRG1DSUhBemJFTWtIcjdjS09nLVZUb2NSaWRQYkU?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T11:00:00+09:00",
      "cat": "military"
     }
    ]
