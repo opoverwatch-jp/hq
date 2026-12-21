@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T18:00:04.808414+09:00",
+ "generated_at": "2026-12-21T18:10:03.006438+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,13 +219,55 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-21T17:21:35+09:00",
+   "updated_at": "2026-12-21T17:47:01+09:00",
    "items": [
+    {
+     "title": "海自護衛艦「はるさめ」、沖縄南方で米海軍との共同訓練を実施（12月15日～17日） - J ディフェンス ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SbUpJMlhhWW5jdGxzdk8zYndyVmRfZFdISjc4aWJKanBRa3VWX0R3MXUybEhQSEtjcWxFeHZyRE1kNy1ZcXNTbzJabzM1OTE3Z25BVHBFdHpscjBK?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T17:47:01+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「全身に無数のあざ」防衛省内で小泉大臣の秘書官などに報告メール（テレビ朝日系（ANN）） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ONHVJZnYwdG12bUVheWdoSzhZNlZ4OXdTT05Vbnl0dzVQT2VMMWc2bGpqd2JkdEVJXzVjOFc5TWkyY2ZOMURRRmlkWEZTMXBheC1BajliLUhpa1lUNXNBRFc1S2JURGtOS0ZNVFBHaVliRThoR0tVT0Y1Z1A4dWc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T17:23:18+09:00",
+     "cat": "gov"
+    },
     {
      "title": "「全身に無数のあざ」 防衛省内で小泉大臣の秘書官などに報告メール（テレビ朝日系（ANN）） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WV1RHT240azdzSjFSQk5sNjN5YmdnMEw3dVFCZ3hFdzhGRks1aFcyNng0Z0E1OGVBOEVia255czI2dEdOME5uaUlleWF0MXZ5ZFhtY2FOR0FUNk56ejUwN21QREdnanFzMnBDaGJiR0lhZGNlNC01engxeGpoLVk?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T17:21:35+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "調査組織を立ち上げ 防衛省 - 山口宇部経済新聞",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51RUl2cjJFWUEtVnRncF81a1E5d1lfZHpZU3lBd2JGMXQ4TElJcXdZaWxWMnVTM3MtWmFJZjZCOUlqWGgxNlBBa0kzbUYyRk9DYl9MVUFNbw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T17:17:53+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "呉市の複合防衛拠点 防衛省へ早期整備求める要望書 - HOME広島ホームテレビ",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ReUcxRV9odWltaDFWOURDMEFESVZ6YjA4QnE0X0tRNUxFOVVjRU5TaTRheURDVGgwVVpROFc0aHFPX25kM2Z0dV9YdEV0ZkVhb3FnUjl3SDY4V0haVmlIR2h3UUJlNkstV3lOZnl3RQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T17:14:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【独自】小泉防衛相への内部報告メール入手「自衛官が逮捕されその旨が報道される可能性もある」などの文面 「私的訓練」陸自隊員死亡（2026年12月21日掲載）｜日テレNEWS NNN - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9nSU5zTTFJZTlXMm9LZGNtME9mTkxOeGZpSTFhOW9jREFoS3dFT2U2cEhjTXo0U0NWazVENFJMQnhPNmpwaWJzMXdxUDNkdFhXZkZwNEZ4NGh6aDNPQWo2aU1ZMzIyVXBCdkZKQS1scVVna1M3UE92dlhrQ3k5QQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T17:06:01+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "小泉防衛相への報告メール3通の内容判明 「特別速報」「無数のアザ等」など（2026年12月21日掲載）｜日テレNEWS NNN - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVYnNTYmY4eGdONXBxQk1BYmhmVFNBUEdtN3hXaTlaSUViMVhjbmVkTVNBTUhZckZVZV81X2VGUkljQVVhNS01a05qaVVYVW52UDlsX0kybVgzdzB1cGJ1eFZYNndlaTJONk5GWTM4SlVuNHdoOExUN3dudjctZw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T17:01:01+09:00",
      "cat": "gov"
     },
     {
@@ -388,48 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T15:18:56+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "【速報】陸上自衛隊員らによる私的訓練事件で、陸自トップの陸幕長は調査組織を立ち上げたと公表した - 時事ドットコム",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WN0tKT2UtcHl1a2RRazVobjJQN29jcTJRZTM4QzdpZ0M0ZjV2YmtNNDB3dFhJd2ttRlZMcGJrRVdheDYxaDdjMWxMay1MZWdMc2ZFSEl0eFk1cC02UkVtSTZwUXRfZw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T15:18:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "防衛省 来年度予算の規模 過去最大13兆円超へ 航空宇宙自衛隊は馬毛島基地開設へ（テレビ朝日系（ANN）） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96WXVMNUlNQ29PbEJ3TUQ2aFF5VThKSjZ0ZUFoNy1oM0I2MUQyOUhQTjNxNGNDTDJnallZVkp6bk1PaW52RXVGWHdrNjBOYjJXd2FKUnNqeDZFcjNzR01YMG1pVVVOVk9rcmtTS2FvWk01a2p1TlNtMDNtUUZQRG8?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T15:15:41+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "衛生隊員が「訓練」を目撃、陸幕長が臨時会見で明かす 3尉死亡事件 - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IRGFpM3AwUFVfRHZJWmJ5bWU0Zmt4QkRHR0V4TVVaOC1UaWJWdGNVZDdEV05HMFhaNEVDMHNVVE1PS1lrWjlYSGlNbzlpRmlZNGdJNVREdm5xeEtHc3JJNEUzVkFMMGs?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T15:12:38+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "衛生隊員が「訓練」を目撃、陸幕長が臨時会見で明かす 3尉死亡事件（朝日新聞） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WRExmMHNQQkR2UHVYR0h1RGNENUw5cUlubUVzeVpHYkFaYzZ5Y0d2TFJvZFREdUprZG1QWUVFN04wYVB5TlhYSkwxdTQtTXZ0UF8wUUpoSlpodll5RENZZWY0bmdCWUg2VlhVVXg5bjZBdktfT1ZkWHJaRVl3Z2M?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T15:12:38+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛官の給与1割増へ 防衛省27年度予算案、国際政策局も新設 - 日本経済新聞",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15U29zeEd3RXI1QkxkQ3RDcWZtVEVtVWoxLUIwRVYzMU5XN0c5c0pHcFRnYjdTV2l2LUlsM3BRZl8zSUM3NzduQXR6akpJbjEweHZ4eGVYUS1zTVNuVkNWSFlIdE9KOUhlekMtNQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T15:10:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "市町村だより 福島 防犯<b>装備</b>品贈呈<b>式</b>|47NEWS（よんななニュース）",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.47news.jp/15408718.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw04mpBOGvuq9b9buzztsSGq",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-21T15:02:51+09:00",
-     "cat": "alert"
     }
    ]
   },
@@ -651,8 +651,22 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-21T17:01:25+09:00",
+   "updated_at": "2026-12-21T17:47:01+09:00",
    "items": [
+    {
+     "title": "海自護衛艦「はるさめ」、沖縄南方で米海軍との共同訓練を実施（12月15日～17日） - J ディフェンス ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SbUpJMlhhWW5jdGxzdk8zYndyVmRfZFdISjc4aWJKanBRa3VWX0R3MXUybEhQSEtjcWxFeHZyRE1kNy1ZcXNTbzJabzM1OTE3Z25BVHBFdHpscjBK?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T17:47:01+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "佐世保に米海軍の原潜入港 国内でも原潜導入が議論となる中 - NHKニュース",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aZ0tfWVctMXNlZXZXZkVSWHFqTXBlSzRRb2tIcnB1NlRVZWlvZDNEbnlwa3NRR1ZqYjB1Z3dxTXB1VVBleVBfR0RfczdkbndhTXFYUnZhOG5XNXJnQjVV?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T17:37:46+09:00",
+     "cat": "military"
+    },
     {
      "title": "Pentagon Awards $500 Million Counter-Drone Contract to DZYNE - Israel Defense",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DMi1hdllVV2tybDdyWnRySHB2bU5fb1dkYlFScWhVU3N0ZUd0TlZlTFpPZzZOa2YtdjBXN2phVWZjc2p3dlJLY2QzSzJnMzNVSWw1OENrLTI?oc=5",
@@ -672,6 +686,13 @@
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSMzNKQWVINDNnZVhvX1ZqOF83blpLTmtkb3VrcW8xZFpDaUI3RlVPM2Q0X2FCbVVVMTBLVzdvdmJsdUc4aWcxdWNfbw?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-21T16:22:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "合意守られず「信頼崩壊」 米軍訓練強行で沖縄県議会 - 北海道新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xM2ZNaVNxbHFvemxSRWJ1Rm1yZ2ktYTBMQ2V2SzJRUW8yd29lUGVWZmFSOURmR0NjRUJLNllQUGVNeFNlREFuYTlmMXNjTERTUTJEbE5hVFUtZw?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T15:58:17+09:00",
      "cat": "military"
     },
     {
@@ -840,27 +861,6 @@
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzZmV4UEpsMUdlYnNhTGsybHRaQVVfUFlYdUpWYUVZRnd2S1h6Qi1BNGxjRm5WZDZGMnM0bkE2Wm1oMTBYb3daVU8yN09URU9MR20wRUMyMkRhdnZvc1E?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-21T09:38:05+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "フィンカンティエリ、米海軍の新型中型揚陸艦「マクラング級」4隻の建造契約を締結 契約額約12億ドル、2027年春に建造開始へ - Funeco",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9kaUphWGVWaHpiOHhUTGJZNU5MRTQ5NzA5aG5nem5UNVpXY1JrZ09LRlF0eVVuN20wMEJTd05CaEtscDc0X2p4VTB3?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T09:10:23+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米バージニア級原子力潜水艦「アーカンソー」、HIIが米海軍へ引き渡し 同級27番艦 - Funeco",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5IaWhCUm1kR0l2Y08zYnc0aFdrZkRsRFJLQ2pNREh5YWVRYjBFc3ZqbS1RSHduUHlzR2FCM0UwdTFFdmw5NG02b1pR?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T07:30:08+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "トランプ氏、韓国に米軍撤退を警告 駐留経費負担巡り不満 - 世界日報DIGITAL",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96NTRaeHZqVEdBbkE3cTZSdk9TeEF6RWNsUzJFVDZRVXdZMUFhTXdqczIxMXJqR0lBb2Y1cm5Hb2ZLUlZaaWJJN2ZvM3Q3a2xyNkVDZC1HTm9IZzRYbnlaVl9tMXA2NFZnVkQyMDlKQzFNeFY0?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T06:20:00+09:00",
      "cat": "military"
     }
    ]
