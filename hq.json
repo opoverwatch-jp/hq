@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T13:10:02.756408+09:00",
+ "generated_at": "2026-12-21T13:20:03.025816+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -1033,8 +1033,15 @@
   },
   "kokunai": {
    "label": "国内重大事件",
-   "updated_at": "2026-12-20T21:47:01+09:00",
+   "updated_at": "2026-12-21T09:21:00+09:00",
    "items": [
+    {
+     "title": "勤務先だった福祉施設に放火未遂容疑、５１歳を逮捕…運営方針巡り施設とトラブル - 読売新聞",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QdTdSUnJ6N2xOZGVycXlvcHBvR0NtWWxPRG1RTFJnVVpScjdkUDRmb3VMcFRHaVJ5Nl80U1BHeVpqTHRxSFlBZlU2UzBHQXMyTjJBLWRBOFpqZXp1Mzl0SUotSUxBc29kVU8wazBpaHIwQWRkVkM4?oc=5",
+     "source": "読売新聞",
+     "dt": "2026-12-21T09:21:00+09:00",
+     "cat": "arson"
+    },
     {
      "title": "包丁突き刺し逃走のベトナム人技能実習生（２４）を殺人未遂で逮捕 神戸三宮駅近くのベトナム料理店で 「身を守るために包丁を振り回した」と容疑を否認（関西テレビ） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SaVI1Mmt4TWp5cGhwUkNNc2V6bXNtZEN0cnc3TWVpck5zMll6NUU4aVVpWXVMVkhteGRHNE5ZZW1mWnRNdDM0UVFpN3gtNTkzQ0d3TktfdW1IQXpoeW8yTS1sVWlJeE5SbVJ0SUk4Z1plSlZOejlVNHUwaGRPZEU?oc=5",
