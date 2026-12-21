@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T15:30:05.075248+09:00",
+ "generated_at": "2026-12-21T15:40:02.665341+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,12 +219,47 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-21T15:00:00+09:00",
+   "updated_at": "2026-12-21T15:19:53+09:00",
    "items": [
+    {
+     "title": "防衛省予算案、過去最大の10兆円超に 反撃能力強化、AI活用も（毎日新聞） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rQlJMNWN0ZWFETm5OR3MwZk5TLWMwX1J2NHVKbUhkdWpjTXhxX0N6aHBlOHpDZDFLYmhDZkRnUUhqYnVrWmVsLURQTURzbXpFcHdrX0Y3NnpPSDAyREd1bkk4NGJnTnR3OTcwN0VZY2x5a1FtMHZKNkpab25qVmc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T15:19:53+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "防衛省 来年度予算の規模 過去最大13兆円超へ 航空宇宙自衛隊は馬毛島基地開設へ（テレビ朝日系（ANN）） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96WXVMNUlNQ29PbEJ3TUQ2aFF5VThKSjZ0ZUFoNy1oM0I2MUQyOUhQTjNxNGNDTDJnallZVkp6bk1PaW52RXVGWHdrNjBOYjJXd2FKUnNqeDZFcjNzR01YMG1pVVVOVk9rcmtTS2FvWk01a2p1TlNtMDNtUUZQRG8?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T15:15:41+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "衛生隊員が「訓練」を目撃、陸幕長が臨時会見で明かす 3尉死亡事件 - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IRGFpM3AwUFVfRHZJWmJ5bWU0Zmt4QkRHR0V4TVVaOC1UaWJWdGNVZDdEV05HMFhaNEVDMHNVVE1PS1lrWjlYSGlNbzlpRmlZNGdJNVREdm5xeEtHc3JJNEUzVkFMMGs?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T15:12:38+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "自衛官の給与1割増へ 防衛省27年度予算案、国際政策局も新設 - 日本経済新聞",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15U29zeEd3RXI1QkxkQ3RDcWZtVEVtVWoxLUIwRVYzMU5XN0c5c0pHcFRnYjdTV2l2LUlsM3BRZl8zSUM3NzduQXR6akpJbjEweHZ4eGVYUS1zTVNuVkNWSFlIdE9KOUhlekMtNQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T15:10:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "三菱造船、海上保安庁向け国際業務対応・練習船「ふじ」の引渡式を下関で実施",
      "link": "https://www.mhi.com/jp/news/26122102.html",
      "source": "三菱重工",
+     "dt": "2026-12-21T15:00:00+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "初代BRZを胸元に！ SUBARU公式ライセンスTシャツ発売 - ベストカーWeb",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBobjNmdVlDa19iRnFXam1fbWgybm1GQ3kzZU5GTlZabmV1bVRFRnByeVF1UlhtR29ZX0NGTjhNWWVTd2lQNGE1am53?oc=5",
+     "source": "GN:SUBARU",
      "dt": "2026-12-21T15:00:00+09:00",
      "cat": "corp"
     },
@@ -289,6 +324,13 @@
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoTmo1S2lueUVzQ3VfLUg1OEE4bVIyc0ExY1BuVy1mbkEyUTY1TGNsT2I4bE5ZS25rZ29yRmJJT1VDQ1N3UF9zbXUyU1ZwRVBCZFVhOFB4WGpzNUVhZkl2NENVZHBTVzh3QzF6WFZJU2VfQQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T12:45:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "ホテル廊下に寝転んでいた陸自隊員、注意した従業員を殴った疑いで逮捕…「飲み過ぎて記憶にない」（読売新聞オンライン） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12Rjg3c3hzRGRUdzdlU3VLZjBCQ3k1M09mQVRybjhTc2xnUGRVUVFPcl83RHJpd1lmeVRPemV6S1doanY3djFTNGFWNXRVRUQyZVVuM1l5dEh2alFVTVlrV2VnXzlpU1c4SVRNUFl4cDgweDdMZnQ4bUJWb0p3ZHM?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T12:32:12+09:00",
      "cat": "gov"
     },
     {
@@ -387,48 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCUzJISWJnRUV6b0RWX1ZsbG81TWpGLTZ6aUxvOHBnbXVPVzNkWUxvcENOSG1LcXUxX1YxajIxTWxKZU1OZkw0X29HQ3k0Mm1PS1FZaGIyeElpT3YxYmpqSnpCRXBYaGVTUDFEY3RmLWV5VklDdFpieUNsb292OXc?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T10:45:35+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "部下に対し不適切な発言を伴う長時間の指導を複数回行う 海上自衛隊岩国基地が50代の1等海曹を懲戒処分 - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd25QZk1LTmpJSGY0dEJlSzNzVS15djJmQmpacjNKdFlKSVFkSlh4bndURklBOUlJdkhyMUpaNEc0QkI5Q3E0N2lPSFEwMFZFU0tpSk9wVjAzcVl6elByaVVseTZmSkpseVBaVGVyUFhmR0NrWEhzbmNxSVplQ0hud3ZieTZpdFU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T10:37:01+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "長野県の「私的訓練」で隊員死亡を受け 陸自第13旅団の新旅団長が着任会見 個人の自由意思を尊重しつつ安全に影響の恐れがあれば勤務時間外の行動も把握する考え 広島（テレビ新広島） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRaFd0UWNZOVY5VVZyQmphbm0wSkRCX1F1Q3Q1elJmcExEOXFZMUd3YS1yclpMTGRxZGo3aFVQZjNFcDF2cmdJQTU4Q0dNRnowU0RwZ21SWlpVOU9ncTBjc1Fta09XVmxMQll1YTRRUzU4el9Hc3hTcjZJdl81Yk0?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T10:22:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸上自衛隊の自衛官（49）ホテルの廊下で従業員の顔や腹を殴った疑いで現行犯逮捕 「お酒を飲みすぎていて記憶にありません」と容疑否認 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUd0NjUUFlUzlHTnlPM1BCZ3FueWxHa2djWnRGY0Nacm1LVUxTWlh5R0R4R3lkUXZXYkU3SlhiMHR6a01QaXhjZ0JHNWtPU0hvNHFWVTE0a1Z3MnN1X3VsMlVFMXF3TEhpa3Brd1NDWnllcExVZERzTnpUNVFqVHM?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T09:51:52+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "いったい何種類のミサイルを積む？ ついに捉えた「イージス・システム搭載艦」の全貌【前編】 兵 ...",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://carview.yahoo.co.jp/news/detail/28db4eb701b5b7424c1ef6aa5d97bcec0ee8195c/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1vCldj9VRoyObkRlDMtOhb",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-21T09:48:05+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "折りたたみ<b>式</b>ユニット「ZBOC」、国内レンタルと海外販売を開始 - Dellows News",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.dellows.jp/1761844/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0l9tcPm5lmdKvoNgmLFGyX",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-21T09:43:42+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "【独自】3尉、違約金100万円超支払う 「訓練」主催の陸自OBに（共同通信） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LMmhJYnNfUjFMWnVsbExuX0cwMFl4MHU2RjYtbXlDa0xJVGFLZ0VKWWVfbTlvbHExWWk2X1VZOFJfM0l1ZTZnSFQ1UE41OXBwZThrTTZ3RTZTeDkweG03Tlh4T3RkREdsNmpROXcwcElGMFBIOWI2MWl5ajhZV0U?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T09:39:55+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-21T14:18:25+09:00",
+   "updated_at": "2026-12-21T14:51:02+09:00",
    "items": [
+    {
+     "title": "米軍が日本の病院を必要とする理由とは？ 沖縄で進む医療連携と有事への備え - NHKニュース",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSYk44YU1TSE1ZLTVhd0IybGE1amUtTFhZMXhqR0tnQ2hHRnhmM1AxbXEwRDFGclN6MnYwajlJckdXb3V4S29UN3NhTU9Yc2x1UVJQUGVZcHRkTUFBYkhN?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T14:51:02+09:00",
+     "cat": "military"
+    },
     {
      "title": "PFAS汚染の米軍基地立ち入り調査 県議会が求める意見書可決 沖縄 - 琉球新報デジタル",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jNHRUWHo2TlYyZ0JyaVc5NG4td0lpV2lSX0I1OXAwYUZzVlBMU1FPSTZzTGoxR1NVNUMyaEZVLVJ3MFFablJidTBtaVZRcWNXRzUtbExhMUNzMUE?oc=5",
@@ -855,13 +862,6 @@
      "source": "GN:DoD Contracts",
      "dt": "2026-12-20T19:00:27+09:00",
      "cat": "contracts"
-    },
-    {
-     "title": "米国がラテンアメリカ発の麻薬密輸容疑船を攻撃。生存者3名。 - Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOXozaFhoSDhNbEktZGFkWkhYanliX1FydjBQdmJZenlEVWd1OTNub3hJNWpXLTczWnY1R2NRUVZrSHo3NUJnQUh1dWZOclhMNDR0Zm85WF9BNTJxeW44Rk9iT3FMLWhLQzhYNWV6bGpXR1JRaUxhR01BcHVMblZ4aFdsSUhBM1VCZ2tFdmViTmtiVDBGczlvTQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-20T18:31:07+09:00",
-     "cat": "military"
     }
    ]
   },
