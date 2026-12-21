@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T06:10:02.189815+09:00",
+ "generated_at": "2026-12-22T06:20:03.342007+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -17,6 +17,13 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfliol",
      "source": "USGS",
      "dt": "2026-12-22T05:47:05.445000+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "M 5.5 - 54 km W of Atka, Alaska",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7qu",
+     "source": "USGS",
+     "dt": "2026-12-22T05:47:04.311000+09:00",
      "cat": "quake"
     },
     {
