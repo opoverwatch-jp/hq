@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-21T22:10:03.035682+09:00",
+ "generated_at": "2026-12-21T22:20:03.424540+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-21T21:40:37.432000+09:00",
+   "updated_at": "2026-12-21T22:00:00+09:00",
    "items": [
+    {
+     "title": "Pentagon embraces generative AI but results remain unclear, review says",
+     "link": "https://www.defensenews.com/pentagon/2026/12/21/pentagon-embraces-generative-ai-but-results-remain-unclear/",
+     "source": "Defense News",
+     "dt": "2026-12-21T22:00:00+09:00",
+     "cat": "defense"
+    },
     {
      "title": "M 5.3 - 32 km ESE of Erciş, Turkey",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lg",
@@ -207,13 +214,6 @@
      "source": "GDACS",
      "dt": "2026-12-20T06:57:25+09:00",
      "cat": "disaster"
-    },
-    {
-     "title": "M 4.5 - 105 km SSE of Lata, Solomon Islands",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bu",
-     "source": "USGS",
-     "dt": "2026-12-20T06:56:15.341000+09:00",
-     "cat": "quake"
     }
    ]
   },
