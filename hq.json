@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-21T21:50:02.988906+09:00",
+ "generated_at": "2026-12-21T22:10:03.035682+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-21T21:39:14+09:00",
+   "updated_at": "2026-12-21T21:40:37.432000+09:00",
    "items": [
+    {
+     "title": "M 5.3 - 32 km ESE of Erciş, Turkey",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lg",
+     "source": "USGS",
+     "dt": "2026-12-21T21:40:37.432000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "Vietnam scrambles to shake up its mix of weapon suppliers",
      "link": "https://www.defensenews.com/global/asia-pacific/2026/12/21/vietnam-scrambles-to-shake-up-its-mix-of-weapon-suppliers/",
@@ -207,13 +214,6 @@
      "source": "USGS",
      "dt": "2026-12-20T06:56:15.341000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "M 5.8 - 34 km ESE of Erciş, Turkey",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
-     "source": "USGS",
-     "dt": "2026-12-20T06:36:22.332000+09:00",
-     "cat": "quake"
     }
    ]
   },
@@ -254,6 +254,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95cExDMXhNQjkzMnBlTzhLQUFPal9uRW9yelVPQ1ZvYlZFRE45bzdlQVd5NXEwZ1otU0hqWDZzNFFoVms4UnkzX21ON2hhNDdNb3ZKZ21HWDYtSGFhclVpQjBHYnZHWVRLSHpLYm1zbkk5V2pZVVVVNG9iRkpNbFU?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T20:26:22+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「私的訓練」主催した陸自ＯＢのミリタリーグッズ会社、過去に自衛隊と取引…契約の経緯調査へ（読売新聞オンライン） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ybEQyTVpUWXB5d1MwMGZxaUstZS1RX09vYjBUb2Z4VG1zZktCbnFfZmdSWlZiRkJET1psSFFZdzREMk5hUVh6Tl9DWl9pS2xXWUkxb2RoY3lWUkVSV1pRTU9QLTkyU05uRUVrdHNNODRGQ1FtdDAybVhpdEFDS00?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T20:24:28+09:00",
      "cat": "gov"
     },
     {
@@ -376,6 +383,13 @@
      "cat": "gov"
     },
     {
+     "title": "３等陸尉死亡の「私的訓練」、衛生科隊員が現場に呼ばれ目撃・終了後に血圧計測も…陸自が調査組織設置 - 読売新聞",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5PUjRMTmoza1lNaGJMZHF5X1NxcEZiLVBvUFE0ZFh0YW90TjV5WnRDZkhORzZBYjZSMG5TS0gtYld2dll2eHdkWlRrU0NFZDVOZnlHUXh2dFNNbERnbk1pZEE1NFR3UDJQUk1vZ3FrTjVoZw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T19:02:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "馬毛島に航空宇宙自衛隊の基地開設へ、2027年度予算案に盛り込む 防衛省予算案は13兆円超で過去最大の見通し - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWRHhtV2M2Y1RodGxkZWpBMGRscnF3NXZCMG5jXzRfQm1oNzVEVV80aEdQaDN2LVRxczl3bTEwY0kyd3JRYUdjTTNTYXRuMV9DZW1OeFBEUzhZNjdBQTlGNHhOS25lMXBTMEh4bngwQS1XVVk3OU5aS3RIYnlWbjQ?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -415,20 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXM5dU9xZEt4N3BCTXBJZ0x3SkFub2c4MUIwR1E5aElzaE1zdTBiMC1SVHhZTEYwQVg0LWU3b3Baa2Qzd1dreGVndFlCR0RPLWxDM1E5U0tZbGdwNnpUOThLOVo0TDBRa0xuMEJBbkJBbVg2VnNpajZqeGswSmxLbWVRZjNzYUk?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T18:45:01+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "奄美大島の土砂を辺野古へ 沖縄県が防衛省の届出を受理 3港から96隻分（MBC南日本放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRdDN4VTdwSXFycExjbXR2ZkFKM3kxUUVHa2x4eElFZjlscTFRVjlOWDlnLWxrV3FoSHJucnpCYTBmQTllYWdRWm8ta0t3bzJEZzBra195cy00eU5HMTBIRER6MHVsaHZKTjRQaGpHd2daU0VUdVpNYXQ0MHVWWXc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T18:43:11+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "奄美大島の土砂を辺野古へ 沖縄県が防衛省の届出を受理 3港から96隻分 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE42T0hlLVZWemtBa0VSa1ViUWhoTzFCWGdKdDJZU0JfaUtzRjhrUXpIY2NMa3dJNXM5WU1pbkhlbnJPb1NCcTJaOGxYUWV3SVZ3VnEyWXpQWQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T18:42:00+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,22 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-21T21:10:34+09:00",
+   "updated_at": "2026-12-21T21:40:00+09:00",
    "items": [
+    {
+     "title": "嘉手納でF22ステルス戦闘機2機が緊急着陸 旧海軍駐機場でホットピット給油も - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42T1lDYUxST3BuOWhwNEd3MGFCdmF4NU8yRDNWS2NmWFBHeTYxS2VaMzhkYlZHdGRBUTNBaDZlYkdua0h4OXV4cmM5bHZ3Uks2ZFdLUjR0Rld5UmpMYWc?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T21:40:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "在日米軍駐留経費負担の推移 - 【独自】米軍駐留費の負担1兆円台後半 27年度から5年間、過去最大に - 写真・画像(1/1) - 西日本新聞me",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5VTk5XbmFYQm5EeGJkaDlSZFB4azdTQWJHTmVJVUxBbVl6S2czeVFvNUMwTjJ1Q3dqa1FINkpIajR2eHdvRVY2N3liQmo3eGFrVkNCMjRLMA?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T21:38:41+09:00",
+     "cat": "military"
+    },
     {
      "title": "【独自】米軍駐留費の負担1兆円台後半 27年度から5年間、過去最大に - 北海道新聞デジタル",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tV3EwZUF3Ym4xaGRYN0pnNkYwYTNKTlhfb2lCdnJaQ3dndVJuMV9LZV9xMDlpMVptSXo1U3JQQk1SZEU2ME1oMldKZXBocVppZnBYZFdwRG5LUQ?oc=5",
@@ -848,20 +862,6 @@
      "source": "GN:米軍",
      "dt": "2026-12-21T12:06:02+09:00",
      "cat": "military"
-    },
-    {
-     "title": "イスラエル首相は、駐留米軍の増強を通じて米国との関係強化を目指している。 - Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc05FaUdQZ1VaeVhWU2dnVFNUTlNBMzRsWlhaT3NzcEZZM2t4Vy1YMWRKVGZ6ZU01N0pQQmYtTlg1SWItZ2l6bXZ5ZzRNQy0yc0pRMUlsbnpQcFlwdFFieFpUNHVYQXRZeW9jVzFxbGE1Tlo5YnduYjlZeEcwa25NNk9OX2pQWmxodUtqSVlOY3BlbUNneC1ESnF0OHVVU2cw?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T11:59:40+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍岩国基地周辺の防音工事の助成対象区域が縮小「市民の負担感と著しく乖離」…市民団体が説明会求める - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wNUZmN2lDQ2VjQWl6UHo1Y0R1RDdrZXRZSHU3cTdiWGhlTTFRTjZZc1ZMc0Y4LW93d1lPcFJWc2g1cWdaZjZzSF9SeWUzY2pZU1V2MXg3azdhSngxbEVwdHpZYWVMOTV6VUFZM2gyMGFXc0VuckQxYzBFbDgtNms?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T11:46:44+09:00",
-     "cat": "military"
     }
    ]
   },
@@ -958,6 +958,13 @@
      "source": "Kyiv Post",
      "dt": "2026-11-17T17:00:00+09:00",
      "cat": "taiwan"
+    },
+    {
+     "title": "ロシア機２機が福岡沖領空侵犯か - 福井新聞社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QYlRZVTVrRkE4b29hbUlUa200c1FLUXBjQVhxUkNjYzBaYUFhc2pjN283VVVlejVDdm4yckVGbTluOXkwZEZseExDNEUteDNRUkJzaVFld2xKSGhnemc?oc=5",
+     "source": "福井新聞社",
+     "dt": "2026-11-17T17:00:00+09:00",
+     "cat": "airspace"
     },
     {
      "title": "ロシア機か…航空機2機が日本の領空侵犯 空自の戦闘機が緊急発進 福岡・沖ノ島周辺（2026年11月16日掲載） - 日テレNEWS NNN",
