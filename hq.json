@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T07:00:05.992862+09:00",
+ "generated_at": "2026-12-22T07:10:03.415621+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-22T06:04:54+09:00",
+   "updated_at": "2026-12-22T06:37:32+09:00",
    "items": [
+    {
+     "title": "小泉防衛相へのメールで「全身アザ」「捜査実施」「逮捕も」詳細報告 自衛官死亡巡り22日質疑へ（日刊スポーツ） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tYm5ydXJQZ0tKdXR6ekhzczM4d3I0MExoOHphUGlpUEhEdlFZcFJ4NUVNU1VpaEE4b1Vxa1RYVE84aG80Y3k2LUU4VXB2UzV2RVRyNFhScU1MeUhReUl1UVNGcWV3VVM2NTJBR1pnRmpCWWNxZTFOWk1jRHpkNVk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T06:37:32+09:00",
+     "cat": "gov"
+    },
     {
      "title": "<b>防衛</b>費5年で66兆円超、AI・無人機重点…<b>防衛</b>力整備計画の中身 - ｄメニューニュース",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/article/newswitch/business/newswitch-51152&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw07I4UBlTQxeUcAvb0N5giQ",
@@ -268,6 +275,13 @@
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kM1ZsdE80RmQ5S1lKMGhUTkowZ2dJRHhMd1NCWGtHb0hTcjBvVTltMmNNRzlWVTlJUk0xYW85bmhQUVIwRVVRSVIxeGhfSDQ4NVRJQ0FyTWdLVHRySXdJcHA2ajdsNkpGWThMQUM4dUJFeVk?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T02:20:28+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "小泉大臣側への報告メール入手 第2報で【特別速報】に格上げ 死因が黒塗り - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jNTFwUi1uX0F5WlNFc2o2Z1NBN2RrakhZeDVUNnd2RjQ4M1YyMHNuZ19RSkxPcFlVMFo2X2xhOWtrZXJTdmdLN1dHTG1qMDZfaUItY2JPTTNZNXBBRlJxeTB2YTVYUnRQSWNBWTQzUjllMkU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T01:34:00+09:00",
      "cat": "gov"
     },
     {
@@ -415,20 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MdnJsbmZmZldiRzF0TXhCbkIxNjdkQ2c2Uk1pUlpuY1FLR2hwZkdWSFByRGUxckRtTDVNOUM0Umhlc0VRZURwUG9kTWtheEpqMTBCNW9hREphd1hLWWlr?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T19:35:23+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「私的訓練」陸自トップが「目撃した隊員」や逮捕されたOBの会社との「取引実績」など明らかに 小泉大臣「責任含め真摯に向き合う」（FNNプライムオンライン（フジテレビ系）） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQSDVaZnY2WndOREhOcVdXYkI4cERFUGxyRVppOElyU01xNV91aWZKOXZPTFFMdWZSSDZLb2xHUkN1QkZSYjdkVEtmc0Ftd2Q2bXV3Z0txM0E1YWxoTzBYYTNiZWRWd3JnYkdOa0F0TkhFak1ZVjRIUmtVN29VRlk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T19:30:53+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "航空宇宙自衛隊「馬毛島基地」開設へ 防衛省予算案 新たな部隊も配置 鹿児島（KKB鹿児島放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9acWFhR3hhTmw1MkgxWkN0dDFWRVlSZ19HWVFWN3I1bTBFUFJZRkhHVmJpZ01pWGhqZEdGc2ptc2JXSzF5QzF2eU52dE5Vc01Hb1R1QzhVN3I1VnNfN1M2VjhaME9fbkw5WlRMNHpBVWpGRHN4dlY5bzFzSk9udEE?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T19:30:34+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-22T05:29:31+09:00",
+   "updated_at": "2026-12-22T06:57:25+09:00",
    "items": [
+    {
+     "title": "トランプ氏の「米軍撤収」発言よりも困惑させられる米議会の沈黙（中央日報日本語版） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0RXpzTmR3cDFpLXcwYktJMExjQ1BNTll1NmVqODJTYkkyMHlNRUxiaWphc2tkT3pEOTNtOGJtdGdxM040T0RTbkdyU2RZYWZXUDNvb0loRl80OENTLUZad3dncTU3dTZzSnVLMG0xZjhiblg0NS1iYjliNFNjRkU?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-22T06:57:25+09:00",
+     "cat": "military"
+    },
     {
      "title": "DOD awards 6 seats on $500M trusted chip foundry contract - Washington Technology",
      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZjJvV2ZvWVBiZ0x6X2lrWTdKVjZ4RGRuMVE5Q0w0Rl9mazBVbzVnNzZ6ZGNxNHgzN1BwblA5T2xoSzJsb21qMmdJLTVkaElidjZRWUtyS0piQkotS293QjRtLUhRWmhMT1ZYZ2xQaWpZWTl6dzcwd1BzaGFhdFB4eFUtSGdBNDk1aG13a3g1ZS04MUNtYTM5cXRUVFptT2VpbVVoTXpZQzRxUGtZYS1XTVJraG9yZkFzSVI5TEx0bzFXdHNKV3lpS0FTcGNQNTBmQ3JIcWV3?oc=5",
@@ -854,13 +861,6 @@
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxRXk5c1RGTi0yWm5xcUs0LWdfUFJIMXFtQThrLWFfLWRoYi1DVUdFS2NTNGZOZV84VXR5ckJic0pOMjRoOEVOVl93OA?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-21T18:04:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "海自護衛艦「はるさめ」、沖縄南方で米海軍との共同訓練を実施（12月15日～17日） - J ディフェンス ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SbUpJMlhhWW5jdGxzdk8zYndyVmRfZFdISjc4aWJKanBRa3VWX0R3MXUybEhQSEtjcWxFeHZyRE1kNy1ZcXNTbzJabzM1OTE3Z25BVHBFdHpscjBK?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T17:47:01+09:00",
      "cat": "military"
     }
    ]
