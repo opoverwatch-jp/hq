@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T16:10:03.387878+09:00",
+ "generated_at": "2026-12-21T16:40:04.929949+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,64 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-21T15:35:00+09:00",
+   "updated_at": "2026-12-21T16:15:37+09:00",
    "items": [
+    {
+     "title": "いったい何種類のミサイルを積む？ ついに捉えた「イージス・システム搭載艦」の全貌【前編】 兵 ...",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://trafficnews.jp/post/738529&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0OtAboCQ6-70X7WeGL411S",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-21T16:15:37+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "【冒頭全文】陸上幕僚長「衛生科隊員が私的活動の一部目撃」/逮捕された元自衛官が経営の会社と自衛隊、過去5年で3件契約実績 “私的訓練”で隊員死亡 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ERGRwdnBOdmZaMFVWVGZUQVdoTEY0R1dZWXd5R1Bxc3VsMnZ4TExtZC10Y21xRnc0WUM4cXhWT19fT0RwU3VyT0x3T2tvVGlOTVpsd0xzUQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T16:14:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "“私的訓練”で自衛隊員死亡 荒井陸上幕僚長が記者会見 駐屯地の衛生科隊員が“被害者目撃”（日テレNEWS NNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzYWtwTXFYM0ZKOElPdVJSSFM1M3BOUlYwcnFTLXA3dmxTcVF4ZUVkN0NHRk1nVm1Rdjl5U2JCNzhhN0Z1WUtZWHJidzhrRlI4ZURRdVJmN1FkVnRROHFtQ1RMckdvaDYzTjl2M0FXWHU4YzJzNGNxclpub3REUlE?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T16:13:01+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "画像・写真：調査組織を立ち上げ 防衛省：時事ドットコム - 時事ドットコム",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11YjEyeEg5ME8wZFBEWGEzOWFZaHVZd0xhVUtBdFU3UHZQRVBqdWs3UlRRY2lCX3dYN1NudVJKRlZ0anVZem1wbDRoMUNtNGduR2lwTldRVkJOQkVvUG1Tc0lVRG0?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T16:09:48+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸上自衛隊西部方面隊で新総監の着任式「強い隊を築き上げる」 - NHKニュース",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SbE4zUEc4WVBqTl9xdE00Um11WkczMnZfbXRBV0NWZVVXakJnWjJwRmc3ZUdwbDhVWEo4R0pIMlNrMkh6V1VjRnpnTG04THBJNTRwRWcwSlF0dzRITEtn?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T16:06:07+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "三菱重---大幅続伸、政府は初の「<b>防衛</b>産業基盤戦略」を決定 - ダイヤモンド・オンライン",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://diamond.jp/zai/articles/-/1077247&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0SAB1pQ0qik-i-kUsQ1PNX",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-21T15:54:04+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "調査組織を立ち上げ　防衛省 - ｄメニューニュース",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTGVxaWJNSkZqa2U3VXZQNEdhTW5veUxRMi1XWldNdkR2SThUVEFsc1BlZUlWcjhpVzFKeFA3MHllNnRiUTdfM0oxZjFDdDJTdWVLQlVGYTBON1dDcWNvRnhwWlZxODhlNkdzcmxBeG5yTnpnYm11eUdKd1o4RU0wcXgxQ2VVUkN5QUhpZGg4YXVKdHZZcWJqbzMyYmZBRU5fMjgyZ284S0RCb3U3a0lZRE1GYnJfS0RjNGIycUlvOEg2VGt3b3VaSTF1T1FLSjdhTjRuUGFB0gGGAUFVX3lxTE1CdUdWV0hKVE82QjNJTnREREYwMmMwRjNIMWFzU1ZkRDl4ZFpndWtkT1N3M3kwcXhLZ2JMTUNQRDI0aVdicmVCUnFwekRuSjhHSVhmRmVpV3o1dk81RThDaTBWeG13UGJZTlJheFVDQURhbV9hMEJyTjdEVVJTNXlLQkNJakJB?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T15:52:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "政府／新たな建設技術で整備効率化／改定安保３文書",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.decn.co.jp/%3Fp%3D192267&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1qU9rzWUz3oVPq8xdnR9ud",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-21T15:47:44+09:00",
+     "cat": "alert"
+    },
     {
      "title": "調査組織を立ち上げ＝陸自隊員らの私的訓練事件―防衛省 - 時事通信ニュース",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBRUxBbXpKUUNyTFQ4RG1Cc2U0bmZHLTlSdHU4THdrSGprR0Zwa0Ewd3NFbkgzU2haUVhMcGRBOTd6U240RG5qaDVDRm9nSVV1VnJwMg?oc=5",
@@ -271,11 +327,25 @@
      "cat": "gov"
     },
     {
+     "title": "衛生隊員が「訓練」を目撃、陸幕長が臨時会見で明かす 3尉死亡事件（朝日新聞） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WRExmMHNQQkR2UHVYR0h1RGNENUw5cUlubUVzeVpHYkFaYzZ5Y0d2TFJvZFREdUprZG1QWUVFN04wYVB5TlhYSkwxdTQtTXZ0UF8wUUpoSlpodll5RENZZWY0bmdCWUg2VlhVVXg5bjZBdktfT1ZkWHJaRVl3Z2M?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T15:12:38+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "自衛官の給与1割増へ 防衛省27年度予算案、国際政策局も新設 - 日本経済新聞",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15U29zeEd3RXI1QkxkQ3RDcWZtVEVtVWoxLUIwRVYzMU5XN0c5c0pHcFRnYjdTV2l2LUlsM3BRZl8zSUM3NzduQXR6akpJbjEweHZ4eGVYUS1zTVNuVkNWSFlIdE9KOUhlekMtNQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T15:10:00+09:00",
      "cat": "gov"
+    },
+    {
+     "title": "市町村だより 福島 防犯<b>装備</b>品贈呈<b>式</b>|47NEWS（よんななニュース）",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.47news.jp/15408718.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw04mpBOGvuq9b9buzztsSGq",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-21T15:02:51+09:00",
+     "cat": "alert"
     },
     {
      "title": "三菱造船、海上保安庁向け国際業務対応・練習船「ふじ」の引渡式を下関で実施",
@@ -359,76 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12Rjg3c3hzRGRUdzdlU3VLZjBCQ3k1M09mQVRybjhTc2xnUGRVUVFPcl83RHJpd1lmeVRPemV6S1doanY3djFTNGFWNXRVRUQyZVVuM1l5dEh2alFVTVlrV2VnXzlpU1c4SVRNUFl4cDgweDdMZnQ4bUJWb0p3ZHM?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T12:32:12+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「西部方面隊が果たすべき役割は極めて重要」陸上自衛隊西部方面総監に熊本県出身・德永勝彦陸将が着任 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JeVdHMDJUWlJ1WXdtbVRza2wxbkd3QU1fUG92c3M4Y0JXV1FjN2dRa21ZeEhaTGlqUjZhVVh3bnpLQ0lWSmlVY05PWUxRVVlKcXRCZ3FGa2VmcjVWWGJWWGpIanVQWE9tZ3FiN0pXV2N6TU9UdkVLLUF5NXI3Tnc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T12:14:21+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「西部方面隊が果たすべき役割は極めて重要」陸上自衛隊西部方面総監に熊本県出身・德永勝彦陸将が着任 - KAB 熊本朝日放送",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UaGdrOW1ZdW9QZEJJT0xHTDloQjNmd1FIbDJxZU00bk0wX3hKWENjNUpBSktXZkdZbi1hREJZR2lwYzUzT0lJbXlLVlVMSEdVX2hOZkZ3?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T12:14:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「私的な訓練」自衛官死亡 訓練を口外で100万円超支払いか（テレビ朝日系（ANN）） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VRFlrVlpEVXF3ZjN0VVV0WE82R2N6eml3cGRyejJJLW5WcVNhYjF1Y3dpYmFqNEtjbVoxOFo2S2ZMdkhjRkFvUFRndk5lX0pJRVhPZktVdVAyLUNEVV8xQks3WUZSRXpudHJlMmJiRmVKdjB1QV83cGlfcS1ZQWM?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T12:02:08+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊 高機動車が横転する事故で１人けが 伊丹駐屯地陸曹長を懲戒処分 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JaF9KcHRMSXBrdmdjN1ZuaFNkT05GX1ZWVUpMak5pTm9FbXNjVHFuRzFqZUZuX2pySHp6cHdHM2JySzBmZ3ZrZThxNTQ4ZVpVM3V4dXZrN01uOVEyVVBILVBGZ1A2bkJiTjE3OExOVFlfbWpqd1J5bGFSSUZTekk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T12:02:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "高額な「違約金」支払わせていた…訓練内容を外部に漏らしたとして元自衛官の容疑者ら 「私的な訓練」で陸上自衛隊員が死亡 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBON2FucU9wTGItdFFVdi0tNWdrVDljUXRkZUFvemdrUzlGazljSlpOLXBiaHNvSGJkVDlkd3RjSHRYbE0wSWl3WFBBdFBoOHF6cUVBYXFyNA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T11:55:32+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "高額な「違約金」支払わせていた…訓練内容を外部に漏らしたとして元自衛官の容疑者ら 「私的な訓練」で陸上自衛隊員が死亡 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zRzV1VzNPRlgzbGxIWjY5RVRQdTJVRTRYTlVPR0wxbzRBanBMMWhZamEzY0ljRDg2bDh3TTkzTlJCNWtfMkxSTmxmQWZZaE1rT1JWNlltQ3ZBTGEyUnJrSzJfdEgxQXpJVjdTUTc4SG1RaWM1TW4wUG9rUXh1MDQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T11:53:11+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "武田真一アナ 陸自3尉死亡事件、特別防衛監察に疑問「自衛隊内部の調査システム…本当に問題点が」（スポニチアネックス） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94VWctTmRteVh1UkZaM2ZScnI4MVNPaW5YQm02WDhFdVFXYzUtcng1LUYxN3pXOGtneUg0Y2tlbzlxUGs2LUc4dFQtUmxBd2lUcmxrNjRYWm1nckVaaWMwSFllWi0yZVNtWENpdkZWM0ZYQTBvZUkxYVRjUHJrX2c?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T11:50:57+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "アクトレシピ、iPaaS「ActRecipe」とNECの顔認証サービス「Bio-IDiom GPS連携サービス」のAPI連携評価を完了 - Infoseek",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9odUlFMmY2RlVLckJmY2w4eGgzajhBb1NQamdHV0NkOXRtLWZIcGZXQVdvZEcwT05WeUJBdjB2N0Z1dTlJMDJvR0FHOWNVUzVYeUVhY0xWdDgzNXkxN0MzVmt5Q1h4VFctMGtDSHhLMmJJQQ?oc=5",
-     "source": "GN:NEC",
-     "dt": "2026-12-21T11:45:24+09:00",
-     "cat": "corp"
-    },
-    {
-     "title": "【私的訓練】「訓練内容を外部に漏らした…」阿部亮容疑者ら、高額な「違約金」支払わせていたか…訓練への参加を口外しない「誓約書」記入求める…長野・松本市の山中【25歳陸上自衛隊員死亡事件】（ＳＢＣ信越放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FUDlUQjRLb1FJOG1DSVhIY29NSkttTEpuYXl4dERJa1IyWU1Id2ctWEFVZkk5TDVBV0FEVTlBNE9YNVNGWTUxVTFvbW9qVzRtcUhwRFhJaEloTEpnSUFGa09Ha25ucHk5N18yb2M2bDlFV3Y1UE45RGRXV1k4Ymc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T11:34:13+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【私的訓練】「訓練内容を外部に漏らした…」阿部亮容疑者ら、高額な「違約金」支払わせていたか…訓練への参加を口外しない「誓約書」記入求める…長野・松本市の山中【25歳陸上自衛隊員死亡事件】 | SBC NEWS | 長野のニュース | SBC信越放送 (1ページ) - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LQ212Y1R1UndPZDJjZkRiekxfMW5uSGk1S24wQXE4VWlqUW1ma3F2Vm9UdlUwdTlPSmZTV2toc25UOThXS0VheDV4R3J6S1hpN1NhcVdsVHVqTVVqY2ZnS3dVaktWY2c?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T11:32:00+09:00",
      "cat": "gov"
     }
    ]
@@ -651,11 +651,25 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-21T15:50:00+09:00",
+   "updated_at": "2026-12-21T15:50:30+09:00",
    "items": [
+    {
+     "title": "合意守られず「信頼崩壊」 米軍訓練強行で沖縄県議会 - 琉球新報デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yRjNRU2RSZ21UQXRJUWgxTzRVdjZUdEJNeE1hV3hlSUhRbjJIZTcyaHFLQl9HaENWSEdBa1VvaVZVX3VNRDdTY0RQaHl5bFZFVHRyeEVFSG1UeUZQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T15:50:30+09:00",
+     "cat": "military"
+    },
     {
      "title": "合意守られず「信頼崩壊」　米軍訓練強行で沖縄県議会 - ｄメニューニュース",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUXRMSUZmLTkyWTJiT00wWXh2NjV1ak5TTjVJZUpWaUJVdnVMTGlzLUJnZ3J4cGlQR3FhcDhWeml0UHMyb1E0NXlqY1FyREpEYXVNdTZuUWxaMmstMk1aamYzdjQwMVVIdURtVmYtcWpXY3d2cHNDVFkwVUt4cUdPanVFRm5oUFBNMjRLTllNWnlEeHZnV0oySzJvbGtTZ9IBkAFBVV95cUxPOW01RW9pUVhYWm5VR0t3QngyTVNNYURVWlg1YVA1Z2Nma2dUT1dzbDdkRlA1Vkk2OWZESFMwQVgzUUhpMllaeXFYLW92aUpyS25KQWRjZmQ1WTdzNUk2OGlNWlNscGdwUFVKS0NSTzVYU2w5Z1VMSHF5WWpyZU12YTlKNVU0NGljX2owamFYOC0?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T15:50:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "合意守られず「信頼崩壊」 米軍訓練強行で沖縄県議会 | | 全国のニュース - 佐賀新聞",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XYXlwWkpRdzlRMXB2VXNrYmJrcjU3Y180Mkdiek4yTF80MS13RTZuS2lHelB5WXQxUkg1RGRCak5hVDl0WXVLbWVzQjcydW9MaUZuS1JR?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-21T15:50:00+09:00",
      "cat": "military"
@@ -847,20 +861,6 @@
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LTUFkdE10X3huZGM1YXJlandjaGdGQjJGeU90MDg4QlhWSHV2eGtGUWtMS1VfZXlZLW9hT05OaHoxZDdNY0RxenE4S2JBeXp0MlM0RklQdjZqeFQwaVE?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-21T04:00:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "Boeing (BA) Secures $255 Million U.S. Army Apache Helicopter Award as Defense Business Gains Momentum - TipRanks",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQN2t1TzBfMW5oQUpCYy1mQ213ZmlpXzZuYUk5LWw2TC1oS1U3WUl2MUg1Q2plZk1obldac1lUT00yMlR2OTBnbGVIU3hNbnB1WlNWNFdIWjBhenRTXzU4cUZGLTlqNmt1Z2gxcWswX0xDR1lmRTYtX3dQcWhTcHFxNHBWbTNfZzNOMjR0b3pHV25Xa2gyeEJ4ekpFcE5BTWhTbzF0QllHcWN4WE40elBZR0YtRzZpWFhPOXFKdHRIczZtYm9kMHc?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-20T22:59:46+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "米軍納入実績を誇るアメリカの老舗ソックスメーカー「Fox River（フォックスリバー）」が日本国内で正規取り扱い開始 - Dig-it [ディグ・イット]",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jRU9WX2VkMWhfYVpKTmYyc01wMG1tb29rVUEzY2V3bzk0Y2pTNXVjQzlzcXRlZUl3Z0FaM0REMDA5RHNGR2tQWm1kV2hvNnhXczQ5MDA2WkkyZw?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-20T19:06:05+09:00",
      "cat": "military"
     }
    ]
