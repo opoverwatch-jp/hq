@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T17:50:03.499936+09:00",
+ "generated_at": "2026-12-21T18:00:04.808414+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -998,8 +998,15 @@
   },
   "kokunai": {
    "label": "国内重大事件",
-   "updated_at": "2026-12-21T17:18:42+09:00",
+   "updated_at": "2026-12-21T17:29:00+09:00",
    "items": [
+    {
+     "title": "【速報】｢男性が女性から包丁で頭を切りつけられた｣ 20代男性を病院に搬送 女を逮捕 名古屋･緑区の名鉄鳴海駅 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zZHZiZnBmQ3drbVhmT0o2cE9weHZWbmRzVlVIZjJ3RkRMd2hhZllJUlpyakM1UGd2a1ZKUUxGamswS1JsbnFESElIeUZPc25NZEVjejdaNmIxSmR4a05ocFdwMElRYXM?oc=5",
+     "source": "TBS NEWS DIG",
+     "dt": "2026-12-21T17:29:00+09:00",
+     "cat": "station"
+    },
     {
      "title": "駅構内で「男性が包丁で頭を切りつけられた」20代位の男性を搬送も意識あり 女が駅員によって取り押さえられる - Infoseek",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xUW5OTzR3T1FJYjBOZDhPSjJveklWLUpYS0oxSHB1SVdmTDkzSFNRMDk4QmlRdGhCLXMwRk9KOG5tN0dPRmh3Y3Qxc3N1Z1gzdDVCWDRtNjVNem5RWU1B?oc=5",
@@ -1012,6 +1019,13 @@
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzQkV6ZkJQUTI3V1FSOV9pQTl4X3VZbHp5NlA5YzVpZkNhckFLbmRyeGZoMjJVV2VHWDFFeFRFcW5hN2ExX1N4QXBkblNFZzJYZ09ITw?oc=5",
      "source": "中日新聞Web",
      "dt": "2026-12-21T17:08:49+09:00",
+     "cat": "station"
+    },
+    {
+     "title": "車内で刃物を持った不審者がいることを想定した訓練 警察官ら20人が参加 名古屋市営地下鉄 - 名古屋テレビ【メ～テレ】",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xSmZxNGpkVVpkUEVUdDhNT091S21KQU9wd2xVRUhrRDUtU2F0RkNNZDJxclp5YjR0dmtZOUgxSHUxSzhheHVYZVU1Wnp2QWRYNXfSAWRBVV95cUxNQVozeWJ2dEJDZGctSzVnRjcwR2hzaWd6dWRET2dTdDRFVVJ5ekZ4SUR0cUlRbm1TMjJMQ2YwdG9NZ1pnWXVzRm0xYzJ3Rko1ZklJLXBtVzRnaVhoendLNlF4Yldq?oc=5",
+     "source": "名古屋テレビ【メ～テレ】",
+     "dt": "2026-12-21T17:00:00+09:00",
      "cat": "station"
     },
     {
@@ -1195,20 +1209,6 @@
      "source": "沖縄タイムス社",
      "dt": "2026-09-17T16:00:00+09:00",
      "cat": "arson"
-    },
-    {
-     "title": "北谷町ホテル火災 米国籍の男を放火と殺人未遂容疑で逮捕 沖縄県警 - 琉球新報デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YWTM4d21Uc2hxRHd3d0R0d3pGV3dTMFh5M2J4aVFqWGtQczZmQnF0blJ5TUprUlhLYm5xZDFZSzFNSC1RQnZsOHJmSGxucE5EWlBHZGFrZVFwalE?oc=5",
-     "source": "琉球新報デジタル",
-     "dt": "2026-09-01T16:00:00+09:00",
-     "cat": "arson"
-    },
-    {
-     "title": "夕方ミステリー『ドクター・ヨシカの犯罪カルテ(2)人質立てこもり事件』木の実ナナ - tv-tokyo.co.jp",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZzBrcHNCTmhvX2VNNW80T3ZmMkFXSWZQbEhjelBrVkstYzlYQ1ZCVzEyX0xabnpJWE9WSjhmMmVjQmQ4bG9ZUzl0MFVWVHdHalM1b0NtMHkwX0tOVkd0aVRHTU5fcVBVSFNZLXJBcGlsVm5JOEhFN2h5TzczYTlJLW1kWjhFb2FUV1Vnalg0aFFUdw?oc=5",
-     "source": "tv-tokyo.co.jp",
-     "dt": "2026-08-31T16:00:00+09:00",
-     "cat": "barricade"
     }
    ]
   }
