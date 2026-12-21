@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-21T21:10:03.075195+09:00",
+ "generated_at": "2026-12-21T21:20:03.121812+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-21T16:23:11.957000+09:00",
+   "updated_at": "2026-12-21T20:30:25+09:00",
    "items": [
+    {
+     "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+     "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-21T20:30:25+09:00",
+     "cat": "cyber"
+    },
     {
      "title": "M 5.0 - 8 km NE of La Cocha, Argentina",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7kb",
@@ -206,13 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bi",
      "source": "USGS",
      "dt": "2026-12-20T05:53:19.061000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.5 - Kermadec Islands, New Zealand",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7b4",
-     "source": "USGS",
-     "dt": "2026-12-20T03:29:59.491000+09:00",
      "cat": "quake"
     }
    ]
