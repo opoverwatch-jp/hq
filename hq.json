@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T11:20:03.614131+09:00",
+ "generated_at": "2026-12-21T11:40:03.387971+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,13 +219,27 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-21T10:37:01+09:00",
+   "updated_at": "2026-12-21T10:45:35+09:00",
    "items": [
+    {
+     "title": "【時系列まとめ】陸自OBが主導、昼夜問わず暴行か 「私的訓練」で隊員死亡 小泉大臣には3回の報告 3カ月間の経緯 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCUzJISWJnRUV6b0RWX1ZsbG81TWpGLTZ6aUxvOHBnbXVPVzNkWUxvcENOSG1LcXUxX1YxajIxTWxKZU1OZkw0X29HQ3k0Mm1PS1FZaGIyeElpT3YxYmpqSnpCRXBYaGVTUDFEY3RmLWV5VklDdFpieUNsb292OXc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T10:45:35+09:00",
+     "cat": "gov"
+    },
     {
      "title": "部下に対し不適切な発言を伴う長時間の指導を複数回行う 海上自衛隊岩国基地が50代の1等海曹を懲戒処分 - 日テレNEWS NNN",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd25QZk1LTmpJSGY0dEJlSzNzVS15djJmQmpacjNKdFlKSVFkSlh4bndURklBOUlJdkhyMUpaNEc0QkI5Q3E0N2lPSFEwMFZFU0tpSk9wVjAzcVl6elByaVVseTZmSkpseVBaVGVyUFhmR0NrWEhzbmNxSVplQ0hud3ZieTZpdFU?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T10:37:01+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "長野県の「私的訓練」で隊員死亡を受け 陸自第13旅団の新旅団長が着任会見 個人の自由意思を尊重しつつ安全に影響の恐れがあれば勤務時間外の行動も把握する考え 広島（テレビ新広島） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRaFd0UWNZOVY5VVZyQmphbm0wSkRCX1F1Q3Q1elJmcExEOXFZMUd3YS1yclpMTGRxZGo3aFVQZjNFcDF2cmdJQTU4Q0dNRnowU0RwZ21SWlpVOU9ncTBjc1Fta09XVmxMQll1YTRRUzU4el9Hc3hTcjZJdl81Yk0?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T10:22:00+09:00",
      "cat": "gov"
     },
     {
@@ -411,25 +425,11 @@
      "cat": "gov"
     },
     {
-     "title": "佐賀県知事選、現職・山口氏の4選確実 元自衛官の新顔・吉田氏破る - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuOS1xc19NWnVhQkJuV1dBUVJ2cDF4UzBiaWxXamRCZ3RGUy1iRWw3NUdocVk1enR6RmNCR2xfekJzNUxDOHhMS1NJaFItVU11UTNobTQxODNEUVFpQVFGZUJXcEVNdHc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T23:08:52+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「現場にとってとてもありがたい」部外活動の参加見合わせ指示受け、内倉浩昭統合幕僚長（産経新聞） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfeV9NY1pWc015cHFpazBkREJhaDVMYm9kM2RQUXFWWlNUbHAweEthdnR0b2M5aDJSenVEdHhGZXQxOFNkUG9zbTZmelBWNU1kZHRuclJHcGZYZmpHUkNqTE5qclJIMmxQeWhmbUkxcmxmSEsxLVJFUFV2T25rQjA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T22:28:22+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "巨額な<b>防衛</b>予算、効率的な執行へ高市首相「柔軟な対応」「国産化に力」促す…実効性確保へ問 ...",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/article/yomiuri/world/yomiuri-20261219-GYT1T00278&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0lQ0-pAjZR3_s8DJXMtYG5",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-20T22:27:34+09:00",
-     "cat": "alert"
+     "title": "民間航空エンジンの整備事業を開始",
+     "link": "https://www.khi.co.jp/pressrelease/detail/20261221_1.html",
+     "source": "川崎重工",
+     "dt": "2026-12-21T00:00:00+09:00",
+     "cat": "corp"
     }
    ]
   },
@@ -651,8 +651,22 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-21T10:45:00+09:00",
+   "updated_at": "2026-12-21T11:11:33+09:00",
    "items": [
+    {
+     "title": "広島 風俗店で強盗傷害か 米軍岩国基地海兵隊員を逮捕 - NHKニュース",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHQWpGVHB2S0puN0ItS1dTa1BMQ3dRTUtrbUZQeVV6WHo1ODR5TEZzN2VzTlZ2N0EwZkR6SUMySHBzMzE5NkFwUWxHZkQ3d1QxeVVZZjdnQkZMSXJLTjhR?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T11:11:33+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "不安広がる「基地の島」 沖縄、米軍核の再持ち込み - 福島民報デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9veVBuY0NpeDZ0VWhybWRoeDFENGJJRnlPc2Zlb0Q1ZzV0aFVjT1hXSExlRG1DSUhBemJFTWtIcjdjS09nLVZUb2NSaWRQYkU?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T11:00:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "ドーム26個分、ベールに包まれた米軍施設 有事の標的？ 残る懸念 - 朝日新聞",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVUldIcjBjQktxRlJqcnJqNllHMUtXdlR6QkVrSW1XclBEc2RSdkZyYUlyZ01xVXlCYVhXLUs2NjBfMTVkWGRXZFQtZWx0YnVPcnpoSHNFRy01cXpUR1ZJTWJSbFdLUG8?oc=5",
@@ -707,6 +721,13 @@
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96NTRaeHZqVEdBbkE3cTZSdk9TeEF6RWNsUzJFVDZRVXdZMUFhTXdqczIxMXJqR0lBb2Y1cm5Hb2ZLUlZaaWJJN2ZvM3Q3a2xyNkVDZC1HTm9IZzRYbnlaVl9tMXA2NFZnVkQyMDlKQzFNeFY0?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-21T06:20:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍だけじゃない 伊江飛行場にオーストラリア軍、自衛隊 提供外の民間港も訓練使用 沖縄 - 琉球新報デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FZnFFNUJrb1NKQWZKQXhFbUNhbzVpMUdiaG9NZWFCbS1HTlUtZjNJay1za0sySVhQMXBpQWVYTVB0TFF1d1FKUGZpb2U3UFF5QUFzOGJKRnM1TDgwZ1R3WQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T05:00:00+09:00",
      "cat": "military"
     },
     {
@@ -840,27 +861,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2eFl4Z3Fteng1S1RDaVBQTG9jNDg1SXhZSTZJZHV3eTlvbDRSV2JKOVhvbmNoUnR6RjZleHVQeWxfUUJFcUpGRzZ6UXRlQ0tINUo4dEcxU3VZNGpWT010dEpHUDhBSWhwckFjcFA4R3AtNGM1OThwUk83LTJBZTQ?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-20T12:15:01+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍岩国基地 海兵隊員の男を逮捕 事後強盗か ノートパソコンを盗み店員にケガ - FNNプライムオンライン",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ING1QLWNsUkFCSk1VRjk3N1Rvb1o1YlFZS00tWnY5VG5uZU15Y3lwTE9lNURMSzhLXy1ab2tlcTBnTC1vWmJBd3FpM1hPZw?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-20T12:08:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍岩国基地所属の海兵隊員男（22） 広島市内の風俗店でパソコン盗み店員にけが負わせたか 強盗傷害容疑で緊急逮捕 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ucW1IR2xuVm1SaTRyUU43a2dPd3NOWk1Ca3p2dUxHVGhGOHNZUVBsYVJMZ003QzFYYjRlUmtwdzJYekJuRkpER24xcklOd2VSRHhYd0ExYw?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-20T12:06:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "アメリカ兵の男を強盗傷害容疑で逮捕 風俗店でノートパソコン盗み店員にけがさせたか 米軍・岩国基地所属の海兵隊員 広島 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8wZGR1a2JRQkdvUzVFQ0JZT1J0UXgtWE5VWTY3c29CTGpsdHl0QTJqWFVPc21xX3pBa00tVTQ3LUlZYzRtaGZMSWFueEZjMmRiLUYtT3drQQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-20T12:05:45+09:00",
      "cat": "military"
     }
    ]
