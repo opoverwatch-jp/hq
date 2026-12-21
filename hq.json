@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T10:40:03.542319+09:00",
+ "generated_at": "2026-12-21T11:10:02.704664+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-21T09:51:52+09:00",
+   "updated_at": "2026-12-21T10:37:01+09:00",
    "items": [
+    {
+     "title": "部下に対し不適切な発言を伴う長時間の指導を複数回行う 海上自衛隊岩国基地が50代の1等海曹を懲戒処分 - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd25QZk1LTmpJSGY0dEJlSzNzVS15djJmQmpacjNKdFlKSVFkSlh4bndURklBOUlJdkhyMUpaNEc0QkI5Q3E0N2lPSFEwMFZFU0tpSk9wVjAzcVl6elByaVVseTZmSkpseVBaVGVyUFhmR0NrWEhzbmNxSVplQ0hud3ZieTZpdFU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T10:37:01+09:00",
+     "cat": "gov"
+    },
     {
      "title": "陸上自衛隊の自衛官（49）ホテルの廊下で従業員の顔や腹を殴った疑いで現行犯逮捕 「お酒を飲みすぎていて記憶にありません」と容疑否認 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUd0NjUUFlUzlHTnlPM1BCZ3FueWxHa2djWnRGY0Nacm1LVUxTWlh5R0R4R3lkUXZXYkU3SlhiMHR6a01QaXhjZ0JHNWtPU0hvNHFWVTE0a1Z3MnN1X3VsMlVFMXF3TEhpa3Brd1NDWnllcExVZERzTnpUNVFqVHM?oc=5",
@@ -250,6 +257,13 @@
      "cat": "alert"
     },
     {
+     "title": "パーティーとの認識なく出席 防衛研究官、関文科相から依頼 - 山陽新聞",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVU1tSVotZ0xqMkxSUExlZTV3S21GdnpGWm9SY1BTQ0wwTjRyY0RhSjB4LVBySVprcGJaOUhtQnlscmpIR0VlOTk5RHh0QU9VYVJvdDQ4amFSSzBSSzl0cjM1bU0tbHFVWGFwNUJkMXRDZk5QbG1jekpLdTU2ZWRQMA?oc=5",
+     "source": "GN:防衛研究所",
+     "dt": "2026-12-21T07:35:07+09:00",
+     "cat": "rd"
+    },
+    {
      "title": "自衛隊員リンチ事件〉 「報告がなかった」は言い訳に過ぎない 「現場の嘘」を見抜けない小泉大臣の資質（デイリー新潮 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OS0xCWFRxM0EzQ1Y1Zkczck0xdGw1b3MyMmtLUExYME5EMktxUXB4SE9OSVRNTktsNWtxR2RsS3liT21jY2NQbjhMUTI3ekZqTVhCRGw2ZFJQczI1MzM0eWE3TFlrNzgxV09wZEh1ajJrdFhHelFkNDN5VzFsbE0?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -261,6 +275,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlOTBMQ0hHeEYxN1pVQ2lmdVVETXVmN2pkeDJMdFBONHF2dWEzZGppamF5RlVaUkkyVjktcmVRNFhSTDJQTmcwU2JJMDA5NmIwV0ltRmx0MzJzVlhRYXJaUGIwMjRFVm5zRUd4NTNfWE1uLWNHTGxWQzV6Qi1oXzA?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T06:40:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "福井地本 陸海空自衛隊福井市中パレードを支援 - 朝雲デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wY3BQdmtTWHdOX01KODBYTW5ZbEtvS0t4b3UyZUJTc1FyU1Mza2ZKcEk3SlpnazhFRXJ2eGl5OFBwNHVEZ3VkU1RWTW83dUJNODlwYQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T06:35:13+09:00",
      "cat": "gov"
     },
     {
@@ -314,9 +335,9 @@
     },
     {
      "title": "自衛隊員死亡の情報連絡、小泉防衛相への不十分な報告以上に深刻な現状…防衛省の組織立て直しに必要なこと - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xYTdpZjNhb0pVNmlqLXNwUDN2bmFGZ3VrbGJ0QjJCYWVtTkl6ZEZram5heE5keUppa21xWDE0SzFOUlBYNG9WY0hUV2VwdWF5VTRWaV9SVDdtNV80ME5hSy1OSVRFUzRhRWs1eloyN0M3MlVjQ2RWNzFaZERxSEU?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOenJNTGU2bkh5NnpzN19Tb0pxaG1OREFtOG8yVFdCVjgwMXFsQldjVndlV1VBVHJkSFRwZHRFNExKbDI4bXBhUXZmeldlUHBRWkg0WGJ4c3hRdnV0TEgxcnQ0VDFQM2NyUXBNUnBISmRrSVpUYlk5aU9MYWFlRGdEbXQ2RlVtOXYzTTBhQzFB?oc=5",
      "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T05:04:51+09:00",
+     "dt": "2026-12-21T05:11:13+09:00",
      "cat": "gov"
     },
     {
@@ -409,27 +430,6 @@
      "source": "GA:式/装備/防衛",
      "dt": "2026-12-20T22:27:34+09:00",
      "cat": "alert"
-    },
-    {
-     "title": "小泉防衛相、自衛隊を「統制できていない」63% 朝日世論調査 (朝日新聞) - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTU9hLUFZS0VscFBmWmZ6MGZ6UmlBYUVqdUJCNmZaVGlkY3htOTdnQjVacFVsTTBUNHM4OHViR01zbXpoa296UGdLT1c5TWw2RUZyV09UenhKRFotUTRuaHVZZ1FLbkN2VGhMazdiaVBjdGQ0LU1QempXNnZ1VmxSVXBIN3hFQUVyN2lvdEpB?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T22:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "小泉防衛相、自衛隊を「統制できていない」63% 朝日世論調査（朝日新聞） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjdnFKTEpmYkZXQmZ5TGVaR3pvUC1FUjFKcTlJSEh1cENlWGQ2QWo4eS1vTVpsN2h0YU4tM3NBemp4SHpOWjJicUQ1YXhlY01rcjZqcE1wTmhWeTBKN0QwNWVnZ2V0ZmJLZHdMNmN0cTZJWWppVEotSG04TkpfMGs?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T22:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "小泉防衛相、自衛隊を「統制できていない」63% 朝日世論調査 [高市早苗首相 自民党総裁] - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fWDlzRVRpVzktNFY4cFdHT0NhN0JUYTZoY3BIdlQ3TmtoV24xa3VSRlpySml4MXJZUklBcFRYaXdoSUY1MzRUdlJlejhYM0dTZ29Vb09TanNmUGdhQUMwb2cteFQ5TzA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T22:00:00+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -651,8 +651,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-21T10:05:00+09:00",
+   "updated_at": "2026-12-21T10:45:00+09:00",
    "items": [
+    {
+     "title": "ドーム26個分、ベールに包まれた米軍施設 有事の標的？ 残る懸念 - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVUldIcjBjQktxRlJqcnJqNllHMUtXdlR6QkVrSW1XclBEc2RSdkZyYUlyZ01xVXlCYVhXLUs2NjBfMTVkWGRXZFQtZWx0YnVPcnpoSHNFRy01cXpUR1ZJTWJSbFdLUG8?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T10:45:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "米海軍で働く妻のため、夫が朝5時から“日本のお弁当”を作ったら…… 「主夫の鑑」「とても上手で驚いています」（ねとらぼ） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qVDNXRlV3RHpkOGVRNmFYRWlzYjRublhQMFp3OU1zM194T1lwTUp5amRhSklPZWZqeXY0bWNRMmdPVWZ2OWdGSjhqazA4T0tMTXBXd1RvWVc5ZFJfME1uT1drVGZ6RmVmdHd6X0M0T2Z2MzA0M0RnQ1BmeGRMQ0E?oc=5",
@@ -855,25 +862,18 @@
      "source": "GN:米軍",
      "dt": "2026-12-20T12:05:45+09:00",
      "cat": "military"
-    },
-    {
-     "title": "【山口】米軍海兵隊の男が広島市で強盗致傷で逮捕 自称・岩国市在住 - yab｜山口朝日放送",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IMF8wR1FMXzh5QllzdkRWb1NBbEppaWxtS1VaS1NCWFBBejJvRC1NNVBHWWFTaFJNTms3bDc4bjlJSVRBMllhMzBNU0t3OU9WY3VfLVZtdw?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-20T11:10:32+09:00",
-     "cat": "military"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-21T08:00:00+09:00",
+   "updated_at": "2026-12-21T11:00:00+09:00",
    "items": [
     {
      "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261220230030_0_VFVO53_010000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261221020031_0_VFVO53_010000.xml",
      "source": "気象庁",
-     "dt": "2026-12-21T08:00:00+09:00",
+     "dt": "2026-12-21T11:00:00+09:00",
      "cat": "jma"
     },
     {
@@ -1180,11 +1180,6 @@
  },
  "taiwan": [
   {
-   "date": "2026-12-05",
-   "aircraft": 23,
-   "vessels": 10
-  },
-  {
    "date": "2026-12-06",
    "aircraft": 2,
    "vessels": 8
@@ -1246,6 +1241,11 @@
   },
   {
    "date": "2026-12-20",
+   "vessels": 6,
+   "aircraft": 0
+  },
+  {
+   "date": "2026-12-21",
    "vessels": 6,
    "aircraft": 0
   }
