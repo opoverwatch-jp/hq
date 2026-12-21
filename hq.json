@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T05:00:03.573686+09:00",
+ "generated_at": "2026-12-22T05:10:02.584612+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -630,8 +630,22 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-22T03:21:32+09:00",
+   "updated_at": "2026-12-22T04:33:07+09:00",
    "items": [
+    {
+     "title": "米軍駐留費１兆円台後半　日米近く合意　来年度から５年間｜四国新聞WEB朝刊 - 四国新聞",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5icXFXdmhFaDlDQ1Z1eGNvXzVORi1PVkRUQzNibjZoVHZXTEFfcFQxOVRDemluZ2VMaXpHYjk5Vkd2Vm9LUUZpQm4tNnFHY3E2dmV4eXlsR0o0cTV0Vmp1VzZ5Vmd4RDc2Zm9HOU1CbDBsNjFaYUVF0gF8QVVfeXFMUFVPejRUbzZRM25iOXZDMnd2eHE5dncxTjk3WV9FaDh2UDN6eWU1SWh1VUY2ajhsSG02emE4TjJzNlZwTW4wQmw4OWJxSHV0Y3FYaFpfSTJqMVhGZm5pRzVia1B4Skd6U3c5eTBxSzZiZDFDX2xNTy13cUw4SQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-22T04:33:07+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "DOD Award Funds Aevex, MSU High-Rate UAS Composites Program - CompositesWorld",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc2lEVGdlSHJsYzJOSnJEVjBub196VlJZUS13X2dwN3ZwcU00N2x6NmRJdWdyWmNtN1lYOFBhRy1iODNESjQyc1RrR0V3RnhSZ29hV2VzMmNaS2Y3bXpFMjRMY25Ec3F4dmpTOUt4cW9ybkFaWmFxX29PODU4STJpTHkta1BBMkdKTHhjLVczTXdfcUpxRlhtb29qSQ?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-22T04:07:30+09:00",
+     "cat": "contracts"
+    },
     {
      "title": "El Segundo hypersonic aircraft startup scores $900 million Pentagon contract - Los Angeles Times",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLWtfRy1yZVhyWFhuY0pSWmxOcU44UEVuY3RSWEpXQWZrNENuS2FULUE1Q29uNmQ4eWdxQ0NNV0RQTEd1UHpOT2tfZC03MzBLM01QZ1hkYnQ0UzJMbXQ2N3lFdWZpWnZjNUVKSVoydW5oTEVEQmxTb0JMS0JDTEhkVWUyWVZqSVU4R3hxNWJIS0xERHBGVzdUZ2IxVDh0R0hGb1RXOVVPaVpJVlRCSWZHTXRLR25iMjYzbEg5d21LOTNVNHM?oc=5",
@@ -827,39 +841,25 @@
      "source": "GN:米軍",
      "dt": "2026-12-21T16:22:43+09:00",
      "cat": "military"
-    },
-    {
-     "title": "合意守られず「信頼崩壊」 米軍訓練強行で沖縄県議会 - 47NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSMzNKQWVINDNnZVhvX1ZqOF83blpLTmtkb3VrcW8xZFpDaUI3RlVPM2Q0X2FCbVVVMTBLVzdvdmJsdUc4aWcxdWNfbw?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T16:22:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "合意守られず「信頼崩壊」 米軍訓練強行で沖縄県議会 - 北海道新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xM2ZNaVNxbHFvemxSRWJ1Rm1yZ2ktYTBMQ2V2SzJRUW8yd29lUGVWZmFSOURmR0NjRUJLNllQUGVNeFNlREFuYTlmMXNjTERTUTJEbE5hVFUtZw?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T15:58:17+09:00",
-     "cat": "military"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-22T04:01:35+09:00",
+   "updated_at": "2026-12-22T05:00:00+09:00",
    "items": [
+    {
+     "title": "降灰予報（定時）",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261221200030_0_VFVO53_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-22T05:00:00+09:00",
+     "cat": "jma"
+    },
     {
      "title": "震源・震度に関する情報",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261221190135_0_VXSE53_010000.xml",
      "source": "気象庁",
      "dt": "2026-12-22T04:01:35+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261221170039_0_VFVO53_010000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-22T02:00:00+09:00",
      "cat": "jma"
     },
     {
