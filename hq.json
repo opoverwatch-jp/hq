@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T06:20:03.342007+09:00",
+ "generated_at": "2026-12-22T06:40:03.340137+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,22 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-22T05:28:21+09:00",
+   "updated_at": "2026-12-22T06:04:54+09:00",
    "items": [
+    {
+     "title": "<b>防衛</b>費5年で66兆円超、AI・無人機重点…<b>防衛</b>力整備計画の中身 - ｄメニューニュース",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/article/newswitch/business/newswitch-51152&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw07I4UBlTQxeUcAvb0N5giQ",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-22T06:04:54+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "防衛省／新計画／施設強靱化、１・２５倍の５兆円 - 日刊建設工業新聞",
+     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5CM3p1WS0tS3V1c21ZclBzS1pudEJ4Q0hLWHlvLTQtNkdVZkJsQy1MVlM4NjJSMG1aQjgzdG45TTRPSHlZY053?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T06:02:20+09:00",
+     "cat": "gov"
+    },
     {
      "title": "防衛省 宇宙空間の能力向上図り来年2月に衛星打ち上げ調整 - NHKニュース",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DZXRPdlBFTjZsem1EMzBvdkdxMUNrZEo2ZG8xRDVyX2RRaUZuRGVueV9JaXNJWHdlR09WV3dodXMwcEdaSF83eE1MODNfbUVFVHdwT0tYb0haWFdEZFUw?oc=5",
@@ -415,20 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9acWFhR3hhTmw1MkgxWkN0dDFWRVlSZ19HWVFWN3I1bTBFUFJZRkhHVmJpZ01pWGhqZEdGc2ptc2JXSzF5QzF2eU52dE5Vc01Hb1R1QzhVN3I1VnNfN1M2VjhaME9fbkw5WlRMNHpBVWpGRHN4dlY5bzFzSk9udEE?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T19:30:34+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【小泉大臣への報告メール(1)全文】『「体調不良のため、休ませてもらいたい」旨を部隊に報告し、休暇を取得していた』隊員が死亡した翌日9/25に報告メール（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wWUNDNlBnY3ZOU1dJRnB4dXZ1R0tMLXM2dHQySnJXQVg0ZU16c3dQT19VWTZMSjliMHZWczAtWGtTSW1TLWp5dzFqNlBxWW1vRXBPVGhhYk83WFlOSnF2YnMxc2ZwemRlcE02OWZyMzNJZnpORW1pX3E0YkRVcVk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T19:30:32+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自OB阿部亮容疑者は「教える技術なかった」 “私的訓練”参加した自衛官が死亡 容疑者を知る元自衛隊員「知識、経験もない」「自衛隊に装備品を売る会社の人」 新井容疑者は「情熱があり真面目なあいつが…」（NBS長野放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IYVNoM3RZUlJDdjhuSWpIcW0tRkZXczhIbTBBa3NMREtmVENtT1FLVGNiSFBveUVqVUlLb05BbnlZTG5hRlc0Mk5UU0dXV1NNYjhQLWF3eWNmZlRaYW1vekRySXBkUGg4RjVDZzdWaHA3NjNXZ0pBWHNNTkQ0dUE?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T19:24:02+09:00",
      "cat": "gov"
     }
    ]
@@ -951,6 +951,13 @@
      "source": "福井新聞社",
      "dt": "2026-11-17T17:00:00+09:00",
      "cat": "airspace"
+    },
+    {
+     "title": "戦争リスクが日常に入り込む台湾 市民は有事にどう備えるのか、米誌が24人に取材 | 国際センター | ニュース - 風傳媒日本語版",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE83NE5kckJKWjZST21Ob1FQYkEyRjloN0t1Y182MHZsMEp4RldPT0NkVjNfZnFzNWNvNHQzYzRGV3I4ZW16RE5RSXRaaVRWSGph?oc=5",
+     "source": "風傳媒日本語版",
+     "dt": "2026-11-12T17:00:00+09:00",
+     "cat": "taiwan"
     },
     {
      "title": "海自護衛艦が台湾海峡通過、中国は「挑発」と反発 鹿児島沖に現れた中国艦2隻の狙いは | 溫芳瑜（オン・ホウユ） | ニュース - 風傳媒日本語版",
