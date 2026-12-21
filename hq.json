@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T14:40:02.994118+09:00",
+ "generated_at": "2026-12-21T15:00:05.312747+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -1040,8 +1040,15 @@
   },
   "kokunai": {
    "label": "国内重大事件",
-   "updated_at": "2026-12-21T09:21:00+09:00",
+   "updated_at": "2026-12-21T14:10:08+09:00",
    "items": [
+    {
+     "title": "年末年始は街頭犯罪増 スーパーで“刃物男”訓練 - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GNDctbUMzUEhYNXJCbjZKaWh5M3VfN0pkQTB1ZWZzejJQSHdfc3JjTVh4NTFKTjN6Nzk3c1lkTDM4YURHRmpMOE9taFdlbGR1Y0hWdXU4dXIwSU5ZS2FqcGVRZ2pCSzJEMDZodUtvdXdidw?oc=5",
+     "source": "テレ朝NEWS",
+     "dt": "2026-12-21T14:10:08+09:00",
+     "cat": "station"
+    },
     {
      "title": "勤務先だった福祉施設に放火未遂容疑、５１歳を逮捕…運営方針巡り施設とトラブル - 読売新聞",
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QdTdSUnJ6N2xOZGVycXlvcHBvR0NtWWxPRG1RTFJnVVpScjdkUDRmb3VMcFRHaVJ5Nl80U1BHeVpqTHRxSFlBZlU2UzBHQXMyTjJBLWRBOFpqZXp1Mzl0SUotSUxBc29kVU8wazBpaHIwQWRkVkM4?oc=5",
