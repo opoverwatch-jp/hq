@@ -1,10 +1,24 @@
 {
- "generated_at": "2026-12-22T05:40:03.173534+09:00",
+ "generated_at": "2026-12-22T06:10:02.189815+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-22T03:55:31.717000+09:00",
+   "updated_at": "2026-12-22T05:53:35+09:00",
    "items": [
+    {
+     "title": "US House adopts ban on prediction markets for war and terrorism",
+     "link": "https://www.defensenews.com/congress/2026/12/21/us-house-adopts-ban-on-prediction-markets-for-war-and-terrorism/",
+     "source": "Defense News",
+     "dt": "2026-12-22T05:53:35+09:00",
+     "cat": "defense"
+    },
+    {
+     "title": "M 5.2 - 52 km W of Atka, Alaska",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfliol",
+     "source": "USGS",
+     "dt": "2026-12-22T05:47:05.445000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 5.1 - Izu Islands, Japan region",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7pn",
@@ -630,8 +644,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-22T05:22:31+09:00",
+   "updated_at": "2026-12-22T05:29:31+09:00",
    "items": [
+    {
+     "title": "DOD awards 6 seats on $500M trusted chip foundry contract - Washington Technology",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZjJvV2ZvWVBiZ0x6X2lrWTdKVjZ4RGRuMVE5Q0w0Rl9mazBVbzVnNzZ6ZGNxNHgzN1BwblA5T2xoSzJsb21qMmdJLTVkaElidjZRWUtyS0piQkotS293QjRtLUhRWmhMT1ZYZ2xQaWpZWTl6dzcwd1BzaGFhdFB4eFUtSGdBNDk1aG13a3g1ZS04MUNtYTM5cXRUVFptT2VpbVVoTXpZQzRxUGtZYS1XTVJraG9yZkFzSVI5TEx0bzFXdHNKV3lpS0FTcGNQNTBmQ3JIcWV3?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-22T05:29:31+09:00",
+     "cat": "contracts"
+    },
     {
      "title": "DISA, USPTO move to finalize $800M in sole-source awards with Akamai - Washington Technology",
      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMU9iRmwtc202Z05rV29lbkcxVXFzWThHUEJSOEdwdktKVlRsXzFKYnJhdTR6VVBlWmdGb3g2QUpZenVsQ1FvVWllcVoxdjZKU3VMM2dEdGtiOUQxM3NDOHhNdnc1UEZFa2tyNjlYUmVTZjQ2TTRpZ191Q3FkN1Z2TVJralBodHFEMXlUeERQQ1RCejZwbDRIMThuYlgtYUVwOG9tUlRNSTViT01IYTdzazl5a3RybW5ySU5RanRaUnJtVWJuMkp3WUxxeHUzUkU?oc=5",
@@ -833,13 +854,6 @@
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SbUpJMlhhWW5jdGxzdk8zYndyVmRfZFdISjc4aWJKanBRa3VWX0R3MXUybEhQSEtjcWxFeHZyRE1kNy1ZcXNTbzJabzM1OTE3Z25BVHBFdHpscjBK?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-21T17:47:01+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "佐世保に米海軍の原潜入港 国内でも原潜導入が議論となる中 - NHKニュース",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aZ0tfWVctMXNlZXZXZkVSWHFqTXBlSzRRb2tIcnB1NlRVZWlvZDNEbnlwa3NRR1ZqYjB1Z3dxTXB1VVBleVBfR0RfczdkbndhTXFYUnZhOG5XNXJnQjVV?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T17:37:46+09:00",
      "cat": "military"
     }
    ]
