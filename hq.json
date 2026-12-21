@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T23:50:04.610741+09:00",
+ "generated_at": "2026-12-22T00:00:05.667044+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -123,97 +123,6 @@
      "source": "USGS",
      "dt": "2026-12-20T23:37:03.001000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "M 5.2 - 185 km NE of Neiafu, Tonga",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7f6",
-     "source": "USGS",
-     "dt": "2026-12-20T22:09:25.881000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "Jordan executes three men over deadly church shooting",
-     "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "dt": "2026-12-20T20:32:25+09:00",
-     "cat": "incident"
-    },
-    {
-     "title": "M 4.7 - 60 km E of Madang, Papua New Guinea",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ep",
-     "source": "USGS",
-     "dt": "2026-12-20T19:40:22.785000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.7 - southern Mid-Atlantic Ridge",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7eh",
-     "source": "USGS",
-     "dt": "2026-12-20T18:44:15.524000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 5.4 - northern Mid-Atlantic Ridge",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ea",
-     "source": "USGS",
-     "dt": "2026-12-20T17:56:45.246000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.9 - 146 km WSW of Ternate, Indonesia",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7e5",
-     "source": "USGS",
-     "dt": "2026-12-20T17:16:55.179000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.9 - southeast of Easter Island",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7e2",
-     "source": "USGS",
-     "dt": "2026-12-20T17:01:10.839000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.9 - 6 km E of Corinto, Nicaragua",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7dn",
-     "source": "USGS",
-     "dt": "2026-12-20T14:48:14.452000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.6 - 264 km W of Tual, Indonesia",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7df",
-     "source": "USGS",
-     "dt": "2026-12-20T13:49:09.350000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.7 - Southwest Indian Ridge",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7db",
-     "source": "USGS",
-     "dt": "2026-12-20T13:03:16.056000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.9 - Southwest Indian Ridge",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7da",
-     "source": "USGS",
-     "dt": "2026-12-20T13:01:03.646000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.5 - 15 km SSE of Shūsh, Iran",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7d7",
-     "source": "USGS",
-     "dt": "2026-12-20T12:54:51.634000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "Serbia seeks international help to investigate factory explosion",
-     "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "dt": "2026-12-20T11:00:53+09:00",
-     "cat": "incident"
     }
    ]
   },
@@ -922,15 +831,8 @@
   },
   "periphery": {
    "label": "周辺事態",
-   "updated_at": "2026-12-20T12:31:10+09:00",
+   "updated_at": "2026-12-13T10:23:00+09:00",
    "items": [
-    {
-     "title": "Taiwan tracks 6 Chinese ships - Taiwan News",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Fd0V0UTNFT1NZaDVTOUdPYlBqU2VVVV9ZYV80ZkFsTGhoM3k0a2o0SHFJWUhQQWJYQktoQ2ZjVEJHTl81YzdwWGVBVzdqbTBVMkZYczVZMzg?oc=5",
-     "source": "Taiwan News",
-     "dt": "2026-12-20T12:31:10+09:00",
-     "cat": "taiwan"
-    },
     {
      "title": "Taiwan Tracks Nine Chinese Ships as Military Pressure Persists - ClashReport",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRFdxTjZyTDhtaDVEcnRNSUhVTWJsekN0REhVRTFXbWFlMlJpZW9vT2VWZ3VqMmdjZDUwb2dNMmJIMWJYcXdWcGI1clc1bGx1MDJwS0J0cUdJSFJJa3pjenRkN2pJWUFJTXdHY0RXWVA0VU4yMG92S192Zkx0ZDBrXzk1YjY2MXVaMWZkLWVpMW0xRmdXYUZPY0NRRVZuSFdla1h4Y1hVa1pBVTN5ZzlLRVdURQ?oc=5",
@@ -942,13 +844,6 @@
      "title": "北朝鮮“ミサイル”発射 高市首相「情報収集・分析に全力」など指示（2026年12月9日掲載）｜日テレNEWS NNN - 日テレNEWS NNN",
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwcGpQNUZ1dGVXd0x0cXFJaVl0dlh3Y0NTMDl0RnNnc1V4WGJrZ2cxUERWMGRZNGdkbjlCc2ViTXVlaHRfR0R1V0xSZE9DWVFDYkx1cE0tVlJVSlhvNkQ2cmo0RmRVUk1Id1BRcHFhUkpHWHFoQVlWWmZVZTJrQQ?oc=5",
      "source": "日テレNEWS NNN",
-     "dt": "2026-12-09T17:00:00+09:00",
-     "cat": "nk"
-    },
-    {
-     "title": "北朝鮮弾道ミサイル2発発射いずれも日本のEEZ外に落下か被害確認されず防衛省 - ABCテレビ",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XOWZGMkpxUGo5dUhnRjhGM2tsLTFxNC13ZG1fcWhiUVdGYllxU2lpTDdBaHNsTG13U1ZrTmFUa21YV3NRRWpwYndkZTBfb1I4cUJBUWZVT2xPb1Y5RTN0R19OOWRWWkE?oc=5",
-     "source": "ABCテレビ",
      "dt": "2026-12-09T17:00:00+09:00",
      "cat": "nk"
     },
@@ -967,32 +862,11 @@
      "cat": "airspace"
     },
     {
-     "title": "ロシア機か…航空機2機が日本の領空侵犯 空自の戦闘機が緊急発進 福岡・沖ノ島周辺（2026年11月16日掲載） - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9OYzJzMEJYUi1hcnlfRW1aRjhCcHRJUkZIOUdtbERoZGxJMVZhSnMzMjliaUdYQU1JbzFROFlYU1JtN1ZlUFcxeGRxSVpXWHA4dkJZTmV2aUJVMXU5bHlxU2hHcENkV0oxRHdZNDN6XzN1RDRXeXdDTG1nR1VaQQ?oc=5",
-     "source": "日テレNEWS NNN",
-     "dt": "2026-11-16T17:00:00+09:00",
-     "cat": "airspace"
-    },
-    {
-     "title": "中国海軍情報収集艦が沖縄本島－宮古島間を南進（10月17日、ドンディアオ級） - J ディフェンス ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kZFo2SmVILW82eXpnRUtqMnhhNGdLNDMtODhJUUhYWUJIMTJZckxib2RfdzVFM3BUbEtkakxDRmJmM3ZmX1JMdmFvT0NUNmtKMUthOEVoOHZxSWtM?oc=5",
-     "source": "J ディフェンス ニュース",
-     "dt": "2026-10-20T16:00:00+09:00",
-     "cat": "china"
-    },
-    {
      "title": "海自護衛艦が台湾海峡通過、中国は「挑発」と反発 鹿児島沖に現れた中国艦2隻の狙いは | 溫芳瑜（オン・ホウユ） | ニュース - 風傳媒日本語版",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVMGljVXpjR2hldmc2OXYtLWYzaHUtRHJBOUZDdmhIblhaNmEtcXZ4Tzl4akNQdHBOaGRtWk5iTmFZR1JxejRmX3hCdEJla3hi?oc=5",
      "source": "風傳媒日本語版",
      "dt": "2026-04-22T16:00:00+09:00",
      "cat": "china"
-    },
-    {
-     "title": "「経験値不足で危険な行動」 中国軍のレーダー照射、杉山元空幕長 - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96enZBblZpNU11TC05M2ZMdW9qRExGeGlub1BrMFZ3c1c5eXQ5cnJDWGVvQ1F4ckJKR1hrZ1doaDFKbDFaSDBsTl8wejB6NjlBR0RUdkJLb0FWZG9nTnVNcG8xVW54blk?oc=5",
-     "source": "朝日新聞",
-     "dt": "2025-12-08T17:00:00+09:00",
-     "cat": "airspace"
     },
     {
      "title": "中国、台湾の「進攻演習」実施発表 終了は明らかにせず - 日本経済新聞",
@@ -1141,73 +1015,10 @@
      "cat": "station"
     },
     {
-     "title": "ベトナム料理店で「従業員が刺された」外国人とみられる男が逃走中…現場には凶器とみられる包丁 神戸・中央区 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PeGxXTk5PS3lyTjVQcFB3MmVQUURHMlp3d0FZMTU4eUF4aC0xRVlTX1E1WVBrb1VRZmRWMm1wSEJfV3dNTndmUmp3U0dYRjQxY3FCd0tQWTJ5dw?oc=5",
-     "source": "TBS NEWS DIG",
-     "dt": "2026-12-20T12:07:30+09:00",
-     "cat": "fleeing"
-    },
-    {
-     "title": "ベトナム料理店で「従業員が刺された」外国人とみられる男が逃走中…現場には凶器とみられる包丁 神戸・中央区 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JbkUxZmxkOW5HUktZQlE1SnBwMlkwUWJwUnplTm1lLTQtU1VnRVlxejRhcm1GRWRiMmlYMERua0JJcUNuRFFDZXMwNmNpeHNZNi1QQVY3bmVONGZLQktKR2MzTGdVU2ZqRTRRN3dublUxWUxuQTdzQlZ0MjNMams?oc=5",
-     "source": "Yahoo!ニュース",
-     "dt": "2026-12-20T12:06:03+09:00",
-     "cat": "fleeing"
-    },
-    {
-     "title": "ベトナム料理店で男性が刃物で脇腹を刺される 刺した男は現場から逃走 警察が行方を追う | 関西のニュース | ニュース - ktv.jp",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43eDZFX1drZTBpRkxpRDF0Z3o4QkdvTjF6dHU0VXdDUkttNHA2V1hPQ0F0MURRbVJDWjJZSjJHSkZiMUtZS0FQTFNScnVpajhFbVZ1UA?oc=5",
-     "source": "ktv.jp",
-     "dt": "2026-12-20T08:33:35+09:00",
-     "cat": "fleeing"
-    },
-    {
-     "title": "ベトナム料理店で男性が刃物で脇腹を刺される 刺した男は現場から逃走 警察が行方を追う （関西テレビ） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LVGxwT2p0NlR5RC14U0pBN1pwVnZrNXlWU3B2VmlsX1hNQk85YzFtcWR6RUdreUZuWnA1cjk5STk4NWdlNVl0WWl5YU9uUHh4ZThiOUdfVTV6Y2x0cnJpX2k1ZnYyWUhjdE00MFdnVXFQbnozZmVrdG5HajY1SGM?oc=5",
-     "source": "Yahoo!ニュース",
-     "dt": "2026-12-20T08:00:56+09:00",
-     "cat": "fleeing"
-    },
-    {
-     "title": "【速報】「胸を刺された」 神戸・三宮のベトナム料理店で３０代くらいの男性刺される 男は逃走中 殺人未遂事件として捜査 - au Webポータル",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4Y3FTSVRkNVB1MGlHZkVFZFBpa1RwcUlmaWZOdURMbldENEZZM3FFdGE2bC1TOC1STE9qR2lyOU8yZEloSnJmSGxiWE9xR00zVW1TTFI4b0didUtNVnlrdzdiVXFrRDdPYmU5S25R?oc=5",
-     "source": "au Webポータル",
-     "dt": "2026-12-20T06:27:21+09:00",
-     "cat": "fleeing"
-    },
-    {
      "title": "【速報】「胸を刺された」 神戸・三宮のベトナム料理店で３０代くらいの男性刺される 男は逃走中 殺人未遂事件として捜査 - 日テレNEWS NNN",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSkU2a3ZfR1k1R0ZGVlp6WHhJcVBnaGZDZVVYcEstemxLQWlXVHh0M3FNNUZ0OFBYTmtuM0tWcjNmTmlFaXdBSmVobkVwQW1NR0ZvR21DeDZGbGVralgxLUhvT2xlb3IzWmNFYXVZbldDX3pwOTBtQlNtVDVUdDl3eHZWckRRcDA?oc=5",
      "source": "日テレNEWS NNN",
      "dt": "2026-12-20T06:26:01+09:00",
-     "cat": "fleeing"
-    },
-    {
-     "title": "【速報】「胸を刺された」 神戸・三宮のベトナム料理店で３０代くらいの男性刺される 男は逃走中 殺人未遂事件として捜査 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Yd29rdHB5RTk0YlJDRE1UNU5ETEpZdHdyN3Zoampnb2t0UVU0cl9fYXBXUmtWQV9XbHE3WktNTHlES2psRFRXR2EtbFZpd09XdGpiQmk1U0RUVGFXZ19kRUtrQUNVcEJfMXV6VEFmR3BpY1BNRzl5ZXR1Mll0T1E?oc=5",
-     "source": "Yahoo!ニュース",
-     "dt": "2026-12-20T06:26:01+09:00",
-     "cat": "fleeing"
-    },
-    {
-     "title": "「従業員が胸を」 ベトナム料理店で男性が刺される 刺した男は逃走中 神戸・三宮 繁華街のビルの2階 - Infoseek",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdnE5UzdqSnBrWkRoSXNSc1pHNTlLRjYyNTJSQVE1Vk0tRjRyMzZmcmE3VHNBWnFjODJIVVB5MkdZNXVMVnViRXFaT1ZIWlo2QjRrT2UyWGN3cWhSR3Jv0gFkQVVfeXFMUHNWVjlReXdmSGNhRnF1bFpBSk93Y0JobG9DNTBQV1F2Z3AxVVpiRXIzN3FVNHU4U1ZyQ082dzJ2d3hDeHlSR0h5cFJBQUNFVGozeDVsd2QzcE11OHRCd0ZCYTc3Ug?oc=5",
-     "source": "Infoseek",
-     "dt": "2026-12-20T05:57:51+09:00",
-     "cat": "fleeing"
-    },
-    {
-     "title": "「従業員が胸を刺された」神戸三宮駅近くの繁華街 ベトナム料理店で殺人未遂事件発生か 現場に包丁 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XYXFvcUpaSDc3LWhaZ3h6WE9LNXZySHRTOE5wSkFHQjc4RnZOREQyNzI5RXd0NXk5emFVT3RhM1NyVUNkZ3lOdThQRFVJeWg2bUNkS2l0clk3VDI1ZTF3SlJ2cGVtV1pmbnB0VjR5OE9qVGxTRkpSdmZwbmR2eGs?oc=5",
-     "source": "Yahoo!ニュース",
-     "dt": "2026-12-20T05:27:50+09:00",
-     "cat": "station"
-    },
-    {
-     "title": "深夜の宝石店に侵入した50代男、市民を刃物で脅迫し20分で逮捕 - 재경일보",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oTkZvUWlfejUyaUo0VWFzZlVnSUc2U052ZC15RlQtUkFfbVpUTkFKVS1tVFBQUWFBT2JhUVJFMmhmUDJEaTFfN2xMVWJyMHJoRlA0MWFHRmRxWnBrR3NFQk5jWQ?oc=5",
-     "source": "재경일보",
-     "dt": "2026-12-19T20:40:06+09:00",
      "cat": "fleeing"
     },
     {
@@ -1216,6 +1027,48 @@
      "source": "Yahoo!ニュース",
      "dt": "2026-12-18T00:07:00+09:00",
      "cat": "suspicious"
+    },
+    {
+     "title": "生きやすい社会、時間必要 北新地放火事件の遺族訴え - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBqRi1EVC1tekh5YU44TnZwX1BVUFJfNThfVnlSRHNSemREb29GT1J1TnlIcTA3V1Y2Q1RWYW95cTB5OTJVbXZMWlgxcw?oc=5",
+     "source": "47NEWS",
+     "dt": "2026-11-30T17:00:00+09:00",
+     "cat": "arson"
+    },
+    {
+     "title": "コロンビアで立てこもり スーパーの客ら人質２５人 - 山形新聞",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNamxQcWxWMjgzd1htV3g4allNeEpFSzVLb0FCb1hVdHdiUUxvaFpaNTV2YmROTC1fNXl3TF83UGJvZ1hNMHhISWFCSVlXaDV0UzdMMnU1dVlubUUySlY5Znp4ZUdZMk92TW51YU5OcFF6RzktaWFzSjU1RnVtbFJHcGIzUHdqRnc?oc=5",
+     "source": "山形新聞",
+     "dt": "2026-11-25T17:00:00+09:00",
+     "cat": "barricade"
+    },
+    {
+     "title": "放火容疑、住人の男逮捕 - 梅田経済新聞",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jSU9uVkNSbnNwaUJxWTkwQmllelJJeC1pMl9UZlBrb1FwUTVnMWViMGNVR1NuSXJ2ME8tTjZIZlUzLWk0R2VUaUxyMlhmdGlnLVE?oc=5",
+     "source": "梅田経済新聞",
+     "dt": "2026-11-13T17:00:00+09:00",
+     "cat": "arson"
+    },
+    {
+     "title": "愛知・立てこもり事件 元暴力団員が人質を取って立…：人質・籠城事件 写真特集：時事ドットコム - 時事ドットコム",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lcjhSUGtXWDFVYVZzMW9HTVpBaXZjWGRQS19HZVpMT1ROSXQ1bGJhSGs3T1JGOVRqSTZMbXppaXBwZkszaGowZFY2cm10QVpSMTM5aGNva1VjUnJvdHM1eEpyUklua2NTdmdVVzBB?oc=5",
+     "source": "時事ドットコム",
+     "dt": "2026-11-11T07:49:36+09:00",
+     "cat": "barricade"
+    },
+    {
+     "title": "北谷町ホテル火災 米国籍の男を放火と殺人未遂容疑で逮捕 沖縄県警 - 琉球新報デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YWTM4d21Uc2hxRHd3d0R0d3pGV3dTMFh5M2J4aVFqWGtQczZmQnF0blJ5TUprUlhLYm5xZDFZSzFNSC1RQnZsOHJmSGxucE5EWlBHZGFrZVFwalE?oc=5",
+     "source": "琉球新報デジタル",
+     "dt": "2026-09-01T16:00:00+09:00",
+     "cat": "arson"
+    },
+    {
+     "title": "夕方ミステリー『ドクター・ヨシカの犯罪カルテ(2)人質立てこもり事件』木の実ナナ - tv-tokyo.co.jp",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZzBrcHNCTmhvX2VNNW80T3ZmMkFXSWZQbEhjelBrVkstYzlYQ1ZCVzEyX0xabnpJWE9WSjhmMmVjQmQ4bG9ZUzl0MFVWVHdHalM1b0NtMHkwX0tOVkd0aVRHTU5fcVBVSFNZLXJBcGlsVm5JOEhFN2h5TzczYTlJLW1kWjhFb2FUV1Vnalg0aFFUdw?oc=5",
+     "source": "tv-tokyo.co.jp",
+     "dt": "2026-08-31T16:00:00+09:00",
+     "cat": "barricade"
     }
    ]
   }
