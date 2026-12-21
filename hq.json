@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T19:10:03.473231+09:00",
+ "generated_at": "2026-12-21T19:30:03.560383+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -998,13 +998,27 @@
   },
   "kokunai": {
    "label": "国内重大事件",
-   "updated_at": "2026-12-21T18:53:01+09:00",
+   "updated_at": "2026-12-21T18:56:00+09:00",
    "items": [
+    {
+     "title": "「男性を殺しに来た」 10代少女を殺人未遂容疑で逮捕 名鉄鳴海駅の刃物切り付け事件 名古屋 - 名古屋テレビ【メ～テレ】",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RcjE1cHZhZnRKNmhmeFF0ZTN0clZEMFNnUC1KLVpIZVRsaXlYcmpHczFITW9HbFowcHpkTzlQMnAwcUc1Um0tMlJhZVFncVQtU2fSAWRBVV95cUxPUmpfUi15bWdzQjdncUExYWduSXBkeHh1RVZwc2lEREE2MmtaOHpRQjRXLXVaclZ1SERMM2NPbFZUNGNYMFJydGVzdHZtdUlBQURGcUhtdDlHREpWZGNpUVFTcVA3?oc=5",
+     "source": "名古屋テレビ【メ～テレ】",
+     "dt": "2026-12-21T18:56:00+09:00",
+     "cat": "station"
+    },
     {
      "title": "「男性を殺しに来た」 10代少女を殺人未遂容疑で逮捕 名鉄鳴海駅の刃物切り付け事件 名古屋（メ〜テレ（名古屋テレビ）） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxd0lsMllCNktPTmQwNmhmaVp4d2pmdGVLS1Axc2NnNktDMEFHNDlNWXdVRjl2c01uaW00ODFBSDZSTW1LVUpRaWdtSkZWR1RVbWNpRUxlNWJhNWJyWGlReHhPYThKdndqNlVSRmpVT25Hc3NWYlc2UW1hUmN1ekk?oc=5",
      "source": "Yahoo!ニュース",
      "dt": "2026-12-21T18:53:01+09:00",
+     "cat": "station"
+    },
+    {
+     "title": "10代半ばとみられる少女を現行犯逮捕…駅構内で「男性が包丁で頭を切りつけられた」20代位の男性を搬送も意識あり - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSUzktYW53QmNuaW9NT2NkZzNtcGRlYXJfYnFkMlY4aklCUmltWkxvTVBqN0E0NXBudWt4RWdIbXk1UTE5ZEhqb2JvTF8weDRmV2Z1Q3BWR19sbE5xbEVJaXFPMzZMZkhvaTFCbXZDLVdFUURTNDZrbE1jVXVEdmc?oc=5",
+     "source": "Yahoo!ニュース",
+     "dt": "2026-12-21T18:30:01+09:00",
      "cat": "station"
     },
     {
@@ -1195,20 +1209,6 @@
      "source": "梅田経済新聞",
      "dt": "2026-11-13T17:00:00+09:00",
      "cat": "arson"
-    },
-    {
-     "title": "愛知・立てこもり事件 元暴力団員が人質を取って立…：人質・籠城事件 写真特集：時事ドットコム - 時事ドットコム",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lcjhSUGtXWDFVYVZzMW9HTVpBaXZjWGRQS19HZVpMT1ROSXQ1bGJhSGs3T1JGOVRqSTZMbXppaXBwZkszaGowZFY2cm10QVpSMTM5aGNva1VjUnJvdHM1eEpyUklua2NTdmdVVzBB?oc=5",
-     "source": "時事ドットコム",
-     "dt": "2026-11-11T07:49:36+09:00",
-     "cat": "barricade"
-    },
-    {
-     "title": "【速報】住宅に“刃物男”人質を取って立てこもり 愛知・東海市（2026年11月1日掲載） - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lTUkzV2NkTllnU1lhOW9RRjdnVlItMmhRcmRleHY2aTVxdy0yaTJQS3hwQmpUeVpXaGdZbHRWa3gxb1BMUW80cHoxa2RJbFEyS2lIb2Ridm1ucTUwSzVuSENZMnhELVBGcGFGVzRCRUpUWlZHNXRwX0g1Rko?oc=5",
-     "source": "日テレNEWS NNN",
-     "dt": "2026-11-01T16:00:00+09:00",
-     "cat": "barricade"
     }
    ]
   }
