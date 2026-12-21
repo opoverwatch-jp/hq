@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T04:30:03.181763+09:00",
+ "generated_at": "2026-12-22T04:40:03.257780+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -191,8 +191,22 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-22T02:26:43+09:00",
+   "updated_at": "2026-12-22T04:12:32+09:00",
    "items": [
+    {
+     "title": "陸上自衛隊 德永勝彦西部方面新総監の着任式｢任務を確実に遂行できる強い西部方面隊に｣ - TVer",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE95ZzlyMlFqVEdPazRCSHZYekJJbTFmTV9DWElPeUtpZVh5NGtwQ1pBOHloUEo3OXFRY1JKTExaWWxxaVIyR2R2T09qTQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T04:12:32+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "大臣責任 監察で問えず 防衛省内部文書 実施要領に項目なし - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ENXMwYnBGM01Ma3hKcE8xV2FQQWdCSExEcWxYQ1k0cTN0RXd1M3lGOFJiWDl0S0pQTDU0aGhmMEhfUVF6TndndnBGaDFQMzlCdkNIY1R2WWtYVFFocHc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T03:59:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "“私的訓練”で陸上自衛官死亡 「全身に無数のあざ」メールで報告（テレビ朝日系（ANN）） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tMmN6OW9fVHBmMDE4aEtqRzhyT1pQWU5EVjJ2aFBkVWlMOTdKbmRzS3NCWFNGeFVKcU1iSDFFV0xjZVJnMUhlaG5CMlZ4UXFZMXYyQlYzb2RQWkpNck91MWtXWTg1QXhaT0dBaDRMQ3oyeG1TUkVhQ1lDdFhjcHc?oc=5",
@@ -387,20 +401,6 @@
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yQ1lKOXQtT1VFd0V3WnJPWUVRVThoaDhEV2lZTzRqV1M3eDljYWkzQnJFaVE3dGQ2eTBKR0pRdkVWV1JEaTNWSzdlcDVleUNZNmQ2blVmbGNyWkdZRGI1SXk3RTJKbUJqT3NIM9IBckFVX3lxTE5ZWXpfRXNuSzRveGJSZFpvTnY3YkVqaTgwQnltb094N0FUN0t5WnBiQTd4dDY3cDlQOU1YQjNydjl4X3ZDUVdHMUhwRXBsazBHdWdkQlVWcldVaDlYVlk4VDlfcE5qRUd3SG44elhoNkRHQQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T19:22:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "広島・呉市が<b>防衛</b>省に“複合<b>防衛</b>拠点” を早期整備要望 - ライブドアニュース",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.livedoor.com/article/detail/33117590/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2oqx8g-VoPECbtZMsK3dWG",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-21T19:20:18+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "空自、米主催の宇宙状況把握多国間演習「アポロ・センチネル2026」に参加（12月1日～3日） - J ディフェンス ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10d1MyOVVsbXdWbU1QRWI4NFNXME0zdTRpRldyc3BBc19rTXd1VldmU042WkRlTVZmc3Z3bDB2amNBRXptb0ZEVW5YcmY1S3QxQzhDUnc4RDFCNjcz?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T19:20:00+09:00",
      "cat": "gov"
     }
    ]
