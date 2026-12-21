@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-21T11:10:02.704664+09:00",
+ "generated_at": "2026-12-21T11:20:03.614131+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-21T09:06:19.993000+09:00",
+   "updated_at": "2026-12-21T10:48:45.915000+09:00",
    "items": [
+    {
+     "title": "M 4.9 - 132 km NW of Neiafu, Tonga",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ir",
+     "source": "USGS",
+     "dt": "2026-12-21T10:48:45.915000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 4.8 - 149 km NW of Puerto Villamil, Ecuador",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ic",
@@ -207,13 +214,6 @@
      "source": "USGS",
      "dt": "2026-12-19T23:13:58.751000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "US says thousands of Somali refugees could be deported",
-     "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "dt": "2026-12-19T16:27:23+09:00",
-     "cat": "incident"
     }
    ]
   },
