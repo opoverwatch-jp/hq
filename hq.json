@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T09:40:03.203211+09:00",
+ "generated_at": "2026-12-21T10:10:03.203338+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,13 +219,48 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-21T06:48:21+09:00",
+   "updated_at": "2026-12-21T09:51:52+09:00",
    "items": [
+    {
+     "title": "陸上自衛隊の自衛官（49）ホテルの廊下で従業員の顔や腹を殴った疑いで現行犯逮捕 「お酒を飲みすぎていて記憶にありません」と容疑否認 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUd0NjUUFlUzlHTnlPM1BCZ3FueWxHa2djWnRGY0Nacm1LVUxTWlh5R0R4R3lkUXZXYkU3SlhiMHR6a01QaXhjZ0JHNWtPU0hvNHFWVTE0a1Z3MnN1X3VsMlVFMXF3TEhpa3Brd1NDWnllcExVZERzTnpUNVFqVHM?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T09:51:52+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "いったい何種類のミサイルを積む？ ついに捉えた「イージス・システム搭載艦」の全貌【前編】 兵 ...",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://carview.yahoo.co.jp/news/detail/28db4eb701b5b7424c1ef6aa5d97bcec0ee8195c/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1vCldj9VRoyObkRlDMtOhb",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-21T09:48:05+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "折りたたみ<b>式</b>ユニット「ZBOC」、国内レンタルと海外販売を開始 - Dellows News",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.dellows.jp/1761844/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0l9tcPm5lmdKvoNgmLFGyX",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-21T09:43:42+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "海自はおおむね10年後に護衛艦46隻、哨戒艦10隻体制へ FFM6隻を1.1兆円で整備、VLS搭載 ...",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://funeco.jp/news/news-40088/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1qFmei2PsqUl1RhAg8uOVj",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-21T08:50:58+09:00",
+     "cat": "alert"
+    },
     {
      "title": "自衛隊員リンチ事件〉 「報告がなかった」は言い訳に過ぎない 「現場の嘘」を見抜けない小泉大臣の資質（デイリー新潮 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OS0xCWFRxM0EzQ1Y1Zkczck0xdGw1b3MyMmtLUExYME5EMktxUXB4SE9OSVRNTktsNWtxR2RsS3liT21jY2NQbjhMUTI3ekZqTVhCRGw2ZFJQczI1MzM0eWE3TFlrNzgxV09wZEh1ajJrdFhHelFkNDN5VzFsbE0?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T06:48:21+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "寒い日は服の下に“100均アイテム”を1枚⇨もはや「暑すぎる」ほど。自衛隊の防寒術に「バイク便でやってる」（ハフポスト日本版） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlOTBMQ0hHeEYxN1pVQ2lmdVVETXVmN2pkeDJMdFBONHF2dWEzZGppamF5RlVaUkkyVjktcmVRNFhSTDJQTmcwU2JJMDA5NmIwV0ltRmx0MzJzVlhRYXJaUGIwMjRFVm5zRUd4NTNfWE1uLWNHTGxWQzV6Qi1oXzA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T06:40:00+09:00",
      "cat": "gov"
     },
     {
@@ -394,41 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Makk4YTJZTHowQWJpbV9YWG4xenpFMGNwR3VYTFE4LTZid2hTYngyQmVsSV85eDVSeWVMY1FJcF9vTlg3WkJVdXVqX2VJUVZJ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-20T21:53:58+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "日本の軍事力増強の具体例、中国の「台湾方面」への影響とは―香港誌（レコードチャイナ）",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/article/recordchina/business/recordchina-RC_1001568%3Fpage%3D2&ct=ga&cd=CAIyHjFlY2RkOGY3YmFhYTc4NzE6Y28uanA6amE6SlA6Ug&usg=AOvVaw2E58dqLnpK0vmevbNpl-QT",
-     "source": "GA:高速滑空弾/研究",
-     "dt": "2026-12-20T21:23:59+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "KAI、低コスト自爆ドローン「K-LUCAS」公開 量産前提で調達加速狙う - BigGo ファイナンス",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.jp/news/6c8c4233-9b85-4643-aec2-8d179c51b4bb&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0WjsxCWCDh1ip94NS1jM06",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-20T20:48:52+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "自衛隊の中で次々「女性初」 佐賀県知事選、挑んだ異色候補の17日 - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FbU9zZmVuT3F5RGo5UUNFZGxtN2ZQSUFxYnlsNmRHaXlJOGZQLUVpQjRka08yREozQ2FrSUNJVHhscDh1ZDN2LWZ2NHljTllaS2Z2ZVViQXdpUll5UnBraXc0SzFMWVdUd1RSTU93?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T20:30:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【“男の素顔”】逮捕の元自衛官と「同じ合宿に参加」証言 知人ら語る“素顔” “訓練を主催”...男のLOGを追跡 『追跡取材 news LOG』（日テレNEWS NNN） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IZjNCcG1mVHhnQ2Jwa3FpRHJmNUtHYTNXRFNFaVZIbTJ2eUp1d1BuM05DT3YySmFsNk1TX0dFa19hWmdZUnFlc2UycGQ3V1dieWFXOFlPOWc4YkNyQW5WNnhBN2dkMTVsWWNBNEVsa2VQVDM0RXgzVlB5cE9SU28?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T20:21:28+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛官は傘をささない？ 雨中の演説でずぶぬれの候補 佐賀県知事選 - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZOUV6N3BqeEFVZUhIcm5wTW1HcU5vY0xrNHFEdF81d09yZEpsUmNDNERzVnpCYV9KN2xFRHZ5TG05a000VU1vZ0lJOHJqN2huSUdYSmVHVUJ5dVF4YTR0TnZnTTJ3am8?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-20T20:00:00+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,22 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-21T09:10:23+09:00",
+   "updated_at": "2026-12-21T09:39:53+09:00",
    "items": [
+    {
+     "title": "トランプ大統領は、韓国からの米軍撤退をちらつかせている。 - Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOXJOT1JBSVByOHVPNkxNYjRPeFNQSmg3T1BIbGo4THFsQjRzSy1Za1BFbGlJQ0Jib0o0aUhwTU5ad0dKbERaaXB5TkN0Y0llWXhpYkVQM0NrZ0dOZzJEZm54cXpUSy02N25jVVJpRWZtbm9NVTdnTElaSnVSQU5ncQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T09:39:53+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "［記者のメモ］米軍の事件続発に憤り - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzZmV4UEpsMUdlYnNhTGsybHRaQVVfUFlYdUpWYUVZRnd2S1h6Qi1BNGxjRm5WZDZGMnM0bkE2Wm1oMTBYb3daVU8yN09URU9MR20wRUMyMkRhdnZvc1E?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T09:38:05+09:00",
+     "cat": "military"
+    },
     {
      "title": "フィンカンティエリ、米海軍の新型中型揚陸艦「マクラング級」4隻の建造契約を締結 契約額約12億ドル、2027年春に建造開始へ - Funeco",
      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9kaUphWGVWaHpiOHhUTGJZNU5MRTQ5NzA5aG5nem5UNVpXY1JrZ09LRlF0eVVuN20wMEJTd05CaEtscDc0X2p4VTB3?oc=5",
@@ -848,20 +862,6 @@
      "source": "GN:米軍",
      "dt": "2026-12-20T10:51:41+09:00",
      "cat": "military"
-    },
-    {
-     "title": "強盗致傷容疑で米兵逮捕＝風俗店でＰＣ盗み逃走―広島県警 - 時事通信ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hYVBWUkR4QXY2YXVmdVNLLTB0TFREamJ5dWdzVWg2Y3JvYmlkREJXVzVIVGZfS2hRRjRiRG5QVkl4S0Y0MUJMNXp1RTg1bjgyZURjUA?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-20T10:51:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米兵が風俗店でパソコン盗み逃走、店員にけが 強盗致傷容疑で逮捕―広島県警 - 時事ドットコム",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TbG5xc2R2YW9QU2JNcVVybFM3MTF3LVI5OVNGdGJUczRpRWdIcXpObDR5MUtIaElHaGdFVjc3elFCempvS0luSFY4SG41Vm1ZcGRZdWxsX2l3cVdWdFNaSDdfNA?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-20T10:51:00+09:00",
-     "cat": "military"
     }
    ]
   },
@@ -1014,6 +1014,13 @@
      "source": "朝日新聞",
      "dt": "2025-12-08T17:00:00+09:00",
      "cat": "airspace"
+    },
+    {
+     "title": "中国、台湾の「進攻演習」実施発表 終了は明らかにせず - 日本経済新聞",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lMktvSkFManFyRmxmZVF3MXZXamkwLV9SN21kVGVwT0NQcUgyYi1YWHZTYU5VY3MzMWRhWWxBZFVUV0pTM3RMVHZMbWxyRjdOOGNQTDFMX3dvd0pBTmN6cV93OGc5NHVtZ2pNRg?oc=5",
+     "source": "日本経済新聞",
+     "dt": "2022-08-07T16:00:00+09:00",
+     "cat": "taiwan"
     }
    ]
   },
