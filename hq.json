@@ -1,10 +1,24 @@
 {
- "generated_at": "2026-12-21T17:40:03.043202+09:00",
+ "generated_at": "2026-12-21T17:50:03.499936+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-21T13:11:00.728000+09:00",
+   "updated_at": "2026-12-21T16:23:11.957000+09:00",
    "items": [
+    {
+     "title": "M 5.0 - 8 km NE of La Cocha, Argentina",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7kb",
+     "source": "USGS",
+     "dt": "2026-12-21T16:23:11.957000+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "European investigators to help Serbia establish cause of deadly explosion",
+     "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "dt": "2026-12-21T14:14:59+09:00",
+     "cat": "incident"
+    },
     {
      "title": "M 4.5 - 85 km SSW of Finschhafen, Papua New Guinea",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7j0",
@@ -199,20 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7b4",
      "source": "USGS",
      "dt": "2026-12-20T03:29:59.491000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-     "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "dt": "2026-12-20T00:59:59+09:00",
-     "cat": "incident"
-    },
-    {
-     "title": "M 4.9 - 294 km E of Levuka, Fiji",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7af",
-     "source": "USGS",
-     "dt": "2026-12-19T23:43:33.467000+09:00",
      "cat": "quake"
     }
    ]
