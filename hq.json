@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T12:00:05.030202+09:00",
+ "generated_at": "2026-12-21T12:10:02.669276+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,29 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-21T10:45:35+09:00",
+   "updated_at": "2026-12-21T11:34:13+09:00",
    "items": [
+    {
+     "title": "【私的訓練】「訓練内容を外部に漏らした…」阿部亮容疑者ら、高額な「違約金」支払わせていたか…訓練への参加を口外しない「誓約書」記入求める…長野・松本市の山中【25歳陸上自衛隊員死亡事件】（ＳＢＣ信越放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FUDlUQjRLb1FJOG1DSVhIY29NSkttTEpuYXl4dERJa1IyWU1Id2ctWEFVZkk5TDVBV0FEVTlBNE9YNVNGWTUxVTFvbW9qVzRtcUhwRFhJaEloTEpnSUFGa09Ha25ucHk5N18yb2M2bDlFV3Y1UE45RGRXV1k4Ymc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T11:34:13+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【速報】陸上自衛隊の陸曹長を懲戒処分 自衛隊車両を横転させ同乗者にけが負わせる 夜間の訓練中 / 兵庫県（サンテレビ） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sRzB3bHpoU2JYa1ZtdHphWEx0cTc1bFpRd0JULWkxMlV3WlczTHBBdjhSTEFhd2lkX2g3U2MzODkzLUpIRldNNF9DZ1B6TkVZalVCMlhYdTdHeUpBNk9Zdm1VZkZHcHpWYlpsOUdvbERYdFB5S0JJTEg5Z0ZsLUk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T11:24:21+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸上自衛官を暴行容疑で逮捕 ホテルで従業員に 京都府警（時事通信） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qQlNpVWFLUklqbWhyWGgwR3d1TWtQRTBWQmw2WTlnTHlXZWY2WUFGVEhDNjI4NjVqNlNEaTlXNXZGZXZ6cWpaRnBpR1NWelk1QXpSNDM0VjJCWjJMNlRSSzZKcG5fN00wVnZ6NUFSeUo3cVJhSHRUQml5ejNodms?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T10:46:28+09:00",
+     "cat": "gov"
+    },
     {
      "title": "【時系列まとめ】陸自OBが主導、昼夜問わず暴行か 「私的訓練」で隊員死亡 小泉大臣には3回の報告 3カ月間の経緯 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCUzJISWJnRUV6b0RWX1ZsbG81TWpGLTZ6aUxvOHBnbXVPVzNkWUxvcENOSG1LcXUxX1YxajIxTWxKZU1OZkw0X29HQ3k0Mm1PS1FZaGIyeElpT3YxYmpqSnpCRXBYaGVTUDFEY3RmLWV5VklDdFpieUNsb292OXc?oc=5",
@@ -264,6 +285,20 @@
      "cat": "alert"
     },
     {
+     "title": "【独自】3尉、違約金100万円超支払う 「訓練」主催の陸自OBに（共同通信） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LMmhJYnNfUjFMWnVsbExuX0cwMFl4MHU2RjYtbXlDa0xJVGFLZ0VKWWVfbTlvbHExWWk2X1VZOFJfM0l1ZTZnSFQ1UE41OXBwZThrTTZ3RTZTeDkweG03Tlh4T3RkREdsNmpROXcwcElGMFBIOWI2MWl5ajhZV0U?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T09:39:55+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "ハラスメント被害1325件、相談はわずか3割…陸自3等陸尉の死亡事件が突きつける「隊員を守れない組織」の実態 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45ellQamwxNFJKT3Z5RHhGTWR0NDRqVG5HSWdJN1BtTF91OEdoYkM0ZjRFaHgtc0ZianNvbHcyYkQ5OFlCbkJleTBGRmY5QU9saDl4d3pfSTc1cmJQUXRqcVdRR1FiZ1VVaFBubjZmTjhHMmdGN1pzdkdJaFlXUkk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T09:36:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "海自はおおむね10年後に護衛艦46隻、哨戒艦10隻体制へ FFM6隻を1.1兆円で整備、VLS搭載 ...",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://funeco.jp/news/news-40088/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1qFmei2PsqUl1RhAg8uOVj",
      "source": "GA:式/装備/防衛",
@@ -289,6 +324,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlOTBMQ0hHeEYxN1pVQ2lmdVVETXVmN2pkeDJMdFBONHF2dWEzZGppamF5RlVaUkkyVjktcmVRNFhSTDJQTmcwU2JJMDA5NmIwV0ltRmx0MzJzVlhRYXJaUGIwMjRFVm5zRUd4NTNfWE1uLWNHTGxWQzV6Qi1oXzA?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T06:40:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "〈自衛隊員リンチ事件〉「報告がなかった」は言い訳に過ぎない 「現場の嘘」を見抜けない小泉大臣の資質 (デイリー新潮) - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMDUwbUgtNW1jb25pSDNFeXlUaVo1MEtha2VrdzVfRlZCbGpwNXZWd1ZXMGlrTW1vdHRtenlyNUxqRlJZb25kSC1RcUJUdVFRX1ZneXNJeTJfTUl0Y0hhOURpVmNIUlZGZ25fQXBMQWtwNUZjQWJQWHBiandvalh2aUNoRnkwS212V2lVMGx3?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T06:37:48+09:00",
      "cat": "gov"
     },
     {
@@ -388,48 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T05:00:00+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "陸上自衛隊の定員「１万人減」へ、充足率の落ち込み受け１０年程度で…「４方面隊・１４師団」に再編 (読売新聞オンライン) - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONEk4dVRGdk9hZGx4cE1TZkt0ZUVKamNzQ0hqWElBNHpKQldFY1R4TjNzSDRMNzJjQmNMOGEzOEJ6U1FodkZrdE9XVndlTWtDMWpFV1h0Ti1WY3NKdDNxbXRmRVJvOU1aczMtS3RrYll4TmFsM2FsclF4bEhjdXVIZlNpYjdfQllubG01YnJ3?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T00:29:36+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「自衛隊特殊部隊「別班」の乃木と公安の野崎は核融合技術情報の取得に成...」VIVANT あつしさんの映画レビュー（感想・評価） - 映画.com",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qbjJZQ0FsV0NQRE41amlLYmJRSUV0SG0wS0d2WUFqa19UTE1QdUpuODdicjRaNlBjU1l4RVZPMS1FaU5kbnhwRm1fRVItVUU5RnhvSGwyMTFCZw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T00:16:02+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "退職自衛官を「戦力」に 運輸11社と就職相談｜帯広地本 - 防衛日報デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIaFl0aHlFQ3ZSdzBSTGFMcHl4dzZKdzB6TmpFNThLREtvRVM4UERTdU9TOVU0c3JKRHdYRkxDYllhZEl1TXZDMVRpYUVPc0liMVdocUtDb1l2QQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T00:05:16+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸上自衛隊の定員「１万人減」へ、充足率の落ち込み受け１０年程度で…「４方面隊・１４師団」に再編 - 読売新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jcDk5QVVzbkRjeUV5aEJISXY2M1JZVndYalhFYUI1VTd1c1E3V3ZsRGFxOElpQmI0SHVaaGxrUmJvQ3MtTkZrWEQ4VW5CdGJUa1ZGWEpaSnJydnFBd016OXVHQW9CQQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T00:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸上自衛隊の定員「１万人減」へ、充足率の落ち込み受け１０年程度で…「４方面隊・１４師団」に再編 - Infoseek",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xQnNJMzdaN044Mk5mM19qUnZDc3VTXzRYUUpKZHoxcHc4MTJDWV9HZ2pzbXdUQU84RHR2Mm9iZmpPV3NHNlcxMEVaa3Zxck14UGNWTTJSWUZGdjF2QWJyVFZCU3AydDFTaTJIdDhuZzU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T00:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "民間航空エンジンの整備事業を開始",
-     "link": "https://www.khi.co.jp/pressrelease/detail/20261221_1.html",
-     "source": "川崎重工",
-     "dt": "2026-12-21T00:00:00+09:00",
-     "cat": "corp"
     }
    ]
   },
@@ -651,8 +651,22 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-21T11:11:33+09:00",
+   "updated_at": "2026-12-21T11:46:44+09:00",
    "items": [
+    {
+     "title": "米軍岩国基地周辺の防音工事の助成対象区域が縮小「市民の負担感と著しく乖離」…市民団体が説明会求める - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wNUZmN2lDQ2VjQWl6UHo1Y0R1RDdrZXRZSHU3cTdiWGhlTTFRTjZZc1ZMc0Y4LW93d1lPcFJWc2g1cWdaZjZzSF9SeWUzY2pZU1V2MXg3azdhSngxbEVwdHpZYWVMOTV6VUFZM2gyMGFXc0VuckQxYzBFbDgtNms?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T11:46:44+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "核の再持ち込み危ぶむ 安保3文書改定 沖縄に不安 - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJbzdIMGxTTnc3RmE4Z1ZIdzJnN1JCeUtFZXpJOHhrR3dXQk1OU2FvUWZjaVU1VWU5QTFHTTFPVkYyZ3k1QXNYcnVMS0hzcHQ2WHV0blRnbWxweEFKQ1E?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T11:38:20+09:00",
+     "cat": "military"
+    },
     {
      "title": "広島 風俗店で強盗傷害か 米軍岩国基地海兵隊員を逮捕 - NHKニュース",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHQWpGVHB2S0puN0ItS1dTa1BMQ3dRTUtrbUZQeVV6WHo1ODR5TEZzN2VzTlZ2N0EwZkR6SUMySHBzMzE5NkFwUWxHZkQ3d1QxeVVZZjdnQkZMSXJLTjhR?oc=5",
@@ -847,20 +861,6 @@
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWS2ttaVRtRG9tRjlLRE1CQ3AtdnJOT25VT2hMUDZlT3dDcnB4WVF3SXlQU3F3TnF0WVdRVGlDbGVGVTlpekdxNnNSRE1Sd2YtTkxOYnhhcmtvRVdSeVpBengwU0p6cGN5QnVPY2dLQnhzRlY40gGIAUFVX3lxTE8yNnZrZXFqZlVtLXlVR1Q0V21EQURmbkIyZm9jT0c2RDZpcHBaVm9IZWxSX2h5YnVDMVJRVXlUTnRDaW5kU3BiRWRWUGFTSjRPYnVFOFpKeG10aUI5Z1hPU19ienNTYmtzM3BxYVdUMW1jS2k3eHZzci0yS0VUVng2SGxxSnd0RVk?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-20T13:41:42+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍岩国基地所属の海兵隊員男（22） 広島市内の風俗店でパソコン盗み店員にけが負わせたか 強盗傷害容疑で緊急逮捕 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uR2trVnRBMUl6UjIxR3ExSmZIRERIeUhOQVlTVk1JRkZLWHlQR2V4S1F2cDl5aS1UZTd1QlBfdnNpa0MzQkp3WVdUZF9sQnFib1BMTS1nMWZUYXg3YmNNMGI0WVgzTko5ckgwRl9NRElIaEpjenRYTVBkZFdEcjQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-20T12:15:29+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍岩国基地 海兵隊員の男を逮捕 事後強盗か ノートパソコンを盗み店員にケガ（テレビ新広島） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2eFl4Z3Fteng1S1RDaVBQTG9jNDg1SXhZSTZJZHV3eTlvbDRSV2JKOVhvbmNoUnR6RjZleHVQeWxfUUJFcUpGRzZ6UXRlQ0tINUo4dEcxU3VZNGpWT010dEpHUDhBSWhwckFjcFA4R3AtNGM1OThwUk83LTJBZTQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-20T12:15:01+09:00",
      "cat": "military"
     }
    ]
