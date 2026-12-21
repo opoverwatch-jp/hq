@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T23:10:02.959943+09:00",
+ "generated_at": "2026-12-21T23:40:03.197070+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -285,6 +285,13 @@
      "cat": "gov"
     },
     {
+     "title": "“私的訓練”「家族に口外」指導役に100万円余り支払う 死亡した自衛官に金銭を要求 阿部亮容疑者らが青森まで「レンタカー」で自衛官を運んだか 警察が傷害致死を視野に捜査続ける（NBS長野放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VR01HQUdqUGswY3pRWF9UX3VVYkRpbjBKR1hXOUdFck9PRzNRQU10eWlkWk1tRHNoN2VyXzNRYlhmWlFLUFRxZnJNMm1KLWpFSC1CYjF4WllGVUF5bXdTXzNJZklwQkJNU05uVzVLaDdDeU5tUldCeVJYUnB6bUU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T19:59:01+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "陸自OBの阿部亮容疑者と自衛隊が「3件取引」 荒井陸上幕僚長が明らかに “ヘルメットに装着する耐衝撃性カメラ”などを阿部容疑者経営の会社が納品 “私的訓練”参加した自衛官が死亡（NBS長野放送） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfUUo5TUVRV0dtTWtRSWowZ1dXTFprSGZ2a3pZUjBzQ1pBZ1Y0dk8wTjRhcHdheHdaLW1EUS1hYl9wMnJWbkVRbHJxQ0xHeURJNGs3LTdYTmNpWkxTUXBrcnVraENwdnpEN09QUXBxWHQxZHVmZ0luV3lZMWdJWFU?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -420,13 +427,6 @@
     {
      "title": "京都のビジネスホテルで従業員に暴行か 陸上自衛隊の幹部自衛官を現行犯逮捕「酒を飲みすぎて記憶にない」容疑否認 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxR1BKTEIzbk1fdWtfOER2d1pYaXk2dFlVZlp5akdkTlFsS0h2WFhleWJqSHdlYWVnaVRweG1jakphb1Q2UDZoM1NDOG9ULUM2NWszb2IxRWFQSE1kU2hHNnNESjlReU1TbWl4ZUdERGlqYzNTLS1RdzNoczJtR3M?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T18:45:01+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "京都のビジネスホテルで従業員に暴行か 陸上自衛隊の幹部自衛官を現行犯逮捕「酒を飲みすぎていて記憶にない」容疑否認 - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXM5dU9xZEt4N3BCTXBJZ0x3SkFub2c4MUIwR1E5aElzaE1zdTBiMC1SVHhZTEYwQVg0LWU3b3Baa2Qzd1dreGVndFlCR0RPLWxDM1E5U0tZbGdwNnpUOThLOVo0TDBRa0xuMEJBbkJBbVg2VnNpajZqeGswSmxLbWVRZjNzYUk?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T18:45:01+09:00",
      "cat": "gov"
@@ -651,8 +651,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-21T21:57:35+09:00",
+   "updated_at": "2026-12-21T23:09:10+09:00",
    "items": [
+    {
+     "title": "米軍がキューバでの作戦を計画と報道―キューバ議長「侵略者には地獄」と警告 - 財経新聞",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtRFQ4T0N1RE1fcTRIOGNSdnpiZ1d2dU1nd21Db1VDRWFINDFhY1Q5LURlWkdyYnA4ZzIxQjRDTzBQa3prcFdLSG9yUlBFdzFjU0hhaVRnRUk3dmhQMEx3WExsb9IBaEFVX3lxTE5DdmFxbl9rZzl6enFscnpjYTh4dVYzMXdtdHoxNTVhWUlNNzFLeG9hSW5BMkg3cGp6cnRubXlOVFI3RlcyYUE0V2lDQVRKQ05yRjYzSkhCVTlyUGtMMXVVRnVCNFlqa25C?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T23:09:10+09:00",
+     "cat": "military"
+    },
     {
      "title": "SD3IT Awarded NASA SEWP VI Prime Contracts, Expanding Its Role in Federal Technology Acquisition - The Detroit News",
      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZWx5N3c2S3M2Zzd5dlVraldKdkdMdFpJMkpSQm95Rm52ODhXSVV5TVVLSGZnX1FFV0UwWXBpZmJaX1liU2FYV1lEbzdIRjh5YmxIa2hDWFpLTllBUmx5RTNaRGMtX2VHUkhTenBPbTdlLU1pNlJpUE9SeDNKOTNiWGJSRzBmcVRjaUd0UGpzeHM0a2Zkc2dEM1FmcVFwLVItM1hQYnctd3E5cGl1dEt1aTJrVjNyQ0pyYXV3VTkxR1NiUDZWY1BGSGVTTmh3Vml2bmtVZHU1WHFuLVlBNnNKa2tkVE1wUQ?oc=5",
@@ -854,13 +861,6 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRG5raXBPbENUUTBrRnROekFONVR0ZXN5Wkt3RUtNMkR0bFVLTzgtLXh1V2pTdE9TaWFyY0RONUo0NXdHMzFiaUZNclR0ZUpNNm5OY3k4VnJ1eHRldm14TFhPbnlWRWl0Qy0yQjJTSnVwNFJ6M2JUX3cwbC1aeG1XSFlwYnJtd1huOGpfVHVR?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-21T13:36:23+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米海軍の原子力潜水艦「バーモント」が佐世保に入港し約25分間停泊 18日にも佐世保へ - au Webポータル",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90OUsyU0RwV3BqN3hlQTBfSkNsMXFtbUZFTU5IMUpPakc3d3JQTDNzQ3FrV0xaSlotQUhTMnozd20ycnR5WVRESElyMUpranZ1c0NJOWk4NVhGNWduT2IxaldGcDNDTWdUSHM1bVlR?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T12:31:13+09:00",
      "cat": "military"
     }
    ]
