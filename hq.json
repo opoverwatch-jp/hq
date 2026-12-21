@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T17:20:03.695712+09:00",
+ "generated_at": "2026-12-21T17:40:03.043202+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-21T16:50:59+09:00",
+   "updated_at": "2026-12-21T17:21:35+09:00",
    "items": [
+    {
+     "title": "「全身に無数のあざ」 防衛省内で小泉大臣の秘書官などに報告メール（テレビ朝日系（ANN）） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WV1RHT240azdzSjFSQk5sNjN5YmdnMEw3dVFCZ3hFdzhGRks1aFcyNng0Z0E1OGVBOEVia255czI2dEdOME5uaUlleWF0MXZ5ZFhtY2FOR0FUNk56ejUwN21QREdnanFzMnBDaGJiR0lhZGNlNC01engxeGpoLVk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T17:21:35+09:00",
+     "cat": "gov"
+    },
     {
      "title": "調査組織を立ち上げ 防衛省 - 佐賀経済新聞",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aelVHcHJCX3JBTi1SSURCYkxVeVBKOXA2Sjcwel8yTEstUGhvRHpUYjNKTEVwYmYwaWlGb013cGNWN01kbFFtcmhROWpuR3Fh?oc=5",
@@ -243,11 +250,25 @@
      "cat": "gov"
     },
     {
+     "title": "三菱重工など<b>防衛</b>関連株が急騰、政府が5年間の<b>防衛</b>費を66兆円規模に拡大で - Investing.com",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://jp.investing.com/news/stock-market-news/article-1795364&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3TVgA63sMeoASRgEIBtUbD",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-21T16:29:46+09:00",
+     "cat": "alert"
+    },
+    {
      "title": "いったい何種類のミサイルを積む？ ついに捉えた「イージス・システム搭載艦」の全貌【前編】 兵 ...",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://trafficnews.jp/post/738529&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0OtAboCQ6-70X7WeGL411S",
      "source": "GA:式/装備/防衛",
      "dt": "2026-12-21T16:15:37+09:00",
      "cat": "alert"
+    },
+    {
+     "title": "【冒頭全文】陸上幕僚長「衛生科隊員が私的活動の一部目撃」/逮捕された元自衛官が経営の会社と自衛隊、過去5年で3件契約実績 “私的訓練”で隊員死亡（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rM0VLQkZRVGFLVnJFWjFiaTFIaTdkOTVzSkVBRnJfS3pxcFdEa2lPcGJuUjgta19SbEZRcXlUblA2MHBGZVRMTTk5OEk3UlNCX0tWQkQtZVBseE5QbEJlTVRMRGZfckxLOG85VTNhbzVUTmhtNEhiRGJWY1g4NnM?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T16:15:30+09:00",
+     "cat": "gov"
     },
     {
      "title": "【冒頭全文】陸上幕僚長「衛生科隊員が私的活動の一部目撃」/逮捕された元自衛官が経営の会社と自衛隊、過去5年で3件契約実績 “私的訓練”で隊員死亡 - TBS NEWS DIG",
@@ -285,6 +306,13 @@
      "cat": "gov"
     },
     {
+     "title": "【速報】辺野古新基地、総事業費9300億円超え確実に 防衛省、来年度予算案に3450億円超を計上へ - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYeGNLOURZNTdKS0pKYzhwRTVfTTRtT2NNX0JRbnRZdGZHTGh5SDBzdmUtQXA1Z0dCQmc0SkowT0EtWmFhQmt0R0ZSOHNPVnluZkFxaXIyZm1GbGZNMHc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T15:55:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "三菱重---大幅続伸、政府は初の「<b>防衛</b>産業基盤戦略」を決定 - ダイヤモンド・オンライン",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://diamond.jp/zai/articles/-/1077247&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0SAB1pQ0qik-i-kUsQ1PNX",
      "source": "GA:式/装備/防衛",
@@ -313,6 +341,13 @@
      "cat": "gov"
     },
     {
+     "title": "調査組織を立ち上げ 陸自隊員らの私的訓練事件―防衛省 - 時事ドットコム",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VU041MEJNMnZUajBDUlRzS3I0c0swbjM0cjdtWjZmR2wzOVVCeFU1WVYxLWxPRDRlSWc0TDBGX1NVZzdSZXMzakZnZmViZDJWaG9XcjZrUXFXdG96ODVCVGNyQQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T15:35:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "【速報】逮捕OBの会社、自衛隊と3件取引 - 47NEWS",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90ejJsQ2pBbFY3VF9rV2drcF84X1VMQ2VmSGM2ZVUtN19rM0VsaDI0QzhrVEpJaWMzb21ETWlZNnRiT0FYaC1KeHdpRQ?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -324,6 +359,13 @@
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93cFJhVXZabktfc3hDMU1Sbkk3Yy1mMURkN3VZNGp1aU11NERYTXJzVjR0TVVBZnN1cXdxSU03UDlDWm1maXNtSHRVa3h5SnJRbnVEaXF3Uks?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T15:26:32+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「私的訓練」現場に松本駐屯地衛生課隊員も 容疑者に呼び出され（毎日新聞） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VUXJHaUtJTkpQMlY1MS04OGpJU0ducHh6NWt3MWM1T05zeXZGVjFLR2xqUnhGV2xrT3BRbXdVckoxUTlFaTBDY1dhQVk5UkpkcEEzWkNOSlVCQjZDN1E4Q0hZSENjYnFzRW5kempIZEFUaHBlZ0xjM0ZGVUR6ZTA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T15:21:49+09:00",
      "cat": "gov"
     },
     {
@@ -388,48 +430,6 @@
      "source": "GA:式/装備/防衛",
      "dt": "2026-12-21T15:02:51+09:00",
      "cat": "alert"
-    },
-    {
-     "title": "三菱造船、海上保安庁向け国際業務対応・練習船「ふじ」の引渡式を下関で実施",
-     "link": "https://www.mhi.com/jp/news/26122102.html",
-     "source": "三菱重工",
-     "dt": "2026-12-21T15:00:00+09:00",
-     "cat": "corp"
-    },
-    {
-     "title": "初代BRZを胸元に！ SUBARU公式ライセンスTシャツ発売 - ベストカーWeb",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBobjNmdVlDa19iRnFXam1fbWgybm1GQ3kzZU5GTlZabmV1bVRFRnByeVF1UlhtR29ZX0NGTjhNWWVTd2lQNGE1am53?oc=5",
-     "source": "GN:SUBARU",
-     "dt": "2026-12-21T15:00:00+09:00",
-     "cat": "corp"
-    },
-    {
-     "title": "防衛省が自衛隊員死亡事件を2か月半発表しなかったことに、84％の人が「問題だ」と答えました - やさしい朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yTnhRT0NPc3YzS19BcmRQUkdmd0NmUFI5Mlp0Sm05cTRYRC1oNzlrLS04U1JScU5TeTZLcnRTeXpNLV90YTREdjVncHF2Qm1nU3Jod09wOE80Z2hIekQ2UUktR3ZWQTQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T14:44:44+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "航空宇宙自衛隊の馬毛島基地、来年度に開設 新部隊を配置へ 鹿児島・西之表市 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CVjFlWmpZcWhNbjVQT3pFcjFhQUJxOFVIcmt3RF9qR0c1RTl3NU00cGpOQ0pJMy1mUnhuTEd6UVdYYmh4eFNHM1NKeGJkQ2MwLUZXcmZvbUl6UXNCOUNJVA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T14:14:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "幹部自衛官逮捕 ホテルで従業員を暴行か「お酒を飲み過ぎて記憶にない」 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9obWlCNTRLNVpqS04wY01lU2xIVGlsRWRZalBLenJuVW84NG5VczhmZDg4RkpDdkhZQ3ZDMXNzbER1OVJ1SktsNktodFU1Z0hHb2RnM3l6VW9WbGxudzdsQ21HUlNqeW5YME44TWtWcmwyR3lxNkxDbjZtUV93Nlk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T13:31:08+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "人事異動",
-     "link": "https://www.mhi.com/jp/news/26122101.html",
-     "source": "三菱重工",
-     "dt": "2026-12-21T13:30:00+09:00",
-     "cat": "corp"
     }
    ]
   },
@@ -651,8 +651,29 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-21T15:50:31+09:00",
+   "updated_at": "2026-12-21T17:01:25+09:00",
    "items": [
+    {
+     "title": "Pentagon Awards $500 Million Counter-Drone Contract to DZYNE - Israel Defense",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DMi1hdllVV2tybDdyWnRySHB2bU5fb1dkYlFScWhVU3N0ZUd0TlZlTFpPZzZOa2YtdjBXN2phVWZjc2p3dlJLY2QzSzJnMzNVSWw1OENrLTI?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-21T17:01:25+09:00",
+     "cat": "contracts"
+    },
+    {
+     "title": "合意守られず「信頼崩壊」 米軍訓練強行で沖縄県議会 (2026年12月21日掲載) - ライブドアニュース",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TclRRTE8zaE9rbHFkbG8yZ1l6djREZ2lWSTlOZUJlYmxwdy1fYWN2eV9URHFhM1ZmRmZSejFzVDZPTVpEWHZ0ZllXNGoySXZZYUxkNXh6NTdPOGdBeEE?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T16:22:43+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "合意守られず「信頼崩壊」 米軍訓練強行で沖縄県議会 - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSMzNKQWVINDNnZVhvX1ZqOF83blpLTmtkb3VrcW8xZFpDaUI3RlVPM2Q0X2FCbVVVMTBLVzdvdmJsdUc4aWcxdWNfbw?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T16:22:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "【写真】合意守られず「信頼崩壊」 米軍訓練強行で沖縄県議会 - 南日本新聞",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hSkVkZlZXT0VPQkdpbXJlNk5GLWVXdWNZQWl5VUNHMVF3WkxZRk9sSUNWWWdTN0JhZ3ZyZU1rVHczRFdkQUFyNHRsOUdMU2cyOWlRbjlKUzhNWHREd1VGdnJGdlhnTGlD?oc=5",
@@ -841,27 +862,6 @@
      "source": "GN:米軍",
      "dt": "2026-12-21T06:20:00+09:00",
      "cat": "military"
-    },
-    {
-     "title": "米軍だけじゃない 伊江飛行場にオーストラリア軍、自衛隊 提供外の民間港も訓練使用 沖縄 - 琉球新報デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FZnFFNUJrb1NKQWZKQXhFbUNhbzVpMUdiaG9NZWFCbS1HTlUtZjNJay1za0sySVhQMXBpQWVYTVB0TFF1d1FKUGZpb2U3UFF5QUFzOGJKRnM1TDgwZ1R3WQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T05:00:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍へ抵抗 市民誇る コザ騒動56年 募る憤り代弁 民衆に共感宮城松栄さん（97） 事件事故続く現状憂う當眞嗣盛さん（90） - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56RngxM2daWjlTb293SXVSQl9oRGx4NzhCeHhHd0tLanF0aVRITlRNenF6Q043c2JWRU5OTlpHWWJfc2Y2VjFwcUF0MnpEZFIxUDQxRUw1TW80d1pMU0E?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T04:00:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "［「国防」の陰で］第4部つくられる「最前線」（2） 米軍拠点化 条件は「水」 自衛隊、島々の資源調査 港の寸法 体育館の広さも 有事の水源確保 （1面から続く） - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14SlM2dmZPVTUxR1hFamkyZjRYN0tMS2JYMzhBTlZJUnJGX0JsVUR4UzVkMk1GQ1lnRHoydTJqTTlsZ05PNl82aGdFV3JrY0UxVk9xTU9GTVJYZkUwcXc?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T04:00:00+09:00",
-     "cat": "military"
     }
    ]
   },
@@ -998,8 +998,22 @@
   },
   "kokunai": {
    "label": "国内重大事件",
-   "updated_at": "2026-12-21T16:32:14+09:00",
+   "updated_at": "2026-12-21T17:18:42+09:00",
    "items": [
+    {
+     "title": "駅構内で「男性が包丁で頭を切りつけられた」20代位の男性を搬送も意識あり 女が駅員によって取り押さえられる - Infoseek",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xUW5OTzR3T1FJYjBOZDhPSjJveklWLUpYS0oxSHB1SVdmTDkzSFNRMDk4QmlRdGhCLXMwRk9KOG5tN0dPRmh3Y3Qxc3N1Z1gzdDVCWDRtNjVNem5RWU1B?oc=5",
+     "source": "Infoseek",
+     "dt": "2026-12-21T17:18:42+09:00",
+     "cat": "station"
+    },
+    {
+     "title": "「包丁で男性が頭を切りつけられた」 名古屋市緑区の名鉄鳴海駅で、殺人未遂容疑で女逮捕 - 中日新聞Web",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzQkV6ZkJQUTI3V1FSOV9pQTl4X3VZbHp5NlA5YzVpZkNhckFLbmRyeGZoMjJVV2VHWDFFeFRFcW5hN2ExX1N4QXBkblNFZzJYZ09ITw?oc=5",
+     "source": "中日新聞Web",
+     "dt": "2026-12-21T17:08:49+09:00",
+     "cat": "station"
+    },
     {
      "title": "【速報】「男性が女性から包丁で頭を切りつけられた」名古屋･緑区の名鉄鳴海駅（CBCテレビ） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84QTdjNkp5Mzl5UnhvRWwxWDNMYlhYcHhFcklSSnV6VFVFQ2xzek1BVWtPMTZ4T0ZfNXRSYXMtXzl6eEpKcER1TE92Xzd6ejJEQWRzZFN6U0lvTWpuV25lQWVaWWZzaWRra1dtWW94a2R3ZHhHZVI0OFFJUUNmUUk?oc=5",
