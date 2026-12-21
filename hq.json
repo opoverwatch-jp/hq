@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T15:00:05.312747+09:00",
+ "generated_at": "2026-12-21T15:10:03.166544+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,36 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-21T13:30:00+09:00",
+   "updated_at": "2026-12-21T15:00:00+09:00",
    "items": [
+    {
+     "title": "三菱造船、海上保安庁向け国際業務対応・練習船「ふじ」の引渡式を下関で実施",
+     "link": "https://www.mhi.com/jp/news/26122102.html",
+     "source": "三菱重工",
+     "dt": "2026-12-21T15:00:00+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "防衛省が自衛隊員死亡事件を2か月半発表しなかったことに、84％の人が「問題だ」と答えました - やさしい朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yTnhRT0NPc3YzS19BcmRQUkdmd0NmUFI5Mlp0Sm05cTRYRC1oNzlrLS04U1JScU5TeTZLcnRTeXpNLV90YTREdjVncHF2Qm1nU3Jod09wOE80Z2hIekQ2UUktR3ZWQTQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T14:44:44+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "航空宇宙自衛隊の馬毛島基地、来年度に開設 新部隊を配置へ 鹿児島・西之表市 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CVjFlWmpZcWhNbjVQT3pFcjFhQUJxOFVIcmt3RF9qR0c1RTl3NU00cGpOQ0pJMy1mUnhuTEd6UVdYYmh4eFNHM1NKeGJkQ2MwLUZXcmZvbUl6UXNCOUNJVA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T14:14:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "幹部自衛官逮捕 ホテルで従業員を暴行か「お酒を飲み過ぎて記憶にない」 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9obWlCNTRLNVpqS04wY01lU2xIVGlsRWRZalBLenJuVW84NG5VczhmZDg4RkpDdkhZQ3ZDMXNzbER1OVJ1SktsNktodFU1Z0hHb2RnM3l6VW9WbGxudzdsQ21HUlNqeW5YME44TWtWcmwyR3lxNkxDbjZtUV93Nlk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T13:31:08+09:00",
+     "cat": "gov"
+    },
     {
      "title": "人事異動",
      "link": "https://www.mhi.com/jp/news/26122101.html",
@@ -278,6 +306,13 @@
      "cat": "gov"
     },
     {
+     "title": "「私的な訓練」自衛官死亡 訓練を口外で100万円超支払いか（テレビ朝日系（ANN）） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VRFlrVlpEVXF3ZjN0VVV0WE82R2N6eml3cGRyejJJLW5WcVNhYjF1Y3dpYmFqNEtjbVoxOFo2S2ZMdkhjRkFvUFRndk5lX0pJRVhPZktVdVAyLUNEVV8xQks3WUZSRXpudHJlMmJiRmVKdjB1QV83cGlfcS1ZQWM?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T12:02:08+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "自衛隊 高機動車が横転する事故で１人けが 伊丹駐屯地陸曹長を懲戒処分 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JaF9KcHRMSXBrdmdjN1ZuaFNkT05GX1ZWVUpMak5pTm9FbXNjVHFuRzFqZUZuX2pySHp6cHdHM2JySzBmZ3ZrZThxNTQ4ZVpVM3V4dXZrN01uOVEyVVBILVBGZ1A2bkJiTjE3OExOVFlfbWpqd1J5bGFSSUZTekk?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -324,6 +359,13 @@
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LQ212Y1R1UndPZDJjZkRiekxfMW5uSGk1S24wQXE4VWlqUW1ma3F2Vm9UdlUwdTlPSmZTV2toc25UOThXS0VheDV4R3J6S1hpN1NhcVdsVHVqTVVqY2ZnS3dVaktWY2c?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T11:32:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "武田真一アナ、自衛隊員死亡事件の特別防衛監察に「内部の調査システムで明らかになるのか」（日刊スポーツ） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LODhJdFV0WjRxMEJOTmxnRGdvNHRBR3hCVjBEWE5xa3pQSVZjekRVblFYSUZwVXp5WTd4bXgzQmNWcVBxQU9XdnBBV19pdkhoUGdpMmlSU09ETDQzODB1NGt2RGdleExhdERUbXJHR3RmMVVlSlBLS0VVMVJHNUU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T11:29:56+09:00",
      "cat": "gov"
     },
     {
@@ -387,48 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LMmhJYnNfUjFMWnVsbExuX0cwMFl4MHU2RjYtbXlDa0xJVGFLZ0VKWWVfbTlvbHExWWk2X1VZOFJfM0l1ZTZnSFQ1UE41OXBwZThrTTZ3RTZTeDkweG03Tlh4T3RkREdsNmpROXcwcElGMFBIOWI2MWl5ajhZV0U?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T09:39:55+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "ハラスメント被害1325件、相談はわずか3割…陸自3等陸尉の死亡事件が突きつける「隊員を守れない組織」の実態 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45ellQamwxNFJKT3Z5RHhGTWR0NDRqVG5HSWdJN1BtTF91OEdoYkM0ZjRFaHgtc0ZianNvbHcyYkQ5OFlCbkJleTBGRmY5QU9saDl4d3pfSTc1cmJQUXRqcVdRR1FiZ1VVaFBubjZmTjhHMmdGN1pzdkdJaFlXUkk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T09:36:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【速報】陸上自衛隊の幹部自衛官、ホテルで従業員を暴行した疑いで逮捕 「酒を飲みすぎていて記憶がない」 - 京都新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGREhfSGF3M0gtZ01Wdm1sRDFVazVJbDJyLWFqS3BmRHkxTkhJaFB0d1dPNlBlZmd3S21ud01ocUpwMEViWWR1QmwybENpd0Iwd1NKd0htY2M?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T09:30:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "海自はおおむね10年後に護衛艦46隻、哨戒艦10隻体制へ FFM6隻を1.1兆円で整備、VLS搭載 ...",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://funeco.jp/news/news-40088/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1qFmei2PsqUl1RhAg8uOVj",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-21T08:50:58+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "パーティーとの認識なく出席 防衛研究官、関文科相から依頼 - 山陽新聞",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVU1tSVotZ0xqMkxSUExlZTV3S21GdnpGWm9SY1BTQ0wwTjRyY0RhSjB4LVBySVprcGJaOUhtQnlscmpIR0VlOTk5RHh0QU9VYVJvdDQ4amFSSzBSSzl0cjM1bU0tbHFVWGFwNUJkMXRDZk5QbG1jekpLdTU2ZWRQMA?oc=5",
-     "source": "GN:防衛研究所",
-     "dt": "2026-12-21T07:35:07+09:00",
-     "cat": "rd"
-    },
-    {
-     "title": "AI契約管理システム「LegalForceキャビネ」が富士通株式会社 Strategic Growth & Investmentsに導入されました！ - PR TIMES",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjZFE5VDdZcGtSTU1hQUpWeVdMRk9NWHN5TVdDOUdWNy1qWENYYTY5aGZwQWlNNkhJLVhheW9mZDlCeURPY2JOVGVEZ01QWjVnVEE5bUo0R1hwWXEzcmRNbWhuRnBjNmFQQ1lF?oc=5",
-     "source": "GN:富士通",
-     "dt": "2026-12-21T07:27:43+09:00",
-     "cat": "corp"
-    },
-    {
-     "title": "【「私的訓練」陸自3尉死亡】発覚までの「空白の2か月半」小泉防衛相は隠蔽に加担したのか、利用されたのか？ 問われる自衛官と民間人との結びつきに思想性が加わる危うさ（NEWSポストセブン） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nUGh1V0hwSkhFUGUtbTFOVmplYW1JY2NHTWdRa1g4UmdfNTRkaEVMRVNTMlNPS2FZaVNCcnU5QVFaaTYwWmo4OEswTDJvYkkxN0VRT1N2MlR3ZnEyV3BiX3RCUTN4R1pUSnFCdDRWZHROdUpmNmZ6VVNNZEJjaVU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T07:15:00+09:00",
      "cat": "gov"
     }
    ]
