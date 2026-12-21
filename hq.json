@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T22:40:02.795881+09:00",
+ "generated_at": "2026-12-21T23:10:02.959943+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -689,6 +689,13 @@
      "cat": "military"
     },
     {
+     "title": "【独自】米軍駐留費の負担1兆円台後半 27年度から5年間、過去最大に (2026年12月21日掲載) - ライブドアニュース",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93UnZkNWQ1dDFZNVNNMmFsbFZVV3JhYUJHeldsbHZiWllZNG9kNzEyY2hOV2loeElOSWJxUHJJVUl3WnhZTDVLMkZpV01vSC12Z3hHVzRJWXh0Uzc2bXc?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T21:02:29+09:00",
+     "cat": "military"
+    },
+    {
      "title": "【独自】米軍駐留費の負担１兆円台後半 ２７年度から５年間、過去最大に - 日本海新聞",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBIaXVZZ3VwN19XRm54bVRSMXJSS1d2clM4ekhNVmRuWnRVT0FQSmZmQ3hwbk9zS3hBeVRaZGhCWkdObVZVY3AxQmczYk9HTm5u?oc=5",
      "source": "GN:米軍",
@@ -855,32 +862,25 @@
      "source": "GN:米軍",
      "dt": "2026-12-21T12:31:13+09:00",
      "cat": "military"
-    },
-    {
-     "title": "米海軍の原子力潜水艦「バーモント」が佐世保に入港し約25分間停泊 18日にも佐世保へ（NBC長崎放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcWlPbXFrR3lRVnozYVVSZlpvUXRaV0hZam1fNmxqRkZraWd1R2lmbEFsZG0tX3VTdC1MeVpTdkhZc3VVU01sN3RfTEFycDFoWDBCbi1FNU0yMGt1UzhfamFKcHhra1M0eXFqZEM2WTdOdm5Rak1vQXFybEJSZTd6NFNhcVRRRXVyNmZxN1h3?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T12:25:25+09:00",
-     "cat": "military"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-21T22:18:37+09:00",
+   "updated_at": "2026-12-21T23:00:00+09:00",
    "items": [
+    {
+     "title": "降灰予報（定時）",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261221140030_0_VFVO53_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-21T23:00:00+09:00",
+     "cat": "jma"
+    },
     {
      "title": "震源・震度に関する情報",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261221131838_0_VXSE53_010000.xml",
      "source": "気象庁",
      "dt": "2026-12-21T22:18:37+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261221110046_0_VFVO53_010000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-21T20:00:00+09:00",
      "cat": "jma"
     },
     {
