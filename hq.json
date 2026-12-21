@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-21T09:10:03.241381+09:00",
+ "generated_at": "2026-12-21T09:40:03.203211+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-21T01:23:27+09:00",
+   "updated_at": "2026-12-21T09:06:19.993000+09:00",
    "items": [
+    {
+     "title": "M 4.8 - 149 km NW of Puerto Villamil, Ecuador",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ic",
+     "source": "USGS",
+     "dt": "2026-12-21T09:06:19.993000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
      "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
@@ -207,13 +214,6 @@
      "source": "BBC World",
      "dt": "2026-12-19T16:27:23+09:00",
      "cat": "incident"
-    },
-    {
-     "title": "M 4.6 - 117 km SSW of Labuan, Indonesia",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75j",
-     "source": "USGS",
-     "dt": "2026-12-19T05:02:02.834000+09:00",
-     "cat": "quake"
     }
    ]
   },
@@ -651,8 +651,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-21T07:30:08+09:00",
+   "updated_at": "2026-12-21T09:10:23+09:00",
    "items": [
+    {
+     "title": "フィンカンティエリ、米海軍の新型中型揚陸艦「マクラング級」4隻の建造契約を締結 契約額約12億ドル、2027年春に建造開始へ - Funeco",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9kaUphWGVWaHpiOHhUTGJZNU5MRTQ5NzA5aG5nem5UNVpXY1JrZ09LRlF0eVVuN20wMEJTd05CaEtscDc0X2p4VTB3?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T09:10:23+09:00",
+     "cat": "military"
+    },
     {
      "title": "米バージニア級原子力潜水艦「アーカンソー」、HIIが米海軍へ引き渡し 同級27番艦 - Funeco",
      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5IaWhCUm1kR0l2Y08zYnc0aFdrZkRsRFJLQ2pNREh5YWVRYjBFc3ZqbS1RSHduUHlzR2FCM0UwdTFFdmw5NG02b1pR?oc=5",
@@ -854,13 +861,6 @@
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TbG5xc2R2YW9QU2JNcVVybFM3MTF3LVI5OVNGdGJUczRpRWdIcXpObDR5MUtIaElHaGdFVjc3elFCempvS0luSFY4SG41Vm1ZcGRZdWxsX2l3cVdWdFNaSDdfNA?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-20T10:51:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍「リバティー制度」 古謝知事、隊員への徹底を疑問視 米兵の飲酒運転容疑で - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFWXhaYjY0X3hwTlBMR3VFZEdnUS1ySHZmb01JbExMRkF5a25iZE5DVkJFZGlyVG1lb0EwZU9QM0JJUEM1aTZQSWEtd0VLalVDSklTUDVYcl9YRmIxTHc?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-20T10:30:00+09:00",
      "cat": "military"
     }
    ]
