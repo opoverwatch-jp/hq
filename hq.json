@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T03:20:03.533218+09:00",
+ "generated_at": "2026-12-22T03:40:03.094727+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -177,8 +177,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-22T02:20:28+09:00",
+   "updated_at": "2026-12-22T02:26:43+09:00",
    "items": [
+    {
+     "title": "“私的訓練”で陸上自衛官死亡 「全身に無数のあざ」メールで報告（テレビ朝日系（ANN）） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tMmN6OW9fVHBmMDE4aEtqRzhyT1pQWU5EVjJ2aFBkVWlMOTdKbmRzS3NCWFNGeFVKcU1iSDFFV0xjZVJnMUhlaG5CMlZ4UXFZMXYyQlYzb2RQWkpNck91MWtXWTg1QXhaT0dBaDRMQ3oyeG1TUkVhQ1lDdFhjcHc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T02:26:43+09:00",
+     "cat": "gov"
+    },
     {
      "title": "“私的訓練”で陸上自衛官死亡 「全身に無数のあざ」メールで報告 - テレ朝NEWS",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kM1ZsdE80RmQ5S1lKMGhUTkowZ2dJRHhMd1NCWGtHb0hTcjBvVTltMmNNRzlWVTlJUk0xYW85bmhQUVIwRVVRSVIxeGhfSDQ4NVRJQ0FyTWdLVHRySXdJcHA2ajdsNkpGWThMQUM4dUJFeVk?oc=5",
@@ -380,13 +387,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PeTNGeTBXNXc4VFYyMlVVNXFtWXo0eDBuVFZmbW1raFZtc1JiY3E0MWl6Vng3U0FIdkxqU205blRPUi1iaHozajN6MWtwb1FsSGowTF95b293dWJaR1BPajRFSnZZeWd5ZHZkdm85dUI4YU5TUm1QbHFfNW5NZ0U?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T19:17:20+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "宮古に自衛隊新型装甲車配備／安保３文書改定で古謝知事「非核三原則は必要」 - QAB 琉球朝日放送",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IWTJjTkRJdzE2UzY4MVJVZ05iQmgwWFFYY2x1bWVDYTRRMUtpX3B1UVgwRTJNazVhR3ZFWldKWkNBWHBlLXFoZkR0SUZwTkpNd0dseDJ6QjVRZw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T19:10:29+09:00",
      "cat": "gov"
     }
    ]
@@ -609,8 +609,22 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-22T00:22:24+09:00",
+   "updated_at": "2026-12-22T03:21:32+09:00",
    "items": [
+    {
+     "title": "El Segundo hypersonic aircraft startup scores $900 million Pentagon contract - Los Angeles Times",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLWtfRy1yZVhyWFhuY0pSWmxOcU44UEVuY3RSWEpXQWZrNENuS2FULUE1Q29uNmQ4eWdxQ0NNV0RQTEd1UHpOT2tfZC03MzBLM01QZ1hkYnQ0UzJMbXQ2N3lFdWZpWnZjNUVKSVoydW5oTEVEQmxTb0JMS0JDTEhkVWUyWVZqSVU4R3hxNWJIS0xERHBGVzdUZ2IxVDh0R0hGb1RXOVVPaVpJVlRCSWZHTXRLR25iMjYzbEg5d21LOTNVNHM?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-22T03:21:32+09:00",
+     "cat": "contracts"
+    },
+    {
+     "title": "GovCIO Subsidiary Salient CRGT, Inc., Awarded $865M CTSS-V Contract for U.S. Air Force Central Command - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcl93NjRFUmI2WUlSRUxHVV9GNElYNEw0VmJZY2RLRGVMbTN6NXdnY3lNRmFBZHM5c1pDUklkMC1RODRiWHhWa1Vfa3RaTTdJNksyWTUybi1CbGJEcmgzUDhPa2dkTmE5NlVJMFhwdU5MWlJpUDZvS29aUEdpV3lDejZsTkhNelJmdk02WWt4LVBBeGM3cktpUW5uWQ?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-22T02:07:00+09:00",
+     "cat": "contracts"
+    },
     {
      "title": "Marcurius Wins $28M Award to Build Production USVs for USSOCOM - Naval News",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeTd6a3phXzQ3b0oxUVhTbUVHay1mR2xyMU9RcDhBbm9ibGd6YV85UnBLYzJKSUVqczA4aHBfa0VfMDBxWk1zQnNodXFyZUhxRHYtbjVhVGJIZ2l4T3pwN1loc3JlTG56dWQ1TjZxY0FXOV9iWi1Sb05NQjAtaHlsS0U0d2xCa05SVUNfcA?oc=5",
@@ -684,6 +698,13 @@
     {
      "title": "【独自】米軍駐留費の負担１兆円台後半 ２７年度から５年間、過去最大に | 全国のニュース - 福井新聞社",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2UVdMREpIdkdjVGRlMEUzX1hnak1tRUFVMzIzT3dlb0FUNVdSZGhTQ0tZZjR6VjJoT21fc1h2UC1aSXJ5RkFESWJfVFlvQ2lZV0pYRnNIaFJKYnNkSFE?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T21:00:01+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "【独自】米軍駐留費の負担１兆円台後半 ２７年度から５年間、過去最大に - 新潟日報",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11X1R6b2N5MGlLYkdkN3hudzdlZFBld1o5SGNGc0dtT2dsVXVGQ2sxRV9STkxzNEd4N3B1VkQwWEw4TUhTWFBzNkxkQzBjekJhTlVFbFBSVnF4SkcxVFE?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-21T21:00:01+09:00",
      "cat": "military"
@@ -798,27 +819,6 @@
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hSkVkZlZXT0VPQkdpbXJlNk5GLWVXdWNZQWl5VUNHMVF3WkxZRk9sSUNWWWdTN0JhZ3ZyZU1rVHczRFdkQUFyNHRsOUdMU2cyOWlRbjlKUzhNWHREd1VGdnJGdlhnTGlD?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-21T15:50:31+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "合意守られず「信頼崩壊」 米軍訓練強行で沖縄県議会 - NEWSjp",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8tOEhhWVhwdjlGd185elhUQWNBaHJPRnVlTXkzTWJmTDdMRlFueHRjdHplaDRDS0R5WEUzcnVnTDJWNS1PUWpqc3pBY2xodw?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T15:50:31+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "合意守られず「信頼崩壊」 米軍訓練強行で沖縄県議会 - 琉球新報デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yRjNRU2RSZ21UQXRJUWgxTzRVdjZUdEJNeE1hV3hlSUhRbjJIZTcyaHFLQl9HaENWSEdBa1VvaVZVX3VNRDdTY0RQaHl5bFZFVHRyeEVFSG1UeUZQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T15:50:30+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "合意守られず「信頼崩壊」　米軍訓練強行で沖縄県議会 - ｄメニューニュース",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUXRMSUZmLTkyWTJiT00wWXh2NjV1ak5TTjVJZUpWaUJVdnVMTGlzLUJnZ3J4cGlQR3FhcDhWeml0UHMyb1E0NXlqY1FyREpEYXVNdTZuUWxaMmstMk1aamYzdjQwMVVIdURtVmYtcWpXY3d2cHNDVFkwVUt4cUdPanVFRm5oUFBNMjRLTllNWnlEeHZnV0oySzJvbGtTZ9IBkAFBVV95cUxPOW01RW9pUVhYWm5VR0t3QngyTVNNYURVWlg1YVA1Z2Nma2dUT1dzbDdkRlA1Vkk2OWZESFMwQVgzUUhpMllaeXFYLW92aUpyS25KQWRjZmQ1WTdzNUk2OGlNWlNscGdwUFVKS0NSTzVYU2w5Z1VMSHF5WWpyZU12YTlKNVU0NGljX2owamFYOC0?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T15:50:00+09:00",
      "cat": "military"
     }
    ]
