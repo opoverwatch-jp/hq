@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T01:00:05.250786+09:00",
+ "generated_at": "2026-12-22T01:10:02.919379+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -243,6 +243,13 @@
      "cat": "gov"
     },
     {
+     "title": "グアム<b>防衛</b>システムの統合防空戦闘管理、ロッキード マーティンが<b>試作</b>開発契約（12月18日）",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://j-defense.ikaros.jp/docs/mod/006521.html&ct=ga&cd=CAIyHjljMjc2OGQxODcyOGQ4ZWE6Y28uanA6amE6SlA6Ug&usg=AOvVaw2kUVKLBKabPXurFisL7but",
+     "source": "GA:防衛装備庁/試作",
+     "dt": "2026-12-21T19:47:05+09:00",
+     "cat": "alert"
+    },
+    {
      "title": "防衛省から小泉防衛相側への“メール報告文面”明らかに - NHKニュース",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MdnJsbmZmZldiRzF0TXhCbkIxNjdkQ2c2Uk1pUlpuY1FLR2hwZkdWSFByRGUxckRtTDVNOUM0Umhlc0VRZURwUG9kTWtheEpqMTBCNW9hREphd1hLWWlr?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -338,13 +345,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWRHhtV2M2Y1RodGxkZWpBMGRscnF3NXZCMG5jXzRfQm1oNzVEVV80aEdQaDN2LVRxczl3bTEwY0kyd3JRYUdjTTNTYXRuMV9DZW1OeFBEUzhZNjdBQTlGNHhOS25lMXBTMEh4bngwQS1XVVk3OU5aS3RIYnlWbjQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T18:46:01+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自事件、重大事案扱い 「人為的な行為」小泉氏へ報告：時事ドットコム - 時事ドットコム",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBRTHM1WHd1a2RXRGNUSHl2aGl3ZXVHZlpHV3YyWEVIQ25jVUdwWW1OWmFwUkRPU3l4Q0ItcVdWWUtiM1otcTR5SS1mUkY5TU9PeHBnWWlCM1laUHBLX0dOdndERQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T18:46:00+09:00",
      "cat": "gov"
     }
    ]
