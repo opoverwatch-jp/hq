@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-22T02:30:03.867707+09:00",
+ "generated_at": "2026-12-22T02:40:03.279164+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-22T01:53:05.186000+09:00",
+   "updated_at": "2026-12-22T02:29:28+09:00",
    "items": [
+    {
+     "title": "US troops on frontline with China step up training to repair runways under fire",
+     "link": "https://www.defensenews.com/global/asia-pacific/2026/12/21/us-troops-on-frontline-with-china-step-up-training-to-repair-runways-under-fire/",
+     "source": "Defense News",
+     "dt": "2026-12-22T02:29:28+09:00",
+     "cat": "defense"
+    },
     {
      "title": "M 4.9 - 28 km W of Liuli, Tanzania",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7n8",
@@ -187,6 +194,20 @@
      "cat": "gov"
     },
     {
+     "title": "「家族に訓練内容を口外」死亡した自衛官に金銭を要求…100万円余り支払う 陸自OBの阿部亮容疑者らが青森まで「レンタカー」で自衛官を運んだか 「私的訓練」警察が傷害致死を視野に捜査（FNNプライムオンライン） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRV09tMXdCV1FnX0NZRXpZTFpKY3c3bXpPQm1fVmpQb3NGVjQ5TC1LX3pYRS1jRk1KVzNUc3RRSllwM2VpRFo0NnJORVpuTW1QdnFBSG5saWNZTWp1OTJ6TFBYVkRvZjlvUERyZk1hdS1CRE9rcVlhQmFXeDZwWHM?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T20:41:19+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "小泉防衛相への報告メール3通の内容判明 「特別速報」「無数のアザ等」など - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9IYm9vZDN6QkxNS19TWGN5UU83VWpnaVhTVk80RFF5X295OEVuaE1HcmpXb1NTZ0FnNXBIZUNIX3RQU3hRRS0zNlNmeE52U2Jf?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T20:41:10+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "陸自OBの阿部亮容疑者と自衛隊が「3件取引」 荒井陸上幕僚長が臨時の記者会見 阿部容疑者経営の会社が“ヘルメットに装着する耐衝撃性カメラ”などを納品 “私的訓練”参加した自衛官が死亡（FNNプライムオンライン） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oY1pxcUFTYTZVNWFzZzlOYnZ4ZFh1anBvaUhpY216bzBhbzhyRnpKNDFaY21wcUxZUm1tSTA1VU5JdjN6bWNXY25WdTBJWmtuMWV0UWJjc1ZnRXR2S3MtU25GMnN3Y05OR1g4cnJYZEprX2FlWU8wM2ZGdXlWMmc?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -359,20 +380,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LbkV3THdtZ1psZTU0N2ppY1c5RmpDSjhGYmI5M1ZrbFRxNHVfaFZuLTJpTjB4bkpjdnVZb2ZESEc4c0VYVWY2c1ZJM2ZhVXpPLTNudEtMNTl2ZEU2RDVIaWQxQTk3UEhTTGZpTHBNQnRBT3lMV1JJMFlON1FuRmM?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T19:08:01+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "広島・呉市が防衛省に“複合防衛拠点” を早期整備要望 （2026年12月21日掲載）｜広テレ！NEWS NNN - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVE1ISGktRFBraG1YcXBlbU05dHVEVWdBZmVFTC1Fb0FfSVp1d2FUNjI3T2tTbjZhQVBBZzV6ajVVcXpsS2ppZVk0OXRlR3gyeWt4VUtNelpJT01zY2R0cWk0WXNTRnA2ZmxVWFg3MHVLWFZBOTR2cXBzWFQ4aWFhZkNtSkVIQlU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T19:05:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "広島・呉市が防衛省に“複合防衛拠点” を早期整備要望 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10QWp3S21fS2stSC1HYmRsNUJzYm1XTlhWR0d5SVg5bWtiRW9uaUoxVlJwVDZCaWxNUEVBenRUOHlrS0FtV29yekttY3I5azl1eDJwOUJtc05ZM0tYMXJqOFNxQzB3cWl3eU9sNUgzc0czQXJ2V0hkODlDQlZ0VUk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T19:05:00+09:00",
      "cat": "gov"
     }
    ]
