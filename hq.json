@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T19:50:02.715466+09:00",
+ "generated_at": "2026-12-21T20:00:04.280287+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -1008,6 +1008,13 @@
      "cat": "station"
     },
     {
+     "title": "「包丁で頭を…」名鉄鳴海駅で男性を切り付けか 女を殺人未遂の疑いで現行犯逮捕 名古屋・緑区（2026年12月21日掲載） - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fbmd0ZENUSnZINERZYnplUS1ZeWozLW9JdlFnOGxaY1dVT0I4V1hLTkRfWlVfOEFoc1p3OW9TdEN1NThOTjdma3JXSnpmMW9ZTng3MVZLQ0FHUnQ0TVJ2Mk1obVhEMmpCd1d2OEdFTk1GWUtFNWNFU0VVdmFzWkk?oc=5",
+     "source": "日テレNEWS NNN",
+     "dt": "2026-12-21T19:00:01+09:00",
+     "cat": "station"
+    },
+    {
      "title": "「男性を殺しに来た」 10代少女を殺人未遂容疑で逮捕 名鉄鳴海駅の刃物切り付け事件 名古屋 - 名古屋テレビ【メ～テレ】",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RcjE1cHZhZnRKNmhmeFF0ZTN0clZEMFNnUC1KLVpIZVRsaXlYcmpHczFITW9HbFowcHpkTzlQMnAwcUc1Um0tMlJhZVFncVQtU2fSAWRBVV95cUxPUmpfUi15bWdzQjdncUExYWduSXBkeHh1RVZwc2lEREE2MmtaOHpRQjRXLXVaclZ1SERMM2NPbFZUNGNYMFJydGVzdHZtdUlBQURGcUhtdDlHREpWZGNpUVFTcVA3?oc=5",
      "source": "名古屋テレビ【メ～テレ】",
@@ -1202,13 +1209,6 @@
      "source": "47NEWS",
      "dt": "2026-11-30T17:00:00+09:00",
      "cat": "arson"
-    },
-    {
-     "title": "コロンビアで立てこもり スーパーの客ら人質２５人 - 山形新聞",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNamxQcWxWMjgzd1htV3g4allNeEpFSzVLb0FCb1hVdHdiUUxvaFpaNTV2YmROTC1fNXl3TF83UGJvZ1hNMHhISWFCSVlXaDV0UzdMMnU1dVlubUUySlY5Znp4ZUdZMk92TW51YU5OcFF6RzktaWFzSjU1RnVtbFJHcGIzUHdqRnc?oc=5",
-     "source": "山形新聞",
-     "dt": "2026-11-25T17:00:00+09:00",
-     "cat": "barricade"
     }
    ]
   }
