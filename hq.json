@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T00:00:05.667044+09:00",
+ "generated_at": "2026-12-22T00:10:03.946398+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -128,8 +128,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-21T21:10:00+09:00",
+   "updated_at": "2026-12-21T22:24:00+09:00",
    "items": [
+    {
+     "title": "【小泉大臣への報告メール③全文】「参加した現役自衛官4人に対し、警察の捜索・差し押さえが行われた」と報告 10/19の報告メール - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9LZVl2Vmh3VzNKdlJIdE9GY2YtU3puWXM2ZUZneENCczZPRkxNMkkyUmZfRHlrWmx6ZkJ2ZEI5U0VVMmlIR1JvVEtGMXhCNExIdFppT054Yw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T22:24:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "逮捕の元自衛官側に100万円超支払いか 3尉、「訓練」口外理由に - 朝日新聞",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1T19ZY2dXM3JRRE5VcXR5ek5oZTNVR0F4ZGVYd29DWGxrLXpVQnhUV2tQeVhuQmRQSVdjWE5EQVFPbnlZWDdfcHF0ZlNDQUp0XzFFUlkxdklYQ1ctOVdJNmtiMlRjMVk?oc=5",
@@ -329,13 +336,6 @@
     {
      "title": "防衛省、管理職隊員の再就職状況を公表 令和8年7～9月分（12月18日） - J ディフェンス ニュース",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9tb242T2FhRWJJdmhodEMxQ05fazM0alNXOFJWVXhDdUZkS01GRVB3QVdvVmtpX1hDVmkxN2FzdVJSM2lObWtCMl9fN3llZDNsUVYwenAybGhyTGhi?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T18:45:01+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "京都のビジネスホテルで従業員に暴行か 陸上自衛隊の幹部自衛官を現行犯逮捕「酒を飲みすぎて記憶にない」容疑否認 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxR1BKTEIzbk1fdWtfOER2d1pYaXk2dFlVZlp5akdkTlFsS0h2WFhleWJqSHdlYWVnaVRweG1jakphb1Q2UDZoM1NDOG9ULUM2NWszb2IxRWFQSE1kU2hHNnNESjlReU1TbWl4ZUdERGlqYzNTLS1RdzNoczJtR3M?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T18:45:01+09:00",
      "cat": "gov"
