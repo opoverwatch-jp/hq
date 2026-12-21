@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T18:40:04.096769+09:00",
+ "generated_at": "2026-12-21T19:10:03.473231+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,11 +219,81 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-21T18:12:00+09:00",
+   "updated_at": "2026-12-21T18:46:01+09:00",
    "items": [
+    {
+     "title": "馬毛島に航空宇宙自衛隊の基地開設へ、2027年度予算案に盛り込む 防衛省予算案は13兆円超で過去最大の見通し - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWRHhtV2M2Y1RodGxkZWpBMGRscnF3NXZCMG5jXzRfQm1oNzVEVV80aEdQaDN2LVRxczl3bTEwY0kyd3JRYUdjTTNTYXRuMV9DZW1OeFBEUzhZNjdBQTlGNHhOS25lMXBTMEh4bngwQS1XVVk3OU5aS3RIYnlWbjQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T18:46:01+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "防衛省、管理職隊員の再就職状況を公表 令和8年7～9月分（12月18日） - J ディフェンス ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9tb242T2FhRWJJdmhodEMxQ05fazM0alNXOFJWVXhDdUZkS01GRVB3QVdvVmtpX1hDVmkxN2FzdVJSM2lObWtCMl9fN3llZDNsUVYwenAybGhyTGhi?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T18:45:01+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "京都のビジネスホテルで従業員に暴行か 陸上自衛隊の幹部自衛官を現行犯逮捕「酒を飲みすぎて記憶にない」容疑否認 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxR1BKTEIzbk1fdWtfOER2d1pYaXk2dFlVZlp5akdkTlFsS0h2WFhleWJqSHdlYWVnaVRweG1jakphb1Q2UDZoM1NDOG9ULUM2NWszb2IxRWFQSE1kU2hHNnNESjlReU1TbWl4ZUdERGlqYzNTLS1RdzNoczJtR3M?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T18:45:01+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "奄美大島の土砂を辺野古へ 沖縄県が防衛省の届出を受理 3港から96隻分（MBC南日本放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRdDN4VTdwSXFycExjbXR2ZkFKM3kxUUVHa2x4eElFZjlscTFRVjlOWDlnLWxrV3FoSHJucnpCYTBmQTllYWdRWm8ta0t3bzJEZzBra195cy00eU5HMTBIRER6MHVsaHZKTjRQaGpHd2daU0VUdVpNYXQ0MHVWWXc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T18:43:11+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "奄美大島の土砂を辺野古へ 沖縄県が防衛省の届出を受理 3港から96隻分 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE42T0hlLVZWemtBa0VSa1ViUWhoTzFCWGdKdDJZU0JfaUtzRjhrUXpIY2NMa3dJNXM5WU1pbkhlbnJPb1NCcTJaOGxYUWV3SVZ3VnEyWXpQWQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T18:42:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸上自衛隊東北方面隊の青木新総監 死亡した弘前駐屯地３等陸尉の上官「死亡当日に報告」 - khb東日本放送",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4yUkFfRGZjdWlOemdubldwb0w5SEJScU9uWHA3TmVScjNjdTVwdG1fb180UjJwWW9vdFMxbEJnMzZJWHNCdHA0V2hTUjVINGs?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T18:40:05+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸上自衛隊、令和8年10月の逮捕・送致実績を公開 書類送致22件（12月18日） - J ディフェンス ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZSjhOd1JlalpxVjg3aEZPM2o1R2M2b1h2bDh1emU0cFZSSElSRXdwbkg4SmRQT09hVF93MmdDUEp0VXVCVmt6V0NHekpSaE8xRWxoRjhqRU5OZzNQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T18:40:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸上自衛隊東北方面隊の青木新総監 死亡した弘前駐屯地３等陸尉の上官「死亡当日に報告」（khb東日本放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50SjlLQzd3YWRDM1FUemdIUG1UWkcweTBJVGRwWTR2eEhGM0lteTZ4RXpSdE9mOVJMUXFSaWNqM3ExcTAwNTd0QnkxNE96Wkg2Vi1rYjhaX0U3Z2dpd2wxYW9sRlBxaWZ1UjdLN2I5T0JnSV82Q0dDYThlRVdPQ00?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T18:36:30+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「隊員の命・安全を守ること最優先に」陸上自衛隊西部方面総監が着任（熊本ニュース KAB ONLINE） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51aWZfRkppZmxXb0EyWXIwOEdpR3h5aEFhUnpjZVJfdG9mTmswbkVvaDFJdUpiZVNUMy1ocURZemVfbUNveVB3T0hUMUhZZVpHNUFGdmFKalN3UFdnb2xFVlEwNWxtanBQSURjZm1JLWtrZUJ5NlJfUndOU2Fwa1U?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T18:25:50+09:00",
+     "cat": "gov"
+    },
     {
      "title": "防衛省が「認知戦」に本格対応へ 陸・海・空だけではない「ナラティブ」の領域とは - au Webポータル",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jc2NrMHlsRk04RlJtZ2ZUY2cxVjZNeHdtRmNFdWFpR1dSR21la1A2Z2t3a3RDZmhRbkVqNzI3cFYzVjFEbDNnWkJ3MFp4QVh3Y1VPdkg5eGVzRmV0RWM2TkJITkVvOVFMTWRucmNR?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T18:12:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "防衛省が「認知戦」に本格対応へ 陸・海・空だけではない「ナラティブ」の領域とは（1/2 ページ） - 乗りものニュース",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBfRTdQN1publZQa19aZE9nNThEVURPNnY3SlRzU0xSUGE2MUNwTUZTMXR2RFItc204MjRvS3pqd1NLazFmekNMQVhn?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T18:12:00+09:00",
      "cat": "gov"
@@ -233,6 +303,13 @@
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SbUpJMlhhWW5jdGxzdk8zYndyVmRfZFdISjc4aWJKanBRa3VWX0R3MXUybEhQSEtjcWxFeHZyRE1kNy1ZcXNTbzJabzM1OTE3Z25BVHBFdHpscjBK?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T17:47:01+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "小泉防衛相へのメールは「特別速報」 陸自「私的訓練」で陸幕長（毎日新聞） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LZGU2TUhPLVNjQUpFbE0zNk1FdllRc1B1dmNhaWZCNVpHajNicC1ISFZaVUw4YjI5eVpsVjhic1hCcmtXWHo3S3lKcmMtMHBkOGJRcmxGQy1HNXd2Zlh4ZFNaNUVTTklwdVJaTFJYTVJocU56UVJKVFVUVkV5d1k?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T17:42:11+09:00",
      "cat": "gov"
     },
     {
@@ -254,6 +331,13 @@
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MUXRxMG5mc2RMZUdwdGQzc3Q0NnFXXzZTcld4Qm10ZUdCbmJVZDV3Z29yNjBWaWQtd1N1Qk01ZncyY1hMTVNkdlFwOW5Obmxyajd0RW9fVlljRnVvemN6djFhREQ1ZWo4?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T17:23:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「全身に無数のあざ」 小泉防衛相への報告メール、一部判明 - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2b3FDZFFieEtXdVFOUDRfa0tPUVNvdTZpZUJFcUtIY2dYdUlsTVlwVzFueVhva2N6UFJQbVgzV1pLUDBCMHdQdFUwZXozSlp0UDR2bjJvWmhmaDVxTUgxM3A4bE5XRkE?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T17:22:44+09:00",
      "cat": "gov"
     },
     {
@@ -345,90 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rM0VLQkZRVGFLVnJFWjFiaTFIaTdkOTVzSkVBRnJfS3pxcFdEa2lPcGJuUjgta19SbEZRcXlUblA2MHBGZVRMTTk5OEk3UlNCX0tWQkQtZVBseE5QbEJlTVRMRGZfckxLOG85VTNhbzVUTmhtNEhiRGJWY1g4NnM?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T16:15:30+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【冒頭全文】陸上幕僚長「衛生科隊員が私的活動の一部目撃」/逮捕された元自衛官が経営の会社と自衛隊、過去5年で3件契約実績 “私的訓練”で隊員死亡 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ERGRwdnBOdmZaMFVWVGZUQVdoTEY0R1dZWXd5R1Bxc3VsMnZ4TExtZC10Y21xRnc0WUM4cXhWT19fT0RwU3VyT0x3T2tvVGlOTVpsd0xzUQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T16:14:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "“私的訓練”で自衛隊員死亡 荒井陸上幕僚長が記者会見 駐屯地の衛生科隊員が“被害者目撃”（日テレNEWS NNN） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzYWtwTXFYM0ZKOElPdVJSSFM1M3BOUlYwcnFTLXA3dmxTcVF4ZUVkN0NHRk1nVm1Rdjl5U2JCNzhhN0Z1WUtZWHJidzhrRlI4ZURRdVJmN1FkVnRROHFtQ1RMckdvaDYzTjl2M0FXWHU4YzJzNGNxclpub3REUlE?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T16:13:01+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "“私的訓練”で自衛隊員死亡 荒井陸上幕僚長が記者会見 駐屯地の衛生科隊員が“被害者目撃” - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kSlFwT2xZUUM0NmdfRTNVZzNyOHZvU3VNUUo1cnVKQ0liWU1jRk5NZDVrTmk3d08xV0N0bjhoLTVQMnJMd0hZSHRCUWZNaXE1dkFRWnhCVjFhT1dlM3JMN3BjakFjWGJZOERwSFRhOGtTN0ZKeTd5ZDJVaGo3QQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T16:13:01+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "画像・写真：調査組織を立ち上げ 防衛省：時事ドットコム - 時事ドットコム",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11YjEyeEg5ME8wZFBEWGEzOWFZaHVZd0xhVUtBdFU3UHZQRVBqdWs3UlRRY2lCX3dYN1NudVJKRlZ0anVZem1wbDRoMUNtNGduR2lwTldRVkJOQkVvUG1Tc0lVRG0?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T16:09:48+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸上自衛隊西部方面隊で新総監の着任式「強い隊を築き上げる」 - NHKニュース",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SbE4zUEc4WVBqTl9xdE00Um11WkczMnZfbXRBV0NWZVVXakJnWjJwRmc3ZUdwbDhVWEo4R0pIMlNrMkh6V1VjRnpnTG04THBJNTRwRWcwSlF0dzRITEtn?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T16:06:07+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【速報】辺野古新基地、総事業費9300億円超え確実に 防衛省、来年度予算案に3450億円超を計上へ - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYeGNLOURZNTdKS0pKYzhwRTVfTTRtT2NNX0JRbnRZdGZHTGh5SDBzdmUtQXA1Z0dCQmc0SkowT0EtWmFhQmt0R0ZSOHNPVnluZkFxaXIyZm1GbGZNMHc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T15:55:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "三菱重---大幅続伸、政府は初の「<b>防衛</b>産業基盤戦略」を決定 - ダイヤモンド・オンライン",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://diamond.jp/zai/articles/-/1077247&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0SAB1pQ0qik-i-kUsQ1PNX",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-21T15:54:04+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "調査組織を立ち上げ　防衛省 - ｄメニューニュース",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTGVxaWJNSkZqa2U3VXZQNEdhTW5veUxRMi1XWldNdkR2SThUVEFsc1BlZUlWcjhpVzFKeFA3MHllNnRiUTdfM0oxZjFDdDJTdWVLQlVGYTBON1dDcWNvRnhwWlZxODhlNkdzcmxBeG5yTnpnYm11eUdKd1o4RU0wcXgxQ2VVUkN5QUhpZGg4YXVKdHZZcWJqbzMyYmZBRU5fMjgyZ284S0RCb3U3a0lZRE1GYnJfS0RjNGIycUlvOEg2VGt3b3VaSTF1T1FLSjdhTjRuUGFB0gGGAUFVX3lxTE1CdUdWV0hKVE82QjNJTnREREYwMmMwRjNIMWFzU1ZkRDl4ZFpndWtkT1N3M3kwcXhLZ2JMTUNQRDI0aVdicmVCUnFwekRuSjhHSVhmRmVpV3o1dk81RThDaTBWeG13UGJZTlJheFVDQURhbV9hMEJyTjdEVVJTNXlLQkNJakJB?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T15:52:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "政府／新たな建設技術で整備効率化／改定安保３文書",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.decn.co.jp/%3Fp%3D192267&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1qU9rzWUz3oVPq8xdnR9ud",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-21T15:47:44+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "【速報】陸自トップ「現場にもう1人の隊員」を明らかに “私的な訓練”事件をめぐり臨時会見 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5vOEEtRUdCYjhDY1c1S1BLNFVwbHlxOFdOcnRHb2UtTDlTeDVoalJpWjRCd0pkS1J0aEU5a1NWU1NReFFzMjFUNGF6aHdTMFFKdWF5bjlRRQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T15:35:30+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "調査組織を立ち上げ＝陸自隊員らの私的訓練事件―防衛省 - 時事通信ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBRUxBbXpKUUNyTFQ4RG1Cc2U0bmZHLTlSdHU4THdrSGprR0Zwa0Ewd3NFbkgzU2haUVhMcGRBOTd6U240RG5qaDVDRm9nSVV1VnJwMg?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T15:35:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "調査組織を立ち上げ 陸自隊員らの私的訓練事件―防衛省 - 時事ドットコム",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VU041MEJNMnZUajBDUlRzS3I0c0swbjM0cjdtWjZmR2wzOVVCeFU1WVYxLWxPRDRlSWc0TDBGX1NVZzdSZXMzakZnZmViZDJWaG9XcjZrUXFXdG96ODVCVGNyQQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T15:35:00+09:00",
      "cat": "gov"
     }
    ]
@@ -717,6 +717,13 @@
      "cat": "military"
     },
     {
+     "title": "合意守られず「信頼崩壊」 米軍訓練強行で沖縄県議会 - NEWSjp",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8tOEhhWVhwdjlGd185elhUQWNBaHJPRnVlTXkzTWJmTDdMRlFueHRjdHplaDRDS0R5WEUzcnVnTDJWNS1PUWpqc3pBY2xodw?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T15:50:31+09:00",
+     "cat": "military"
+    },
+    {
      "title": "合意守られず「信頼崩壊」 米軍訓練強行で沖縄県議会 - 琉球新報デジタル",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yRjNRU2RSZ21UQXRJUWgxTzRVdjZUdEJNeE1hV3hlSUhRbjJIZTcyaHFLQl9HaENWSEdBa1VvaVZVX3VNRDdTY0RQaHl5bFZFVHRyeEVFSG1UeUZQ?oc=5",
      "source": "GN:米軍",
@@ -855,13 +862,6 @@
      "source": "GN:米軍",
      "dt": "2026-12-21T10:02:38+09:00",
      "cat": "military"
-    },
-    {
-     "title": "米軍岩国基地の海兵隊員を強盗致傷容疑で逮捕…風俗店でノートパソコン盗み、追いかける店員を蹴った疑い - 読売新聞",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9PYy1EdXlZTnc5MXFMVUdYTDNqdlU5UlhfUDlQMlFBQmJQeEEzdlpDSEZDZV9LVXVIQ0RzaGNBbHphbVZQTFpITU8zVWJKNTRLenVtTlRSZkEzTnpJT2tuZVpGTW50eVp3VnFTNmR0RnNmTmtVQjFN?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T10:02:00+09:00",
-     "cat": "military"
     }
    ]
   },
@@ -998,8 +998,15 @@
   },
   "kokunai": {
    "label": "国内重大事件",
-   "updated_at": "2026-12-21T17:29:00+09:00",
+   "updated_at": "2026-12-21T18:53:01+09:00",
    "items": [
+    {
+     "title": "「男性を殺しに来た」 10代少女を殺人未遂容疑で逮捕 名鉄鳴海駅の刃物切り付け事件 名古屋（メ〜テレ（名古屋テレビ）） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxd0lsMllCNktPTmQwNmhmaVp4d2pmdGVLS1Axc2NnNktDMEFHNDlNWXdVRjl2c01uaW00ODFBSDZSTW1LVUpRaWdtSkZWR1RVbWNpRUxlNWJhNWJyWGlReHhPYThKdndqNlVSRmpVT25Hc3NWYlc2UW1hUmN1ekk?oc=5",
+     "source": "Yahoo!ニュース",
+     "dt": "2026-12-21T18:53:01+09:00",
+     "cat": "station"
+    },
     {
      "title": "【速報】｢男性が女性から包丁で頭を切りつけられた｣ 20代男性を病院に搬送 女を逮捕 名古屋･緑区の名鉄鳴海駅 - TBS NEWS DIG",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zZHZiZnBmQ3drbVhmT0o2cE9weHZWbmRzVlVIZjJ3RkRMd2hhZllJUlpyakM1UGd2a1ZKUUxGamswS1JsbnFESElIeUZPc25NZEVjejdaNmIxSmR4a05ocFdwMElRYXM?oc=5",
@@ -1201,13 +1208,6 @@
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lTUkzV2NkTllnU1lhOW9RRjdnVlItMmhRcmRleHY2aTVxdy0yaTJQS3hwQmpUeVpXaGdZbHRWa3gxb1BMUW80cHoxa2RJbFEyS2lIb2Ridm1ucTUwSzVuSENZMnhELVBGcGFGVzRCRUpUWlZHNXRwX0g1Rko?oc=5",
      "source": "日テレNEWS NNN",
      "dt": "2026-11-01T16:00:00+09:00",
-     "cat": "barricade"
-    },
-    {
-     "title": "朝日新聞社での立てこもり事件では説得役に 「公安警察のエース」として活躍した宮崎忠さんが逝去（デイリー新潮） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40WmNJRFdNSTV0QVh6V0hIb25yMlJhY1JaOVZnMFR2dEcyOTh3OUNubWZMR1pKR21IX05ZOFROcFh0bUZkWUtMMTllaHZfRi1TUTdrNUc2MHdSZmxYZGQ3VUFWb0hvYkNsN19TZW5vVlZrMl9fZWVaWEk4YkVzWFk?oc=5",
-     "source": "Yahoo!ニュース",
-     "dt": "2026-10-08T16:00:00+09:00",
      "cat": "barricade"
     }
    ]
