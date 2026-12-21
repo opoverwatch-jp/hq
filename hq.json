@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T13:20:03.025816+09:00",
+ "generated_at": "2026-12-21T13:40:02.657839+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,13 +219,27 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-21T12:52:00+09:00",
+   "updated_at": "2026-12-21T13:02:49+09:00",
    "items": [
+    {
+     "title": "木原長官 総理への報告は8日「朝」と明らかに 秘書官が防衛省からの情報を総理に報告（テレビ朝日系（ANN）） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OeThyTGpyTE1UM3pfaHM2cnRvV1RBQjYxNDVpa1FxNU1TeXFGQXpScnQxbnZJdzR5Z21DeUJNNUZ4cWtlclhZNC1TaFJpLWpQYldhdkxCOHY5bXlXRkhWZGVDYkRlYXMzMnAxcHRxbGR3M3FEaTh4bTlDQkh1bEk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T13:02:49+09:00",
+     "cat": "gov"
+    },
     {
      "title": "国民民主党から政府に自衛隊員のメンタルヘルスケアとシビリアンコントロールの見直し提言「誰かのクビ を取るという話ではなくどう機能させるか」 - au Webポータル",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aYXNadzZGT1JjUnpZazNXZVJ0VW9GWnA1cDh1UTVmVnVZSGQ5TWliZWhzX3BOeHRWaEItVGpEZWFMY25uNVROQUF4UFNZbElFeGVkX1J6bUZjdnNhYm14QUxuZ2pTNlo0UEpBUzFR?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T12:52:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸自隊員死亡 逮捕の現役自衛官「後輩指導に積極的」の証言 特別監察の焦点は（テレビ朝日系（ANN）） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VaFM0Rk5peXM5T2Jfd1hEeE1zaHpXODkzeHAwcjVTZ19tU0xHZ1NNdjdFQnlvc01fc3NtVTZCSUIycFZpekdZTldNSHY4c0pOR3VlWUVQUlVTdTEwTEVRRE50d3pwc3I1VDRBSnMwa2xjUDFRUm9Kek80UER4eEk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T12:45:30+09:00",
      "cat": "gov"
     },
     {
@@ -262,6 +276,13 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T11:50:57+09:00",
      "cat": "gov"
+    },
+    {
+     "title": "アクトレシピ、iPaaS「ActRecipe」とNECの顔認証サービス「Bio-IDiom GPS連携サービス」のAPI連携評価を完了 - Infoseek",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9odUlFMmY2RlVLckJmY2w4eGgzajhBb1NQamdHV0NkOXRtLWZIcGZXQVdvZEcwT05WeUJBdjB2N0Z1dTlJMDJvR0FHOWNVUzVYeUVhY0xWdDgzNXkxN0MzVmt5Q1h4VFctMGtDSHhLMmJJQQ?oc=5",
+     "source": "GN:NEC",
+     "dt": "2026-12-21T11:45:24+09:00",
+     "cat": "corp"
     },
     {
      "title": "【私的訓練】「訓練内容を外部に漏らした…」阿部亮容疑者ら、高額な「違約金」支払わせていたか…訓練への参加を口外しない「誓約書」記入求める…長野・松本市の山中【25歳陸上自衛隊員死亡事件】（ＳＢＣ信越放送） - Yahoo!ニュース",
@@ -341,6 +362,13 @@
      "cat": "gov"
     },
     {
+     "title": "【速報】陸上自衛隊の幹部自衛官、ホテルで従業員を暴行した疑いで逮捕 「酒を飲みすぎていて記憶がない」 - 京都新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGREhfSGF3M0gtZ01Wdm1sRDFVazVJbDJyLWFqS3BmRHkxTkhJaFB0d1dPNlBlZmd3S21ud01ocUpwMEViWWR1QmwybENpd0Iwd1NKd0htY2M?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T09:30:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "海自はおおむね10年後に護衛艦46隻、哨戒艦10隻体制へ FFM6隻を1.1兆円で整備、VLS搭載 ...",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://funeco.jp/news/news-40088/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1qFmei2PsqUl1RhAg8uOVj",
      "source": "GA:式/装備/防衛",
@@ -401,34 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14SlM2dmZPVTUxR1hFamkyZjRYN0tMS2JYMzhBTlZJUnJGX0JsVUR4UzVkMk1GQ1lnRHoydTJqTTlsZ05PNl82aGdFV3JrY0UxVk9xTU9GTVJYZkUwcXc?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T06:21:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛官死亡「捜査協力は逃げ口上。自衛隊自身が検証すべき」北沢俊美･元防衛相インタビュー - 信濃毎日新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xMzRXMWdLb1NNbHlZQm8talA2YlJjT0tMNUR4enh5ZEhQVk9rYUZzTGh1b1MyYzVfcGU5amNLVEhTYXFFV3JIUnlLV3lIUnBXYnR4blpzMS1VWXdRQ3ZYclk5RkVjTkZMSXBUTE9BZGk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T06:04:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "メール報告3回受けた小泉防衛相 なぜ私的「訓練」に気づけなかった - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiTGM2ZkRkNUZhc2JNOWVLTWhiWXZKWTVwZzhEazFLSW41XzZ2RnZ5RzdzTGhRZ3BnV3REVFdDNGRLOGc0LVFyY2xIWTFuV2ZQcUdqV2dGYVdhSlh4ZHdHa3o0ZVQ0blU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T06:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "｢使えなければ意味が…｣防衛費大幅増、兆円単位のコスパに見合う？ [高市政権の安保見直し][安全保障関連3文書] - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pVU9fb3ZaUkRsc21CWHlwVGhXa3JqNkZxcnJqWjlXYkF4MjhBbF9LTm5Tb3RTMFlGeVRfdEZ6QTNQMG14d3JBenhMc0l0RGZObjZQR0V6cW1GYVgxa0FfV2lRTGhvS1E?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T06:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "沖縄 反発のなか全島エイサー参加の自衛隊グループに謝礼金 - NHKニュース",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kT1RWRFBsei03b1M5eWxITzJiODhFYUdhVWpLZUlKX21qM1VHNlhqMV9JRDBzdmNmUXJlOE1vMF9MN2Jrd2RNLTJEcFZNRmZMWVppdEVjOV9ycUIzczg0?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T05:36:10+09:00",
      "cat": "gov"
     }
    ]
@@ -696,6 +696,13 @@
      "cat": "military"
     },
     {
+     "title": "米軍岩国基地周辺の防音工事の助成対象区域が縮小「市民の負担感と著しく乖離」…市民団体が説明会求める - 読売新聞",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wMUZLOTF3M0kzTHBGbEN0Z2JzOUlYZVE2UVIza3JRRDlKbHFpbmxQeS1UY3AzNmRLSDF3Vmd0QWwxX1JNcy1zWm5tSm53eHRTalQ0WUt1cDhBNVRhdk1DY3pNOWlLTVdBZllBaHExVUNqQQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T11:46:00+09:00",
+     "cat": "military"
+    },
+    {
      "title": "核の再持ち込み危ぶむ 安保3文書改定 沖縄に不安 - 沖縄タイムス社",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJbzdIMGxTTnc3RmE4Z1ZIdzJnN1JCeUtFZXpJOHhrR3dXQk1OU2FvUWZjaVU1VWU5QTFHTTFPVkYyZ3k1QXNYcnVMS0hzcHQ2WHV0blRnbWxweEFKQ1E?oc=5",
      "source": "GN:米軍",
@@ -735,6 +742,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LbmlpelcwOE9uZnhDSUVua3hHYy14T2NMenJvLW1kNS1RZEg4VmQ1akQydV9ORFJlVldWM3lFblMyN2NwWWlna19ETWxrdUw3ZFdheTlRd1QxSzI0eTAzM1A1QmtUanMwOUhBeU82UTlWclZSdUFLWlZ2NDRBdnc?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-21T10:02:38+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍岩国基地の海兵隊員を強盗致傷容疑で逮捕…風俗店でノートパソコン盗み、追いかける店員を蹴った疑い - 読売新聞",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9PYy1EdXlZTnc5MXFMVUdYTDNqdlU5UlhfUDlQMlFBQmJQeEEzdlpDSEZDZV9LVXVIQ0RzaGNBbHphbVZQTFpITU8zVWJKNTRLenVtTlRSZkEzTnpJT2tuZVpGTW50eVp3VnFTNmR0RnNmTmtVQjFN?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T10:02:00+09:00",
      "cat": "military"
     },
     {
@@ -847,20 +861,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PQ184TWdSUThtbm1IUS1uNEhtTGptYi13T0tKQ3B0bXpqTjJJUDNjeWYwMUdYR3g2X3dEelFSaVBtTlM2bDYyUzVkQjdTS2RVdU42S0Mzb0lpektaQk9jZHBJckFMeHY5MFpFSElGT3pFT0d5dUg2anpFbko1NmM?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-20T18:12:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "U.S. military adds six domestic chipmakers in $500M secure chip deal - The Defence Blog",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc0RPREViM1pyc3lMeFFSLWxfd2wtRTBHZmo3WlBncWo0XzBhWjZEU1JKV1BYUl9TZkJ1NUROaXRtTVlHb2dZMW9ZVTlCSVpUTk53d3I2LWpPdzR6NmNDWFZmYm11aHJmOWdCMTE1bFQwc0VieGtQQVlFQnZ3d0NqVno0NXBtWHhtVGNiMFB5WWNHeXNzeC1B0gGcAUFVX3lxTE9JczBZaHNBZk5BTGZsNVBPbklLcXBVemhhelJwQTBWZzVLcGNVT3JlOW0tWGg3Q2hWWVhXRGpmeF94eFExR0dVMEJ1U3YtaXhUR1pWUGZCbVZVbl9GVFFrT0xXMTZ4NUZiRFJkNWFFbzkzVDR0NlNnb1Myd2tnVmg0eWg2UXVsZXQ5QVFmcEJfWG5GUTZuaXZsaVdjOQ?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-20T17:57:49+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "カリブ海で麻薬密輸船とみられる船舶に対する米軍の最新の空爆で、さらに4人が死亡した。 - Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdUJKYkN6TWJrZGo5ZmNaaXBGY3dOYmRSV21TQnd0MHphWmtZcDBzVFBzTjlmdjlsMmQtd09mMjBCYUw5bHg1Z1hqazl3NnlnVk52U3NPdmFOTmpjbHF2bGVuNmNxa3ZyaWNFUHhidUczX1g0dDVlV0t3UDNvM3Awc3RXSlFweHc1T1JDd05ONVpjZnpFV0RlTEprcHA0X0xkU3RHS3ZuR2RORzc3aWlmWVh5MEl3SmJZ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-20T17:31:18+09:00",
      "cat": "military"
     }
    ]
