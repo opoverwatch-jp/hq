@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T04:40:03.257780+09:00",
+ "generated_at": "2026-12-22T05:00:03.573686+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -32,6 +32,13 @@
      "source": "Defense News",
      "dt": "2026-12-22T02:29:28+09:00",
      "cat": "defense"
+    },
+    {
+     "title": "M 4.6 - 136 km S of Dampit, Indonesia",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7nf",
+     "source": "USGS",
+     "dt": "2026-12-22T01:56:42.307000+09:00",
+     "cat": "quake"
     },
     {
      "title": "M 4.9 - 28 km W of Liuli, Tanzania",
