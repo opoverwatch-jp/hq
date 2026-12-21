@@ -1,10 +1,38 @@
 {
- "generated_at": "2026-12-21T23:40:03.197070+09:00",
+ "generated_at": "2026-12-21T23:50:04.610741+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-21T22:00:00+09:00",
+   "updated_at": "2026-12-21T23:36:40+09:00",
    "items": [
+    {
+     "title": "Republican senator on what scuttled a top Army nomination: ‘Congress is tired of the Pete Hegseth show’",
+     "link": "https://www.defensenews.com/video/2026/12/21/republican-senator-on-what-scuttled-a-top-army-nomination-congress-is-tired-of-the-pete-hegseth-show/",
+     "source": "Defense News",
+     "dt": "2026-12-21T23:36:40+09:00",
+     "cat": "defense"
+    },
+    {
+     "title": "Pentagon investigates housing concerns | MOAA Headlines",
+     "link": "https://www.defensenews.com/video/2026/12/21/pentagon-investigates-housing-concerns-moaa-headlines/",
+     "source": "Defense News",
+     "dt": "2026-12-21T23:36:29+09:00",
+     "cat": "defense"
+    },
+    {
+     "title": "A major veterans bill clears Congress | Headlines",
+     "link": "https://www.defensenews.com/video/2026/12/21/a-major-veterans-bill-clears-congress-headlines/",
+     "source": "Defense News",
+     "dt": "2026-12-21T23:35:01+09:00",
+     "cat": "defense"
+    },
+    {
+     "title": "A sweeping veterans bill heads to Trump’s desk | Defense News Weekly Full Episode 12.22.26",
+     "link": "https://www.defensenews.com/video/2026/12/21/a-sweeping-veterans-bill-heads-to-trumps-desk-defense-news-weekly-full-episode-12-22-26/",
+     "source": "Defense News",
+     "dt": "2026-12-21T23:34:42+09:00",
+     "cat": "defense"
+    },
     {
      "title": "Pentagon embraces generative AI but results remain unclear, review says",
      "link": "https://www.defensenews.com/pentagon/2026/12/21/pentagon-embraces-generative-ai-but-results-remain-unclear/",
@@ -186,34 +214,6 @@
      "source": "BBC World",
      "dt": "2026-12-20T11:00:53+09:00",
      "cat": "incident"
-    },
-    {
-     "title": "M 5.8 - South Sandwich Islands region",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ci",
-     "source": "USGS",
-     "dt": "2026-12-20T10:00:18.662000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.8 - 43 km S of Guisa, Cuba",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7cg",
-     "source": "USGS",
-     "dt": "2026-12-20T09:32:44.682000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.7 - 57 km SW of Port-Vila, Vanuatu",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bx",
-     "source": "USGS",
-     "dt": "2026-12-20T07:17:53.262000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
-     "link": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
-     "source": "GDACS",
-     "dt": "2026-12-20T06:57:25+09:00",
-     "cat": "disaster"
     }
    ]
   },
