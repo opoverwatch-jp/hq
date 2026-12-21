@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T02:40:03.279164+09:00",
+ "generated_at": "2026-12-22T03:10:03.536229+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -170,8 +170,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-21T22:24:00+09:00",
+   "updated_at": "2026-12-22T02:20:28+09:00",
    "items": [
+    {
+     "title": "“私的訓練”で陸上自衛官死亡 「全身に無数のあざ」メールで報告 - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kM1ZsdE80RmQ5S1lKMGhUTkowZ2dJRHhMd1NCWGtHb0hTcjBvVTltMmNNRzlWVTlJUk0xYW85bmhQUVIwRVVRSVIxeGhfSDQ4NVRJQ0FyTWdLVHRySXdJcHA2ajdsNkpGWThMQUM4dUJFeVk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T02:20:28+09:00",
+     "cat": "gov"
+    },
     {
      "title": "【小泉大臣への報告メール③全文】「参加した現役自衛官4人に対し、警察の捜索・差し押さえが行われた」と報告 10/19の報告メール - TBS NEWS DIG",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9LZVl2Vmh3VzNKdlJIdE9GY2YtU3puWXM2ZUZneENCczZPRkxNMkkyUmZfRHlrWmx6ZkJ2ZEI5U0VVMmlIR1JvVEtGMXhCNExIdFppT054Yw?oc=5",
@@ -373,13 +380,6 @@
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IWTJjTkRJdzE2UzY4MVJVZ05iQmgwWFFYY2x1bWVDYTRRMUtpX3B1UVgwRTJNazVhR3ZFWldKWkNBWHBlLXFoZkR0SUZwTkpNd0dseDJ6QjVRZw?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T19:10:29+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「特別速報」「無数のアザ等」小泉防衛相への報告メール3通入手 “私的訓練”で陸自隊員死亡（日テレNEWS NNN） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LbkV3THdtZ1psZTU0N2ppY1c5RmpDSjhGYmI5M1ZrbFRxNHVfaFZuLTJpTjB4bkpjdnVZb2ZESEc4c0VYVWY2c1ZJM2ZhVXpPLTNudEtMNTl2ZEU2RDVIaWQxQTk3UEhTTGZpTHBNQnRBT3lMV1JJMFlON1FuRmM?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T19:08:01+09:00",
      "cat": "gov"
     }
    ]
@@ -633,6 +633,13 @@
      "cat": "contracts"
     },
     {
+     "title": "SD3IT Awarded NASA SEWP VI Prime Contracts, Expanding Its Role in Federal Technology Acquisition - Milwaukee Journal Sentinel",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVWRDaWRYN1pzT3RjVE0wY2pBQndiNmZVQ3lSVnItRVBFcEdLNmhyeHFvUVFMYm5PRGxINFFySjh0RWVEXzYwekRIcjRGd1RNdWVUdVNUVWF4dEFDeTV6NVROc3hVYUotcDZXU1JzMlVFZEZmSmN1V0NqWXRwWFBJYkJVdmNiQ3B1Mzd1aWR3b1VabDhtV0JyZ0p1N0RCWXE4Q0RaaDF2a3M5U0FuOEl0SlRrWldPMms3TVRqM3V5ZkR4VVhDd2RqZ1NWVjJndGRHQ3hXZTN3ZkpLNFdNSk1fMlZn?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-21T21:54:34+09:00",
+     "cat": "contracts"
+    },
+    {
      "title": "嘉手納でF22ステルス戦闘機2機が緊急着陸 旧海軍駐機場でホットピット給油も - 沖縄タイムス社",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42T1lDYUxST3BuOWhwNEd3MGFCdmF4NU8yRDNWS2NmWFBHeTYxS2VaMzhkYlZHdGRBUTNBaDZlYkdua0h4OXV4cmM5bHZ3Uks2ZFdLUjR0Rld5UmpMYWc?oc=5",
      "source": "GN:米軍",
@@ -665,6 +672,13 @@
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93UnZkNWQ1dDFZNVNNMmFsbFZVV3JhYUJHeldsbHZiWllZNG9kNzEyY2hOV2loeElOSWJxUHJJVUl3WnhZTDVLMkZpV01vSC12Z3hHVzRJWXh0Uzc2bXc?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-21T21:02:29+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "【独自】米軍駐留費の負担１兆円台後半 ２７年度から５年間、過去最大に | 全国のニュース - 福井新聞社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2UVdMREpIdkdjVGRlMEUzX1hnak1tRUFVMzIzT3dlb0FUNVdSZGhTQ0tZZjR6VjJoT21fc1h2UC1aSXJ5RkFESWJfVFlvQ2lZV0pYRnNIaFJKYnNkSFE?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T21:00:01+09:00",
      "cat": "military"
     },
     {
@@ -799,39 +813,25 @@
      "source": "GN:米軍",
      "dt": "2026-12-21T15:50:00+09:00",
      "cat": "military"
-    },
-    {
-     "title": "合意守られず「信頼崩壊」 米軍訓練強行で沖縄県議会 | | 全国のニュース - 佐賀新聞",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XYXlwWkpRdzlRMXB2VXNrYmJrcjU3Y180Mkdiek4yTF80MS13RTZuS2lHelB5WXQxUkg1RGRCak5hVDl0WXVLbWVzQjcydW9MaUZuS1JR?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T15:50:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍が日本の病院を必要とする理由とは？ 沖縄で進む医療連携と有事への備え - NHKニュース",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSYk44YU1TSE1ZLTVhd0IybGE1amUtTFhZMXhqR0tnQ2hHRnhmM1AxbXEwRDFGclN6MnYwajlJckdXb3V4S29UN3NhTU9Yc2x1UVJQUGVZcHRkTUFBYkhN?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T14:51:02+09:00",
-     "cat": "military"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-22T02:00:00+09:00",
+   "updated_at": "2026-12-22T03:07:20+09:00",
    "items": [
+    {
+     "title": "震源・震度に関する情報",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261221180720_0_VXSE53_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-22T03:07:20+09:00",
+     "cat": "jma"
+    },
     {
      "title": "降灰予報（定時）",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261221170039_0_VFVO53_010000.xml",
      "source": "気象庁",
      "dt": "2026-12-22T02:00:00+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "震源・震度に関する情報",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261221131838_0_VXSE53_010000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-21T22:18:37+09:00",
      "cat": "jma"
     },
     {
