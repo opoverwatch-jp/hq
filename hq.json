@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T18:10:03.006438+09:00",
+ "generated_at": "2026-12-21T18:20:03.601398+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -1022,6 +1022,13 @@
      "cat": "station"
     },
     {
+     "title": "「男性が女性に包丁で切りつけられた」との通報 20代男性が搬送 名古屋・緑区 - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FTmtxUEFSNElqUW5aQWJfQ1E0eG4yemp2azVNNmVVQ1ZuNTJnREIwN2FZanpvUU9uUG5OLXVKLXJIN0VWbDFmeTE5YlBUZjhKN3JzQWdfVFVRWDE2UkctWklzWmtkRTJHeDFIMTFuYk80Zw?oc=5",
+     "source": "テレ朝NEWS",
+     "dt": "2026-12-21T17:00:03+09:00",
+     "cat": "station"
+    },
+    {
      "title": "車内で刃物を持った不審者がいることを想定した訓練 警察官ら20人が参加 名古屋市営地下鉄 - 名古屋テレビ【メ～テレ】",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xSmZxNGpkVVpkUEVUdDhNT091S21KQU9wd2xVRUhrRDUtU2F0RkNNZDJxclp5YjR0dmtZOUgxSHUxSzhheHVYZVU1Wnp2QWRYNXfSAWRBVV95cUxNQVozeWJ2dEJDZGctSzVnRjcwR2hzaWd6dWRET2dTdDRFVVJ5ekZ4SUR0cUlRbm1TMjJMQ2YwdG9NZ1pnWXVzRm0xYzJ3Rko1ZklJLXBtVzRnaVhoendLNlF4Yldq?oc=5",
      "source": "名古屋テレビ【メ～テレ】",
@@ -1202,13 +1209,6 @@
      "source": "Yahoo!ニュース",
      "dt": "2026-10-08T16:00:00+09:00",
      "cat": "barricade"
-    },
-    {
-     "title": "北谷のホテル放火、宿泊者らを殺害しようとした疑い 米国籍の32歳男を鑑定留置 - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ERmpIaHZMYkhTZEZaVFJFTTVtZFVaQmRzN2RVcG5fNEVrRzU5bFhja29GZGUydGlDZ2JXNUF5UUJiU3pQbHVfZ0I2dTMzTjFhNUVmdFpnRHh0M1JYdXc?oc=5",
-     "source": "沖縄タイムス社",
-     "dt": "2026-09-17T16:00:00+09:00",
-     "cat": "arson"
     }
    ]
   }
