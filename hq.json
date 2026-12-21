@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T08:10:02.439228+09:00",
+ "generated_at": "2026-12-22T08:20:02.864483+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -984,8 +984,15 @@
   },
   "kokunai": {
    "label": "国内重大事件",
-   "updated_at": "2026-12-21T19:25:00+09:00",
+   "updated_at": "2026-12-22T07:40:28+09:00",
    "items": [
+    {
+     "title": "「相手にけがをさせたい気持ちで…」殺人未遂の疑いで女子高校生(18)逮捕 駅構内で男性(31)の頭を包丁で切りつけか 名古屋・緑区 - au Webポータル",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LLWZCRGkza1NoZi0tV0p4cGNTN1pwRUVTLTV0YzdjbVlxanh6dERtNXQyLWx6b1NFM1hTaURBMHQ4b0ZhZTRWaE10QUR5NURkZlBwS2QwNDZGRFUyelIxTEc1d1lUSzVCYkN4Rl9n?oc=5",
+     "source": "au Webポータル",
+     "dt": "2026-12-22T07:40:28+09:00",
+     "cat": "station"
+    },
     {
      "title": "【速報】男性が駅で18歳女子高校生に切りつけられたか 病院に搬送 女子高校生を殺人未遂の疑いで現行犯逮捕 名古屋･緑区の名鉄鳴海駅 - TBS NEWS DIG",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55ZlRMczNGdklDbTlSS0E4b1M2Ujd2cjlxd3RBNFc0TjRidWFLZkFyVVVvbWVXR2ZyWGVHRzB0MFNwRWIwMXdSSWxCVmtOYjlib1lwT2wxcw?oc=5",
@@ -1183,18 +1190,11 @@
      "cat": "suspicious"
     },
     {
-     "title": "生きやすい社会、時間必要 北新地放火事件の遺族訴え - 47NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBqRi1EVC1tekh5YU44TnZwX1BVUFJfNThfVnlSRHNSemREb29GT1J1TnlIcTA3V1Y2Q1RWYW95cTB5OTJVbXZMWlgxcw?oc=5",
-     "source": "47NEWS",
-     "dt": "2026-11-30T17:00:00+09:00",
-     "cat": "arson"
-    },
-    {
-     "title": "コロンビアで立てこもり スーパーの客ら人質２５人 - 山形新聞",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNamxQcWxWMjgzd1htV3g4allNeEpFSzVLb0FCb1hVdHdiUUxvaFpaNTV2YmROTC1fNXl3TF83UGJvZ1hNMHhISWFCSVlXaDV0UzdMMnU1dVlubUUySlY5Znp4ZUdZMk92TW51YU5OcFF6RzktaWFzSjU1RnVtbFJHcGIzUHdqRnc?oc=5",
-     "source": "山形新聞",
-     "dt": "2026-11-25T17:00:00+09:00",
-     "cat": "barricade"
+     "title": "JR京都駅近くのイオンモールで不審物騒ぎ 爆発物処理班が出動 - ｄメニューニュース",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16LVhqX1prVEJVYTNuWnhxMUtwaV80eFFCVW91aWFQSGdUMzFzLS0wT0JZNUtrTlMyazhudVVZM2kxTFNXVXJMeVBzZ2pXTHYyczJSZ2lCVzc4Zmhoa3hsekFUUU4yaDRvRGo2WDNqWmZ1ajFHcFZ5dXZkZ9IBgAFBVV95cUxOeFJVSmtMSlRGbmxOcURMWTBOdV9fZmEwaFB5N19OT0FKU05CZmszMHkwMkdub0k2ZlQ0UU52MTVQRzRLZnhLUGp6dW56UkFQUWd5MFNUVnQ2WG4xZmRSU2R3aHlfNFhfLWVKQmFqWGFkU0k4Tzc2eU81Vk12THplUA?oc=5",
+     "source": "ｄメニューニュース",
+     "dt": "2026-12-13T19:30:00+09:00",
+     "cat": "suspicious"
     }
    ]
   }
