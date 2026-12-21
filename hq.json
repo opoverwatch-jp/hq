@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T07:10:03.415621+09:00",
+ "generated_at": "2026-12-22T07:30:03.414126+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -25,6 +25,13 @@
      "source": "USGS",
      "dt": "2026-12-22T05:47:04.311000+09:00",
      "cat": "quake"
+    },
+    {
+     "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+     "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "dt": "2026-12-22T04:58:49+09:00",
+     "cat": "incident"
     },
     {
      "title": "M 5.1 - Izu Islands, Japan region",
@@ -206,13 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7fm",
      "source": "USGS",
      "dt": "2026-12-20T23:41:03.591000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.6 - 117 km SSE of Kūh Sefīd, Iran",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7fl",
-     "source": "USGS",
-     "dt": "2026-12-20T23:37:03.001000+09:00",
      "cat": "quake"
     }
    ]
