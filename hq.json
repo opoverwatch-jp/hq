@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-22T01:40:03.390417+09:00",
+ "generated_at": "2026-12-22T02:00:03.462016+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-21T23:36:40+09:00",
+   "updated_at": "2026-12-22T01:47:55+09:00",
    "items": [
+    {
+     "title": "Defense bill stalls in Senate, leaving it for Democratic-controlled Congress",
+     "link": "https://www.defensenews.com/congress/budget/2026/12/21/defense-bill-stalls-in-senate-leaving-it-for-democratic-controlled-congress/",
+     "source": "Defense News",
+     "dt": "2026-12-22T01:47:55+09:00",
+     "cat": "defense"
+    },
     {
      "title": "Republican senator on what scuttled a top Army nomination: ‘Congress is tired of the Pete Hegseth show’",
      "link": "https://www.defensenews.com/video/2026/12/21/republican-senator-on-what-scuttled-a-top-army-nomination-congress-is-tired-of-the-pete-hegseth-show/",
@@ -1034,6 +1041,13 @@
      "source": "日テレNEWS NNN",
      "dt": "2026-12-20T06:26:01+09:00",
      "cat": "fleeing"
+    },
+    {
+     "title": "「従業員が胸を刺された」神戸三宮駅近くの繁華街 ベトナム料理店で殺人未遂事件発生か 現場に包丁 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TdlBRbFJ6LU5sY19IakVielVmbUU5MXZfQlowOTlvLTZsWENpNmRMeWk2NVBrZzF1MGNSaEx2R1pqbC1QWFp2cGFJWGhlUXJ5NzAxd2lSbmhlNzFrdklkSjE2bzVfaEE?oc=5",
+     "source": "TBS NEWS DIG",
+     "dt": "2026-12-20T05:28:21+09:00",
+     "cat": "station"
     },
     {
      "title": "JR京都駅近くのイオンモールで不審物騒ぎ 爆発物処理班が出動（読売テレビ） - Yahoo!ニュース",
