@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T05:20:03.139165+09:00",
+ "generated_at": "2026-12-22T05:40:03.173534+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -198,8 +198,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-22T04:12:32+09:00",
+   "updated_at": "2026-12-22T05:28:21+09:00",
    "items": [
+    {
+     "title": "防衛省 宇宙空間の能力向上図り来年2月に衛星打ち上げ調整 - NHKニュース",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DZXRPdlBFTjZsem1EMzBvdkdxMUNrZEo2ZG8xRDVyX2RRaUZuRGVueV9JaXNJWHdlR09WV3dodXMwcEdaSF83eE1MODNfbUVFVHdwT0tYb0haWFdEZFUw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T05:28:21+09:00",
+     "cat": "gov"
+    },
     {
      "title": "陸上自衛隊 德永勝彦西部方面新総監の着任式｢任務を確実に遂行できる強い西部方面隊に｣ - TVer",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE95ZzlyMlFqVEdPazRCSHZYekJJbTFmTV9DWElPeUtpZVh5NGtwQ1pBOHloUEo3OXFRY1JKTExaWWxxaVIyR2R2T09qTQ?oc=5",
@@ -401,13 +408,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IYVNoM3RZUlJDdjhuSWpIcW0tRkZXczhIbTBBa3NMREtmVENtT1FLVGNiSFBveUVqVUlLb05BbnlZTG5hRlc0Mk5UU0dXV1NNYjhQLWF3eWNmZlRaYW1vekRySXBkUGg4RjVDZzdWaHA3NjNXZ0pBWHNNTkQ0dUE?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T19:24:02+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自OB阿部亮容疑者は「教える技術なかった」　“私的訓練”参加した自衛官が死亡　容疑者を知る元自衛隊員「知識、経験もない」「自衛隊に装備品を売る会社の人」　新井容疑者は「情熱があり真面目なあいつが…」 - ｄメニューニュース",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yQ1lKOXQtT1VFd0V3WnJPWUVRVThoaDhEV2lZTzRqV1M3eDljYWkzQnJFaVE3dGQ2eTBKR0pRdkVWV1JEaTNWSzdlcDVleUNZNmQ2blVmbGNyWkdZRGI1SXk3RTJKbUJqT3NIM9IBckFVX3lxTE5ZWXpfRXNuSzRveGJSZFpvTnY3YkVqaTgwQnltb094N0FUN0t5WnBiQTd4dDY3cDlQOU1YQjNydjl4X3ZDUVdHMUhwRXBsazBHdWdkQlVWcldVaDlYVlk4VDlfcE5qRUd3SG44elhoNkRHQQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T19:22:00+09:00",
      "cat": "gov"
     }
    ]
@@ -630,8 +630,22 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-22T04:33:07+09:00",
+   "updated_at": "2026-12-22T05:22:31+09:00",
    "items": [
+    {
+     "title": "DISA, USPTO move to finalize $800M in sole-source awards with Akamai - Washington Technology",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMU9iRmwtc202Z05rV29lbkcxVXFzWThHUEJSOEdwdktKVlRsXzFKYnJhdTR6VVBlWmdGb3g2QUpZenVsQ1FvVWllcVoxdjZKU3VMM2dEdGtiOUQxM3NDOHhNdnc1UEZFa2tyNjlYUmVTZjQ2TTRpZ191Q3FkN1Z2TVJralBodHFEMXlUeERQQ1RCejZwbDRIMThuYlgtYUVwOG9tUlRNSTViT01IYTdzazl5a3RybW5ySU5RanRaUnJtVWJuMkp3WUxxeHUzUkU?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-22T05:22:31+09:00",
+     "cat": "contracts"
+    },
+    {
+     "title": "米軍北部訓練場一部返還１０年 高江の騒音常態化 - 琉球新報デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yTzZqRklKanEyd0JKbG9rNm8xNjdsWGpoYzV2Q2U1TVJ4T01qRXROS1g3TDlyUGlXemVGT2tQZ3NzUFNxVkthTTVoNnN6X1JzZUVsU2JiWVFxeW44NzlFZQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-22T05:00:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "米軍駐留費１兆円台後半　日米近く合意　来年度から５年間｜四国新聞WEB朝刊 - 四国新聞",
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5icXFXdmhFaDlDQ1Z1eGNvXzVORi1PVkRUQzNibjZoVHZXTEFfcFQxOVRDemluZ2VMaXpHYjk5Vkd2Vm9LUUZpQm4tNnFHY3E2dmV4eXlsR0o0cTV0Vmp1VzZ5Vmd4RDc2Zm9HOU1CbDBsNjFaYUVF0gF8QVVfeXFMUFVPejRUbzZRM25iOXZDMnd2eHE5dncxTjk3WV9FaDh2UDN6eWU1SWh1VUY2ajhsSG02emE4TjJzNlZwTW4wQmw4OWJxSHV0Y3FYaFpfSTJqMVhGZm5pRzVia1B4Skd6U3c5eTBxSzZiZDFDX2xNTy13cUw4SQ?oc=5",
@@ -826,20 +840,6 @@
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aZ0tfWVctMXNlZXZXZkVSWHFqTXBlSzRRb2tIcnB1NlRVZWlvZDNEbnlwa3NRR1ZqYjB1Z3dxTXB1VVBleVBfR0RfczdkbndhTXFYUnZhOG5XNXJnQjVV?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-21T17:37:46+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "Pentagon Awards $500 Million Counter-Drone Contract to DZYNE - Israel Defense",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DMi1hdllVV2tybDdyWnRySHB2bU5fb1dkYlFScWhVU3N0ZUd0TlZlTFpPZzZOa2YtdjBXN2phVWZjc2p3dlJLY2QzSzJnMzNVSWw1OENrLTI?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-21T17:01:25+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "合意守られず「信頼崩壊」 米軍訓練強行で沖縄県議会 (2026年12月21日掲載) - ライブドアニュース",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TclRRTE8zaE9rbHFkbG8yZ1l6djREZ2lWSTlOZUJlYmxwdy1fYWN2eV9URHFhM1ZmRmZSejFzVDZPTVpEWHZ0ZllXNGoySXZZYUxkNXh6NTdPOGdBeEE?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T16:22:43+09:00",
      "cat": "military"
     }
    ]
@@ -1159,9 +1159,9 @@
  },
  "taiwan": [
   {
-   "date": "2026-12-06",
-   "aircraft": 2,
-   "vessels": 8
+   "date": "2026-12-07",
+   "vessels": 8,
+   "aircraft": 3
   },
   {
    "date": "2026-12-08",
