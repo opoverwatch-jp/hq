@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T18:20:03.601398+09:00",
+ "generated_at": "2026-12-21T18:40:04.096769+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-21T17:47:01+09:00",
+   "updated_at": "2026-12-21T18:12:00+09:00",
    "items": [
+    {
+     "title": "防衛省が「認知戦」に本格対応へ 陸・海・空だけではない「ナラティブ」の領域とは - au Webポータル",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jc2NrMHlsRk04RlJtZ2ZUY2cxVjZNeHdtRmNFdWFpR1dSR21la1A2Z2t3a3RDZmhRbkVqNzI3cFYzVjFEbDNnWkJ3MFp4QVh3Y1VPdkg5eGVzRmV0RWM2TkJITkVvOVFMTWRucmNR?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T18:12:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "海自護衛艦「はるさめ」、沖縄南方で米海軍との共同訓練を実施（12月15日～17日） - J ディフェンス ニュース",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SbUpJMlhhWW5jdGxzdk8zYndyVmRfZFdISjc4aWJKanBRa3VWX0R3MXUybEhQSEtjcWxFeHZyRE1kNy1ZcXNTbzJabzM1OTE3Z25BVHBFdHpscjBK?oc=5",
@@ -233,6 +240,20 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ONHVJZnYwdG12bUVheWdoSzhZNlZ4OXdTT05Vbnl0dzVQT2VMMWc2bGpqd2JkdEVJXzVjOFc5TWkyY2ZOMURRRmlkWEZTMXBheC1BajliLUhpa1lUNXNBRFc1S2JURGtOS0ZNVFBHaVliRThoR0tVT0Y1Z1A4dWc?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T17:23:18+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「全身に無数のあざ」防衛省内で小泉大臣の秘書官などに報告メール - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHSmtiUTVsRXF2Q0Q4UE5SemgtWElLV19JQ3g4RGRmV18xakxjWUxWa2tpcnFxYzRwRWFFR0dZeS04RVRnQWgzNUxDZGUtd1JoYWJtWVNyQTFtREZEM29BWjFmaWFkZzVLVzlqbW1TQWI3VUk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T17:23:18+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「全身に無数のあざ」防衛省内で小泉大臣の秘書官などに報告メール - HOME広島ホームテレビ",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MUXRxMG5mc2RMZUdwdGQzc3Q0NnFXXzZTcld4Qm10ZUdCbmJVZDV3Z29yNjBWaWQtd1N1Qk01ZncyY1hMTVNkdlFwOW5Obmxyajd0RW9fVlljRnVvemN6djFhREQ1ZWo4?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T17:23:00+09:00",
      "cat": "gov"
     },
     {
@@ -250,10 +271,24 @@
      "cat": "gov"
     },
     {
+     "title": "「9月24日時点で認識」私的訓練で死亡した自衛官所属 第9師団の前師団長が東北方面総監に着任 自身の責任については - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LcDZid3UyMGlTZnZQZGtXTGNpYnZsVUdmcDF4WFBicUdldmpTY0RWQ25pem81LUsyZzBNbnd5cEZTQ2N5UkpFMGhWcTlTSW1BWjByVlYwc1BXRVd5d3hrNlM2d19ZYjgzWlJQTkdEUjJ2azZpYlBqeVRtUUszTzA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T17:15:33+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "呉市の複合防衛拠点 防衛省へ早期整備求める要望書 - HOME広島ホームテレビ",
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ReUcxRV9odWltaDFWOURDMEFESVZ6YjA4QnE0X0tRNUxFOVVjRU5TaTRheURDVGgwVVpROFc0aHFPX25kM2Z0dV9YdEV0ZkVhb3FnUjl3SDY4V0haVmlIR2h3UUJlNkstV3lOZnl3RQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T17:14:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「戦後国際秩序への深刻な挑戦」中国外務省 来年度の防衛省予算13兆円超受けて（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwZ2JVblFZbS05X0lLRUlhT28xLUpDX0tLVVphUWRFNHlkekRycGRuTnUyZldsNUlBcDVmN2JzaGR3Tmc4RjFtUzhRSGRhUlJYclJLWGZHdFNieFMzRGtPYnpwb0lIRkRXSnRGcThwcHlEb2xta3N0aUdqWV96aDg?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T17:13:49+09:00",
      "cat": "gov"
     },
     {
@@ -376,6 +411,13 @@
      "cat": "alert"
     },
     {
+     "title": "【速報】陸自トップ「現場にもう1人の隊員」を明らかに “私的な訓練”事件をめぐり臨時会見 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5vOEEtRUdCYjhDY1c1S1BLNFVwbHlxOFdOcnRHb2UtTDlTeDVoalJpWjRCd0pkS1J0aEU5a1NWU1NReFFzMjFUNGF6aHdTMFFKdWF5bjlRRQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T15:35:30+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "調査組織を立ち上げ＝陸自隊員らの私的訓練事件―防衛省 - 時事通信ニュース",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBRUxBbXpKUUNyTFQ4RG1Cc2U0bmZHLTlSdHU4THdrSGprR0Zwa0Ewd3NFbkgzU2haUVhMcGRBOTd6U240RG5qaDVDRm9nSVV1VnJwMg?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -387,48 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VU041MEJNMnZUajBDUlRzS3I0c0swbjM0cjdtWjZmR2wzOVVCeFU1WVYxLWxPRDRlSWc0TDBGX1NVZzdSZXMzakZnZmViZDJWaG9XcjZrUXFXdG96ODVCVGNyQQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T15:35:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【速報】逮捕OBの会社、自衛隊と3件取引 - 47NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90ejJsQ2pBbFY3VF9rV2drcF84X1VMQ2VmSGM2ZVUtN19rM0VsaDI0QzhrVEpJaWMzb21ETWlZNnRiT0FYaC1KeHdpRQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T15:26:32+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "逮捕ＯＢの会社、自衛隊と３件取引 - 京都新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93cFJhVXZabktfc3hDMU1Sbkk3Yy1mMURkN3VZNGp1aU11NERYTXJzVjR0TVVBZnN1cXdxSU03UDlDWm1maXNtSHRVa3h5SnJRbnVEaXF3Uks?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T15:26:32+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「私的訓練」現場に松本駐屯地衛生課隊員も 容疑者に呼び出され（毎日新聞） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VUXJHaUtJTkpQMlY1MS04OGpJU0ducHh6NWt3MWM1T05zeXZGVjFLR2xqUnhGV2xrT3BRbXdVckoxUTlFaTBDY1dhQVk5UkpkcEEzWkNOSlVCQjZDN1E4Q0hZSENjYnFzRW5kempIZEFUaHBlZ0xjM0ZGVUR6ZTA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T15:21:49+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "防衛省予算案、過去最大の10兆円超に 反撃能力強化、AI活用も（毎日新聞） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rQlJMNWN0ZWFETm5OR3MwZk5TLWMwX1J2NHVKbUhkdWpjTXhxX0N6aHBlOHpDZDFLYmhDZkRnUUhqYnVrWmVsLURQTURzbXpFcHdrX0Y3NnpPSDAyREd1bkk4NGJnTnR3OTcwN0VZY2x5a1FtMHZKNkpab25qVmc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T15:19:53+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "防衛省予算案、過去最大の10兆円超に 反撃能力強化、AI活用も - 毎日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1EZFRqbm43eF9iQTJLdWU1YWE0V2w5aElSR0JLdDEtUEdicE5WTmNBNVFVakpPd1gxczV3a0J0azI1Q0JnbWZDbURHVDJpajZXcGd3QUdCdFVxYXZEd0llZFNLQ3Vqbjk1?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T15:19:36+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "防衛省 来年度予算の規模 過去最大13兆円超へ 航空宇宙自衛隊は馬毛島基地開設へ - テレ朝NEWS",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iY1BxZUFnTXBhVDNHTm5pVEtzUkNwdFhPVDdQRDJJcEwzQWtfUkpRZzZjM2NRQV9UNUJLeEZQa2RJUGI3QUdWbnJoU2dqcnhmcElfaXRDeWZBODFtVW5RZldZWlctdUI0YVo2U1dyRUZiYTg?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T15:18:56+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,22 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-21T17:47:01+09:00",
+   "updated_at": "2026-12-21T18:04:00+09:00",
    "items": [
+    {
+     "title": "米軍岩国基地へ綱紀保持と再発防止を要請 海兵隊員の強盗致傷事件受け関係自治体 - 中国新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uRm0xc1Nsc2xobWN6ODBVRzB1TVJ0VnpuQWo3WmIyTjBvOFNYZldqNWF5QjI1ZWExZUhYczZraTM2cUZYaUUwWllrbDBCQW1WdDh6OUc3ZGczdw?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T18:04:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍岩国基地へ綱紀保持と再発防止を要請 海兵隊員の強盗致傷事件受け関係自治体 - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxRXk5c1RGTi0yWm5xcUs0LWdfUFJIMXFtQThrLWFfLWRoYi1DVUdFS2NTNGZOZV84VXR5ckJic0pOMjRoOEVOVl93OA?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T18:04:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "海自護衛艦「はるさめ」、沖縄南方で米海軍との共同訓練を実施（12月15日～17日） - J ディフェンス ニュース",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SbUpJMlhhWW5jdGxzdk8zYndyVmRfZFdISjc4aWJKanBRa3VWX0R3MXUybEhQSEtjcWxFeHZyRE1kNy1ZcXNTbzJabzM1OTE3Z25BVHBFdHpscjBK?oc=5",
@@ -847,20 +861,6 @@
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9PYy1EdXlZTnc5MXFMVUdYTDNqdlU5UlhfUDlQMlFBQmJQeEEzdlpDSEZDZV9LVXVIQ0RzaGNBbHphbVZQTFpITU8zVWJKNTRLenVtTlRSZkEzTnpJT2tuZVpGTW50eVp3VnFTNmR0RnNmTmtVQjFN?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-21T10:02:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "トランプ大統領は、韓国からの米軍撤退をちらつかせている。 - Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOXJOT1JBSVByOHVPNkxNYjRPeFNQSmg3T1BIbGo4THFsQjRzSy1Za1BFbGlJQ0Jib0o0aUhwTU5ad0dKbERaaXB5TkN0Y0llWXhpYkVQM0NrZ0dOZzJEZm54cXpUSy02N25jVVJpRWZtbm9NVTdnTElaSnVSQU5ncQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T09:39:53+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "［記者のメモ］米軍の事件続発に憤り - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzZmV4UEpsMUdlYnNhTGsybHRaQVVfUFlYdUpWYUVZRnd2S1h6Qi1BNGxjRm5WZDZGMnM0bkE2Wm1oMTBYb3daVU8yN09URU9MR20wRUMyMkRhdnZvc1E?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T09:38:05+09:00",
      "cat": "military"
     }
    ]
