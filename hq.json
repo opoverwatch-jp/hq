@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T14:10:03.456119+09:00",
+ "generated_at": "2026-12-21T14:20:04.333345+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -1153,6 +1153,13 @@
      "source": "山形新聞",
      "dt": "2026-11-25T17:00:00+09:00",
      "cat": "barricade"
+    },
+    {
+     "title": "放火容疑、住人の男逮捕 - 梅田経済新聞",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jSU9uVkNSbnNwaUJxWTkwQmllelJJeC1pMl9UZlBrb1FwUTVnMWViMGNVR1NuSXJ2ME8tTjZIZlUzLWk0R2VUaUxyMlhmdGlnLVE?oc=5",
+     "source": "梅田経済新聞",
+     "dt": "2026-11-13T17:00:00+09:00",
+     "cat": "arson"
     },
     {
      "title": "愛知・立てこもり事件 元暴力団員が人質を取って立…：人質・籠城事件 写真特集：時事ドットコム - 時事ドットコム",
