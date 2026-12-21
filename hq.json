@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T13:40:02.657839+09:00",
+ "generated_at": "2026-12-21T14:10:03.456119+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,11 +219,25 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-21T13:02:49+09:00",
+   "updated_at": "2026-12-21T13:30:00+09:00",
    "items": [
+    {
+     "title": "人事異動",
+     "link": "https://www.mhi.com/jp/news/26122101.html",
+     "source": "三菱重工",
+     "dt": "2026-12-21T13:30:00+09:00",
+     "cat": "corp"
+    },
     {
      "title": "木原長官 総理への報告は8日「朝」と明らかに 秘書官が防衛省からの情報を総理に報告（テレビ朝日系（ANN）） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OeThyTGpyTE1UM3pfaHM2cnRvV1RBQjYxNDVpa1FxNU1TeXFGQXpScnQxbnZJdzR5Z21DeUJNNUZ4cWtlclhZNC1TaFJpLWpQYldhdkxCOHY5bXlXRkhWZGVDYkRlYXMzMnAxcHRxbGR3M3FEaTh4bTlDQkh1bEk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T13:02:49+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "木原長官 総理への報告は8日「朝」と明らかに 秘書官が防衛省からの情報を総理に報告 - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wSENxMm5MWUo5S2RLcS1mS2huNzJIWEVzeVZlYkxkZTl1bldwaUxTMm5GWUJrM1BvdTRoZy0tdXYwWE9qck1ZQmJPdWNpVUEwZ1RYYU42UVFjdkxjX1FNNjlwZGtxcUp1WVFFNldmRXJWZFU?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T13:02:49+09:00",
      "cat": "gov"
@@ -247,6 +261,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JeVdHMDJUWlJ1WXdtbVRza2wxbkd3QU1fUG92c3M4Y0JXV1FjN2dRa21ZeEhaTGlqUjZhVVh3bnpLQ0lWSmlVY05PWUxRVVlKcXRCZ3FGa2VmcjVWWGJWWGpIanVQWE9tZ3FiN0pXV2N6TU9UdkVLLUF5NXI3Tnc?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T12:14:21+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「西部方面隊が果たすべき役割は極めて重要」陸上自衛隊西部方面総監に熊本県出身・德永勝彦陸将が着任 - KAB 熊本朝日放送",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UaGdrOW1ZdW9QZEJJT0xHTDloQjNmd1FIbDJxZU00bk0wX3hKWENjNUpBSktXZkdZbi1hREJZR2lwYzUzT0lJbXlLVlVMSEdVX2hOZkZ3?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T12:14:00+09:00",
      "cat": "gov"
     },
     {
@@ -408,27 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMDUwbUgtNW1jb25pSDNFeXlUaVo1MEtha2VrdzVfRlZCbGpwNXZWd1ZXMGlrTW1vdHRtenlyNUxqRlJZb25kSC1RcUJUdVFRX1ZneXNJeTJfTUl0Y0hhOURpVmNIUlZGZ25fQXBMQWtwNUZjQWJQWHBiandvalh2aUNoRnkwS212V2lVMGx3?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T06:37:48+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "福井地本 陸海空自衛隊福井市中パレードを支援 - 朝雲デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wY3BQdmtTWHdOX01KODBYTW5ZbEtvS0t4b3UyZUJTc1FyU1Mza2ZKcEk3SlpnazhFRXJ2eGl5OFBwNHVEZ3VkU1RWTW83dUJNODlwYQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T06:35:13+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "カナダのカーニー首相、最大の同盟相手は米国ではなくNATOだと発言",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://grandfleet.info/north-america-related/canadian-prime-minister-carney-states-that-canadas-primary-ally-is-nato-not-the-united-states/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3IJ-slt6K6AOTRwduqKH-y",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-21T06:28:16+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "米軍の拠点化、条件の一つは「水」 自衛隊が島々の資源調査 港の寸法や体育館の広さも 日米共同作戦計画の内容 - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14SlM2dmZPVTUxR1hFamkyZjRYN0tMS2JYMzhBTlZJUnJGX0JsVUR4UzVkMk1GQ1lnRHoydTJqTTlsZ05PNl82aGdFV3JrY0UxVk9xTU9GTVJYZkUwcXc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T06:21:00+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-21T12:31:13+09:00",
+   "updated_at": "2026-12-21T13:36:23+09:00",
    "items": [
+    {
+     "title": "韓国は、米軍撤退の可能性について米国と協議しているとの報道を否定した。 - Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRG5raXBPbENUUTBrRnROekFONVR0ZXN5Wkt3RUtNMkR0bFVLTzgtLXh1V2pTdE9TaWFyY0RONUo0NXdHMzFiaUZNclR0ZUpNNm5OY3k4VnJ1eHRldm14TFhPbnlWRWl0Qy0yQjJTSnVwNFJ6M2JUX3cwbC1aeG1XSFlwYnJtd1huOGpfVHVR?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T13:36:23+09:00",
+     "cat": "military"
+    },
     {
      "title": "米海軍の原子力潜水艦「バーモント」が佐世保に入港し約25分間停泊 18日にも佐世保へ - au Webポータル",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90OUsyU0RwV3BqN3hlQTBfSkNsMXFtbUZFTU5IMUpPakc3d3JQTDNzQ3FrV0xaSlotQUhTMnozd20ycnR5WVRESElyMUpranZ1c0NJOWk4NVhGNWduT2IxaldGcDNDTWdUSHM1bVlR?oc=5",
@@ -733,6 +740,13 @@
     {
      "title": "米海軍で働く妻のため、夫が朝5時から“日本のお弁当”を作ったら…… 「主夫の鑑」「とても上手で驚いています」（ねとらぼ） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qVDNXRlV3RHpkOGVRNmFYRWlzYjRublhQMFp3OU1zM194T1lwTUp5amRhSklPZWZqeXY0bWNRMmdPVWZ2OWdGSjhqazA4T0tMTXBXd1RvWVc5ZFJfME1uT1drVGZ6RmVmdHd6X0M0T2Z2MzA0M0RnQ1BmeGRMQ0E?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T10:05:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米海軍で働く妻のため、夫が朝5時から“日本のお弁当”を作ったら…… 「主夫の鑑」「とても上手で驚いています」 - ねとらぼ",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaMVFOcE93WktHVWszcFduSHplRnhVaXBHcWhJT0RybDVNU2xMbUo3ZUNGZjNOOXRoYXVJZzYwTjRRaXd5ZU1Xd2FsNkV1b2J5cWRCU3lBZTRhTUZxR1ZWYw?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-21T10:05:00+09:00",
      "cat": "military"
@@ -848,39 +862,25 @@
      "source": "GN:米軍",
      "dt": "2026-12-20T18:29:31+09:00",
      "cat": "military"
-    },
-    {
-     "title": "生産終了した米軍の「無人攻撃機」が復活へ！ メーカーが最大900億円投じ生産再開 実戦での損失受け - au Webポータル",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiejlELTkzU05IZHFaMlNCd3VoUWtTODBjeXJlZTVVQjI2dVFTTlVYMjE0YUpjTjN3bTRRZ2xTSTZ1NGNUek5pZGl1X1VMZjdxMmQ1RDcwZ2d4VVVQbVpCSlh0cFcxOGJlTkpxWFhB?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-20T18:12:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "生産終了した米軍の「無人攻撃機」が復活へ！ メーカーが最大900億円投じ生産再開 実戦での損失受け - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PQ184TWdSUThtbm1IUS1uNEhtTGptYi13T0tKQ3B0bXpqTjJJUDNjeWYwMUdYR3g2X3dEelFSaVBtTlM2bDYyUzVkQjdTS2RVdU42S0Mzb0lpektaQk9jZHBJckFMeHY5MFpFSElGT3pFT0d5dUg2anpFbko1NmM?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-20T18:12:00+09:00",
-     "cat": "military"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-21T12:48:49+09:00",
+   "updated_at": "2026-12-21T14:00:00+09:00",
    "items": [
+    {
+     "title": "降灰予報（定時）",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261221050043_0_VFVO53_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-21T14:00:00+09:00",
+     "cat": "jma"
+    },
     {
      "title": "震源・震度に関する情報",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261221034849_0_VXSE53_010000.xml",
      "source": "気象庁",
      "dt": "2026-12-21T12:48:49+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261221020031_0_VFVO53_010000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-21T11:00:00+09:00",
      "cat": "jma"
     },
     {
