@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-21T14:20:04.333345+09:00",
+ "generated_at": "2026-12-21T14:40:02.994118+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-21T10:48:45.915000+09:00",
+   "updated_at": "2026-12-21T13:11:00.728000+09:00",
    "items": [
+    {
+     "title": "M 4.5 - 85 km SSW of Finschhafen, Papua New Guinea",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7j0",
+     "source": "USGS",
+     "dt": "2026-12-21T13:11:00.728000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 4.9 - 132 km NW of Neiafu, Tonga",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ir",
@@ -207,13 +214,6 @@
      "source": "USGS",
      "dt": "2026-12-19T23:43:33.467000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "M 4.5 - 45 km S of Jurm, Afghanistan",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ac",
-     "source": "USGS",
-     "dt": "2026-12-19T23:13:58.751000+09:00",
-     "cat": "quake"
     }
    ]
   },
@@ -254,6 +254,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VaFM0Rk5peXM5T2Jfd1hEeE1zaHpXODkzeHAwcjVTZ19tU0xHZ1NNdjdFQnlvc01fc3NtVTZCSUIycFZpekdZTldNSHY4c0pOR3VlWUVQUlVTdTEwTEVRRE50d3pwc3I1VDRBSnMwa2xjUDFRUm9Kek80UER4eEk?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T12:45:30+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸自隊員死亡 逮捕の現役自衛官「後輩指導に積極的」の証言 特別監察の焦点は - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoTmo1S2lueUVzQ3VfLUg1OEE4bVIyc0ExY1BuVy1mbkEyUTY1TGNsT2I4bE5ZS25rZ29yRmJJT1VDQ1N3UF9zbXUyU1ZwRVBCZFVhOFB4WGpzNUVhZkl2NENVZHBTVzh3QzF6WFZJU2VfQQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T12:45:00+09:00",
      "cat": "gov"
     },
     {
@@ -310,6 +317,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FUDlUQjRLb1FJOG1DSVhIY29NSkttTEpuYXl4dERJa1IyWU1Id2ctWEFVZkk5TDVBV0FEVTlBNE9YNVNGWTUxVTFvbW9qVzRtcUhwRFhJaEloTEpnSUFGa09Ha25ucHk5N18yb2M2bDlFV3Y1UE45RGRXV1k4Ymc?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T11:34:13+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【私的訓練】「訓練内容を外部に漏らした…」阿部亮容疑者ら、高額な「違約金」支払わせていたか…訓練への参加を口外しない「誓約書」記入求める…長野・松本市の山中【25歳陸上自衛隊員死亡事件】 | SBC NEWS | 長野のニュース | SBC信越放送 (1ページ) - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LQ212Y1R1UndPZDJjZkRiekxfMW5uSGk1S24wQXE4VWlqUW1ma3F2Vm9UdlUwdTlPSmZTV2toc25UOThXS0VheDV4R3J6S1hpN1NhcVdsVHVqTVVqY2ZnS3dVaktWY2c?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-21T11:32:00+09:00",
      "cat": "gov"
     },
     {
@@ -404,31 +418,17 @@
      "cat": "rd"
     },
     {
+     "title": "AI契約管理システム「LegalForceキャビネ」が富士通株式会社 Strategic Growth & Investmentsに導入されました！ - PR TIMES",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjZFE5VDdZcGtSTU1hQUpWeVdMRk9NWHN5TVdDOUdWNy1qWENYYTY5aGZwQWlNNkhJLVhheW9mZDlCeURPY2JOVGVEZ01QWjVnVEE5bUo0R1hwWXEzcmRNbWhuRnBjNmFQQ1lF?oc=5",
+     "source": "GN:富士通",
+     "dt": "2026-12-21T07:27:43+09:00",
+     "cat": "corp"
+    },
+    {
      "title": "【「私的訓練」陸自3尉死亡】発覚までの「空白の2か月半」小泉防衛相は隠蔽に加担したのか、利用されたのか？ 問われる自衛官と民間人との結びつきに思想性が加わる危うさ（NEWSポストセブン） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nUGh1V0hwSkhFUGUtbTFOVmplYW1JY2NHTWdRa1g4UmdfNTRkaEVMRVNTMlNPS2FZaVNCcnU5QVFaaTYwWmo4OEswTDJvYkkxN0VRT1N2MlR3ZnEyV3BiX3RCUTN4R1pUSnFCdDRWZHROdUpmNmZ6VVNNZEJjaVU?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T07:15:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊員リンチ事件〉 「報告がなかった」は言い訳に過ぎない 「現場の嘘」を見抜けない小泉大臣の資質（デイリー新潮 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OS0xCWFRxM0EzQ1Y1Zkczck0xdGw1b3MyMmtLUExYME5EMktxUXB4SE9OSVRNTktsNWtxR2RsS3liT21jY2NQbjhMUTI3ekZqTVhCRGw2ZFJQczI1MzM0eWE3TFlrNzgxV09wZEh1ajJrdFhHelFkNDN5VzFsbE0?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T06:48:21+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "寒い日は服の下に“100均アイテム”を1枚⇨もはや「暑すぎる」ほど。自衛隊の防寒術に「バイク便でやってる」（ハフポスト日本版） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlOTBMQ0hHeEYxN1pVQ2lmdVVETXVmN2pkeDJMdFBONHF2dWEzZGppamF5RlVaUkkyVjktcmVRNFhSTDJQTmcwU2JJMDA5NmIwV0ltRmx0MzJzVlhRYXJaUGIwMjRFVm5zRUd4NTNfWE1uLWNHTGxWQzV6Qi1oXzA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T06:40:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "〈自衛隊員リンチ事件〉「報告がなかった」は言い訳に過ぎない 「現場の嘘」を見抜けない小泉大臣の資質 (デイリー新潮) - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMDUwbUgtNW1jb25pSDNFeXlUaVo1MEtha2VrdzVfRlZCbGpwNXZWd1ZXMGlrTW1vdHRtenlyNUxqRlJZb25kSC1RcUJUdVFRX1ZneXNJeTJfTUl0Y0hhOURpVmNIUlZGZ25fQXBMQWtwNUZjQWJQWHBiandvalh2aUNoRnkwS212V2lVMGx3?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T06:37:48+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-21T13:36:23+09:00",
+   "updated_at": "2026-12-21T14:18:25+09:00",
    "items": [
+    {
+     "title": "PFAS汚染の米軍基地立ち入り調査 県議会が求める意見書可決 沖縄 - 琉球新報デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jNHRUWHo2TlYyZ0JyaVc5NG4td0lpV2lSX0I1OXAwYUZzVlBMU1FPSTZzTGoxR1NVNUMyaEZVLVJ3MFFablJidTBtaVZRcWNXRzUtbExhMUNzMUE?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T14:18:25+09:00",
+     "cat": "military"
+    },
     {
      "title": "韓国は、米軍撤退の可能性について米国と協議しているとの報道を否定した。 - Vietnam.vn",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRG5raXBPbENUUTBrRnROekFONVR0ZXN5Wkt3RUtNMkR0bFVLTzgtLXh1V2pTdE9TaWFyY0RONUo0NXdHMzFiaUZNclR0ZUpNNm5OY3k4VnJ1eHRldm14TFhPbnlWRWl0Qy0yQjJTSnVwNFJ6M2JUX3cwbC1aeG1XSFlwYnJtd1huOGpfVHVR?oc=5",
@@ -855,13 +862,6 @@
      "source": "GN:米軍",
      "dt": "2026-12-20T18:31:07+09:00",
      "cat": "military"
-    },
-    {
-     "title": "画像ギャラリー | 生産終了した米軍の「無人攻撃機」が復活へ！ メーカーが最大900億円投じ生産再開 実戦での損失受け - 乗りものニュース",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5NRlJGM1dsWWpyYllyd1ZLekNfT0FzLUpJelR0TWxMVmM0QU1mOU56RHBQakZsSFN1Slc4eS1oWEJoUDlCenFLenRJSQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-20T18:29:31+09:00",
-     "cat": "military"
     }
    ]
   },
@@ -1013,6 +1013,13 @@
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kZFo2SmVILW82eXpnRUtqMnhhNGdLNDMtODhJUUhYWUJIMTJZckxib2RfdzVFM3BUbEtkakxDRmJmM3ZmX1JMdmFvT0NUNmtKMUthOEVoOHZxSWtM?oc=5",
      "source": "J ディフェンス ニュース",
      "dt": "2026-10-20T16:00:00+09:00",
+     "cat": "china"
+    },
+    {
+     "title": "海自護衛艦が台湾海峡通過、中国は「挑発」と反発 鹿児島沖に現れた中国艦2隻の狙いは | 溫芳瑜（オン・ホウユ） | ニュース - 風傳媒日本語版",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVMGljVXpjR2hldmc2OXYtLWYzaHUtRHJBOUZDdmhIblhaNmEtcXZ4Tzl4akNQdHBOaGRtWk5iTmFZR1JxejRmX3hCdEJla3hi?oc=5",
+     "source": "風傳媒日本語版",
+     "dt": "2026-04-22T16:00:00+09:00",
      "cat": "china"
     },
     {
