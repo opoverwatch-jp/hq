@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T22:30:03.638364+09:00",
+ "generated_at": "2026-12-21T22:40:02.795881+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -651,8 +651,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-21T21:40:00+09:00",
+   "updated_at": "2026-12-21T21:57:35+09:00",
    "items": [
+    {
+     "title": "SD3IT Awarded NASA SEWP VI Prime Contracts, Expanding Its Role in Federal Technology Acquisition - The Detroit News",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZWx5N3c2S3M2Zzd5dlVraldKdkdMdFpJMkpSQm95Rm52ODhXSVV5TVVLSGZnX1FFV0UwWXBpZmJaX1liU2FYV1lEbzdIRjh5YmxIa2hDWFpLTllBUmx5RTNaRGMtX2VHUkhTenBPbTdlLU1pNlJpUE9SeDNKOTNiWGJSRzBmcVRjaUd0UGpzeHM0a2Zkc2dEM1FmcVFwLVItM1hQYnctd3E5cGl1dEt1aTJrVjNyQ0pyYXV3VTkxR1NiUDZWY1BGSGVTTmh3Vml2bmtVZHU1WHFuLVlBNnNKa2tkVE1wUQ?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-21T21:57:35+09:00",
+     "cat": "contracts"
+    },
     {
      "title": "嘉手納でF22ステルス戦闘機2機が緊急着陸 旧海軍駐機場でホットピット給油も - 沖縄タイムス社",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42T1lDYUxST3BuOWhwNEd3MGFCdmF4NU8yRDNWS2NmWFBHeTYxS2VaMzhkYlZHdGRBUTNBaDZlYkdua0h4OXV4cmM5bHZ3Uks2ZFdLUjR0Rld5UmpMYWc?oc=5",
@@ -672,6 +679,13 @@
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tV3EwZUF3Ym4xaGRYN0pnNkYwYTNKTlhfb2lCdnJaQ3dndVJuMV9LZV9xMDlpMVptSXo1U3JQQk1SZEU2ME1oMldKZXBocVppZnBYZFdwRG5LUQ?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-21T21:10:34+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "【独自】米軍駐留費の負担１兆円台後半 - デイリースポーツ",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wOXI0TnlhanBMM1NBY3JCU2JWa0ZLLUFuUG0wY2t2M0dhOWpYMG93ZWE0V2ZjYWdXYmRaYndRWnJ0QmxHNzdrQWVUN09hN2p0M1Q2RjBheF9oX3lQQUt0OE5BR1pNZUlDbXBVdXhjeHVOUQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-21T21:04:00+09:00",
      "cat": "military"
     },
     {
@@ -847,20 +861,6 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcWlPbXFrR3lRVnozYVVSZlpvUXRaV0hZam1fNmxqRkZraWd1R2lmbEFsZG0tX3VTdC1MeVpTdkhZc3VVU01sN3RfTEFycDFoWDBCbi1FNU0yMGt1UzhfamFKcHhra1M0eXFqZEM2WTdOdm5Rak1vQXFybEJSZTd6NFNhcVRRRXVyNmZxN1h3?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-21T12:25:25+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米海軍の原子力潜水艦「バーモント」が佐世保に入港し約25分間停泊 18日にも佐世保へ - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YNkw5Q3FmUnY0MUhFVXVoZFVGRlRXMWlzNWhNWDNtUjNKaWZaX2RmcEFybThxMHh5eWt0cVVwVWhydU1qT2Nnb1pycjhCdVBXMl8wWUNhMA?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T12:23:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍岩国基地に高さ１０メートルの巨大クリスマスツリー ３万個の光が彩る 山口（テレビ新広島） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zcHRzZXR2ZzVVOUlPN2ZEaXp0RE45ckNJS1d0Q0RkX011Qk83MjlNbGMwNnJnVFloWkM2OVhORzJscU1mRVA3ZUVqNDdKYlMtdjVuN3FLQ3ZFdnJ6QmRuMkVQMGxZZGNJYjliblJUcGUwdjFNTURtdDJKUmtPa3c?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T12:06:02+09:00",
      "cat": "military"
     }
    ]
