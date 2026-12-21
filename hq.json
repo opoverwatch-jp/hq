@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T20:40:03.107209+09:00",
+ "generated_at": "2026-12-21T20:50:02.424197+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -25,6 +25,13 @@
      "source": "USGS",
      "dt": "2026-12-21T13:11:00.728000+09:00",
      "cat": "quake"
+    },
+    {
+     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+     "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "dt": "2026-12-21T12:20:39+09:00",
+     "cat": "incident"
     },
     {
      "title": "M 4.9 - 132 km NW of Neiafu, Tonga",
@@ -53,13 +60,6 @@
      "source": "USGS",
      "dt": "2026-12-20T23:41:03.591000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-     "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "dt": "2026-12-20T23:38:23+09:00",
-     "cat": "incident"
     },
     {
      "title": "M 4.6 - 117 km SSE of Kūh Sefīd, Iran",
