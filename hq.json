@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T04:40:02.528890+09:00",
+ "generated_at": "2026-12-23T05:10:02.431354+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-23T01:12:42+09:00",
+   "updated_at": "2026-12-23T03:44:27+09:00",
    "items": [
+    {
+     "title": "データを預からず第三者が信頼性を証明 <b>NEC</b>が総務省のデータ信用保証機構構築事業に参画",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://novaist.jp/articles/nec-ai-data-trust-framework/&ct=ga&cd=CAIyHmY0NTg1OWI1NjAwMmI5OTA6Y28uanA6amE6SlA6Ug&usg=AOvVaw3EGYCVsVtyHRj4iUqNox6E",
+     "source": "GA:防衛装備庁/NEC",
+     "dt": "2026-12-23T03:44:27+09:00",
+     "cat": "alert"
+    },
     {
      "title": "経団連会長「私的な訓練」後に自衛官が死亡した事件に「到底許容されるものではない」（FNNプライムオンライン（フジテレビ系）） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBTTRtX2dNMVh5cVh5eGlyWnFQa1c4eE0wTW1LcWgxcml0RXFLa2l1cDVFdDBHV2hjbU5WbHNNODREbS12c25MUGpHbWxMUHFMWDJNZ3d3Z3BOSzRpcVNGNnMtQWZmMm5GSWkycURkNWVnY3V6VDZWMVBnY2ppa0U?oc=5",
@@ -422,13 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fNjVQZWRvNUExUmR3cUM0clRXNWdkaWJxQ0ZqdW9WeGhsd1hJa3VVYWFUNndXWmNVQUFLc3lmblk5VzF5TkNLc05HNUJ3cXlJU1c2QzFkZ21TTGtlY0tV?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T17:18:47+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "2月に宇宙監視衛星打ち上げ 防衛省、H3ロケットで（共同通信） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwWjUwQXBLcG9iRkk4YXlNNy1pTm11Qm5Xc0Q2S3VYWGNtc2o0NFVTb042WVhuZ19fbEEzdFRnd01HckRNQ1J5Wi1TTHBvX3kyc05vaTdZaXBMTUllSUxuTFBGcDhDenVLNUpydXJ6X2lOOWZVeWpNSWdBMXRWSG8?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T17:18:32+09:00",
      "cat": "gov"
     }
    ]
@@ -675,6 +675,13 @@
      "cat": "military"
     },
     {
+     "title": "「米軍が対策取るべき」 推計180万人に県民衝撃 - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BbGYxNGVvVFBHNVhDanJwMHUzeGRMTjM1Mlp1SExnT3ZvcktaX2x3VGdpVGZ6Qjd6WmptVjV2cnBGRFJka3Q2X19EQ1dtei1wdXZjSi1WaThSalQzeEE?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T03:59:00+09:00",
+     "cat": "military"
+    },
+    {
      "title": "WidePoint Soars on Contract Re-Award - The Motley Fool",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMndXMnV1WlRyTUxoclI3akxkaEF4RXYyRmZUUGpnLVJfNU9janhMa1A1Z01NdmJIdnVobml1Sk1HUmRvc2wwQ0hxa2tYX205OWk4dFFLYUFILWhoa2tQM24wMG1scENnTUp6RUszaDFLT3Qta2dPZkFidjVwZ185X3dxTnpvQQ?oc=5",
      "source": "GN:DoD Contracts",
@@ -687,6 +694,13 @@
      "source": "GN:米軍",
      "dt": "2026-12-23T00:43:00+09:00",
      "cat": "military"
+    },
+    {
+     "title": "U.S. Navy picks dozens of shipyards for $3.5 billion small boat program - The Defence Blog",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZDk5RUJQdmlBZEpfZ2FuSFRuTnhuOXR0WWxQWkdpV0RsNFNSbnVmZGF3TkdqbUJvS2s4aWlsc3pnYWtFVGFXTkJXSzJEYVpON3Y4QUdrSjJQZnV1X2tQSkRnYW43aDNuZVIyS3RDQVJxWnNxNFNTc3gzUkJFQ25mVDRlS0ZreGZiWVV5M3VHWGEyM3g2YzV4cWtOY9IB7wJBVV95cUxPV0xCb0swWW1ZV0J3T0FybDN6Rnc2aWd5Z2pLYXVMTVloQm5rN0VvckpKNkd5a1lqeU9zZnZSWFRQZVNyTDR6a013UnM4V1Q3Ty1jMnZNRTBPcF8xWmduaEE5dS1uVHB4NUstQzlQUElpeURuRHNSaWtYNmt2VXFXa2RQNTdiX0FaT2tzWVpZS0lMUnpSUUpuMWQ3SHZSZVFTbGoxTnQwZXU1Tnpfbi10SjByczJQUldzV1otSVIzRFhUUkJrOXpaMWFBWTVrMzRtOFlmNFh3blBOa3pCOEY2dWpuU0cwOVZwUDg0OUNhSDl5R1g5Y054Wklrbk1IY1dzVm03eklaYlNWbjdjbW9UVmgwSUVWT3p1WlVCMTROSDE2Zkp3UGdOdmQwMlRTclQ5NVQzalpKa3BYSExDOUw1QTdVRmZxb2lmeHZaTzFRWE0tOG9yVy01aXVFUUs5Q1JGTnFhMTMwZjJ5MmRkbnhn?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-23T00:35:38+09:00",
+     "cat": "contracts"
     },
     {
      "title": "Navy awards 40 contracts in $3.5 billion small boat and service craft program - WorkBoat",
@@ -848,32 +862,18 @@
      "source": "GN:米軍",
      "dt": "2026-12-22T14:13:12+09:00",
      "cat": "military"
-    },
-    {
-     "title": "無人機MQ-9A生産再開へ 米軍の機体損失で（Aviation Wire） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WZy1aaUl0N0tlOHJTd3FwbmM0RFFKRTZuTmpOUXpYU2RpTWdXWUdMS2k3LVVCOUxBNGQwZF8xSm12MXpibHZjVzN0R1dLV3lnV1FuT3o4OGwyakZaLVBXNVZlb1huNVRyZzRBRDNIOHRsVUIxODFSUFlpWndlMDQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-22T14:04:34+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "無人機MQ-9A生産再開へ 米軍の機体損失で - Aviation Wire",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uQnZuMC1OTUJQc3FrQldSWU1NNnFDcFpBSTVocGsyd2x5R25fd014Z1IzTUdzdS1RVkZtN0NEY3lNZXpja2hxd3ZxUGVTTWlPWXYzakRn?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-22T13:56:00+09:00",
-     "cat": "military"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-23T02:00:00+09:00",
+   "updated_at": "2026-12-23T05:00:00+09:00",
    "items": [
     {
      "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261222170038_0_VFVO53_010000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261222200039_0_VFVO53_010000.xml",
      "source": "気象庁",
-     "dt": "2026-12-23T02:00:00+09:00",
+     "dt": "2026-12-23T05:00:00+09:00",
      "cat": "jma"
     },
     {
