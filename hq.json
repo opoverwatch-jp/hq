@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T11:10:02.495147+09:00",
+ "generated_at": "2026-12-22T11:40:03.342866+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,22 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-22T10:40:52+09:00",
+   "updated_at": "2026-12-22T10:53:46+09:00",
    "items": [
+    {
+     "title": "【速報】3尉死亡、統幕長に報告せずと防衛省幹部 - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1wZTk3aHdYd2I5MGlvaWxJcEtWYnVYMnY0MW5CUzJPOFNCZVJjUExRZTJYSXdpWWJkU1k5cVQ2M05BVi1RN2FURi15RQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T10:53:46+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "３尉死亡、統幕長に報告せずと防衛省幹部 - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1EazN3T2ZRTEs2RVhLeDIzUzRBN1ItaC1TbHk4SDBKNmpmMkE4MWloOGl1a2pseWVaUUdDbHJYemx4cmUzOWo0eV9wc1hhNXQ2M3hVWlgxczRmeWltR1E?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T10:53:46+09:00",
+     "cat": "gov"
+    },
     {
      "title": "「白鷺」すす払い、輝き新たに 年末恒例、姫路城で自衛隊実施（共同通信） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9STnJhQ0FHUFVxamxJdTB1djI5VnZvNk5rbWFsRmhNRHNWSUc0UDdQUTRPTmhyMFJwTHVLVHVsWlNqQTF4VHpSNkFVMUh4enVmVFNTeXJTYmRzd2JMRkJzT3BGS1NoLXROQk5PU3RuSXE1bElMNURpVFI4Mkc1OXM?oc=5",
@@ -390,6 +404,13 @@
      "cat": "gov"
     },
     {
+     "title": "「ずっと“なめられていた”」小泉進次郎防衛相に届かなかった陸自3尉死亡事件の真相…元レンジャー隊員が指摘する自衛隊の「隠蔽体質」（女性自身） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrbV8zeTF0OW9lOC1yWUNXbmZnZDlfNDJJb093Vlp5Rnh5Z1Q0b1lPMFVaSUhaeFh3dWhYQ1lFRlVRQzl0WjlRS1M3ZVJvXzZ2V3h5VDVPOTJGTU5WQ0JaajhPWTNPWXRpN0xvZ1dTQl9xb3JoekcwZzN0T3pXLVU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T06:07:25+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "<b>防衛</b>費5年で66兆円超、AI・無人機重点…<b>防衛</b>力整備計画の中身 - ｄメニューニュース",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/article/newswitch/business/newswitch-51152&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw07I4UBlTQxeUcAvb0N5giQ",
      "source": "GA:式/装備/防衛",
@@ -408,27 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zVXZmd2t3d0RtZEk1Y0VwajlWV1pYemV3VWZkYWZ6TkdnSWYtT2hiYVdaOFdweGxNYXpzNmZLWjlWVmVKRFlpOEhnNkVkTzZSSTM0TlZVWDRXbFNmeWZYbkFBWXdSLXB0Mk9ETkk0YVpURnVvMXpieEJlQnc2cGM?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T05:35:58+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "防衛省 宇宙空間の能力向上図り来年2月に衛星打ち上げ調整 - NHKニュース",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DZXRPdlBFTjZsem1EMzBvdkdxMUNrZEo2ZG8xRDVyX2RRaUZuRGVueV9JaXNJWHdlR09WV3dodXMwcEdaSF83eE1MODNfbUVFVHdwT0tYb0haWFdEZFUw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T05:28:21+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "<b>防衛装備</b>品75%国産化 35年度 <b>防衛</b>省が産業基盤戦略 - 日刊工業新聞",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.nikkan.co.jp/articles/view/800322&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0g9Q_nNp0HQynyUo1ZVNhn",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-22T05:02:36+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "【独自】｢失神した自衛官に蘇生措置」松本駐屯地の衛生担当、松本市の｢訓練｣現場で - 信濃毎日新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PMzlJXzU5WG4tLW9MaW5SZ3dyTzcyUkVobkRoS0RwT1pxWlNrazBBdmg3QklPM19BMkhxRXB5Ylh0b19lSmF3Z1MzaUVJMzJ6LW10dS1zMDN5R09TbU9hb1dXRVJlM3RHQTIyTVQzTDI?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T05:00:00+09:00",
      "cat": "gov"
     }
    ]
@@ -773,6 +773,13 @@
      "cat": "military"
     },
     {
+     "title": "【要旨】米軍嘉手納基地パラシュート降下訓練意見書 沖縄県議会 - 琉球新報デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wc1VBQ01RNnBwVUk2cTh2OFJ4Z18tM3hjS1lSS3lYM0NfVjdlazR1VGlPN000eHAtQ0tIZGtVTTNERUJvTnotYm12T0RNWW1XM2ZQMGRGbEZqQUZNSFIwSg?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-22T05:00:00+09:00",
+     "cat": "military"
+    },
+    {
      "title": "米軍駐留費１兆円台後半　日米近く合意　来年度から５年間｜四国新聞WEB朝刊 - 四国新聞",
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5icXFXdmhFaDlDQ1Z1eGNvXzVORi1PVkRUQzNibjZoVHZXTEFfcFQxOVRDemluZ2VMaXpHYjk5Vkd2Vm9LUUZpQm4tNnFHY3E2dmV4eXlsR0o0cTV0Vmp1VzZ5Vmd4RDc2Zm9HOU1CbDBsNjFaYUVF0gF8QVVfeXFMUFVPejRUbzZRM25iOXZDMnd2eHE5dncxTjk3WV9FaDh2UDN6eWU1SWh1VUY2ajhsSG02emE4TjJzNlZwTW4wQmw4OWJxSHV0Y3FYaFpfSTJqMVhGZm5pRzVia1B4Skd6U3c5eTBxSzZiZDFDX2xNTy13cUw4SQ?oc=5",
      "source": "GN:米軍",
@@ -854,13 +861,6 @@
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5VTk5XbmFYQm5EeGJkaDlSZFB4azdTQWJHTmVJVUxBbVl6S2czeVFvNUMwTjJ1Q3dqa1FINkpIajR2eHdvRVY2N3liQmo3eGFrVkNCMjRLMA?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-21T21:38:41+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "【独自】米軍駐留費の負担1兆円台後半 27年度から5年間、過去最大に - 北海道新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tV3EwZUF3Ym4xaGRYN0pnNkYwYTNKTlhfb2lCdnJaQ3dndVJuMV9LZV9xMDlpMVptSXo1U3JQQk1SZEU2ME1oMldKZXBocVppZnBYZFdwRG5LUQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T21:10:34+09:00",
      "cat": "military"
     }
    ]
