@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T06:10:02.025613+09:00",
+ "generated_at": "2026-12-23T06:20:03.020014+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -10,6 +10,13 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y7",
      "source": "USGS",
      "dt": "2026-12-23T05:21:08.767000+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "M 4.7 - 152 km WSW of Santa Genoveva de Docordó, Colombia",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y1",
+     "source": "USGS",
+     "dt": "2026-12-23T04:55:01.062000+09:00",
      "cat": "quake"
     },
     {
@@ -207,13 +214,6 @@
      "source": "Defense News",
      "dt": "2026-12-22T03:02:39+09:00",
      "cat": "defense"
-    },
-    {
-     "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-     "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-     "source": "The Hacker News",
-     "dt": "2026-12-22T02:56:57+09:00",
-     "cat": "cyber"
     }
    ]
   },
