@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T01:00:03.157711+09:00",
+ "generated_at": "2026-12-23T01:10:02.701624+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -25,6 +25,20 @@
      "source": "Defense News",
      "dt": "2026-12-23T00:22:12+09:00",
      "cat": "defense"
+    },
+    {
+     "title": "M 4.5 - 46 km SW of Kandrian, Papua New Guinea",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7w9",
+     "source": "USGS",
+     "dt": "2026-12-23T00:00:29.682000+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+     "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-22T23:53:38+09:00",
+     "cat": "cyber"
     },
     {
      "title": "Analysis: Chinese satellite weapon test marks ‘Sputnik moment’ in new space race",
@@ -200,20 +214,20 @@
      "source": "BBC World",
      "dt": "2026-12-21T22:08:30+09:00",
      "cat": "incident"
-    },
-    {
-     "title": "M 4.6 - 15 km S of Ōarai, Japan",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7k7",
-     "source": "USGS",
-     "dt": "2026-12-21T15:54:06.166000+09:00",
-     "cat": "quake"
     }
    ]
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-22T21:33:55+09:00",
+   "updated_at": "2026-12-23T00:14:07+09:00",
    "items": [
+    {
+     "title": "パラオに港湾保安機材供与＝ＯＳＡで６．６億円 - Nippon.com",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.nippon.com/ja/articles/-/59379&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw27238cz1LoAwU5RzDoNaVB",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-23T00:14:07+09:00",
+     "cat": "alert"
+    },
     {
      "title": "正恩氏、核戦力の強化堅持 新型兵器の<b>装備</b>言及 党中央委総会 - 朝日新聞",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.asahi.com/articles/DA3S16612843.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1rn1mlaGwilDYE3TrVq-E4",
@@ -415,13 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5OLVljR3JYRnZ1b0NJTkpyVVpqaGFkckVtTUZvSXFkQThUU3ZKa0ZUVTlJRGRjRGplT2wycU4wanpjc29VcFFqSWhBVFAwR3NVQnpwZUhuNA?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T15:59:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「致命的」小泉防衛相 自衛官死亡の“内部報告メール”が流出…政治家・著名作家から「報告を受けてるじゃないか」追及の声 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xNXFkcVhQamFYTE1hZkNJYWxqUnR2RDcxd0x0R0tUQ3FrdzE3Ti1KM21mdExWaU01OGsyWVNCczlzX1hxcHZhaDhzTnJ1OFJkbUNRUkw0NFRmV0VOemlmdTVYa3B3NXlFRF9oNmdMTFJEUkZXejdWalQzWW80Xzg?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T15:45:44+09:00",
      "cat": "gov"
     }
    ]
@@ -644,8 +651,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-22T23:08:00+09:00",
+   "updated_at": "2026-12-23T00:26:24+09:00",
    "items": [
+    {
+     "title": "Navy awards 40 contracts in $3.5 billion small boat and service craft program - WorkBoat",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeUlkaGxWVVdoMEszQVZUeUQyUS1HcUFJV0RxNjk5UHVXWGVkU1k5SzRDOXhsbVhnZnkycFJqa19xZkFQeFJmX0t4dG9mSm9MNGxzdFdtbFpqS0syRFlzVDVHVzNjLUhkd1dacG96NmtfQjZDUTVzZG5MRzZBX1doSFlLSjRUeGVaSHVrYl9VdDFySkhESmgtVVlhaUdzNERhbU1J?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-23T00:26:24+09:00",
+     "cat": "contracts"
+    },
     {
      "title": "Motorola Solutions vs Ondas: 2 Counter-Drone Contract Wins, 2 Very Different Plays - 24/7 Wall St.",
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNelVRank2WGJfQWtFVTBCWF9Ncl9WTl91V1ZoY2prLWxoZ05fQlg4QU94SGV1dUZiM0YxMy1hSnBsZllVS0prTVdzTERzVXhiTGhfMXZNWVNJZ0tWTElIWnBfaF9TRFpIejFIcXdfQ0tzY1ZFaVIwWEN2WGUzcHppSXBMSVZrWGliUnRZUVdvUEZUTGJlX3h0QmUxN09zbUhMUXFqOGxvMkhXSW56a3pBcFdZWERQVHh2b1Vua20xR2hGdw?oc=5",
@@ -766,6 +780,13 @@
      "cat": "contracts"
     },
     {
+     "title": "Boeing lands $255 million Apache attack helicopter contract modification for Mesa plant - ABC15 Arizona",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR2hOZkpKUEoxc1A4UFVDQXNaRFRXdmtjTkpHakd6MFVsSUJSOVJTMWFQczIxQ0FHMmM4QjBJSGFLbDc0WUtfVHFDdTRmSS1FclU1VUJ1U3B4R0RTal9qUzdMMW5kUTdxTDFDNG4wRWctZy1STGtEUFNaRkdpNzM1ZDFoMV9LbVJYeC1IOVppVHM0bl80MVR6bFNWQ0FDRnlFRnNsQ1R5Q3hFZUZBUW5BZFJZUGYyb2J0LVBGQi1KMA?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-22T14:19:00+09:00",
+     "cat": "contracts"
+    },
+    {
      "title": "イラン クウェートの米軍施設攻撃 南部攻撃の報復と主張 - テレ朝NEWS",
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HWTVjVXhKQWNSYTR4LUFfX3Q5U1NyY0NCNVRWWXJpT29PRTN3emFheG42YUtqT2V3LU5UcG1nSlZtZlI5ck8zbHgzdHpRNlBoU1MxRnF3aVJ6ckZMZzVwRWdZOTg2NEJvM3RqTWgwRmwySjg2cml3S1JR?oc=5",
      "source": "GN:米軍",
@@ -840,20 +861,6 @@
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3T09XSmxWS29KRzduemQxc2hYQTJwY0luQ0JzWGxmM1ZkWnFQYnZ4Z3FtWmRSQnUtaWhDRWV6T2RPc05Jd3RpS3g1YThaZkVRQUV2ZmJfdTd5aVdZa1E?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-22T08:50:09+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "イラン、クウェートの米軍基地攻撃　領空侵犯に報復 - Chosunbiz",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd2dLeTAyU0NITWY5ODB0R21qM09MSFNqdVBjS0hrQU9sMkhDTUxFbEEzMWpEOFhCaS0yVGpib1NyRE9hX3MxZjJBcFp1VU05RWhYMzBoZGh2QWxGUElLQlVOS3hLREFKZEpmRERieFZSeHRjUHBlT2UzZndLdTNNeThTRXI3S0Fy0gGcAUFVX3lxTE1QM1RZODByanZLTlF2UGd4NG52RWduWXBTWGVYR0VtTmxsZWpVWnUxYjhqdk5jOTJ6bEFuWF9NU3haQlRHWXBDYWtWMGtGVndjY1pMdHJjR2NPNVRCamdvNnZ5QS0tZi1PVmZYeVE2dnVINUJwT3BmRDRyOHEwZlkyR2J1WE5hMmFiZ0N2eHllRi12a2FQSTJVTmdLVg?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-22T08:48:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "グリーンランド首相「米軍による拘束恐れた」、ベネズエラ急襲受け - ｄメニューニュース",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbzZmWnpxaTlwNUpSMEJNZ3haYndjZVYteGxvMEJiT2xBU0xDaElNX2xNNGFzZERrWEZkQ1J3ZlZ1TDB5RHZ1Yi1YT2xjc19UaTRZZGd4M096Q19rYzNsVkM0VUlKalZLa0xyVkg3MmlDaXRvRXJ1a2lGNl9LVUtST3NNd3BnN25uS25tbGxGYTQ0VHhIdEIxbWRnYW9PSE9LeWJOYXJkdmNOWk5YNXdydEhvSzNodVloS0FqdGR4clVDWk10bFB1LVhzM0FhdGJlWGpn0gGDAUFVX3lxTE1aRHh4TXlEQkkxbXBqS3UwcFhmSUpJZ0Z2ZWR3WkN5NGJJb2djTkJuS1BQTzlCRE0zNDhPcXBuTVl5Y0hZM0lwZmlBV1dKa3hQWUxnTlZHemNGYnNKU2NNQ0hldFJsbzhHMmhYRWo2Q0lGQzdZVkdHV3dXOXRid2NyNjZV?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-22T08:28:00+09:00",
      "cat": "military"
     }
    ]
