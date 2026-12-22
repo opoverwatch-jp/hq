@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T17:40:03.515860+09:00",
+ "generated_at": "2026-12-22T18:10:04.658333+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,29 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-22T17:18:47+09:00",
+   "updated_at": "2026-12-22T17:45:00+09:00",
    "items": [
+    {
+     "title": "［国会答弁］令和8年4月1日に陸上自衛隊玖珠駐屯地内において実施された「宗教との関わり合いを持つものであることを否定し得ない」安全祈願祭に関する質問答弁 - J ディフェンス ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9leU1OckFzVi1VcUwzMENzZGpxUjVnZmhzbmY2eVpxbHB6dngwbDE2S25QNF9nbWVocEtseVpURWZTaXdBSG1ZbzRHVDBmMFVpVzZZb01EZ2tfY3J1?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T17:45:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "防衛省、27年2月に監視衛星打ち上げへ 中ロの「キラー衛星」警戒 - 日本経済新聞",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54d1BmMUdPOFdNMDJaN3VSWVIxbHlOcDVFSmJwS1FtTldOa1AxRGxmOGpBYTdiV1pmN1JDYmV6YUgtZGFKNnJZWDJ3YWotVURhS2thOW5OdWhaWFJNUHBXSkl4MjluVXlhUzdEZw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T17:30:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "宇宙の安全守る防衛省の衛星、2月27日にH3ロケットで打ち上げへ（朝日新聞） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBNGlrU1F6dVBrTjhjOFFJWjcxaml5YjdUdTA2XzhnZ1BBOFlkNERfYl9jYkdkQjdtZ0w3NzBsQkw1SWFPSkxaYVlrcFlOd1hUZ3dZSktaTDJBNXNzMEFqSHc4bjlpZEY3d2RMQU8wd21ZY0FCYkljeEJtYmdPT0k?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T17:26:57+09:00",
+     "cat": "gov"
+    },
     {
      "title": "兵庫 姫路 世界遺産の姫路城で自衛隊員が年末の大掃除 - NHKニュース",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fNjVQZWRvNUExUmR3cUM0clRXNWdkaWJxQ0ZqdW9WeGhsd1hJa3VVYWFUNndXWmNVQUFLc3lmblk5VzF5TkNLc05HNUJ3cXlJU1c2QzFkZ21TTGtlY0tV?oc=5",
@@ -247,6 +268,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yemEzTU5UZlJTRlVDZV9zWUFIR2tnbWZMeFpOM3E4ZWliRkw3S0lCWjhiMjV1OGpacWlBb2ktT1Jpa2V5U3RKVkt0YzFYcTRCNTNIVTk2VWpJVE1zaGVzckRrYkRrSmlwXzFBazJZQVBMenpmcktUd1BlaEpsdEE?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T16:54:17+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【私的訓練】「違約金120万円求め、実際に支払せていた」元自衛官・阿部亮容疑者らが死亡隊員に対し…「過去の訓練でけがをしたことを家族に話した」長野・松本市の山中【25歳陸上自衛隊員死亡事件】 | SBC NEWS | 長野のニュース | SBC信越放送 (1ページ) - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIemstMVNIbEN2U2lqYWJKdk5fTkI4U1ZkZmJOUnJJOHAtTWlGSnVocUFjUk5hTktZVl93bWp0UTB6WmQwdEx6OWdRV1N5a1V6bmFvSnVCSmIzZ0s0clFqV2pfY2tJZ3c?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T16:52:00+09:00",
      "cat": "gov"
     },
     {
@@ -401,34 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE94UFc0dkcwZ1BpYWtiUmxiTE1sQkh4eXRmMU9nYlpzamdzdFRHd2dxTS1yWjNidVNhVHFPbkd6T2duZExodElrRnRnTQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T12:29:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "防衛省 「SDA衛星」来年2月27日打ち上げを発表 宇宙空間の物体の能力を推定可能 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1QUGxBLVowMExJT2V4SGZvN1NNR0JQa3ZIUkpLNjg5NTJjSGpWSHhnbW5mdmlpS1J5eE16M0MySmRBdk04UUtRNmEta2gwcHRjZUdWaUZ4WQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T12:28:21+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "同僚に暴言や現金管理怠り紛失・複数の部下に不適切な発言を伴う長時間の指導…海上自衛隊員２人が減給 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53S0JPcjdWQ1RfUXY4SVl6bHo3dVZBQW1kelVTcW5jREpydlpELVkyaWFPaDdRbzBjeUIzQXBNOXphaHFhS280UDVYNkFkVkh5aXF1c1IxS0tfUkFoLUJDaTVvMjRCOWNFY2JMOVhiMC1QX0RwUnp2bEdEU3B3Ylk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T12:20:42+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自3尉死亡事件の阿部容疑者は中国系帰化人? 様々な事件に「関係者」として投稿するアカウント【ファクトチェック】 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE55Nkh5Z3FHWS1TT29lTHN2eGJGYnNKeHpfUC1ueU9ENDJNODlWQXlHNjVJeWtWbU5aaEZlU1dIMFlkRld4TlREN3hOb3R0UlUyVUlXTUZ4TDdXNVp3SlNCbWZjUDdJaGozLUFBTElmXzRseEd4bGNWZzA2OEVPODQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T12:11:57+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "世界遺産に命綱つけ…約400人の自衛隊員が訓練兼ねて年末の大掃除「姫路城クリーン作戦」 - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNGZ6cFpHMzNuUU5GNGxkWHljcFdmMGNLemlIdGphQm5HcmhjNTgzbVY1TUJ5blh4TWhrdUZPYUNGMGpOdVVKU01FZWhlUzktenQtQUJzSXFhX0F6bVdlX1BTMk5kdkdZbWtZQUM1WGpaanVNR3k0MTBzWlVGbTVXNE4zUTFkMms?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T12:03:01+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,22 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-22T16:40:00+09:00",
+   "updated_at": "2026-12-22T17:35:00+09:00",
    "items": [
+    {
+     "title": "米軍基地に爆破物設置の疑い、中国へ逃亡の男を移送 米司法省発表 | スマートニュース - SmartNews",
+     "link": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxOWFgxWi1SQkRuVGVpOGtxS2RuS2Z5Y3FVZTVHaE1IM1RUZUZxQzFsNjhRYVJJcFJNSUtiS005Tnoya2JfMGNZS0RrdFlUUzVMSERBYUM0bzhUekpKVFlOT3V6SXV0NEhKLU5HRmlNaU1iSW9UX296cEl1R3l2SktOMnB2NTM3SUhPeURHVk5JM18yN05xOVpuRElZWElXWmpONDctN1BHYkFydHpHaWFNOUd6dVVxdVVHUXNFTUtmWEJVdlBHTzdXREZtUDlJelhrcHNyZVpoVUw5ZGhiMHJTNWZuYzI5YkhTclhfU2MzcEt4Sm5UMXY2X0pYVFNSc3dOSUhJZ1hpZWNVM0ZBbEpWY2hOazQ4Nml5THlpUHJrakFuZnlOUWdNYXJ3QlR4WDhxWmEzNU9aN0JELTU3TnFXeWpBOXBMcEdnN1FLUDhQLUZYSUVIVUNhdUotR0piWEVZLXFCYkxXUlZib3d4N20yN0lLMDRIRkw3SGZvY0xFZ3ZVTlRwNFNWUm0xLWFsczFORFpsQVhtbFI5REl1eG1pREtmN1dwaEQ5U1pBXzEwM2NTQ3NOcUdpa0hQRHJ1enRfd29mRWdsU3h6Z2g4VTFSdWZTZUFVLVpSSHpiYmZhTQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-22T17:35:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍基地に爆破物設置の疑い、中国へ逃亡の男を移送　米司法省発表 - Infoseek",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9yOERTeWxEOVp2VzRjdmcwX0ZUYXlKS0V4eTFkaEQ3eXlfTmFBZy1NaXlWS0VVSTBhei1WRjZLcnZSRWgxVkJVYmFWNU5BVldxQ0x5R1I4a3ZwMDhMa2prck1Vek1QM1J3X25YSExIb9IBdEFVX3lxTE00eXBBYmUtb3pHejZnejZyOHk5cnRLZ0pTdzNXeW9WWnRuNjQ3NTMyc1VsdjZVZTBaZnZlMzVuTXNaVXNna0s5am5aXzhDTC0tMVhnVkJtLVB1dFliaHFWb3J5aG82bE5QdkxUU1VIX3VuS3Z1?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-22T17:33:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "米軍、キューバ近海で訓練中 南方軍が発表 - CNN.co.jp",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBENDFqVWxxNENxZG51alJRZ0lZZDlBejFBZHB4Ry1UMXhzeXdlaS1aRlBBcXBfa3ZibkFzNEN3bHNzRmJSZGY2TVhDSVctcG83?oc=5",
@@ -848,20 +862,6 @@
      "source": "GN:DoD Contracts",
      "dt": "2026-12-22T07:07:00+09:00",
      "cat": "contracts"
-    },
-    {
-     "title": "トランプ氏の「米軍撤収」発言よりも困惑させられる米議会の沈黙（中央日報日本語版） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0RXpzTmR3cDFpLXcwYktJMExjQ1BNTll1NmVqODJTYkkyMHlNRUxiaWphc2tkT3pEOTNtOGJtdGdxM040T0RTbkdyU2RZYWZXUDNvb0loRl80OENTLUZad3dncTU3dTZzSnVLMG0xZjhiblg0NS1iYjliNFNjRkU?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-22T06:57:25+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "トランプ氏の「米軍撤収」発言よりも困惑させられる米議会の沈黙＝韓国 - ｄメニューニュース",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUE5IVnltbzhQY2EwWXNwMDExYVRiOU5UdmI2S1I3WFZ0dmFJSUk1Z1lPSkd0bm5CMU5JeGlNaG8ydnRRMUlnYjNqalBjczdrOTVBelhtRFZ3ZWktanlHMmdNWkM3ejZQRXdFY2JCM0xZRno2V2x5NWhlMDJnRFpaSGxYbnZKVDJEak5Ya2hNWGLSAYwBQVVfeXFMUDAzS0xteU9mY3NORG5kOUxZM09pNFp0cHVqTXFtNXlBNnE2YlkyWVhkNWlMbnpZbkprYnNiWDdPVjJ5VGJWa2pEQUtKQi0xWmF3QXRCRHkzZUc4MWs2T29NUHdTbzNOTWs3RDBmT1psYnFBRXJoNnlxVVNNVnNhMXdJUGFUMkMycjdNREo?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-22T06:53:00+09:00",
-     "cat": "military"
     }
    ]
   },
