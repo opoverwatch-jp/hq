@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T05:40:02.265813+09:00",
+ "generated_at": "2026-12-23T05:50:03.060778+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -88,6 +88,13 @@
      "source": "BBC World",
      "dt": "2026-12-22T21:47:13+09:00",
      "cat": "incident"
+    },
+    {
+     "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+     "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+     "source": "CISA Advisories",
+     "dt": "2026-12-22T21:00:00+09:00",
+     "cat": "cyber"
     },
     {
      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
@@ -207,13 +214,6 @@
      "source": "Defense News",
      "dt": "2026-12-22T02:29:28+09:00",
      "cat": "defense"
-    },
-    {
-     "title": "M 4.6 - 136 km S of Dampit, Indonesia",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7nf",
-     "source": "USGS",
-     "dt": "2026-12-22T01:56:42.307000+09:00",
-     "cat": "quake"
     }
    ]
   },
