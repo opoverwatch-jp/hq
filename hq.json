@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T23:10:03.903520+09:00",
+ "generated_at": "2026-12-23T00:00:04.424772+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -167,34 +167,6 @@
      "cat": "defense"
     },
     {
-     "title": "Republican senator on what scuttled a top Army nomination: ‘Congress is tired of the Pete Hegseth show’",
-     "link": "https://www.defensenews.com/video/2026/12/21/republican-senator-on-what-scuttled-a-top-army-nomination-congress-is-tired-of-the-pete-hegseth-show/",
-     "source": "Defense News",
-     "dt": "2026-12-21T23:36:40+09:00",
-     "cat": "defense"
-    },
-    {
-     "title": "Pentagon investigates housing concerns | MOAA Headlines",
-     "link": "https://www.defensenews.com/video/2026/12/21/pentagon-investigates-housing-concerns-moaa-headlines/",
-     "source": "Defense News",
-     "dt": "2026-12-21T23:36:29+09:00",
-     "cat": "defense"
-    },
-    {
-     "title": "A major veterans bill clears Congress | Headlines",
-     "link": "https://www.defensenews.com/video/2026/12/21/a-major-veterans-bill-clears-congress-headlines/",
-     "source": "Defense News",
-     "dt": "2026-12-21T23:35:01+09:00",
-     "cat": "defense"
-    },
-    {
-     "title": "A sweeping veterans bill heads to Trump’s desk | Defense News Weekly Full Episode 12.22.26",
-     "link": "https://www.defensenews.com/video/2026/12/21/a-sweeping-veterans-bill-heads-to-trumps-desk-defense-news-weekly-full-episode-12-22-26/",
-     "source": "Defense News",
-     "dt": "2026-12-21T23:34:42+09:00",
-     "cat": "defense"
-    },
-    {
      "title": "M 4.5 - 20 km SE of Ōfunato, Japan",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lr",
      "source": "USGS",
@@ -209,11 +181,11 @@
      "cat": "incident"
     },
     {
-     "title": "Pentagon embraces generative AI but results remain unclear, review says",
-     "link": "https://www.defensenews.com/pentagon/2026/12/21/pentagon-embraces-generative-ai-but-results-remain-unclear/",
-     "source": "Defense News",
-     "dt": "2026-12-21T22:00:00+09:00",
-     "cat": "defense"
+     "title": "M 4.6 - 15 km S of Ōarai, Japan",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7k7",
+     "source": "USGS",
+     "dt": "2026-12-21T15:54:06.166000+09:00",
+     "cat": "quake"
     }
    ]
   },
@@ -550,102 +522,102 @@
      "cat": "kev"
     },
     {
-     "title": "Weekly Report: Sambaに複数の脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#1",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
+     "title": "CVE-2022-32793: Apple Multiple Products — Apple Multiple Products Out-of-Bounds Write Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-16T00:00:00+09:00",
+     "cat": "kev"
     },
     {
-     "title": "Weekly Report: MongoDBに複数の脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#2",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
+     "title": "CVE-2022-26771: Apple Multiple Products — Apple Multiple Products Out-of-Bounds Write Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-16T00:00:00+09:00",
+     "cat": "kev"
     },
     {
-     "title": "Weekly Report: PaperCut NG/MFに複数の脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#3",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
+     "title": "CVE-2024-3157: Google Chromium — Google Chromium Out-of-Bounds Write Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-16T00:00:00+09:00",
+     "cat": "kev"
     },
     {
-     "title": "Weekly Report: Citrix NetScaler ADC、GatewayおよびSVMに複数の脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#4",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
+     "title": "CVE-2026-120017: SAP NetWeaver AS ABAP and ABAP Platform — SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-16T00:00:00+09:00",
+     "cat": "kev"
     },
     {
-     "title": "Weekly Report: Apache HTTP Serverに複数の脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#5",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
+     "title": "CVE-2025-29927: Vercel Next.js — Vercel Next.js Improper Authorization Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-16T00:00:00+09:00",
+     "cat": "kev"
     },
     {
-     "title": "Weekly Report: Unboundに複数の脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#6",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
+     "title": "CVE-2026-86934: Claris FileMaker Server — Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-16T00:00:00+09:00",
+     "cat": "kev"
     },
     {
-     "title": "Weekly Report: 複数のFortinet製品に脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#7",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
+     "title": "CVE-2026-58072: Veeam Service Provider Console — Veeam Service Provider Console Path Traversal Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-16T00:00:00+09:00",
+     "cat": "kev"
     },
     {
-     "title": "Weekly Report: Cisco Secure Email Gatewayに任意のOSコマンド実行につながる脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#8",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
+     "title": "CVE-2026-58073: Veeam Service Provider Console — Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-16T00:00:00+09:00",
+     "cat": "kev"
     },
     {
-     "title": "Weekly Report: 複数のAtlassian製品に脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#9",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
+     "title": "CVE-2026-41225: F5 BIG-IP — F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-16T00:00:00+09:00",
+     "cat": "kev"
     },
     {
-     "title": "Weekly Report: PowerCMSにOSコマンドインジェクションの脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#10",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
+     "title": "CVE-2025-54249: Adobe Experience Manager — Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-16T00:00:00+09:00",
+     "cat": "kev"
     },
     {
-     "title": "Weekly Report: 複数のMozilla製品に脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#11",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
+     "title": "CVE-2025-4576: Liferay Portal and DXP — Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-16T00:00:00+09:00",
+     "cat": "kev"
     },
     {
-     "title": "Weekly Report: 複数のWatchGuard製品に脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#12",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
+     "title": "CVE-2025-4123: Grafana Grafana — Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-16T00:00:00+09:00",
+     "cat": "kev"
     },
     {
-     "title": "Weekly Report: Google Chromeに複数の脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#13",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
+     "title": "CVE-2025-4388: Liferay Portal and DXP — Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-16T00:00:00+09:00",
+     "cat": "kev"
     },
     {
-     "title": "Weekly Report: 複数のIvanti製品に脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#14",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
+     "title": "CVE-2025-46337: ADOdb ADOdb — ADOdb SQL Injection Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-16T00:00:00+09:00",
+     "cat": "kev"
     }
    ]
   },
@@ -931,6 +903,55 @@
      "source": "気象庁",
      "dt": "2026-12-21T15:55:47+09:00",
      "cat": "jma"
+    },
+    {
+     "title": "福井県嶺北 M4 最大震度3 深さ10km",
+     "link": "https://www.jma.go.jp/bosai/map.html#contents=earthquake_map",
+     "source": "P2P地震情報",
+     "dt": "2026-12-19T11:20:02.740903+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "顕著な地震の震源要素更新のお知らせ",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218151537_0_VXSE61_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-19T00:15:36+09:00",
+     "cat": "jma"
+    },
+    {
+     "title": "北海道・三陸沖後発地震注意情報",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218151518_0_VYSE60_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-19T00:15:17+09:00",
+     "cat": "jma"
+    },
+    {
+     "title": "北海道東方沖 M7.2 最大震度5强 深さ40km",
+     "link": "https://www.jma.go.jp/bosai/map.html#contents=earthquake_map",
+     "source": "P2P地震情報",
+     "dt": "2026-12-18T22:12:02.309933+09:00",
+     "cat": "quake"
+    },
+    {
+     "title": "長周期地震動に関する観測情報",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218130508_0_VXSE62_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-18T22:05:08+09:00",
+     "cat": "jma"
+    },
+    {
+     "title": "津波警報・注意報・予報a",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261218130055_0_VTSE41_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-18T22:00:55+09:00",
+     "cat": "jma"
+    },
+    {
+     "title": "最大震度5强の地震（震源情報なし）",
+     "link": "https://www.jma.go.jp/bosai/map.html#contents=earthquake_map",
+     "source": "P2P地震情報",
+     "dt": "2026-12-18T22:00:05.092078+09:00",
+     "cat": "quake"
     }
    ]
   },
@@ -967,13 +988,6 @@
      "cat": "china"
     },
     {
-     "title": "Taiwan Tracks Nine Chinese Ships as Military Pressure Persists - ClashReport",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRFdxTjZyTDhtaDVEcnRNSUhVTWJsekN0REhVRTFXbWFlMlJpZW9vT2VWZ3VqMmdjZDUwb2dNMmJIMWJYcXdWcGI1clc1bGx1MDJwS0J0cUdJSFJJa3pjenRkN2pJWUFJTXdHY0RXWVA0VU4yMG92S192Zkx0ZDBrXzk1YjY2MXVaMWZkLWVpMW0xRmdXYUZPY0NRRVZuSFdla1h4Y1hVa1pBVTN5ZzlLRVdURQ?oc=5",
-     "source": "ClashReport",
-     "dt": "2026-12-13T10:23:00+09:00",
-     "cat": "taiwan"
-    },
-    {
      "title": "北朝鮮、短距離弾数発 平壌から日本海に連日：時事ドットコム - 時事ドットコム",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBqMlVxQS1KZWUxOGdOeW95MmE2NDhFamprTWV6Z2ZDYlExWUFKcWljNXU2RjdJSVpnNEgwUGp0WnlaNzdDMFY5U0hGbjc0dTJsOWpodWJaRHJQQVc5dElIRzQ1VQ?oc=5",
      "source": "時事ドットコム",
@@ -988,32 +1002,11 @@
      "cat": "nk"
     },
     {
-     "title": "北朝鮮“ミサイル”発射 高市首相「情報収集・分析に全力」など指示（2026年12月9日掲載）｜日テレNEWS NNN - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwcGpQNUZ1dGVXd0x0cXFJaVl0dlh3Y0NTMDl0RnNnc1V4WGJrZ2cxUERWMGRZNGdkbjlCc2ViTXVlaHRfR0R1V0xSZE9DWVFDYkx1cE0tVlJVSlhvNkQ2cmo0RmRVUk1Id1BRcHFhUkpHWHFoQVlWWmZVZTJrQQ?oc=5",
-     "source": "日テレNEWS NNN",
-     "dt": "2026-12-09T17:00:00+09:00",
-     "cat": "nk"
-    },
-    {
      "title": "中国海軍ミサイル駆逐艦「拉薩」「西寧」とフリゲート「塩城」、対馬海峡を北東進し日本海へ ミサイル艇「しらたか」等が警戒監視 - フネコ - Funeco",
      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBuSTJncXZSNG8tbEI2LXBHMHUzU0ZYbG42UGd3bm40Skl5T09lMDk4clhlcTdxQUtXQU0wV1BUa3hNZ0FaSDVBbHZ3?oc=5",
      "source": "フネコ - Funeco",
      "dt": "2026-11-28T17:00:00+09:00",
      "cat": "china"
-    },
-    {
-     "title": "Japan Reports Airspace Breach, Taiwan Tracks Russian Planes - Kyiv Post",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBtM1Q0ZkVTUm53YzhFMi1ibXRRZ2x2cC1zUkRLblBvaWJSS1FqV2VDa3ZuLW5sRC1KNEh1ZnhCbER6eDBISHcySkdQQQ?oc=5",
-     "source": "Kyiv Post",
-     "dt": "2026-11-17T17:00:00+09:00",
-     "cat": "taiwan"
-    },
-    {
-     "title": "ロシア機２機が福岡沖領空侵犯か - 福井新聞社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QYlRZVTVrRkE4b29hbUlUa200c1FLUXBjQVhxUkNjYzBaYUFhc2pjN283VVVlejVDdm4yckVGbTluOXkwZEZseExDNEUteDNRUkJzaVFld2xKSGhnemc?oc=5",
-     "source": "福井新聞社",
-     "dt": "2026-11-17T17:00:00+09:00",
-     "cat": "airspace"
     },
     {
      "title": "戦争リスクが日常に入り込む台湾 市民は有事にどう備えるのか、米誌が24人に取材 | 国際センター | ニュース - 風傳媒日本語版",
@@ -1042,20 +1035,6 @@
      "source": "Funeco",
      "dt": "2026-10-20T16:00:00+09:00",
      "cat": "china"
-    },
-    {
-     "title": "海自護衛艦が台湾海峡通過、中国は「挑発」と反発 鹿児島沖に現れた中国艦2隻の狙いは | 溫芳瑜（オン・ホウユ） | ニュース - 風傳媒日本語版",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVMGljVXpjR2hldmc2OXYtLWYzaHUtRHJBOUZDdmhIblhaNmEtcXZ4Tzl4akNQdHBOaGRtWk5iTmFZR1JxejRmX3hCdEJla3hi?oc=5",
-     "source": "風傳媒日本語版",
-     "dt": "2026-04-22T16:00:00+09:00",
-     "cat": "china"
-    },
-    {
-     "title": "中国、台湾の「進攻演習」実施発表 終了は明らかにせず - 日本経済新聞",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lMktvSkFManFyRmxmZVF3MXZXamkwLV9SN21kVGVwT0NQcUgyYi1YWHZTYU5VY3MzMWRhWWxBZFVUV0pTM3RMVHZMbWxyRjdOOGNQTDFMX3dvd0pBTmN6cV93OGc5NHVtZ2pNRg?oc=5",
-     "source": "日本経済新聞",
-     "dt": "2022-08-07T16:00:00+09:00",
-     "cat": "taiwan"
     }
    ]
   },
@@ -1211,45 +1190,10 @@
      "cat": "station"
     },
     {
-     "title": "「包丁で頭を…」名鉄鳴海駅で男性を切り付けか 女を殺人未遂の疑いで現行犯逮捕 名古屋・緑区 - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fbmd0ZENUSnZINERZYnplUS1ZeWozLW9JdlFnOGxaY1dVT0I4V1hLTkRfWlVfOEFoc1p3OW9TdEN1NThOTjdma3JXSnpmMW9ZTng3MVZLQ0FHUnQ0TVJ2Mk1obVhEMmpCd1d2OEdFTk1GWUtFNWNFU0VVdmFzWkk?oc=5",
-     "source": "日テレNEWS NNN",
-     "dt": "2026-12-21T19:00:01+09:00",
-     "cat": "station"
-    },
-    {
-     "title": "「包丁で頭を…」名鉄鳴海駅で男性を切り付けか 女を殺人未遂の疑いで現行犯逮捕 名古屋・緑区（2026年12月21日掲載） - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fbmd0ZENUSnZINERZYnplUS1ZeWozLW9JdlFnOGxaY1dVT0I4V1hLTkRfWlVfOEFoc1p3OW9TdEN1NThOTjdma3JXSnpmMW9ZTng3MVZLQ0FHUnQ0TVJ2Mk1obVhEMmpCd1d2OEdFTk1GWUtFNWNFU0VVdmFzWkk?oc=5",
-     "source": "日テレNEWS NNN",
-     "dt": "2026-12-21T19:00:01+09:00",
-     "cat": "station"
-    },
-    {
-     "title": "「男性を殺しに来た」 10代少女を殺人未遂容疑で逮捕 名鉄鳴海駅の刃物切り付け事件 名古屋 - 名古屋テレビ【メ～テレ】",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RcjE1cHZhZnRKNmhmeFF0ZTN0clZEMFNnUC1KLVpIZVRsaXlYcmpHczFITW9HbFowcHpkTzlQMnAwcUc1Um0tMlJhZVFncVQtU2fSAWRBVV95cUxPUmpfUi15bWdzQjdncUExYWduSXBkeHh1RVZwc2lEREE2MmtaOHpRQjRXLXVaclZ1SERMM2NPbFZUNGNYMFJydGVzdHZtdUlBQURGcUhtdDlHREpWZGNpUVFTcVA3?oc=5",
-     "source": "名古屋テレビ【メ～テレ】",
-     "dt": "2026-12-21T18:56:00+09:00",
-     "cat": "station"
-    },
-    {
      "title": "駅構内で10代半ばとみられる少女が20代男性の頭を切りつけ 現場から包丁1本を押収 名古屋市の名鉄鳴海駅 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IWlRnTDIxZmRONzk0Xzl5TGIxNm1mUUJqenhmVzViZnZtdkJQY01iSVhlTTRweHhhZTRvM0RFaDdjSFI1c2ozT1JBcUhjRE5WTk9zNGFNM3F5Q010ZjlWME0wQzluN3FNM2Z0SUc0MnlvVlVrc3c0Z1VUaUFFYVU?oc=5",
      "source": "Yahoo!ニュース",
      "dt": "2026-12-21T18:54:23+09:00",
-     "cat": "station"
-    },
-    {
-     "title": "「男性を殺しに来た」 10代少女を殺人未遂容疑で逮捕 名鉄鳴海駅の刃物切り付け事件 名古屋（メ〜テレ（名古屋テレビ）） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxd0lsMllCNktPTmQwNmhmaVp4d2pmdGVLS1Axc2NnNktDMEFHNDlNWXdVRjl2c01uaW00ODFBSDZSTW1LVUpRaWdtSkZWR1RVbWNpRUxlNWJhNWJyWGlReHhPYThKdndqNlVSRmpVT25Hc3NWYlc2UW1hUmN1ekk?oc=5",
-     "source": "Yahoo!ニュース",
-     "dt": "2026-12-21T18:53:01+09:00",
-     "cat": "station"
-    },
-    {
-     "title": "10代半ばとみられる少女を現行犯逮捕…駅構内で「男性が包丁で頭を切りつけられた」20代位の男性を搬送も意識あり - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSUzktYW53QmNuaW9NT2NkZzNtcGRlYXJfYnFkMlY4aklCUmltWkxvTVBqN0E0NXBudWt4RWdIbXk1UTE5ZEhqb2JvTF8weDRmV2Z1Q3BWR19sbE5xbEVJaXFPMzZMZkhvaTFCbXZDLVdFUURTNDZrbE1jVXVEdmc?oc=5",
-     "source": "Yahoo!ニュース",
-     "dt": "2026-12-21T18:30:01+09:00",
      "cat": "station"
     },
     {
@@ -1260,18 +1204,53 @@
      "cat": "station"
     },
     {
-     "title": "【速報】｢男性が女性から包丁で頭を切りつけられた｣ 20代男性を病院に搬送 女を逮捕 名古屋･緑区の名鉄鳴海駅 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zZHZiZnBmQ3drbVhmT0o2cE9weHZWbmRzVlVIZjJ3RkRMd2hhZllJUlpyakM1UGd2a1ZKUUxGamswS1JsbnFESElIeUZPc25NZEVjejdaNmIxSmR4a05ocFdwMElRYXM?oc=5",
-     "source": "TBS NEWS DIG",
-     "dt": "2026-12-21T17:29:00+09:00",
+     "title": "男性の頭を包丁で切りつけ、殺人未遂容疑で女子高校生逮捕 名古屋市緑区の名鉄鳴海駅、知人関係か - 中日新聞Web",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzQkV6ZkJQUTI3V1FSOV9pQTl4X3VZbHp5NlA5YzVpZkNhckFLbmRyeGZoMjJVV2VHWDFFeFRFcW5hN2ExX1N4QXBkblNFZzJYZ09ITw?oc=5",
+     "source": "中日新聞Web",
+     "dt": "2026-12-21T17:08:49+09:00",
      "cat": "station"
     },
     {
-     "title": "駅構内で「男性が包丁で頭を切りつけられた」20代位の男性を搬送も意識あり 女が駅員によって取り押さえられる - Infoseek",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xUW5OTzR3T1FJYjBOZDhPSjJveklWLUpYS0oxSHB1SVdmTDkzSFNRMDk4QmlRdGhCLXMwRk9KOG5tN0dPRmh3Y3Qxc3N1Z1gzdDVCWDRtNjVNem5RWU1B?oc=5",
-     "source": "Infoseek",
-     "dt": "2026-12-21T17:18:42+09:00",
+     "title": "「従業員が胸を刺された」神戸三宮駅近くの繁華街 ベトナム料理店で殺人未遂事件発生か 現場に包丁 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TdlBRbFJ6LU5sY19IakVielVmbUU5MXZfQlowOTlvLTZsWENpNmRMeWk2NVBrZzF1MGNSaEx2R1pqbC1QWFp2cGFJWGhlUXJ5NzAxd2lSbmhlNzFrdklkSjE2bzVfaEE?oc=5",
+     "source": "TBS NEWS DIG",
+     "dt": "2026-12-20T05:28:21+09:00",
      "cat": "station"
+    },
+    {
+     "title": "２６人犠牲の北新地ビル放火５年 - 下野新聞社",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnWVItNVRqTVVLams2dGpWODQyZDNabzZBTERmV2I4bFRuaC1OM3k5WVlSWnNkN19MQWpqa3dCLVFRaGw3OW4wTlV6aDFELWFUYTdNcnl5YTB5S0k?oc=5",
+     "source": "下野新聞社",
+     "dt": "2026-12-17T10:18:14+09:00",
+     "cat": "arson"
+    },
+    {
+     "title": "JR京都駅近くのイオンモールで不審物騒ぎ 爆発物処理班が出動 - Infoseek",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KcXB5SXJCZnFrUjRWeDc5M1hWdDhmNzdwNi1CX3hQNjBxb3BCWjBHck9ybmVGeU5fQVVxdlBSTVNwWnZjSEViemc2WVBtNDBrNkdjSEwtTEg2Sk1UeVBRVTVjSWxwYU1r0gFuQVVfeXFMTnFaR3FWQzNpZ2FFMjRQZklsYTVFc3ItRllYTW5KTG9DTGR0OVlSajA1dmlfdVVwQkw3bVM1VWV6WnQzSkpjR1ZfSmVWYV95ZER0NHFCbGVJLXViRko4VTF3a3FCQm5TXzdMZGpiWXc?oc=5",
+     "source": "Infoseek",
+     "dt": "2026-12-13T19:30:00+09:00",
+     "cat": "suspicious"
+    },
+    {
+     "title": "JR京都駅近くのイオンモールで不審物騒ぎ 爆発物処理班が出動 - ｄメニューニュース",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16LVhqX1prVEJVYTNuWnhxMUtwaV80eFFCVW91aWFQSGdUMzFzLS0wT0JZNUtrTlMyazhudVVZM2kxTFNXVXJMeVBzZ2pXTHYyczJSZ2lCVzc4Zmhoa3hsekFUUU4yaDRvRGo2WDNqWmZ1ajFHcFZ5dXZkZ9IBgAFBVV95cUxOeFJVSmtMSlRGbmxOcURMWTBOdV9fZmEwaFB5N19OT0FKU05CZmszMHkwMkdub0k2ZlQ0UU52MTVQRzRLZnhLUGp6dW56UkFQUWd5MFNUVnQ2WG4xZmRSU2R3aHlfNFhfLWVKQmFqWGFkU0k4Tzc2eU81Vk12THplUA?oc=5",
+     "source": "ｄメニューニュース",
+     "dt": "2026-12-13T19:30:00+09:00",
+     "cat": "suspicious"
+    },
+    {
+     "title": "佐賀大学に爆破予告 学生や職員が避難 不審物見つからず午後2時に避難を解除 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92bTZFQTRXRTFxeGdBUS1kLWFrZGlKQzVGV2hsMEMxR2lKVFRCdk1pR0hUTTdWQ251LTlJYl9hbV9IWEN6a2pNbWwxelp3RDRwbzhlUGJjSXYxMjM5VzFfRDZuekRELU0?oc=5",
+     "source": "TBS NEWS DIG",
+     "dt": "2026-10-26T16:00:00+09:00",
+     "cat": "suspicious"
+    },
+    {
+     "title": "大阪・道頓堀ビル火災 現場は「北新地放火事件」の発生場所と同じ“特定一階段等防火対象物” 消防のプロが指摘する３要因「外壁広告・立地・避難経路が１つ」 | MBSニュース | 関西の最新ニュースを分かりやすく。 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2RnlRbmJ1RUlvOGdUZnZHZFlpZEh4dWJLeElBb1hydHc1YWpfaGJURlBRWG5sUmhRMkVPTjREN1JYOXVhdlpmc05Vc3BMVlFMTERBcFZCZG5Ddw?oc=5",
+     "source": "TBS NEWS DIG",
+     "dt": "2025-08-26T16:00:00+09:00",
+     "cat": "arson"
     }
    ]
   }
