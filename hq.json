@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T14:10:03.881401+09:00",
+ "generated_at": "2026-12-22T14:40:03.152549+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-22T13:31:06+09:00",
+   "updated_at": "2026-12-22T14:15:48+09:00",
    "items": [
+    {
+     "title": "防衛省SDA衛星 来年2月打ち上げ - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6UVc2T1EzUmVRakpRZV83NjlkUzhCdWxYeE5JTmV5cHZaOUF0OERZUHVuUDd2VmJDS3JuQWF3UE9fR3BQYUV2MnloSnY1QlBY?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T14:15:48+09:00",
+     "cat": "gov"
+    },
     {
      "title": "“小泉大臣個人の問題ではなく、防衛省・自衛隊という組織の問題だ” 自衛隊員死亡事件めぐり自民・鈴木幹事長 - TBS NEWS DIG",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zdVBLN185R3NjOFBtbEhyaWtUVXlDdE1EaXA2bU5tR0p1ckFDdjZOMENCUF9USHpLLUJnWHY0c0xFbVEtSi1nZkdSYW0xUkFxT0JGNy0wTQ?oc=5",
@@ -252,6 +259,13 @@
     {
      "title": "【速報】3尉本人が休暇申請したか調査中と防衛省 - 47NEWS",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzWjhJLUlmako2TEVBbVV0dTR5QWJnS19ReVlMV0VadzZBdHI2S2hKODlzYm1GUURUQUdRaHpUWGpCM2Q4WXpYYUhNaw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T12:42:12+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "３尉本人が休暇申請したか調査中と防衛省 - 山陰中央新報デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vQTBRelE1WHR3RzRFT282UGd1VG1fNzdGWjRzMm85RXFHaVItMUNoUGQ5WU43Tjg3eE5wdDJLOGxKUHF2OUN6V3VYSXpOT3lhYi1Mc1lNT2RYeE0?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T12:42:12+09:00",
      "cat": "gov"
@@ -415,20 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5qR1FNTlItTzJKdVpXWl9KMjBxOGZNYUpaaWtlTXJVLXNmZUFhcnhBX3FQbEszdWRhZzMxLWlvWDlFcWZ0bzdrNHNLbw?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T10:20:16+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊・陸尉死亡健全な組織統治徹底せよ - 47NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5qTzlPX3B6WGpBdW1vYTQ5eUlhSUZZQXU1RzJPbEUzdEo3elBJT28wVkh4Q09abWctMUxiWGpMSWdKdTk5THNQd2c1SQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T10:10:18+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "小泉進次郎氏側に「特別速報」も直接報告せず…陸自トップ「緊急度、重要度、重大性高い」（産経新聞） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Yc1JhYXlmbFE4NXhHcGRDY194Smliamc0d0VlRl9YM19lVnViOTRpZlJ2NzlmRk5BQVAtYnV5cGFEMGp1V0pDdk50anNiQkZTUnVQbjJqeTdVaFhCQkg5d19NSExNd2FYM1FaU3N0NWhPWENWZWxwbFlqNmVhNGc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T10:01:26+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,22 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-22T13:07:49+09:00",
+   "updated_at": "2026-12-22T14:13:12+09:00",
    "items": [
+    {
+     "title": "イラン クウェートの米軍施設攻撃 南部攻撃の報復と主張 - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HWTVjVXhKQWNSYTR4LUFfX3Q5U1NyY0NCNVRWWXJpT29PRTN3emFheG42YUtqT2V3LU5UcG1nSlZtZlI5ck8zbHgzdHpRNlBoU1MxRnF3aVJ6ckZMZzVwRWdZOTg2NEJvM3RqTWgwRmwySjg2cml3S1JR?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-22T14:13:12+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "無人機MQ-9A生産再開へ 米軍の機体損失で（Aviation Wire） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WZy1aaUl0N0tlOHJTd3FwbmM0RFFKRTZuTmpOUXpYU2RpTWdXWUdMS2k3LVVCOUxBNGQwZF8xSm12MXpibHZjVzN0R1dLV3lnV1FuT3o4OGwyakZaLVBXNVZlb1huNVRyZzRBRDNIOHRsVUIxODFSUFlpWndlMDQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-22T14:04:34+09:00",
+     "cat": "military"
+    },
     {
      "title": "イラク南部でドローン攻撃、4人死亡 米軍が攻撃認める 米報道（毎日新聞） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MZ3RhZUxJWjQ3clM0ZFoxSzJzVThleHVpbkRJS3VfZ1hyZFgwdUFYam0yMGQtbV80ZWlGb29ObC1hR1JCRjFWb1JlZkx1Q3BGdzF4OGducjRLNHM5R2U0Z096RFVKVnFkTU54bnZTdFVhbXJWdXRjRTliWUlDNVU?oc=5",
@@ -848,20 +862,6 @@
      "source": "GN:DoD Contracts",
      "dt": "2026-12-22T00:32:42+09:00",
      "cat": "contracts"
-    },
-    {
-     "title": "Marcurius Wins $28M Award to Build Production USVs for USSOCOM - Naval News",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeTd6a3phXzQ3b0oxUVhTbUVHay1mR2xyMU9RcDhBbm9ibGd6YV85UnBLYzJKSUVqczA4aHBfa0VfMDBxWk1zQnNodXFyZUhxRHYtbjVhVGJIZ2l4T3pwN1loc3JlTG56dWQ1TjZxY0FXOV9iWi1Sb05NQjAtaHlsS0U0d2xCa05SVUNfcA?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-22T00:22:24+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "グリーンランド総督はかつて、マドゥロ大統領のように米軍に逮捕されることを恐れていた。 - Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdzctVlNmZFZ0ZC1nWTA3cHNRSmVqUEw2TFR4VVFSS25vZjFwWHNnWWtyaE9fQWtySENldTJnSnNJZ0dUTC0wT0M5VTY0VVdDdWxLNTBoUkYyTV85Q0lpTlZtcTJTN1k3d2gxSDU0eE1keVh4bTdKTDVJZTBrM0kxZFo3Wko4Tjg3bm8zeXU0STF1NEhHZk93ZWhoR0cyQQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-22T00:07:25+09:00",
-     "cat": "military"
     }
    ]
   },
