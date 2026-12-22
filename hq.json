@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T17:10:03.814673+09:00",
+ "generated_at": "2026-12-22T17:20:03.316243+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -1054,8 +1054,15 @@
   },
   "kokunai": {
    "label": "国内重大事件",
-   "updated_at": "2026-12-22T14:35:44+09:00",
+   "updated_at": "2026-12-22T16:59:00+09:00",
    "items": [
+    {
+     "title": "愛知・東海市の人質立てこもり事件の初公判 被告の男は起訴内容を認める - 名古屋テレビ【メ～テレ】",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VQTM5OUpNVGV6a3lwelZRZ2xQcU8yanRZTmsweWR1TUZiai15eTBGSzhYaGViOUF2cndhSW44dG9Ea3ZQRkpPQnRaNldXakdUMXfSAWRBVV95cUxQaGc0RVZNYUNUZmRoZXlXYzJBQkRsUXkxM0FYOFVXRlNXRjJjUkEzSGtIUGxhdlJSYlJ3dXVacEJqenpSb1NOTTBnbFdPam9DYlQ2ZGlISkQ3V2Z2MUh3Y2ZIUW9j?oc=5",
+     "source": "名古屋テレビ【メ～テレ】",
+     "dt": "2026-12-22T16:59:00+09:00",
+     "cat": "barricade"
+    },
     {
      "title": "中標津空港で爆破予告対応訓練 警察が不審物判定手順確認 - 北海道新聞デジタル",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GS21SMGZyZmpDSE5GRHE1bkhVVjd5ODk2Nk9admR4clF6N0JQTzF3MzF6WTdDMWt6U3dQZkM3c3FVUzIyTEdfSHVPSzVGXzZpMy11S2MzejhBa2JmWkJmd0FoX0M?oc=5",
@@ -1258,13 +1265,6 @@
      "source": "テレ朝NEWS",
      "dt": "2026-12-21T14:10:08+09:00",
      "cat": "station"
-    },
-    {
-     "title": "勤務先だった福祉施設に放火未遂容疑、５１歳を逮捕…運営方針巡り施設とトラブル - 読売新聞",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QdTdSUnJ6N2xOZGVycXlvcHBvR0NtWWxPRG1RTFJnVVpScjdkUDRmb3VMcFRHaVJ5Nl80U1BHeVpqTHRxSFlBZlU2UzBHQXMyTjJBLWRBOFpqZXp1Mzl0SUotSUxBc29kVU8wazBpaHIwQWRkVkM4?oc=5",
-     "source": "読売新聞",
-     "dt": "2026-12-21T09:21:00+09:00",
-     "cat": "arson"
     }
    ]
   }
