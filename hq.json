@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T18:20:03.044210+09:00",
+ "generated_at": "2026-12-22T18:40:04.219514+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-22T17:45:00+09:00",
+   "updated_at": "2026-12-22T17:48:00+09:00",
    "items": [
+    {
+     "title": "自衛隊“私的訓練”に目撃者 衛生科隊員が現場に 逮捕の現役自衛官、かつての姿は - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzandYQ0Z5ZDhjOFpqRWJvaEpnOTM5dVJZa1Q5cXRLYzg0emVVMUNwZVVCU3pRRjVYcHVSc05KQUFyd2hZZk5hVmh0UVpCcXE5bDZfMVA5OU16bXZibE43SXgtVzFkZ1dUZFJZZEV0dkVvQQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T17:48:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "［国会答弁］令和8年4月1日に陸上自衛隊玖珠駐屯地内において実施された「宗教との関わり合いを持つものであることを否定し得ない」安全祈願祭に関する質問答弁 - J ディフェンス ニュース",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9leU1OckFzVi1VcUwzMENzZGpxUjVnZmhzbmY2eVpxbHB6dngwbDE2S25QNF9nbWVocEtseVpURWZTaXdBSG1ZbzRHVDBmMFVpVzZZb01EZ2tfY3J1?oc=5",
@@ -296,6 +303,13 @@
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5OLVljR3JYRnZ1b0NJTkpyVVpqaGFkckVtTUZvSXFkQThUU3ZKa0ZUVTlJRGRjRGplT2wycU4wanpjc29VcFFqSWhBVFAwR3NVQnpwZUhuNA?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T15:59:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「致命的」小泉防衛相 自衛官死亡の“内部報告メール”が流出…政治家・著名作家から「報告を受けてるじゃないか」追及の声 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xNXFkcVhQamFYTE1hZkNJYWxqUnR2RDcxd0x0R0tUQ3FrdzE3Ti1KM21mdExWaU01OGsyWVNCczlzX1hxcHZhaDhzTnJ1OFJkbUNRUkw0NFRmV0VOemlmdTVYa3B3NXlFRF9oNmdMTFJEUkZXejdWalQzWW80Xzg?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T15:45:44+09:00",
      "cat": "gov"
     },
     {
@@ -415,20 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wQnJrSTAtMUpBLWhhbHg2NGZmaWNLQUxQNWV2QTVibGJTU3YteVg5aktlWWJIeGZGbFBFR0xQZUhib2JmeUhYNllBQU9ER09YekRsSXlBb1ExclZqU1VRcw?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T12:38:45+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "合否を取り違えてＨＰ掲載、「合格者」からの連絡で判明…自衛官採用試験、本来の結果に訂正（読売新聞オンライン） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SMEVDVU1QQ2RiQUtYU1BZRFloeWYyaThLYWhiOXltSkhuT3Q5WXlXZVhhT2JJN2RfeklRUWVESl90MGdlTDI1OUZwazR6SUtsVHVDQnZXc3g5dU45SFBib0luT3dYSkpsSWE2eTcza29aeFRPWGF1UWc2M0diMFU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T12:33:57+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「白鷺」すす払い、輝き新たに 年末恒例、姫路城で自衛隊実施 - 47NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE94UFc0dkcwZ1BpYWtiUmxiTE1sQkh4eXRmMU9nYlpzamdzdFRHd2dxTS1yWjNidVNhVHFPbkd6T2duZExodElrRnRnTQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T12:29:00+09:00",
      "cat": "gov"
     }
    ]
@@ -1054,8 +1054,15 @@
   },
   "kokunai": {
    "label": "国内重大事件",
-   "updated_at": "2026-12-22T16:59:00+09:00",
+   "updated_at": "2026-12-22T18:20:00+09:00",
    "items": [
+    {
+     "title": "愛知県東海市の立てこもり事件・初公判、男が起訴内容認める 名古屋地裁で - 中日新聞Web",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56VC11NnhWUGF6YVk3YUQ1SWNXUHVUMHN6Zk9QS1QzWG1pUHdaUlJCbjBoMlpoZHc5VEx2cjZOeHhJb2g3RUhDeGlNcEhWT2JhT1g2VA?oc=5",
+     "source": "中日新聞Web",
+     "dt": "2026-12-22T18:20:00+09:00",
+     "cat": "barricade"
+    },
     {
      "title": "愛知・東海市の人質立てこもり事件の初公判 被告の男は起訴内容を認める - 名古屋テレビ【メ～テレ】",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VQTM5OUpNVGV6a3lwelZRZ2xQcU8yanRZTmsweWR1TUZiai15eTBGSzhYaGViOUF2cndhSW44dG9Ea3ZQRkpPQnRaNldXakdUMXfSAWRBVV95cUxQaGc0RVZNYUNUZmRoZXlXYzJBQkRsUXkxM0FYOFVXRlNXRjJjUkEzSGtIUGxhdlJSYlJ3dXVacEJqenpSb1NOTTBnbFdPam9DYlQ2ZGlISkQ3V2Z2MUh3Y2ZIUW9j?oc=5",
@@ -1258,23 +1265,11 @@
      "source": "TBS NEWS DIG",
      "dt": "2026-12-21T16:30:00+09:00",
      "cat": "station"
-    },
-    {
-     "title": "【速報】｢男性が女性から包丁で頭を切りつけられた｣ 名古屋･緑区の名鉄鳴海駅 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55ZlRMczNGdklDbTlSS0E4b1M2Ujd2cjlxd3RBNFc0TjRidWFLZkFyVVVvbWVXR2ZyWGVHRzB0MFNwRWIwMXdSSWxCVmtOYjlib1lwT2wxcw?oc=5",
-     "source": "TBS NEWS DIG",
-     "dt": "2026-12-21T16:30:00+09:00",
-     "cat": "station"
     }
    ]
   }
  },
  "taiwan": [
-  {
-   "date": "2026-12-07",
-   "vessels": 8,
-   "aircraft": 3
-  },
   {
    "date": "2026-12-08",
    "vessels": 10,
@@ -1337,6 +1332,11 @@
   },
   {
    "date": "2026-12-21",
+   "vessels": 6,
+   "aircraft": 0
+  },
+  {
+   "date": "2026-12-22",
    "vessels": 6,
    "aircraft": 0
   }
