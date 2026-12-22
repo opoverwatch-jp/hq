@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T00:00:04.424772+09:00",
+ "generated_at": "2026-12-23T00:10:02.795328+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -623,8 +623,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-22T21:08:24+09:00",
+   "updated_at": "2026-12-22T23:08:00+09:00",
    "items": [
+    {
+     "title": "Motorola Solutions vs Ondas: 2 Counter-Drone Contract Wins, 2 Very Different Plays - 24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNelVRank2WGJfQWtFVTBCWF9Ncl9WTl91V1ZoY2prLWxoZ05fQlg4QU94SGV1dUZiM0YxMy1hSnBsZllVS0prTVdzTERzVXhiTGhfMXZNWVNJZ0tWTElIWnBfaF9TRFpIejFIcXdfQ0tzY1ZFaVIwWEN2WGUzcHppSXBMSVZrWGliUnRZUVdvUEZUTGJlX3h0QmUxN09zbUhMUXFqOGxvMkhXSW56a3pBcFdZWERQVHh2b1Vua20xR2hGdw?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-22T23:08:00+09:00",
+     "cat": "contracts"
+    },
     {
      "title": "米海軍に最新鋭原潜「アーカンソー」引き渡し 建造に9年近く、新型は1隻8000億円規模（高橋浩祐） - エキスパート - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeTg5OGVrVVZkOEZtQWxWMVg2dHJBNmt6RWpCeG53SnJfUjFwaUtVWVFCaDRyS1BrQlN2ellQN1pseXhzSFJvVXBBX1FDbHdza0F0a0FCa2pvTTYteENSbW5PZ2tBQ3hzNTFqdE51NFhQNldDNTJsdFhkM1hfbFZYS2JrTDVrQ1ZH?oc=5",
@@ -759,6 +766,13 @@
      "cat": "military"
     },
     {
+     "title": "無人機MQ-9A生産再開へ 米軍の機体損失で - Aviation Wire",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uQnZuMC1OTUJQc3FrQldSWU1NNnFDcFpBSTVocGsyd2x5R25fd014Z1IzTUdzdS1RVkZtN0NEY3lNZXpja2hxd3ZxUGVTTWlPWXYzakRn?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-22T13:56:00+09:00",
+     "cat": "military"
+    },
+    {
      "title": "イラク南部でドローン攻撃、4人死亡 米軍が攻撃認める 米報道（毎日新聞） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MZ3RhZUxJWjQ3clM0ZFoxSzJzVThleHVpbkRJS3VfZ1hyZFgwdUFYam0yMGQtbV80ZWlGb29ObC1hR1JCRjFWb1JlZkx1Q3BGdzF4OGducjRLNHM5R2U0Z096RFVKVnFkTU54bnZTdFVhbXJWdXRjRTliWUlDNVU?oc=5",
      "source": "GN:米軍",
@@ -819,20 +833,6 @@
      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbzZmWnpxaTlwNUpSMEJNZ3haYndjZVYteGxvMEJiT2xBU0xDaElNX2xNNGFzZERrWEZkQ1J3ZlZ1TDB5RHZ1Yi1YT2xjc19UaTRZZGd4M096Q19rYzNsVkM0VUlKalZLa0xyVkg3MmlDaXRvRXJ1a2lGNl9LVUtST3NNd3BnN25uS25tbGxGYTQ0VHhIdEIxbWRnYW9PSE9LeWJOYXJkdmNOWk5YNXdydEhvSzNodVloS0FqdGR4clVDWk10bFB1LVhzM0FhdGJlWGpn0gGDAUFVX3lxTE1aRHh4TXlEQkkxbXBqS3UwcFhmSUpJZ0Z2ZWR3WkN5NGJJb2djTkJuS1BQTzlCRE0zNDhPcXBuTVl5Y0hZM0lwZmlBV1dKa3hQWUxnTlZHemNGYnNKU2NNQ0hldFJsbzhHMmhYRWo2Q0lGQzdZVkdHV3dXOXRid2NyNjZV?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-22T08:28:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "グリーンランド首相「米軍による拘束恐れた」、ベネズエラ急襲受け（ロイター） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyOG1JUTFIQ1E0M3FVV21heWlzRnJkUlowSHBlc2N1UWF3SkZoUEVSTHBFcFBRS3FiLVB4dE1odXVjSmt6WENuVUZtVlI0N3lrcHdsaXZLU25zdjNNTVhlX2R0cUdYVmhDV2t0MzJXNnVORTV1Sm80M1dOaWhzU3M?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-22T08:24:46+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "グリーンランド首相「米軍による拘束恐れた」、ベネズエラ急襲受け - Reuters",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdVBYbTZZSTVkdVRDLUR4NTdEQWFyQUM4M3pUOXlTUzlReEJTUTlSVGRYSktkUWVlWFhVdkpIUXFfdUhjM1ZXMnlRMkVRUnpmRmYxNDlEbjI5MktmaUJFVHFZdGgyVXpvQ3h1cHRLSGxpT293dno2aVkxalFtS3ZXdzNsOGFQMm8?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-22T08:16:47+09:00",
      "cat": "military"
     }
    ]
