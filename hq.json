@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-22T19:00:06.304902+09:00",
+ "generated_at": "2026-12-22T19:10:04.129833+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-22T14:42:50.246000+09:00",
+   "updated_at": "2026-12-22T18:30:13.456000+09:00",
    "items": [
+    {
+     "title": "M 5.0 - 111 km SW of Bandar Lampung, Indonesia",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7v7",
+     "source": "USGS",
+     "dt": "2026-12-22T18:30:13.456000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 4.9 - 41 km WSW of Carahue, Chile",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7uc",
@@ -207,20 +214,20 @@
      "source": "USGS",
      "dt": "2026-12-21T16:23:11.957000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "M 4.6 - 15 km S of Ōarai, Japan",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7k7",
-     "source": "USGS",
-     "dt": "2026-12-21T15:54:06.166000+09:00",
-     "cat": "quake"
     }
    ]
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-22T17:48:00+09:00",
+   "updated_at": "2026-12-22T17:56:00+09:00",
    "items": [
+    {
+     "title": "【参院外防委】田島、辻元両議員が自衛官死亡事案で小泉防衛大臣に報告内容と政府の対応ただす - 立憲民主党",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDYTRhclc0NTBHU1V0bzJpVnJsVHN2V3BkSGJNT3ljY3RzcWJUWE50cW1VcTJmQUtFb2s1Y2s0M0p4VzF3SnJwRzlRX1QybzBJ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T17:56:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "自衛隊“私的訓練”に目撃者 衛生科隊員が現場に 逮捕の現役自衛官、かつての姿は - テレ朝NEWS",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzandYQ0Z5ZDhjOFpqRWJvaEpnOTM5dVJZa1Q5cXRLYzg0emVVMUNwZVVCU3pRRjVYcHVSc05KQUFyd2hZZk5hVmh0UVpCcXE5bDZfMVA5OU16bXZibE43SXgtVzFkZ1dUZFJZZEV0dkVvQQ?oc=5",
@@ -422,13 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TbjAwSlF3dlc2dlkzQU1nNWJFd25sclBWTC0xUDRNTVdKMk5SVng4WGNOd0RaZ0lDRGVnLWxUN2tDWm83UUNJdVpTSEJIMTFiNUhESGZEdHJjU3BlSUd3cVlkVXdWM3RnYU5hcUJfelk1Yk54TjZzZFNvcUZhWms?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T12:40:27+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【お知らせ】ＳＤＡ衛星打上げについて - 防衛省",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wQnJrSTAtMUpBLWhhbHg2NGZmaWNLQUxQNWV2QTVibGJTU3YteVg5aktlWWJIeGZGbFBFR0xQZUhib2JmeUhYNllBQU9ER09YekRsSXlBb1ExclZqU1VRcw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T12:38:45+09:00",
      "cat": "gov"
     }
    ]
