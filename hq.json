@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-23T00:50:02.314473+09:00",
+ "generated_at": "2026-12-23T01:00:03.157711+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-23T00:31:28+09:00",
+   "updated_at": "2026-12-23T00:48:32+09:00",
    "items": [
+    {
+     "title": "Switzerland buys Skyranger air-defense cannons, more IRIS-T SLM units",
+     "link": "https://www.defensenews.com/global/europe/2026/12/22/switzerland-buys-skyranger-air-defense-cannons-more-iris-t-slm-units/",
+     "source": "Defense News",
+     "dt": "2026-12-23T00:48:32+09:00",
+     "cat": "defense"
+    },
     {
      "title": "US Navy’s Virginia-class submarines are 3 years behind schedule",
      "link": "https://www.defensenews.com/industry/techwatch/2026/12/22/us-navys-virginia-class-submarines-are-3-years-behind-schedule/",
