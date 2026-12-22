@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T01:10:02.701624+09:00",
+ "generated_at": "2026-12-23T01:40:02.052392+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -229,6 +229,13 @@
      "cat": "alert"
     },
     {
+     "title": "維新・吉村洋文代表「ねじ曲がった報告」自衛隊の対応批判「小泉氏が組織改革を」 - 日刊スポーツ",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Wajlfa3ZLMjVXTVFHZGhTeVBIN2c4ZlBUMnYyZ3VrOEJFRU8zVXYxZzZjSERYOU9EYUFhbmR1Ui1nN0c5M2JOX2FrRjdwaHlvdW5zT1RFSEx6amxWdmNxZ2Zoc1hVT1NUMGhCVTJtUdIBd0FVX3lxTFA5QXlfUndoQWVROFNxUW9QeUhSdEwxX2dhZmpDN0E2SnVQY3FYOFNkOUlkUktnb0U2M1dfa2dHVFBwMXJLTmlnOGRVb3djdGVfQWZCQXNjY0ZDMG5kVzZWVEdWT0owa2tFOHpETjF3OVFTQjZtcmo0?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T22:27:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "正恩氏、核戦力の強化堅持 新型兵器の<b>装備</b>言及 党中央委総会 - 朝日新聞",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.asahi.com/articles/DA3S16612843.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1rn1mlaGwilDYE3TrVq-E4",
      "source": "GA:式/装備/防衛",
@@ -241,6 +248,13 @@
      "source": "GA:式/装備/防衛",
      "dt": "2026-12-22T21:22:31+09:00",
      "cat": "alert"
+    },
+    {
+     "title": "私的訓練死亡、小泉防衛相への「特別速報」今年度３件のみ…「凄惨な事案だと想像つくような情報量なかった」 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16Z1BfUVE4X3BoMnctbVZVRXJTS2hESnowNlFCRHNXdFJ2eXl6d0NfY2I2VURQX0ZaV3Zlc05IODVyVkFpQTF1eFRfLWtOaVV0QV85THcxOEcxX21KWkIwbDM1WktrY1RXTTZDTGtuVmFPTVpPMTU4dTVzZFQ4NUU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T21:21:27+09:00",
+     "cat": "gov"
     },
     {
      "title": "【毎年恒例】国宝・姫路城を自衛隊員が大掃除 冷え込む朝に冬恒例の「クリーン作戦」 - Yahoo!ニュース",
@@ -269,6 +283,13 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T19:02:48+09:00",
      "cat": "gov"
+    },
+    {
+     "title": "金正恩氏「国家核態勢を強化」 敵対勢力を抑止 - 北國新聞",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.hokkoku.co.jp/articles/-/2328918&ct=ga&cd=CAIyHjFlY2RkOGY3YmFhYTc4NzE6Y28uanA6amE6SlA6Ug&usg=AOvVaw2weVlXUxfagDsTjGfkGBOo",
+     "source": "GA:高速滑空弾/研究",
+     "dt": "2026-12-22T18:57:15+09:00",
+     "cat": "alert"
     },
     {
      "title": "H3ロケット12号機 2027年2月27日打ち上げ 自衛隊初の保有・運営するSDA衛星を搭載 - 日テレNEWS NNN",
@@ -408,27 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIemstMVNIbEN2U2lqYWJKdk5fTkI4U1ZkZmJOUnJJOHAtTWlGSnVocUFjUk5hTktZVl93bWp0UTB6WmQwdEx6OWdRV1N5a1V6bmFvSnVCSmIzZ0s0clFqV2pfY2tJZ3c?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T16:52:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【画像ギャラリー】作業性と安全性を向上！ 新明和工業の新型2～3トン車級「アームロール」 - bestcarweb.jp",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SLWRkbk1pdXdkSzR5R3JkOUFOQkhxUVFxeGlJczBjdkJ4dHBNSzFxa2FfT1lzdUlDb3BMVEQtZlhGT2wzMlhtQzR0VzRfUQ?oc=5",
-     "source": "GN:新明和工業",
-     "dt": "2026-12-22T16:24:01+09:00",
-     "cat": "corp"
-    },
-    {
-     "title": "H3ロケット12号機打ち上げ 防衛省単独初「SDA衛星」宇宙空間の監視力強化 鹿児島（MBC南日本放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ySFAtMW80bGVlbl9FclZwcnhiOGdySXVJSTVQem1Sa3NWZFY3VFlpN0tERjJ3cF9rOGJteTFad1Bpbkc1Skt2YTE5d3FDbXZ3bXppU1RPdE9fVi1GcmpFaFRwVmVIUl9jTmQ2alROV1dVb3lyUzF3T3otSUNxMXM?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T16:04:11+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "H3ロケット12号機打ち上げ 防衛省単独初「SDA衛星」宇宙空間の監視力強化 鹿児島 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5OLVljR3JYRnZ1b0NJTkpyVVpqaGFkckVtTUZvSXFkQThUU3ZKa0ZUVTlJRGRjRGplT2wycU4wanpjc29VcFFqSWhBVFAwR3NVQnpwZUhuNA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T15:59:00+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-23T00:26:24+09:00",
+   "updated_at": "2026-12-23T00:43:00+09:00",
    "items": [
+    {
+     "title": "日本、在日米軍分担金を2倍近く増額へ…米圧力で - 조선일보",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY09oSlZtRmlhaGU4RDVjYkw3Wmw4MXlnUzZqbUJ1YmxCeURCYUFzTVBERWMyczdxMnpmZzMxelZibklFaFFLTHpHcFdZSmNWZzI2SFJHc0xCZlhXMno0djlmTUZwcU9TR0hoRXowaFhRb004Z2xYODRMZlNMdmszazZralJXTF80?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T00:43:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "Navy awards 40 contracts in $3.5 billion small boat and service craft program - WorkBoat",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeUlkaGxWVVdoMEszQVZUeUQyUS1HcUFJV0RxNjk5UHVXWGVkU1k5SzRDOXhsbVhnZnkycFJqa19xZkFQeFJmX0t4dG9mSm9MNGxzdFdtbFpqS0syRFlzVDVHVzNjLUhkd1dacG96NmtfQjZDUTVzZG5MRzZBX1doSFlLSjRUeGVaSHVrYl9VdDFySkhESmgtVVlhaUdzNERhbU1J?oc=5",
@@ -854,13 +861,6 @@
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeGotdXg2U1BKWnhNV1pveDFianhtb2pNeXlkVnJIZ3RNenFjb0dDc2tFLWZLRzBHU21RWHZ0UFVVenJSTnNoTWE1QVRldkQyVnRoMVRSX1JFckRzRm51VEhacElPMEtIZEgtT09icE01U25rdXlZWkpNellyQUR2eWtpRjVfZzdYSlM4eWs5ZTc?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-22T10:03:01+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍がイラク南部で空爆か イラン人ら死亡 (2026年12月22日掲載) - ライブドアニュース",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3T09XSmxWS29KRzduemQxc2hYQTJwY0luQ0JzWGxmM1ZkWnFQYnZ4Z3FtWmRSQnUtaWhDRWV6T2RPc05Jd3RpS3g1YThaZkVRQUV2ZmJfdTd5aVdZa1E?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-22T08:50:09+09:00",
      "cat": "military"
     }
    ]
