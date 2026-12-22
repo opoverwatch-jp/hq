@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T23:00:03.888970+09:00",
+ "generated_at": "2026-12-22T23:10:03.903520+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,22 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-22T19:48:27+09:00",
+   "updated_at": "2026-12-22T21:33:55+09:00",
    "items": [
+    {
+     "title": "正恩氏、核戦力の強化堅持 新型兵器の<b>装備</b>言及 党中央委総会 - 朝日新聞",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.asahi.com/articles/DA3S16612843.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1rn1mlaGwilDYE3TrVq-E4",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-22T21:33:55+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "行政ニュース パラオに港湾保安機材供与＝ＯＳＡで６．６億円 2026/12/22 15:18 - iJAMPポータル",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://portal.ijamp.jiji.com/portal/news/detail/2026122200774&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2ipaLcKcbEdbT-7u5RqMQO",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-22T21:22:31+09:00",
+     "cat": "alert"
+    },
     {
      "title": "【毎年恒例】国宝・姫路城を自衛隊員が大掃除 冷え込む朝に冬恒例の「クリーン作戦」 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WZjVKVFZ5MnR5Qk9jSk91VGNLLWg5MjNZTl9WRWwtdHctVTBvdVZoc0Q5ZHc0VkZucWpFdXUtT0h1NXRySWdUdVhtN0ZSRTgxNWdlMHNSRl9Bd1E2cmU4bUM0TUpmLXJ0WFFMdWxlT0FQSDFWX0EwRjFzdnBzYUU?oc=5",
@@ -416,20 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T15:31:20+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "私的訓練で３等陸尉死亡、陸上幕僚長が姿勢を大きく転換…会見２時間超・「後手」批判に危機感 - 読売新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zUW9BeTY3d0ZVNzl3alJCenIxcl96WXhoNC0tQm00d05Wek5uZGNRVnQ5czlXd0ZoNFNRanl6MjZ0Z0pNZVlSZXlCdy1JcFZoa2tGQ1V0d1pNMXdIa0VQSnQ1Q0FWdw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T15:30:33+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "<b>防衛</b>力整備計画は政治的に大成功、軍事的には戦略と予算の乖離が発生",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://grandfleet.info/japan-related/the-defense-buildup-plan-has-been-a-major-political-success-but-from-a-military-perspective-a-gap-has-emerged-between-strategy-and-budget/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0kVZw4h9ez80dDcyOIjufS",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-22T15:21:09+09:00",
-     "cat": "alert"
     }
    ]
   },
@@ -724,6 +724,13 @@
      "cat": "military"
     },
     {
+     "title": "米軍、キューバ近海で訓練中 南方軍が発表 - au Webポータル",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xTmJZSFBnSjlnblNnVWRaY1YzR1ZqRzE1eUhZS2gtVGZkd0xJQTk3eEhhVEZZTFM3bG5HT1NBcXkzbkgzbDJ3ZExZanljVGg4NnRCbU5qZUZSZE1GYmdqRm5JaEFMdmpTdDRKaGpB?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-22T16:40:00+09:00",
+     "cat": "military"
+    },
+    {
      "title": "米軍、キューバのグアンタナモ湾周辺で演習 緊張高まる - Reuters",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlTWlfLWpOYWRudlg2NUxtM0xzWGtqeW0weHJacFlwNk9FWVBST1pkQWZkMWF1MTJRMWprcURHRjRiLURFcmhXOUxBc194RjQ0dnRwQ3ZBTjFmRkdfUVUya0lBV3luLWJJZ281ZUJzbENDVTA0YVlPSzU1QjdhWFk?oc=5",
      "source": "GN:米軍",
@@ -855,32 +862,25 @@
      "source": "GN:米軍",
      "dt": "2026-12-22T08:16:47+09:00",
      "cat": "military"
-    },
-    {
-     "title": "グリーンランド首相「米軍による拘束恐れた」、ベネズエラ急襲受け - Infoseek",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMYTFJNks2VGszT1B3NjQxLThxSXhzVnFRZnFRWlBaMTRiVjZkQV9IU3FDTW4xYzdZWWFCM05iV2xwOXFKZ1B3cmlIT1Y1ZENGR0Nnb3NIVUcxM094dzZHemdLU1I2X2tXckJEcTR3?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-22T08:16:28+09:00",
-     "cat": "military"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-22T21:04:34+09:00",
+   "updated_at": "2026-12-22T23:00:00+09:00",
    "items": [
+    {
+     "title": "降灰予報（定時）",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261222140031_0_VFVO53_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-22T23:00:00+09:00",
+     "cat": "jma"
+    },
     {
      "title": "震源・震度に関する情報",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261222120434_0_VXSE53_010000.xml",
      "source": "気象庁",
      "dt": "2026-12-22T21:04:34+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261222110030_0_VFVO53_010000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-22T20:00:00+09:00",
      "cat": "jma"
     },
     {
@@ -942,6 +942,13 @@
      "title": "北朝鮮・金正恩総書記「核態勢を強化」 日本の長射程ミサイル念頭か - KSBニュース",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BbFNrTlV3d3VLSnE3QjdkTTE1bGg3QXF4WU1DMlBLZFVRVEloMnZKSFQtSlJqREh3NFJsSzNWNzRxakpZS25FQTkyN2RwbU1CNFFLWkpB?oc=5",
      "source": "KSBニュース",
+     "dt": "2026-12-22T12:13:55+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮・金正恩総書記「核態勢を強化」 日本の長射程ミサイル念頭か - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vaHFLUGN2ZVdYMnNqVzM2NVpCNGZCdS1WMWh3V1hybXplRDFrbkgyRW5JWWsxeVlfeEFMN1FtSm5UejdLa3R6UWNPc1VSY2pyWFlma0t2c0ZKd1VNVDBWNHRYM2xGV2VLTzdVbl94SGpuWlRIaWs2b0Vn?oc=5",
+     "source": "テレ朝NEWS",
      "dt": "2026-12-22T12:13:55+09:00",
      "cat": "nk"
     },
