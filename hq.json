@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T07:10:02.336873+09:00",
+ "generated_at": "2026-12-23T07:40:02.894041+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,29 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-23T06:46:43+09:00",
+   "updated_at": "2026-12-23T07:00:16+09:00",
    "items": [
+    {
+     "title": "自衛隊に信頼される組織であってほしいと願うから問い続ける 陸自「思想調査」問題 熊日取材班・植木泰士 - 熊本日日新聞社",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9nRnBHQmhleHZ4ZTFteFVBNERzLTYyNlk4NS1NRnNKREdPRC1kcWZGLVdMdHBJRGczQ2RQRHhvSGc5NDh0a1JCbmZNWWlxd2M?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T07:00:16+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "自衛隊に信頼される組織であってほしいと願うから問い続ける 陸自「思想調査」問題 熊日取材班・植木泰士 - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE92LWZLRF84dnZPdGdLWEhFeTVtdS10VTF5Z2dOYnZVejZxb3Vfd1BSbEVRRWFhZl9NRXJiUzdXQUJ3Qm9oNUhfbFFxbw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T07:00:16+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「こんなことをして何の意味があるんですか」上官に反発し終わった私的訓練 元自衛官が訴える環境改善 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WR0hTa2Eza1dIYkdoZWtuckd1WFl2UFZqWlh1UFoxX24tenNTVW5nUkh5R1ZtQmF6RS1UTmxVQTBQc2FsS0tMWWZabHRxbm9zTHpaQ3BkcXFkb2tUZmN5UENVWFNrUnM?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T07:00:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "［スキャナー］防衛省・陸自で相当数の幹部ら情報把握、重大性認識できず対応後手に…私的訓練死亡 - 読売新聞",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SQjN5VkhDdGVlRnFXaW9QN0lsRENZRGd3YmV0SHZ2ci1MU0owVEJDb2VndVFXQjVjRWIyTDVhRWRWS3R0Tld3NUVaakZzbzVMb1hkNV9BeG96UjZlTXlVNWJXQmI2Zw?oc=5",
@@ -355,6 +376,13 @@
      "cat": "gov"
     },
     {
+     "title": "北朝鮮、核強化で追加措置を決定＝党総会、日本を標的指定か - au Webポータル",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://article.auone.jp/299e76a8-5563-4eee-8a3d-f20403703409&ct=ga&cd=CAIyHjFlY2RkOGY3YmFhYTc4NzE6Y28uanA6amE6SlA6Ug&usg=AOvVaw0LmpxlMKJeO3ocFyaEcz5u",
+     "source": "GA:高速滑空弾/研究",
+     "dt": "2026-12-22T18:52:09+09:00",
+     "cat": "alert"
+    },
+    {
      "title": "「小泉大臣も“トカゲのしっぽ切り”か」自衛官暴行死の隠蔽疑惑を辻元清美議員が追及…高市首相ら“知らなかった”連発に「内閣総辞職に値する」（女性自身） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56T3BrYlFqNW50ck95OWl6XzdwY0FDbkJFZDZMRDJic0QtZWZzSW14MGUwMGlRTmxiQTl2UzJXVVdwQzg3bFhOV2tGX01qN2M5bWVxQ2FGSFBwYnN3VXE4SHNDemlvR1dKTkJBZHBEalZkMzdUUy1fQ1FSWC1oQnM?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -401,34 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTXBXT2owanpWZEx4RjVaMUxGdkV6Q295alRyZjFydmRQQTlJZU5YeHBTZG90Y3N4NUZ5UF85S25ieDlHMWtJMHhFYXdTRnRJbWVBU25WVVRBNVJWV0tKOGNwWFAtYXVvMG1JQWpkZlB2Wml5ekxmVGVCbkRGTU44eXNMWS1ZQlY1?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T17:51:16+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【画像まとめ】自衛隊“私的訓練”に目撃者 衛生科隊員が現場に 逮捕の現役自衛官、かつての姿は - テレ朝NEWS",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NSzk2QWN4M0xZcE5OVFJ3YURpeHRfZmFZT0RNUU9WdUJpaGF5cHhDQmtKelB2MXVMcjR6MlJYR3Nua1J0U2xxYTFlSl9Ua2RfWFljQUFQQm00d3JVdGhzbDJJMndBT0Z0QWNWZWY5TElpb2lDZWpxUElNSQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T17:48:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊“私的訓練”に目撃者 衛生科隊員が現場に 逮捕の現役自衛官、かつての姿は - テレ朝NEWS",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzandYQ0Z5ZDhjOFpqRWJvaEpnOTM5dVJZa1Q5cXRLYzg0emVVMUNwZVVCU3pRRjVYcHVSc05KQUFyd2hZZk5hVmh0UVpCcXE5bDZfMVA5OU16bXZibE43SXgtVzFkZ1dUZFJZZEV0dkVvQQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T17:48:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自関係者「背広組は何していた」 小泉氏“擁護論”から変化も - テレ朝NEWS",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LdkxXS0ZqaGNJR3h4YnpBeWQ5VDZuNHFnSGswakR1SDJleTlZaUxTZEJPVG9YT3VkbnNfM0hrbkl4anEwZEd2VTkwX1htNmNzUDd3UVJ3REM3dDNuZDJfR1M1YWx5bUNMbGc4Skx1bmJyVW8?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T17:45:11+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "［国会答弁］令和8年4月1日に陸上自衛隊玖珠駐屯地内において実施された「宗教との関わり合いを持つものであることを否定し得ない」安全祈願祭に関する質問答弁 - J ディフェンス ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9leU1OckFzVi1VcUwzMENzZGpxUjVnZmhzbmY2eVpxbHB6dngwbDE2S25QNF9nbWVocEtseVpURWZTaXdBSG1ZbzRHVDBmMFVpVzZZb01EZ2tfY3J1?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T17:45:00+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-23T06:35:50+09:00",
+   "updated_at": "2026-12-23T06:59:20+09:00",
    "items": [
+    {
+     "title": "来年80歳“スパーク娘\" 幼少期から生活費のために米軍キャンプで歌→父への複雑な思いも【徹子の部屋】 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByeHdnbW1GRFlXS0VkaFZnSk1PbzIzdjc5ZW0zcEpfa096OGY3UHlkN2J0SDEtR0VSamdQWGJOWHRPRHJoNVZELURXbmpZSVhycmlzV0xGaTFJVjNGU2Q0cXVwUGVEVTZrN29NX0pTU0hhR1Q3OEFhVHFUeXJ1X3M?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T06:59:20+09:00",
+     "cat": "military"
+    },
     {
      "title": "米軍、キューバの米軍基地周辺で上陸訓練－ベネズエラ急襲から約1年 - Bloomberg.com",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT0hLQnhSVV8wcmE3N3hFTzNrUF9SOUd5M2xNNlhEbGtORnp5a0lENVVodHZlNlVrN1dNX0tWRmpOUm5SWHk3d2FUQWg5ZFRLSGJJZ3V2SHVnbHh3ZjlCZ0ZBMHlNWWhrby0wODAwOHFWMENFNmNieE8tc3RZMnZQV2ZwU2ZSYTdLSHR1QWVR?oc=5",
@@ -855,13 +862,6 @@
      "source": "GN:米軍",
      "dt": "2026-12-22T19:04:00+09:00",
      "cat": "military"
-    },
-    {
-     "title": "Pentagon awards six companies contracts for domestic semiconductor foundry access - Military Aerospace",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWFA5d3dJUmU1ZnZBV0dGME1JZjNMaXlfYWs0ekwzQXJYOWRHd0c3ZExtYlpLSUVTQ3NZLWVwcGtrTTlOVEQyQ09VZVpuTWlQcW9wUUxmTFhKVWl5bENTTmNTUUZ1eVNSRXd0bXh6X0YxRHdKNWZ1ZTNmaER6WnNVUDZ6NUxxb0c1Y1VxWTdGQkJuRElibjdQeGlzN0hQc3hVTXdWUWhKUFprak9oMkY2RUZyN1N4Y05uV3J4Z0REWWVEZVhIMHF3ZFRjTU9JUVpwVjFSTUdDdmN0Zw?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-22T19:03:50+09:00",
-     "cat": "contracts"
     }
    ]
   },
