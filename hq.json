@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T02:40:02.385637+09:00",
+ "generated_at": "2026-12-23T03:10:02.493024+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -445,6 +445,20 @@
      "cat": "jpcert"
     },
     {
+     "title": "CVE-2026-138442: ServiceNow ServiceNow AI Platform — ServiceNow AI Platform Unsafe Reflection Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-22T00:00:00+09:00",
+     "cat": "kev"
+    },
+    {
+     "title": "CVE-2026-145459: Apple iOS and iPadOS — Apple iOS and iPadOS SQL Injection Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-22T00:00:00+09:00",
+     "cat": "kev"
+    },
+    {
      "title": "注意喚起: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起  (公開)",
      "link": "https://www.jpcert.or.jp/at/2026/at260041.html",
      "source": "JPCERT/CC",
@@ -632,20 +646,6 @@
      "source": "CISA KEV",
      "dt": "2026-12-16T00:00:00+09:00",
      "cat": "kev"
-    },
-    {
-     "title": "CVE-2025-4388: Liferay Portal and DXP — Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-16T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "CVE-2025-46337: ADOdb ADOdb — ADOdb SQL Injection Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-16T00:00:00+09:00",
-     "cat": "kev"
     }
    ]
   },
@@ -687,6 +687,13 @@
      "source": "GN:米軍",
      "dt": "2026-12-22T19:57:27+09:00",
      "cat": "military"
+    },
+    {
+     "title": "U.S. Army Sustains Avenger Air Defense System With FLIR Sensors to Boost Short-Range Defense - Army Recognition",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOV0pTS0tlVlI5SnJ1bDBQVHBLZUxidUc5ZU1JYTNvdDhfZUNKWkhMWTNoV2tnNk9LQjZ4UGZxTWdUTGttV25xczRFQVJlMVJoUlZsTWxyVmQ5dF9xYlhzT1A3OXBPdzdjc3BicU5BalA1VE56MllyZ21NT3FHM2FxRl9UbUNsR0NjVWZJQ1I4WWNYdWJoSUdfa1NueWNUUHhVYU9WOTJIdDcxRkc3aDhGY1hrcC04UDR0RFpNV1UxYThDdW1jd3lnSUZLakhPeTBBQTdBaFlnYlRKTEk?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-22T19:24:14+09:00",
+     "cat": "contracts"
     },
     {
      "title": "米軍の水爆実験で被ばく「ビキニ事件」から72年 元船員や遺族らが国に《責任》問う裁判 結審【高知】（高知さんさんテレビ） - Yahoo!ニュース",
@@ -854,13 +861,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KSlU0SG4yLW45Mk1WdEl0NHBtNEFTZk94a0RkZ01YZjJVUThlQklWWlR4aWRMUWhKWXJ3dTFIUk9JQ3RpejZ2M2NUWkg2V3luN3RMQUwxNU9EZTRhUXRUVTRjY093cTdFTmJ0WHluaHFJSDFjcHVwRW5zWHBLUjQ?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-22T11:47:02+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "イランは米軍基地を攻撃したと主張し、レッドラインについて警告した。 - Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeGotdXg2U1BKWnhNV1pveDFianhtb2pNeXlkVnJIZ3RNenFjb0dDc2tFLWZLRzBHU21RWHZ0UFVVenJSTnNoTWE1QVRldkQyVnRoMVRSX1JFckRzRm51VEhacElPMEtIZEgtT09icE01U25rdXlZWkpNellyQUR2eWtpRjVfZzdYSlM4eWs5ZTc?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-22T10:03:01+09:00",
      "cat": "military"
     }
    ]
@@ -1253,6 +1253,13 @@
      "cat": "arson"
     },
     {
+     "title": "26人犠牲の北新地ビル放火5年 遺族ら手を合わせ「安らかに」 - 北海道新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12anI5dG1GZkVhR0hjclFHRlU4TXBGdXllbmtmM1kwR0laWjAzVGo0WWZLSlBSd3V3RHZ3QmhNWjZLR2lCNWQyVGhkT0lwMzMzbDZkS0U2THJZUQ?oc=5",
+     "source": "北海道新聞デジタル",
+     "dt": "2026-12-17T10:16:19+09:00",
+     "cat": "arson"
+    },
+    {
      "title": "JR京都駅近くのイオンモールで不審物騒ぎ 爆発物処理班が出動 - Infoseek",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KcXB5SXJCZnFrUjRWeDc5M1hWdDhmNzdwNi1CX3hQNjBxb3BCWjBHck9ybmVGeU5fQVVxdlBSTVNwWnZjSEViemc2WVBtNDBrNkdjSEwtTEg2Sk1UeVBRVTVjSWxwYU1r0gFuQVVfeXFMTnFaR3FWQzNpZ2FFMjRQZklsYTVFc3ItRllYTW5KTG9DTGR0OVlSajA1dmlfdVVwQkw3bVM1VWV6WnQzSkpjR1ZfSmVWYV95ZER0NHFCbGVJLXViRko4VTF3a3FCQm5TXzdMZGpiWXc?oc=5",
      "source": "Infoseek",
@@ -1272,13 +1279,6 @@
      "source": "TBS NEWS DIG",
      "dt": "2026-10-26T16:00:00+09:00",
      "cat": "suspicious"
-    },
-    {
-     "title": "大阪・道頓堀ビル火災 現場は「北新地放火事件」の発生場所と同じ“特定一階段等防火対象物” 消防のプロが指摘する３要因「外壁広告・立地・避難経路が１つ」 | MBSニュース | 関西の最新ニュースを分かりやすく。 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2RnlRbmJ1RUlvOGdUZnZHZFlpZEh4dWJLeElBb1hydHc1YWpfaGJURlBRWG5sUmhRMkVPTjREN1JYOXVhdlpmc05Vc3BMVlFMTERBcFZCZG5Ddw?oc=5",
-     "source": "TBS NEWS DIG",
-     "dt": "2025-08-26T16:00:00+09:00",
-     "cat": "arson"
     }
    ]
   }
