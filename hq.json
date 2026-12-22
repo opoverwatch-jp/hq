@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T13:20:03.564424+09:00",
+ "generated_at": "2026-12-22T13:40:02.709296+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -25,6 +25,13 @@
      "source": "The Hacker News",
      "dt": "2026-12-22T11:26:28+09:00",
      "cat": "cyber"
+    },
+    {
+     "title": "M 4.5 - 53 km WSW of Carahue, Chile",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7tr",
+     "source": "USGS",
+     "dt": "2026-12-22T11:20:41.181000+09:00",
+     "cat": "quake"
     },
     {
      "title": "M 4.9 - 176 km SE of Vilyuchinsk, Russia",
@@ -207,20 +214,27 @@
      "source": "USGS",
      "dt": "2026-12-21T13:11:00.728000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-     "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "dt": "2026-12-21T12:20:39+09:00",
-     "cat": "incident"
     }
    ]
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-22T12:28:21+09:00",
+   "updated_at": "2026-12-22T12:42:12+09:00",
    "items": [
+    {
+     "title": "３尉本人が休暇申請したか調査中と防衛省 - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1UzRuc3FUcjNGeEhRRWowcktpNmRJYnMtVFVaX2thT0FLTDVMRjBfc0M4My01bW0wdkVwZ3BTU0ZqTG1EcXpZVVNpS3dOMFBFQ0EzdlhHWGFFbjBOcmc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T12:42:12+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "小泉氏「あざと暴行、結び付かず」 3尉死亡の報告メールで 参院委（時事通信） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TbjAwSlF3dlc2dlkzQU1nNWJFd25sclBWTC0xUDRNTVdKMk5SVng4WGNOd0RaZ0lDRGVnLWxUN2tDWm83UUNJdVpTSEJIMTFiNUhESGZEdHJjU3BlSUd3cVlkVXdWM3RnYU5hcUJfelk1Yk54TjZzZFNvcUZhWms?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T12:40:27+09:00",
+     "cat": "gov"
+    },
     {
      "title": "防衛省 「SDA衛星」来年2月27日打ち上げを発表 宇宙空間の物体の能力を推定可能 - TBS NEWS DIG",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1QUGxBLVowMExJT2V4SGZvN1NNR0JQa3ZIUkpLNjg5NTJjSGpWSHhnbW5mdmlpS1J5eE16M0MySmRBdk04UUtRNmEta2gwcHRjZUdWaUZ4WQ?oc=5",
@@ -229,10 +243,24 @@
      "cat": "gov"
     },
     {
+     "title": "同僚に暴言や現金管理怠り紛失・複数の部下に不適切な発言を伴う長時間の指導…海上自衛隊員２人が減給 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53S0JPcjdWQ1RfUXY4SVl6bHo3dVZBQW1kelVTcW5jREpydlpELVkyaWFPaDdRbzBjeUIzQXBNOXphaHFhS280UDVYNkFkVkh5aXF1c1IxS0tfUkFoLUJDaTVvMjRCOWNFY2JMOVhiMC1QX0RwUnp2bEdEU3B3Ylk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T12:20:42+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "世界遺産に命綱つけ…約400人の自衛隊員が訓練兼ねて年末の大掃除「姫路城クリーン作戦」 - 日テレNEWS NNN",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNGZ6cFpHMzNuUU5GNGxkWHljcFdmMGNLemlIdGphQm5HcmhjNTgzbVY1TUJ5blh4TWhrdUZPYUNGMGpOdVVKU01FZWhlUzktenQtQUJzSXFhX0F6bVdlX1BTMk5kdkdZbWtZQUM1WGpaanVNR3k0MTBzWlVGbTVXNE4zUTFkMms?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T12:03:01+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "H3ロケット12号機、来年2月27日打ち上げ 防衛省の宇宙領域把握衛星を搭載（産経新聞） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44bm5hWUpGU2RIcTZYLWp2T1o5VXVlbEdnenItM3VzU2FYUG53ZXZVY3hyWEpxc1pzY2JsWU5jVFBONDB3cnExZDIwMDd4N1c0cjVYcW9WVWlnV3R6V1lfWjZFVTR2Z0c5LVFGZHZjT2NQajlYb3lyWG1OOTFFZDg?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T11:43:33+09:00",
      "cat": "gov"
     },
     {
@@ -401,34 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tVFM0c2c1V25vWEdiWVRkRlRGdWFHVkZVY1pPVjlCWi1mMEZzWExSa1NKMkJlREs1NnZZWWNLRFVlR3R1UlhuMmlQTmNoejRvbzlvMGFPUHJiWEJkdE1QWWZRcnA3eE0?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T09:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛官死亡 「全身に無数のアザ」メールで報告（ABEMA TIMES） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GbV9NekJMT2Y3NXBYcEI5Rm56WjlsRmtodEpfQzVLakRUZTM4VkZMbzBnejRFdXdzNFBPeU1UV016ajRvMi05UElCTm1JdlJleVFSRWx0SDdTSGNKQUhFZWx2cHJrd1dRTVZPN1N4M2Z2TU90ME05VFVKd2pyQjA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T08:51:17+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【時系列まとめ】衛生隊員が一部を目撃 小泉大臣への報告内容が判明 「私的訓練」で暴行受けた陸自隊員死亡 3カ月間の経緯 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXSG9OZGdneWw5QU50NUI3NDhRZGNERFBiMFM5OTgwS21VWm5ZeE1NZDh1OE4zSHVIV0NBZzEteTNWMTJZbkJQUUh5b0dxRHRBTURISGdQV3pYaVNXQ1RNbEZUUndDNFJnWURiNHVVQy15N0pySFozXzZtUFRvd3M?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T08:44:19+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "金正恩氏「核戦力の強化堅持」、新型兵器の<b>装備</b>も表明 党中央委総会（朝日新聞）",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/article/asahi/nation/ASVDP7S4SVDPUHBI008M&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1LWzlvYnATtXq5ShPcWWp4",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-22T08:44:18+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "自衛隊三重地方協力本部、1月31日に四日市港で海自艦艇の特別公開 1月17日まで参加者を募集 - フネコ - Funeco",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1FYjg1S2xrYlpyTXBGOWg2TzRVMWprYUNlb3BZYWtZNUlGVlgzaGdCbzhuR3NUUUM3LWdGSXRsVDN5UWRabXFKeHJ3?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T08:43:27+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-22T12:23:09+09:00",
+   "updated_at": "2026-12-22T13:07:49+09:00",
    "items": [
+    {
+     "title": "イラク南部でドローン攻撃、4人死亡 米軍が攻撃認める 米報道（毎日新聞） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MZ3RhZUxJWjQ3clM0ZFoxSzJzVThleHVpbkRJS3VfZ1hyZFgwdUFYam0yMGQtbV80ZWlGb29ObC1hR1JCRjFWb1JlZkx1Q3BGdzF4OGducjRLNHM5R2U0Z096RFVKVnFkTU54bnZTdFVhbXJWdXRjRTliWUlDNVU?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-22T13:07:49+09:00",
+     "cat": "military"
+    },
     {
      "title": "米軍岩国基地周辺の住宅防音工事の助成対象「第１種区域」縮小を説明…防衛省が岩国市議会と和木町議会に - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FbGc5dkxXUXVieEtvM2hjSFllVG94X2lteXI2OEtwRnJIWFphYk81b3l2UFhPR25kRTV2Mk1GLWpKRGdQWXAyS3lJMlgwMWRUMEhqREs3eGlUU2dzbjFVNy1lTUV2dldKdktCdVZwSjZRc2xGa3dPeVptMXB5Vkk?oc=5",
@@ -855,13 +862,6 @@
      "source": "GN:米軍",
      "dt": "2026-12-21T23:09:10+09:00",
      "cat": "military"
-    },
-    {
-     "title": "SD3IT Awarded NASA SEWP VI Prime Contracts, Expanding Its Role in Federal Technology Acquisition - The Detroit News",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZWx5N3c2S3M2Zzd5dlVraldKdkdMdFpJMkpSQm95Rm52ODhXSVV5TVVLSGZnX1FFV0UwWXBpZmJaX1liU2FYV1lEbzdIRjh5YmxIa2hDWFpLTllBUmx5RTNaRGMtX2VHUkhTenBPbTdlLU1pNlJpUE9SeDNKOTNiWGJSRzBmcVRjaUd0UGpzeHM0a2Zkc2dEM1FmcVFwLVItM1hQYnctd3E5cGl1dEt1aTJrVjNyQ0pyYXV3VTkxR1NiUDZWY1BGSGVTTmh3Vml2bmtVZHU1WHFuLVlBNnNKa2tkVE1wUQ?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-21T21:57:35+09:00",
-     "cat": "contracts"
     }
    ]
   },
@@ -965,6 +965,13 @@
      "source": "ClashReport",
      "dt": "2026-12-13T10:23:00+09:00",
      "cat": "taiwan"
+    },
+    {
+     "title": "北朝鮮、短距離弾数発 平壌から日本海に連日：時事ドットコム - 時事ドットコム",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBqMlVxQS1KZWUxOGdOeW95MmE2NDhFamprTWV6Z2ZDYlExWUFKcWljNXU2RjdJSVpnNEgwUGp0WnlaNzdDMFY5U0hGbjc0dTJsOWpodWJaRHJQQVc5dElIRzQ1VQ?oc=5",
+     "source": "時事ドットコム",
+     "dt": "2026-12-10T17:00:00+09:00",
+     "cat": "nk"
     },
     {
      "title": "北朝鮮弾道ミサイル2発発射いずれも日本のEEZ外に落下か被害確認されず防衛省 - 朝日放送テレビ",
