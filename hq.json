@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T09:00:04.250878+09:00",
+ "generated_at": "2026-12-22T09:10:02.909333+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,13 +219,27 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-22T08:28:07+09:00",
+   "updated_at": "2026-12-22T08:44:18+09:00",
    "items": [
+    {
+     "title": "金正恩氏「核戦力の強化堅持」、新型兵器の<b>装備</b>も表明 党中央委総会（朝日新聞）",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/article/asahi/nation/ASVDP7S4SVDPUHBI008M&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1LWzlvYnATtXq5ShPcWWp4",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-22T08:44:18+09:00",
+     "cat": "alert"
+    },
     {
      "title": "陸自隊員死亡 防衛省内メールで「無数のアザ」 - Howl.link",
      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9BMXk0cTBvMmVoTG1WZG9VeFA2RzVBYnBIbFdMaGM0ajlpa2ViNDBIUjdKY1lHenEwSkRz?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T08:28:07+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【独自】３尉、松本駐屯地で意識ない状態 死亡当日朝に「休暇」届け：時事ドットコム - 時事ドットコム",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJUVFJS2V4ZXg0WHpTanZhRm8zX0g1LW5QSHpqSjY1SGlyUTJueE5vVVJPN1ZvTWhLWWh4RjNwS29zTVhtNTdhTUpWYWdLTm9GdlZsUlJWWEtMYUZnVWgtODY5TQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T07:45:00+09:00",
      "cat": "gov"
     },
     {
@@ -275,6 +289,13 @@
      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5CM3p1WS0tS3V1c21ZclBzS1pudEJ4Q0hLWHlvLTQtNkdVZkJsQy1MVlM4NjJSMG1aQjgzdG45TTRPSHlZY053?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T06:02:20+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【小泉大臣への報告メール(3)全文】「参加した現役自衛官4人に対し、警察の捜索・差し押さえが行われた」と報告 10/19の報告メール（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zVXZmd2t3d0RtZEk1Y0VwajlWV1pYemV3VWZkYWZ6TkdnSWYtT2hiYVdaOFdweGxNYXpzNmZLWjlWVmVKRFlpOEhnNkVkTzZSSTM0TlZVWDRXbFNmeWZYbkFBWXdSLXB0Mk9ETkk0YVpURnVvMXpieEJlQnc2cGM?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T05:35:58+09:00",
      "cat": "gov"
     },
     {
@@ -408,27 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAzYlB1RUFUbDVOZnRFaE5wRU1DY2k0eXpMa1JoNkNtVFowOEY5S0JGZERoN2ZyVmNlaUxHbTJncmFUXzVsSm90M2hyRzFtZw?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T20:29:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自OBの阿部亮容疑者は「教える技術なかった」 “私的訓練”自衛官が死亡 容疑者を知る元自衛隊員が語る「リンチ、虐殺に近い残忍な事件」 （FNNプライムオンライン） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95cExDMXhNQjkzMnBlTzhLQUFPal9uRW9yelVPQ1ZvYlZFRE45bzdlQVd5NXEwZ1otU0hqWDZzNFFoVms4UnkzX21ON2hhNDdNb3ZKZ21HWDYtSGFhclVpQjBHYnZHWVRLSHpLYm1zbkk5V2pZVVVVNG9iRkpNbFU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T20:26:22+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「私的訓練」主催した陸自ＯＢのミリタリーグッズ会社、過去に自衛隊と取引…契約の経緯調査へ（読売新聞オンライン） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ybEQyTVpUWXB5d1MwMGZxaUstZS1RX09vYjBUb2Z4VG1zZktCbnFfZmdSWlZiRkJET1psSFFZdzREMk5hUVh6Tl9DWl9pS2xXWUkxb2RoY3lWUkVSV1pRTU9QLTkyU05uRUVrdHNNODRGQ1FtdDAybVhpdEFDS00?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T20:24:28+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「私的訓練」主催した陸自ＯＢのミリタリーグッズ会社、過去に自衛隊と取引…契約の経緯調査へ - 読売新聞",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MemxEMkZFRm5oXzZRelhtV1l6STRsb3VhYktYMGFQc0hGamszYjVUSklNSXY3cDhrSlJOVFY4T1RKODBBZXFUTzM5OWRiZlE5VDZaODZQZGtVQ2RMRUZ4b0ZrcmpCMHBFSUVMLXFVY3M1dw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T20:24:00+09:00",
      "cat": "gov"
     }
    ]
@@ -651,13 +651,34 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-22T08:28:00+09:00",
+   "updated_at": "2026-12-22T08:50:09+09:00",
    "items": [
+    {
+     "title": "米軍がイラク南部で空爆か イラン人ら死亡 (2026年12月22日掲載) - ライブドアニュース",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3T09XSmxWS29KRzduemQxc2hYQTJwY0luQ0JzWGxmM1ZkWnFQYnZ4Z3FtWmRSQnUtaWhDRWV6T2RPc05Jd3RpS3g1YThaZkVRQUV2ZmJfdTd5aVdZa1E?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-22T08:50:09+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "イラン、クウェートの米軍基地攻撃　領空侵犯に報復 - Chosunbiz",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd2dLeTAyU0NITWY5ODB0R21qM09MSFNqdVBjS0hrQU9sMkhDTUxFbEEzMWpEOFhCaS0yVGpib1NyRE9hX3MxZjJBcFp1VU05RWhYMzBoZGh2QWxGUElLQlVOS3hLREFKZEpmRERieFZSeHRjUHBlT2UzZndLdTNNeThTRXI3S0Fy0gGcAUFVX3lxTE1QM1RZODByanZLTlF2UGd4NG52RWduWXBTWGVYR0VtTmxsZWpVWnUxYjhqdk5jOTJ6bEFuWF9NU3haQlRHWXBDYWtWMGtGVndjY1pMdHJjR2NPNVRCamdvNnZ5QS0tZi1PVmZYeVE2dnVINUJwT3BmRDRyOHEwZlkyR2J1WE5hMmFiZ0N2eHllRi12a2FQSTJVTmdLVg?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-22T08:48:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "グリーンランド首相「米軍による拘束恐れた」、ベネズエラ急襲受け - ｄメニューニュース",
      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbzZmWnpxaTlwNUpSMEJNZ3haYndjZVYteGxvMEJiT2xBU0xDaElNX2xNNGFzZERrWEZkQ1J3ZlZ1TDB5RHZ1Yi1YT2xjc19UaTRZZGd4M096Q19rYzNsVkM0VUlKalZLa0xyVkg3MmlDaXRvRXJ1a2lGNl9LVUtST3NNd3BnN25uS25tbGxGYTQ0VHhIdEIxbWRnYW9PSE9LeWJOYXJkdmNOWk5YNXdydEhvSzNodVloS0FqdGR4clVDWk10bFB1LVhzM0FhdGJlWGpn0gGDAUFVX3lxTE1aRHh4TXlEQkkxbXBqS3UwcFhmSUpJZ0Z2ZWR3WkN5NGJJb2djTkJuS1BQTzlCRE0zNDhPcXBuTVl5Y0hZM0lwZmlBV1dKa3hQWUxnTlZHemNGYnNKU2NNQ0hldFJsbzhHMmhYRWo2Q0lGQzdZVkdHV3dXOXRid2NyNjZV?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-22T08:28:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "グリーンランド首相「米軍による拘束恐れた」、ベネズエラ急襲受け（ロイター） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyOG1JUTFIQ1E0M3FVV21heWlzRnJkUlowSHBlc2N1UWF3SkZoUEVSTHBFcFBRS3FiLVB4dE1odXVjSmt6WENuVUZtVlI0N3lrcHdsaXZLU25zdjNNTVhlX2R0cUdYVmhDV2t0MzJXNnVORTV1Sm80M1dOaWhzU3M?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-22T08:24:46+09:00",
      "cat": "military"
     },
     {
@@ -841,27 +862,6 @@
      "source": "GN:米軍",
      "dt": "2026-12-21T21:02:29+09:00",
      "cat": "military"
-    },
-    {
-     "title": "【独自】米軍駐留費の負担１兆円台後半 ２７年度から５年間、過去最大に | 全国のニュース - 福井新聞社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2UVdMREpIdkdjVGRlMEUzX1hnak1tRUFVMzIzT3dlb0FUNVdSZGhTQ0tZZjR6VjJoT21fc1h2UC1aSXJ5RkFESWJfVFlvQ2lZV0pYRnNIaFJKYnNkSFE?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T21:00:01+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "【独自】米軍駐留費の負担１兆円台後半 ２７年度から５年間、過去最大に - 新潟日報",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11X1R6b2N5MGlLYkdkN3hudzdlZFBld1o5SGNGc0dtT2dsVXVGQ2sxRV9STkxzNEd4N3B1VkQwWEw4TUhTWFBzNkxkQzBjekJhTlVFbFBSVnF4SkcxVFE?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T21:00:01+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "【独自】米軍駐留費の負担１兆円台後半 ２７年度から５年間、過去最大に - 日本海新聞",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBIaXVZZ3VwN19XRm54bVRSMXJSS1d2clM4ekhNVmRuWnRVT0FQSmZmQ3hwbk9zS3hBeVRaZGhCWkdObVZVY3AxQmczYk9HTm5u?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T21:00:01+09:00",
-     "cat": "military"
     }
    ]
   },
@@ -922,8 +922,15 @@
   },
   "periphery": {
    "label": "周辺事態",
-   "updated_at": "2026-12-13T10:23:00+09:00",
+   "updated_at": "2026-12-22T08:37:30+09:00",
    "items": [
+    {
+     "title": "中国海軍空母「遼寧」など4艦、宮古海峡を北西進し東シナ海へ 護衛艦「すずつき」等が警戒監視 - フネコ - Funeco",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4xTzZCalF6MTNiT1VrUXl2eTlwVFhDc3BuTEhyVFNXenk2WGswUFdjSXRiajFkUjNRd0RHWTZDNzQ1TDM1WlZiU3Zn?oc=5",
+     "source": "フネコ - Funeco",
+     "dt": "2026-12-22T08:37:30+09:00",
+     "cat": "china"
+    },
     {
      "title": "Taiwan Tracks Nine Chinese Ships as Military Pressure Persists - ClashReport",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRFdxTjZyTDhtaDVEcnRNSUhVTWJsekN0REhVRTFXbWFlMlJpZW9vT2VWZ3VqMmdjZDUwb2dNMmJIMWJYcXdWcGI1clc1bGx1MDJwS0J0cUdJSFJJa3pjenRkN2pJWUFJTXdHY0RXWVA0VU4yMG92S192Zkx0ZDBrXzk1YjY2MXVaMWZkLWVpMW0xRmdXYUZPY0NRRVZuSFdla1h4Y1hVa1pBVTN5ZzlLRVdURQ?oc=5",
