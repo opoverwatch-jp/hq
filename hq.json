@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T09:10:02.909333+09:00",
+ "generated_at": "2026-12-22T09:40:02.837318+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,22 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-22T08:44:18+09:00",
+   "updated_at": "2026-12-22T09:00:00+09:00",
    "items": [
+    {
+     "title": "【解説人語】私的「訓練」だけじゃない 情報収集が示す自衛隊の問題 - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2ZmlxejBMc2dpUWtKdEhSQTJlS1lvWmoybGVwdDJDTWR0eHl1NER2Nk90TVl0bWdockR0QXpFeXBwZnFFUDFDMWpYWHJrcHRJdmFOTkFQZ1hBcXJvUHF6WlBHTEhFS0E?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T09:00:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸自「現地情報隊」が示す問題 識者「個人情報保護法に抵触の疑い」 - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tVFM0c2c1V25vWEdiWVRkRlRGdWFHVkZVY1pPVjlCWi1mMEZzWExSa1NKMkJlREs1NnZZWWNLRFVlR3R1UlhuMmlQTmNoejRvbzlvMGFPUHJiWEJkdE1QWWZRcnA3eE0?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T09:00:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "金正恩氏「核戦力の強化堅持」、新型兵器の<b>装備</b>も表明 党中央委総会（朝日新聞）",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/article/asahi/nation/ASVDP7S4SVDPUHBI008M&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1LWzlvYnATtXq5ShPcWWp4",
@@ -415,20 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HVWJfUVNkYmxaZTJSSlI5QWo1NEM5dzgxcml0UkFsNzY4clJIWHI5S0tRNG5MdWFaTkdvTlV6V2ZET1hqa2xFMm1qS1RRTzd2clViYndTaWpwTjdIYU5wV2JFOW5OTWhfQ3diYm1hZWpMLXBpUDd1b05KT3FudE0?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-21T20:32:13+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊員死亡 小泉大臣への報告メール「全身に無数のあざ・警察が捜査」記述 衛生科隊員呼ばれ私的訓練目撃 - FNNプライムオンライン",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xU3NXZmI3bVJtaDhIUDhGWmM2YlFqbTRxV3dLNDhnSWRMVU1jWU1pMDNmd1hVb2FxNHNLQl9iN09uRXlfd3BSeU9HN28wQQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T20:31:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自OBの阿部亮容疑者と自衛隊が「3件取引」 荒井陸上幕僚長が臨時の記者会見 阿部容疑者経営の会社が“ヘルメットに装着する耐衝撃性カメラ”などを納品 “私的訓練”参加した自衛官が死亡 - FNNプライムオンライン",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAzYlB1RUFUbDVOZnRFaE5wRU1DY2k0eXpMa1JoNkNtVFowOEY5S0JGZERoN2ZyVmNlaUxHbTJncmFUXzVsSm90M2hyRzFtZw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T20:29:00+09:00",
      "cat": "gov"
     }
    ]
@@ -717,6 +717,13 @@
      "cat": "military"
     },
     {
+     "title": "Contracts for Dec. 21, 2026 - U.S. Department of War (.gov)",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVTRJYS0wSVE0TnFmV21VVGlVYU55cW1ZVEpZbl9rX3lZZ05PTXNDSmEzMTlybHpEd0tDblVKMlBDdmladFRWMG13azU4elhFTndvUkNOSXE0ZTFnZHBzblh5eFdoS0RKTGdVRnh2V29oU2JMMGtLY1R1SDA1Y2FyOFppUVo1QXhsS3hXQWVhMA?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-22T07:21:34+09:00",
+     "cat": "contracts"
+    },
+    {
      "title": "米軍がイラク南部で空爆か イラン人ら死亡 - TBS NEWS DIG",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1iM1dfYVNNaWY5OE41S1pMUnhiQW1WdDctckxtMGVka3lUYTFkQnJDOTJneWZ4YnRJbEVkQ1VNVmZIWXpxM1FjUGtVaXlweDdwYlJXQXMxbw?oc=5",
      "source": "GN:米軍",
@@ -855,13 +862,6 @@
      "source": "GN:米軍",
      "dt": "2026-12-21T21:04:00+09:00",
      "cat": "military"
-    },
-    {
-     "title": "【独自】米軍駐留費の負担1兆円台後半 27年度から5年間、過去最大に (2026年12月21日掲載) - ライブドアニュース",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93UnZkNWQ1dDFZNVNNMmFsbFZVV3JhYUJHeldsbHZiWllZNG9kNzEyY2hOV2loeElOSWJxUHJJVUl3WnhZTDVLMkZpV01vSC12Z3hHVzRJWXh0Uzc2bXc?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T21:02:29+09:00",
-     "cat": "military"
     }
    ]
   },
@@ -922,8 +922,15 @@
   },
   "periphery": {
    "label": "周辺事態",
-   "updated_at": "2026-12-22T08:37:30+09:00",
+   "updated_at": "2026-12-22T09:13:31+09:00",
    "items": [
+    {
+     "title": "中国海軍ミサイル駆逐艦「斉斉哈爾」と高速戦闘支援艦「呼倫湖」、奄美大島と横当島の間を南西進し東シナ海へ 護衛艦「はるさめ」等が警戒監視 - フネコ - Funeco",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9wekVINm9XNXBraGsyaUxYZ1FDZ0JNanI0LWJuay1TaEdHVlA3NnJYaHpTMDZwbERPTjFUTUdkdmJyUWlwMzg3TkxB?oc=5",
+     "source": "フネコ - Funeco",
+     "dt": "2026-12-22T09:13:31+09:00",
+     "cat": "china"
+    },
     {
      "title": "中国海軍空母「遼寧」など4艦、宮古海峡を北西進し東シナ海へ 護衛艦「すずつき」等が警戒監視 - フネコ - Funeco",
      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4xTzZCalF6MTNiT1VrUXl2eTlwVFhDc3BuTEhyVFNXenk2WGswUFdjSXRiajFkUjNRd0RHWTZDNzQ1TDM1WlZiU3Zn?oc=5",
