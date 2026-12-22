@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T08:30:03.093031+09:00",
+ "generated_at": "2026-12-23T08:40:02.209303+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,22 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-23T07:23:22+09:00",
+   "updated_at": "2026-12-23T08:07:21+09:00",
    "items": [
+    {
+     "title": "韓国<b>防衛</b>産業、弱点克服へ「日本製ミサイル」をベンチマーク - ライブドアニュース - Livedoor",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.livedoor.com/topics/detail/33130046/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2VVntMDDBekU-7JWS4FekB",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-23T08:07:21+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "私的“訓練”で自衛官死亡》「『暴力団の組長に“防弾グッズ”を売った』と豪語…」阿部亮容疑者の“イキり素顔”を知人が証言「実戦に向かない “逆手ナイフ”でスパーリング」も（NEWSポストセブン - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TSDJjWGhKM1dwWDI5TlNXY25jYmd2MkJQVnFtNXpFX3Q4bHVYcVpzNFlPSDQ3UlE0Q2lPTE9relZ5aWpKSlR5b1RNV1RIMkNlTEMxMm05eER0c2ZUZUhYOWVWN05wS3BNdkZ5b1V3LWNZdUpKbkZRaFBlamkwVGc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T07:46:40+09:00",
+     "cat": "gov"
+    },
     {
      "title": "韓国、国産の戦術橋を4年で開発…米国も関心｜Infoseekニュース",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.infoseek.co.jp/article/koreawave_3668669/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0bHZOnPVo_aYZL4zVYpfR6",
@@ -289,6 +303,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yZFFEVktaQXIyYTNTS2pUTmVlam9uZDNxcFBndHhBOE13OUJwMXJWT3Azc1RnMkcyQTJtTGhhRkNHNTNqQU1mcnp5RnN2VFgxQzdxelFKSnBjQWRHYlluQ1N0bjc2TVNTRDdueUlKRnJpY3NGY291MS1vd0xlTU0?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T06:07:14+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【検証】重大事案伝える『特別速報』で小泉大臣に報告メール…なぜ集団暴行と見抜けなかった?自衛官死亡で「無数のアザ」と記載 専門家「有事に備えた組織改革を」警鐘鳴らす（MBSニュース） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXOUY2eDZLOTRQZlBkQjdGc0Y0MVdkdlA2RnNwMElHQjAtSjVjWGpzbFJ1TUlXbmVHWEZhV01ISU5kQi1peDVlLVZZNk1uT3dpdWNkNzRfU0ozN2xrN01TYzFMcndWS3RpVU9GTkl2bUlsSjRmQU5Xczktd0hFdDg?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T05:45:29+09:00",
      "cat": "gov"
     },
     {
@@ -409,27 +430,6 @@
      "source": "GA:高速滑空弾/研究",
      "dt": "2026-12-22T18:57:15+09:00",
      "cat": "alert"
-    },
-    {
-     "title": "H3ロケット12号機 2027年2月27日打ち上げ 自衛隊初の保有・運営するSDA衛星を搭載 - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMWtib1hnLUJsaHVQN3dVSVpobFhZbnlrMGxwM3A4YW9FWGE0RlBnVE03WjBtR2JrSVc0aGFmOTlPbEZCWjFzNlhmR1p1eTJDdC1UbkN4RzFlMnJucTM1YzYwRGs5clpfbm5NZFJLUTZqUjVQS2Y0ZFhQbjhrRC1sUWxaby1QTUk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T18:56:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "北朝鮮、核強化で追加措置を決定＝党総会、日本を標的指定か - au Webポータル",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://article.auone.jp/299e76a8-5563-4eee-8a3d-f20403703409&ct=ga&cd=CAIyHjFlY2RkOGY3YmFhYTc4NzE6Y28uanA6amE6SlA6Ug&usg=AOvVaw0LmpxlMKJeO3ocFyaEcz5u",
-     "source": "GA:高速滑空弾/研究",
-     "dt": "2026-12-22T18:52:09+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "「小泉大臣も“トカゲのしっぽ切り”か」自衛官暴行死の隠蔽疑惑を辻元清美議員が追及…高市首相ら“知らなかった”連発に「内閣総辞職に値する」（女性自身） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56T3BrYlFqNW50ck95OWl6XzdwY0FDbkJFZDZMRDJic0QtZWZzSW14MGUwMGlRTmxiQTl2UzJXVVdwQzg3bFhOV2tGX01qN2M5bWVxQ2FGSFBwYnN3VXE4SHNDemlvR1dKTkJBZHBEalZkMzdUUy1fQ1FSWC1oQnM?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T18:40:20+09:00",
-     "cat": "gov"
     }
    ]
   },
