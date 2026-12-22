@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T10:50:02.918906+09:00",
+ "generated_at": "2026-12-22T11:10:02.495147+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,14 +219,63 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-22T10:22:21+09:00",
+   "updated_at": "2026-12-22T10:40:52+09:00",
    "items": [
+    {
+     "title": "「白鷺」すす払い、輝き新たに 年末恒例、姫路城で自衛隊実施（共同通信） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9STnJhQ0FHUFVxamxJdTB1djI5VnZvNk5rbWFsRmhNRHNWSUc0UDdQUTRPTmhyMFJwTHVLVHVsWlNqQTF4VHpSNkFVMUh4enVmVFNTeXJTYmRzd2JMRkJzT3BGS1NoLXROQk5PU3RuSXE1bElMNURpVFI4Mkc1OXM?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T10:40:52+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "捜査情報流出しないよう配慮と防衛省幹部 - 下野新聞社",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rR3pCYlkxQi1sT1FibWdXejJoSDdQYms1clB3TmdJSGdKRlEzQm1EQWZPRE4zRFc5ZFNqVmRuRGhrdF9oQjJUR2dsZVZHdGc4WWY3SkJjNXNIbWs?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T10:29:56+09:00",
+     "cat": "gov"
+    },
     {
      "title": "捜査情報流出しないよう配慮と防衛省幹部 - 京都新聞デジタル",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tQWxrRFhqc0EwdUlFSC1zZGtRZ2hJS2cwd0VQQlJtczBJR2tZZG5jNzMtQ1luUUZENEgydnA3eEhYSldzaU5Sa0xWRmdLUXpUZGhxMnRLR0k?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T10:22:21+09:00",
      "cat": "gov"
+    },
+    {
+     "title": "【速報】捜査情報流出しないよう配慮と防衛省幹部 - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rdzdwenpJWElUTGtMR0R5MmY2THM3YzRtd1RWeDRqQUZpaGxublItOEZubWRCZ2pxYUgyMmlob3dEVjhGZWVMYUVWQQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T10:22:21+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸上自衛隊の徳永勝彦・西部方面総監が着任「隊員の命・安全を守ることを最優先」…私的訓練事件を受け（読売新聞オンライン） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FNG9WSnRzT196c2otb2lSMHNLcnA5aDY5c2p3YTFLNXdBZFhscTctSzBZYUgxQlVIT2dneVUxeGtfQ0htcHFrZ3lNdWEzal8wNzNjUzZkTURHWDJLUFFOejEtWTg3eHk1MUMtZHY1b0swTFpLS21rRG4xci0xekk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T10:21:39+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【速報】無数あざは格闘で生じたと判断と防衛省幹部 - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5qR1FNTlItTzJKdVpXWl9KMjBxOGZNYUpaaWtlTXJVLXNmZUFhcnhBX3FQbEszdWRhZzMxLWlvWDlFcWZ0bzdrNHNLbw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T10:20:16+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "自衛隊・陸尉死亡健全な組織統治徹底せよ - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5qTzlPX3B6WGpBdW1vYTQ5eUlhSUZZQXU1RzJPbEUzdEo3elBJT28wVkh4Q09abWctMUxiWGpMSWdKdTk5THNQd2c1SQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T10:10:18+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "アーム可動域を拡大し作業性を向上!! 新明和工業が2〜3トン車級脱着ボデートラック「アームロール」の新モデルを発売 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oU2IwSmI3WmRRSjZFVWJ3V1A1cjEzOHIyWnJkQnFoN1VZOEVOUEhWNXl2cWhRbWZ6YVp2RDlsbzFjQjcwdU9uaFdaRFRnU1Z2eGpaZm9lMnBDX0tRaEo0Wk5GMDdIYlRhcUp0RUNYSkYtYnZYN2FOaVZocU4yeFE?oc=5",
+     "source": "GN:新明和工業",
+     "dt": "2026-12-22T10:00:59+09:00",
+     "cat": "corp"
     },
     {
      "title": "アーム可動域を拡大し作業性を向上!! 新明和工業が2～3トン車級脱着ボデートラック「アームロール」の新モデルを発売 - https://fullload.bestcarweb.jp/",
@@ -296,6 +345,13 @@
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJUVFJS2V4ZXg0WHpTanZhRm8zX0g1LW5QSHpqSjY1SGlyUTJueE5vVVJPN1ZvTWhLWWh4RjNwS29zTVhtNTdhTUpWYWdLTm9GdlZsUlJWWEtMYUZnVWgtODY5TQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T07:45:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸尉 松本駐屯地で既に意識なし - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZN2xVTlJ5MUtsTW5fV2pGeklTWXVycjVXM2FVaGt2YUlBSHVOcHRTcGpydVBzMUdpZ1NLeGxEaDRQMkVvT1daWUVLdzZnWU1u?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T07:43:15+09:00",
      "cat": "gov"
     },
     {
@@ -369,66 +425,10 @@
      "cat": "alert"
     },
     {
-     "title": "陸上自衛隊 德永勝彦西部方面新総監の着任式｢任務を確実に遂行できる強い西部方面隊に｣ - TVer",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE95ZzlyMlFqVEdPazRCSHZYekJJbTFmTV9DWElPeUtpZVh5NGtwQ1pBOHloUEo3OXFRY1JKTExaWWxxaVIyR2R2T09qTQ?oc=5",
+     "title": "【独自】｢失神した自衛官に蘇生措置」松本駐屯地の衛生担当、松本市の｢訓練｣現場で - 信濃毎日新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PMzlJXzU5WG4tLW9MaW5SZ3dyTzcyUkVobkRoS0RwT1pxWlNrazBBdmg3QklPM19BMkhxRXB5Ylh0b19lSmF3Z1MzaUVJMzJ6LW10dS1zMDN5R09TbU9hb1dXRVJlM3RHQTIyTVQzTDI?oc=5",
      "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T04:12:32+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "大臣責任 監察で問えず 防衛省内部文書 実施要領に項目なし - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ENXMwYnBGM01Ma3hKcE8xV2FQQWdCSExEcWxYQ1k0cTN0RXd1M3lGOFJiWDl0S0pQTDU0aGhmMEhfUVF6TndndnBGaDFQMzlCdkNIY1R2WWtYVFFocHc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T03:59:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "“私的訓練”で陸上自衛官死亡 「全身に無数のあざ」メールで報告（テレビ朝日系（ANN）） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tMmN6OW9fVHBmMDE4aEtqRzhyT1pQWU5EVjJ2aFBkVWlMOTdKbmRzS3NCWFNGeFVKcU1iSDFFV0xjZVJnMUhlaG5CMlZ4UXFZMXYyQlYzb2RQWkpNck91MWtXWTg1QXhaT0dBaDRMQ3oyeG1TUkVhQ1lDdFhjcHc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T02:26:43+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "“私的訓練”で陸上自衛官死亡 「全身に無数のあざ」メールで報告 - テレ朝NEWS",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kM1ZsdE80RmQ5S1lKMGhUTkowZ2dJRHhMd1NCWGtHb0hTcjBvVTltMmNNRzlWVTlJUk0xYW85bmhQUVIwRVVRSVIxeGhfSDQ4NVRJQ0FyTWdLVHRySXdJcHA2ajdsNkpGWThMQUM4dUJFeVk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T02:20:28+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "小泉大臣側への報告メール入手 第2報で【特別速報】に格上げ 死因が黒塗り - テレ朝NEWS",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jNTFwUi1uX0F5WlNFc2o2Z1NBN2RrakhZeDVUNnd2RjQ4M1YyMHNuZ19RSkxPcFlVMFo2X2xhOWtrZXJTdmdLN1dHTG1qMDZfaUItY2JPTTNZNXBBRlJxeTB2YTVYUnRQSWNBWTQzUjllMkU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T01:34:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "中国空母「遼寧」、東シナ海へ 太平洋で１０月発着艦―防衛省 - 時事ドットコム",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yWFNZU2Q1X0JOWkh6bnlpa2J5dmlNOVdXdnBPR0RQd1F3RlRtLVhlNkQ0X2dyZnJmMGpqZGxCX1ZuMVc4X0EzOG85X3hLM1hOS2JjanFtTXdnUndEd0VfUFg1UQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T22:59:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【小泉大臣への報告メール③全文】「参加した現役自衛官4人に対し、警察の捜索・差し押さえが行われた」と報告 10/19の報告メール - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9LZVl2Vmh3VzNKdlJIdE9GY2YtU3puWXM2ZUZneENCczZPRkxNMkkyUmZfRHlrWmx6ZkJ2ZEI5U0VVMmlIR1JvVEtGMXhCNExIdFppT054Yw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T22:24:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "広島・呉市が<b>防衛</b>省に“複合<b>防衛</b>拠点” を早期整備要望 - ｄメニューニュース - NTTドコモ",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/article/htv/region/htv-2026122109663216&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw13mmB51fEc2ulZH022Wm5F",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-21T21:27:59+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "逮捕の元自衛官側に100万円超支払いか 3尉、「訓練」口外理由に - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1T19ZY2dXM3JRRE5VcXR5ek5oZTNVR0F4ZGVYd29DWGxrLXpVQnhUV2tQeVhuQmRQSVdjWE5EQVFPbnlZWDdfcHF0ZlNDQUp0XzFFUlkxdklYQ1ctOVdJNmtiMlRjMVk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-21T21:10:00+09:00",
+     "dt": "2026-12-22T05:00:00+09:00",
      "cat": "gov"
     }
    ]
@@ -867,8 +867,15 @@
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-22T10:39:00+09:00",
+   "updated_at": "2026-12-22T11:00:00+09:00",
    "items": [
+    {
+     "title": "降灰予報（定時）",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261222020039_0_VFVO53_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-22T11:00:00+09:00",
+     "cat": "jma"
+    },
     {
      "title": "推定噴煙流向報",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261222013902_0_VFVO60_010000.xml",
@@ -881,13 +888,6 @@
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261222013828_0_VFVO52_400000.xml",
      "source": "気象庁",
      "dt": "2026-12-22T10:38:28+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261221230047_0_VFVO53_010000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-22T08:00:00+09:00",
      "cat": "jma"
     },
     {
@@ -993,6 +993,13 @@
      "source": "風傳媒日本語版",
      "dt": "2026-11-12T17:00:00+09:00",
      "cat": "taiwan"
+    },
+    {
+     "title": "中国海軍ミサイル駆逐艦「唐山」、フリゲート「大慶」など3艦、宮古海峡を北西進し東シナ海へ 海自P-1が警戒監視 - フネコ - Funeco",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1bEdfbFMzWE9KeXRwb3VJcEJfQjRaUi1PTjRyeGhSQ29ZUk9CU3FNT0drQ0VoTVlQaUpfVGRfSUEyZ1VvYkVlNllR?oc=5",
+     "source": "フネコ - Funeco",
+     "dt": "2026-10-20T16:00:00+09:00",
+     "cat": "china"
     },
     {
      "title": "海自護衛艦が台湾海峡通過、中国は「挑発」と反発 鹿児島沖に現れた中国艦2隻の狙いは | 溫芳瑜（オン・ホウユ） | ニュース - 風傳媒日本語版",
