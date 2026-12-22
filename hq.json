@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T03:20:02.573579+09:00",
+ "generated_at": "2026-12-23T04:10:02.420690+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -651,8 +651,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-23T00:43:00+09:00",
+   "updated_at": "2026-12-23T03:30:44+09:00",
    "items": [
+    {
+     "title": "WidePoint Soars on Contract Re-Award - The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMndXMnV1WlRyTUxoclI3akxkaEF4RXYyRmZUUGpnLVJfNU9janhMa1A1Z01NdmJIdnVobml1Sk1HUmRvc2wwQ0hxa2tYX205OWk4dFFLYUFILWhoa2tQM24wMG1scENnTUp6RUszaDFLT3Qta2dPZkFidjVwZ185X3dxTnpvQQ?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-23T03:30:44+09:00",
+     "cat": "contracts"
+    },
     {
      "title": "日本、在日米軍分担金を2倍近く増額へ…米圧力で - 조선일보",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY09oSlZtRmlhaGU4RDVjYkw3Wmw4MXlnUzZqbUJ1YmxCeURCYUFzTVBERWMyczdxMnpmZzMxelZibklFaFFLTHpHcFdZSmNWZzI2SFJHc0xCZlhXMno0djlmTUZwcU9TR0hoRXowaFhRb004Z2xYODRMZlNMdmszazZralJXTF80?oc=5",
@@ -721,6 +728,13 @@
      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWFA5d3dJUmU1ZnZBV0dGME1JZjNMaXlfYWs0ekwzQXJYOWRHd0c3ZExtYlpLSUVTQ3NZLWVwcGtrTTlOVEQyQ09VZVpuTWlQcW9wUUxmTFhKVWl5bENTTmNTUUZ1eVNSRXd0bXh6X0YxRHdKNWZ1ZTNmaER6WnNVUDZ6NUxxb0c1Y1VxWTdGQkJuRElibjdQeGlzN0hQc3hVTXdWUWhKUFprak9oMkY2RUZyN1N4Y05uV3J4Z0REWWVEZVhIMHF3ZFRjTU9JUVpwVjFSTUdDdmN0Zw?oc=5",
      "source": "GN:DoD Contracts",
      "dt": "2026-12-22T19:03:50+09:00",
+     "cat": "contracts"
+    },
+    {
+     "title": "Raytheon wins $692 million US contract to supply four NASAMS air defense systems to Egypt - Army Recognition",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbHhyZWdMM2JFcHNacndDN3Vta3I5a1BDVTdITTVIQ0FaUmlwNFlEdEhyLTdBS29Ta3IxTExzLVdsYkdycWYzWU9KYmJnVFBsRmVRQlFDUTJXTWFfVVNYYVBER3F6eWY2SVlPZnp3eHdieFlnVVF2MVp2eERnZVI0N1BHQzFFcFkxbFN1MUNqeUoyQ1QtQ01CcE01dW5vQzViUTVGcUVtMjJsNUVBNjU2YnV3WmpZRjllS2IwOXVLTDM3dUk1cHEzSGotV3A4RDVEUlpDbGlNNA?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-22T18:58:19+09:00",
      "cat": "contracts"
     },
     {
@@ -847,20 +861,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FbGc5dkxXUXVieEtvM2hjSFllVG94X2lteXI2OEtwRnJIWFphYk81b3l2UFhPR25kRTV2Mk1GLWpKRGdQWXAyS3lJMlgwMWRUMEhqREs3eGlUU2dzbjFVNy1lTUV2dldKdktCdVZwSjZRc2xGa3dPeVptMXB5Vkk?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-22T12:23:09+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍岩国基地周辺の住宅防音工事の助成対象「第１種区域」縮小を説明…防衛省が岩国市議会と和木町議会に - 読売新聞",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKUHpWWHVIOERkUGJsQVcyMUZ2V1VTampHRGdNcXliSjBTQjhrVGpCd0t1UngxRVFxbWxwVkFvOGtvNHd5SkZOX1E2WVRheFM2UVNxckVmLU1pNk5fUFpWc1I0WTd6V2M1azQtRGZUNTdRUQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-22T12:22:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍岩国基地関連の交付金 国が山口・和木町議会に説明 騒音調査をもとに段階的に減らす措置で２０３２年度に打ち切る方針 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KSlU0SG4yLW45Mk1WdEl0NHBtNEFTZk94a0RkZ01YZjJVUThlQklWWlR4aWRMUWhKWXJ3dTFIUk9JQ3RpejZ2M2NUWkg2V3luN3RMQUwxNU9EZTRhUXRUVTRjY093cTdFTmJ0WHluaHFJSDFjcHVwRW5zWHBLUjQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-22T11:47:02+09:00",
      "cat": "military"
     }
    ]
