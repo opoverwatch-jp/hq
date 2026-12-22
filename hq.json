@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T15:30:07.577402+09:00",
+ "generated_at": "2026-12-22T15:40:02.906540+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,22 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-22T14:15:48+09:00",
+   "updated_at": "2026-12-22T15:21:09+09:00",
    "items": [
+    {
+     "title": "<b>防衛</b>力整備計画は政治的に大成功、軍事的には戦略と予算の乖離が発生",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://grandfleet.info/japan-related/the-defense-buildup-plan-has-been-a-major-political-success-but-from-a-military-perspective-a-gap-has-emerged-between-strategy-and-budget/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0kVZw4h9ez80dDcyOIjufS",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-22T15:21:09+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "プレスリリース：グロービス、日本最大級の人事イベント「HRカンファレンス2026-秋-」の「ベストセッション」に選出 NECとAI時代のミドルマネジメントに求められる役割を議論（PR TIMES） - 毎日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CcS1FQm00TVk0NURtTURjSEJDdnoxZ3ozOF9VVUJRMzhkWTEtT2JHZ0lzT2psN3JuUFgyVkJ4ckZfQU12YmlwREtmd2EtTC1YX1BKd3V5ZjNnT1hBRzN4U3otS2NKQ3FC?oc=5",
+     "source": "GN:NEC",
+     "dt": "2026-12-22T14:53:04+09:00",
+     "cat": "corp"
+    },
     {
      "title": "防衛省SDA衛星 来年2月打ち上げ - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6UVc2T1EzUmVRakpRZV83NjlkUzhCdWxYeE5JTmV5cHZaOUF0OERZUHVuUDd2VmJDS3JuQWF3UE9fR3BQYUV2MnloSnY1QlBY?oc=5",
@@ -415,20 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9STnJhQ0FHUFVxamxJdTB1djI5VnZvNk5rbWFsRmhNRHNWSUc0UDdQUTRPTmhyMFJwTHVLVHVsWlNqQTF4VHpSNkFVMUh4enVmVFNTeXJTYmRzd2JMRkJzT3BGS1NoLXROQk5PU3RuSXE1bElMNURpVFI4Mkc1OXM?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T10:40:52+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "捜査情報流出しないよう配慮と防衛省幹部 - 下野新聞社",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rR3pCYlkxQi1sT1FibWdXejJoSDdQYms1clB3TmdJSGdKRlEzQm1EQWZPRE4zRFc5ZFNqVmRuRGhrdF9oQjJUR2dsZVZHdGc4WWY3SkJjNXNIbWs?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T10:29:56+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "捜査情報流出しないよう配慮と防衛省幹部 - 京都新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tQWxrRFhqc0EwdUlFSC1zZGtRZ2hJS2cwd0VQQlJtczBJR2tZZG5jNzMtQ1luUUZENEgydnA3eEhYSldzaU5Sa0xWRmdLUXpUZGhxMnRLR0k?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T10:22:21+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-22T14:13:12+09:00",
+   "updated_at": "2026-12-22T15:17:58+09:00",
    "items": [
+    {
+     "title": "Lockheed Martin and its Aeronautics division secure ~$57M in U.S. Navy and Air Force contracts - Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORE95eV9YX3dhd0R6cUVWR2FuY3ltMUNTVTVYOGVoLXl1azVaSHhWZDFQX25vSG9oYVg1Y0N4aUhGT0xPZS1RbFYxZHk1eVdNc0NaSWR2ZXVxZDJNRWk0Snp0SUJrLWFtazYwVDRNYmhtRi15c1kxTmRqSzAzR2FzMmhpWjI2M0lybWtSaFZyOGl2U3JESkJLSnA1Q2ZSbTBVYmh6cEY2T3RPSzlSM0g5QXlwSmRYT0NmaTZRakpncGFxUEVOVkRn?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-22T15:17:58+09:00",
+     "cat": "contracts"
+    },
     {
      "title": "イラン クウェートの米軍施設攻撃 南部攻撃の報復と主張 - テレ朝NEWS",
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HWTVjVXhKQWNSYTR4LUFfX3Q5U1NyY0NCNVRWWXJpT29PRTN3emFheG42YUtqT2V3LU5UcG1nSlZtZlI5ck8zbHgzdHpRNlBoU1MxRnF3aVJ6ckZMZzVwRWdZOTg2NEJvM3RqTWgwRmwySjg2cml3S1JR?oc=5",
@@ -740,6 +747,13 @@
     {
      "title": "グリーンランド首相「米軍による拘束恐れた」、ベネズエラ急襲受け - Infoseek",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMYTFJNks2VGszT1B3NjQxLThxSXhzVnFRZnFRWlBaMTRiVjZkQV9IU3FDTW4xYzdZWWFCM05iV2xwOXFKZ1B3cmlIT1Y1ZENGR0Nnb3NIVUcxM094dzZHemdLU1I2X2tXckJEcTR3?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-22T08:16:28+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "グリーンランド首相「米軍による拘束恐れた」、ベネズエラ急襲受け - Howl.link",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5IbER3MVZXNWtSakZ2QVhRYUJDU2w2NmRLQi1KTm96dHA5cG9PaXRJcWl1aEl1QUluS1hR?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-22T08:16:28+09:00",
      "cat": "military"
@@ -847,20 +861,6 @@
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLWtfRy1yZVhyWFhuY0pSWmxOcU44UEVuY3RSWEpXQWZrNENuS2FULUE1Q29uNmQ4eWdxQ0NNV0RQTEd1UHpOT2tfZC03MzBLM01QZ1hkYnQ0UzJMbXQ2N3lFdWZpWnZjNUVKSVoydW5oTEVEQmxTb0JMS0JDTEhkVWUyWVZqSVU4R3hxNWJIS0xERHBGVzdUZ2IxVDh0R0hGb1RXOVVPaVpJVlRCSWZHTXRLR25iMjYzbEg5d21LOTNVNHM?oc=5",
      "source": "GN:DoD Contracts",
      "dt": "2026-12-22T03:21:32+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "GovCIO Subsidiary Salient CRGT, Inc., Awarded $865M CTSS-V Contract for U.S. Air Force Central Command - Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcl93NjRFUmI2WUlSRUxHVV9GNElYNEw0VmJZY2RLRGVMbTN6NXdnY3lNRmFBZHM5c1pDUklkMC1RODRiWHhWa1Vfa3RaTTdJNksyWTUybi1CbGJEcmgzUDhPa2dkTmE5NlVJMFhwdU5MWlJpUDZvS29aUEdpV3lDejZsTkhNelJmdk02WWt4LVBBeGM3cktpUW5uWQ?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-22T02:07:00+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "US Army awards Boeing $255m Apache helicopter modification - Army Technology",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5VUxEd0Z4RFZNVF9oc04wWmh1S0YwQ1g4MHZ3MFg1VU9UUm5rRWRIRFR3czdhNEpyRHlqSjh4VUJBY3JEU2NkdXd2Yi1YNnZxVFA0S1RwUlg2N3FTUDJzTzdoRGd0WV9TdHEtZXl3bXEtbGRRWU5GU0lyRG0?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-22T00:32:42+09:00",
      "cat": "contracts"
     }
    ]
@@ -986,6 +986,13 @@
      "source": "日テレNEWS NNN",
      "dt": "2026-12-09T17:00:00+09:00",
      "cat": "nk"
+    },
+    {
+     "title": "中国海軍ミサイル駆逐艦「拉薩」「西寧」とフリゲート「塩城」、対馬海峡を北東進し日本海へ ミサイル艇「しらたか」等が警戒監視 - フネコ - Funeco",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBuSTJncXZSNG8tbEI2LXBHMHUzU0ZYbG42UGd3bm40Skl5T09lMDk4clhlcTdxQUtXQU0wV1BUa3hNZ0FaSDVBbHZ3?oc=5",
+     "source": "フネコ - Funeco",
+     "dt": "2026-11-28T17:00:00+09:00",
+     "cat": "china"
     },
     {
      "title": "Japan Reports Airspace Breach, Taiwan Tracks Russian Planes - Kyiv Post",
