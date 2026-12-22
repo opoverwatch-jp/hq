@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T05:10:02.431354+09:00",
+ "generated_at": "2026-12-23T05:40:02.265813+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-23T03:44:27+09:00",
+   "updated_at": "2026-12-23T05:00:00+09:00",
    "items": [
+    {
+     "title": "京都府が舞鶴港の「特定利用」受け入れへ 自衛隊訓練想定し整備「あくまで民生利用が主」要請 - 京都新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42UUVYTkIweG1iSm5EY0hGbk9qSm11VDMyTDdwZnk0dGd0QmtiR2RpY3dSZEdBd3VyeEVvS2lybWlhcXREWVVhY0tRNmxOUHBvQklXQnZSd0w?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T05:00:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "データを預からず第三者が信頼性を証明 <b>NEC</b>が総務省のデータ信用保証機構構築事業に参画",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://novaist.jp/articles/nec-ai-data-trust-framework/&ct=ga&cd=CAIyHmY0NTg1OWI1NjAwMmI5OTA6Y28uanA6amE6SlA6Ug&usg=AOvVaw3EGYCVsVtyHRj4iUqNox6E",
@@ -422,13 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBNGlrU1F6dVBrTjhjOFFJWjcxaml5YjdUdTA2XzhnZ1BBOFlkNERfYl9jYkdkQjdtZ0w3NzBsQkw1SWFPSkxaYVlrcFlOd1hUZ3dZSktaTDJBNXNzMEFqSHc4bjlpZEY3d2RMQU8wd21ZY0FCYkljeEJtYmdPT0k?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T17:26:57+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "兵庫 姫路 世界遺産の姫路城で自衛隊員が年末の大掃除 - NHKニュース",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fNjVQZWRvNUExUmR3cUM0clRXNWdkaWJxQ0ZqdW9WeGhsd1hJa3VVYWFUNndXWmNVQUFLc3lmblk5VzF5TkNLc05HNUJ3cXlJU1c2QzFkZ21TTGtlY0tV?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T17:18:47+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-23T04:03:39+09:00",
+   "updated_at": "2026-12-23T05:00:00+09:00",
    "items": [
+    {
+     "title": "軍属の飲酒運転 再発防止を要求 県、米軍と防衛局に - 琉球新報デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tYjNFMWV4bC1jSHlmcmQxZTRsNVFnTnpEMmRGRTB2bjlpV3M0eGM1dGVXaXYzSWlhYnZxVllXeURLTVkxRGdSMnd4aXB4bnZhU2RFMUpvcW1zX1cwbDk0Mw?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T05:00:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "米軍のベネズエラ侵攻、まもなく1年 キューバ威圧に既視感 - 日本経済新聞",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6bkRKdEwxcG1jVTVzSHBPZlBUVlVrMVVvZGdYUHpKWk5NYi1SWVFfcVR3RUxUdDhzN0pwd2dpN2VFUkdLSFI3XzBlRjdkNFRscjlxUHJkTUhnSzFwUmNVR0EyVHVnLVBjMFEycg?oc=5",
@@ -852,13 +859,6 @@
     {
      "title": "イラン クウェートの米軍施設攻撃 南部攻撃の報復と主張 - テレ朝NEWS",
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HWTVjVXhKQWNSYTR4LUFfX3Q5U1NyY0NCNVRWWXJpT29PRTN3emFheG42YUtqT2V3LU5UcG1nSlZtZlI5ck8zbHgzdHpRNlBoU1MxRnF3aVJ6ckZMZzVwRWdZOTg2NEJvM3RqTWgwRmwySjg2cml3S1JR?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-22T14:13:12+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "イラン クウェートの米軍施設攻撃 南部攻撃の報復と主張（テレビ朝日系（ANN）） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wdHZJYmRyaUFla28tdDZSOVhZQmFlazE5aTF4NTVFUEhJZkVVVGxoakVDUkgtU1FKZ1dVNWM0SjlrN3dwbURTSnlsM1lhOVZnN3lyNDdVV1FkWDZqcldWQ2xtOFhEeVN1NWpDM280dXhieTRpalFrOEg3azJFOEk?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-22T14:13:12+09:00",
      "cat": "military"
