@@ -1,10 +1,24 @@
 {
- "generated_at": "2026-12-23T03:10:02.493024+09:00",
+ "generated_at": "2026-12-23T03:20:02.573579+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-23T02:11:51+09:00",
+   "updated_at": "2026-12-23T03:00:00+09:00",
    "items": [
+    {
+     "title": "Greenland wants prosperity payoff from US and Danish military buildup",
+     "link": "https://www.defensenews.com/global/europe/2026/12/22/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/",
+     "source": "Defense News",
+     "dt": "2026-12-23T03:00:00+09:00",
+     "cat": "defense"
+    },
+    {
+     "title": "M 5.4 - 120 km S of Akureyri, Iceland",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7xj",
+     "source": "USGS",
+     "dt": "2026-12-23T02:43:31.332000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "Houthis and Yemen government trade blame after strike kills 17",
      "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
@@ -200,20 +214,6 @@
      "source": "USGS",
      "dt": "2026-12-22T01:56:42.307000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "M 4.9 - 28 km W of Liuli, Tanzania",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7n8",
-     "source": "USGS",
-     "dt": "2026-12-22T01:53:05.186000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
-     "link": "https://www.defensenews.com/news/2026/12/21/us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker-says/",
-     "source": "Defense News",
-     "dt": "2026-12-22T01:50:03+09:00",
-     "cat": "defense"
     }
    ]
   },
