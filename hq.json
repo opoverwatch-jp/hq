@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T19:10:04.129833+09:00",
+ "generated_at": "2026-12-22T19:40:04.177307+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-22T17:56:00+09:00",
+   "updated_at": "2026-12-22T18:56:00+09:00",
    "items": [
+    {
+     "title": "H3ロケット12号機 2027年2月27日打ち上げ 自衛隊初の保有・運営するSDA衛星を搭載 - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMWtib1hnLUJsaHVQN3dVSVpobFhZbnlrMGxwM3A4YW9FWGE0RlBnVE03WjBtR2JrSVc0aGFmOTlPbEZCWjFzNlhmR1p1eTJDdC1UbkN4RzFlMnJucTM1YzYwRGs5clpfbm5NZFJLUTZqUjVQS2Y0ZFhQbjhrRC1sUWxaby1QTUk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T18:56:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "【参院外防委】田島、辻元両議員が自衛官死亡事案で小泉防衛大臣に報告内容と政府の対応ただす - 立憲民主党",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDYTRhclc0NTBHU1V0bzJpVnJsVHN2V3BkSGJNT3ljY3RzcWJUWE50cW1VcTJmQUtFb2s1Y2s0M0p4VzF3SnJwRzlRX1QybzBJ?oc=5",
@@ -240,6 +247,13 @@
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9leU1OckFzVi1VcUwzMENzZGpxUjVnZmhzbmY2eVpxbHB6dngwbDE2S25QNF9nbWVocEtseVpURWZTaXdBSG1ZbzRHVDBmMFVpVzZZb01EZ2tfY3J1?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T17:45:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【解説】隊員死亡の「特別速報」は最高位の緊急メール 重要性なぜ届かず 小泉大臣「速報も様々な案件」 特別防衛監察、今週にも初期報告（FNNプライムオンライン（フジテレビ系）） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QME1iZ0FmSm9HLWVFXzJmWlNaaVJ1MTBrRVV2Qko3UXBmUWVSMzJWRTI2bi1Uc0lfU3g5YmhNNm83cjMtOHU2bHo1ZUFVZE0ySzZzYmdVcE1TZU5BNlZZR2NCZTduai03dlplU2JoUGNobXJINWhuV3RCQ0ZKYUE?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T17:35:30+09:00",
      "cat": "gov"
     },
     {
@@ -341,6 +355,13 @@
      "cat": "alert"
     },
     {
+     "title": "「逮捕された隊員以外の誰かがいた」 松本駐屯地の大谷・新井容疑者の居室がある隊舎内で、2人以外を目撃 当日の警衛担当「3尉が駐屯地内に搬送される様子は見ていない」 陸上幕僚長「さらに詳しく調査」（NBS長野放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4T2VTdE9kWEhGYVN5cm11SHhMM0RWMXVucFM5UTZ2VEt0OEx3RENFM01aS0x5MmRNMkFmUk5pSmxiUEV6ejZzVTNJdXNOY2hPWkM3Nk5sdzF4Y2diZEZITG1reDd2UlJ0eE9qb0dxNlEyWHl1U2dNX3FiRHBpY00?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T14:59:01+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "プレスリリース：グロービス、日本最大級の人事イベント「HRカンファレンス2026-秋-」の「ベストセッション」に選出 NECとAI時代のミドルマネジメントに求められる役割を議論（PR TIMES） - 毎日新聞",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CcS1FQm00TVk0NURtTURjSEJDdnoxZ3ozOF9VVUJRMzhkWTEtT2JHZ0lzT2psN3JuUFgyVkJ4ckZfQU12YmlwREtmd2EtTC1YX1BKd3V5ZjNnT1hBRzN4U3otS2NKQ3FC?oc=5",
      "source": "GN:NEC",
@@ -408,27 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1UzRuc3FUcjNGeEhRRWowcktpNmRJYnMtVFVaX2thT0FLTDVMRjBfc0M4My01bW0wdkVwZ3BTU0ZqTG1EcXpZVVNpS3dOMFBFQ0EzdlhHWGFFbjBOcmc?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T12:42:12+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【速報】3尉本人が休暇申請したか調査中と防衛省 - 47NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzWjhJLUlmako2TEVBbVV0dTR5QWJnS19ReVlMV0VadzZBdHI2S2hKODlzYm1GUURUQUdRaHpUWGpCM2Q4WXpYYUhNaw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T12:42:12+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "３尉本人が休暇申請したか調査中と防衛省 - 山陰中央新報デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vQTBRelE1WHR3RzRFT282UGd1VG1fNzdGWjRzMm85RXFHaVItMUNoUGQ5WU43Tjg3eE5wdDJLOGxKUHF2OUN6V3VYSXpOT3lhYi1Mc1lNT2RYeE0?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T12:42:12+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "小泉氏「あざと暴行、結び付かず」 3尉死亡の報告メールで 参院委（時事通信） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TbjAwSlF3dlc2dlkzQU1nNWJFd25sclBWTC0xUDRNTVdKMk5SVng4WGNOd0RaZ0lDRGVnLWxUN2tDWm83UUNJdVpTSEJIMTFiNUhESGZEdHJjU3BlSUd3cVlkVXdWM3RnYU5hcUJfelk1Yk54TjZzZFNvcUZhWms?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T12:40:27+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,29 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-22T17:35:00+09:00",
+   "updated_at": "2026-12-22T19:04:00+09:00",
    "items": [
+    {
+     "title": "米軍の水爆実験で被ばく「ビキニ事件」から72年 元船員や遺族らが国に《責任》問う裁判 結審【高知】 - FNNプライムオンライン",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5KUm9NVldLR1FTWThJVW5WOGE2cnQ2aldsUEpaaEFEYWtGY0VMUlgwektVOHhqM1VQNC1tZ2ZocWVqOFplUlRjTHNtTm05UQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-22T19:04:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "Pentagon awards six companies contracts for domestic semiconductor foundry access - Military Aerospace",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWFA5d3dJUmU1ZnZBV0dGME1JZjNMaXlfYWs0ekwzQXJYOWRHd0c3ZExtYlpLSUVTQ3NZLWVwcGtrTTlOVEQyQ09VZVpuTWlQcW9wUUxmTFhKVWl5bENTTmNTUUZ1eVNSRXd0bXh6X0YxRHdKNWZ1ZTNmaER6WnNVUDZ6NUxxb0c1Y1VxWTdGQkJuRElibjdQeGlzN0hQc3hVTXdWUWhKUFprak9oMkY2RUZyN1N4Y05uV3J4Z0REWWVEZVhIMHF3ZFRjTU9JUVpwVjFSTUdDdmN0Zw?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-22T19:03:50+09:00",
+     "cat": "contracts"
+    },
+    {
+     "title": "イラン「革命防衛隊」、クウェートにある米軍「パトリオット」配備地点をミサイル攻撃か…被害不明 - 読売新聞",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1TUoyTllLV2FmdVBreGZtLTZVejFkOGZQYm5hWXNHZWdWdzVjLWFOX2tjWGVBNGRweEFJQ0JCTUpDUERSME9aTkxnV1drNnhjSlVwejEwbEUySC1aYVlQdVpn?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-22T18:58:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "米軍基地に爆破物設置の疑い、中国へ逃亡の男を移送 米司法省発表 | スマートニュース - SmartNews",
      "link": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxOWFgxWi1SQkRuVGVpOGtxS2RuS2Z5Y3FVZTVHaE1IM1RUZUZxQzFsNjhRYVJJcFJNSUtiS005Tnoya2JfMGNZS0RrdFlUUzVMSERBYUM0bzhUekpKVFlOT3V6SXV0NEhKLU5HRmlNaU1iSW9UX296cEl1R3l2SktOMnB2NTM3SUhPeURHVk5JM18yN05xOVpuRElZWElXWmpONDctN1BHYkFydHpHaWFNOUd6dVVxdVVHUXNFTUtmWEJVdlBHTzdXREZtUDlJelhrcHNyZVpoVUw5ZGhiMHJTNWZuYzI5YkhTclhfU2MzcEt4Sm5UMXY2X0pYVFNSc3dOSUhJZ1hpZWNVM0ZBbEpWY2hOazQ4Nml5THlpUHJrakFuZnlOUWdNYXJ3QlR4WDhxWmEzNU9aN0JELTU3TnFXeWpBOXBMcEdnN1FLUDhQLUZYSUVIVUNhdUotR0piWEVZLXFCYkxXUlZib3d4N20yN0lLMDRIRkw3SGZvY0xFZ3ZVTlRwNFNWUm0xLWFsczFORFpsQVhtbFI5REl1eG1pREtmN1dwaEQ5U1pBXzEwM2NTQ3NOcUdpa0hQRHJ1enRfd29mRWdsU3h6Z2g4VTFSdWZTZUFVLVpSSHpiYmZhTQ?oc=5",
@@ -840,27 +861,6 @@
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVTRJYS0wSVE0TnFmV21VVGlVYU55cW1ZVEpZbl9rX3lZZ05PTXNDSmEzMTlybHpEd0tDblVKMlBDdmladFRWMG13azU4elhFTndvUkNOSXE0ZTFnZHBzblh5eFdoS0RKTGdVRnh2V29oU2JMMGtLY1R1SDA1Y2FyOFppUVo1QXhsS3hXQWVhMA?oc=5",
      "source": "GN:DoD Contracts",
      "dt": "2026-12-22T07:21:34+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "米軍がイラク南部で空爆か イラン人ら死亡 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1iM1dfYVNNaWY5OE41S1pMUnhiQW1WdDctckxtMGVka3lUYTFkQnJDOTJneWZ4YnRJbEVkQ1VNVmZIWXpxM1FjUGtVaXlweDdwYlJXQXMxbw?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-22T07:13:21+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍、70年前から石垣島を軍事利用の視点で調査 基地建設にらみ適地選定 民間港への艦艇寄港、足がかりに - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBya0VDQ0RkYWxtV0FXTXEybk9HV3dJZVJwdHBJUE0xbTBsRFBFbzlmV3lTdXIwMWVpOW9LNU4wZFhWMGVVZnd6M0VXMUFHTUk4c3ZoaHE1NWxHNlhGYlE?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-22T07:10:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "US Air Force Awards GE Aerospace $44.8 Million to Boost F-15EX Engine Production - Aviation A2Z",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTGd4WXBvamdFaVo4VmxWMXpteklPQzFvcDNZZEUyU2xRZmlyaXFpR093a3FaMnU5dm1xb0VIZElNLXdMRlllNGk4a0lQT2x4QkVWRjUtWFAyRU5pRzhuTElVSjd6WVlfZzdaZi1XRC10YWlyOFdadHpFTmJjTHE0NHpyalJCMU8tVDRfemhhWVdnUVI5WFVZcUpmT09aX2VwbE80aEItZXVaSkJrczBXeFBYRUVxTHdT?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-22T07:07:00+09:00",
      "cat": "contracts"
     }
    ]
