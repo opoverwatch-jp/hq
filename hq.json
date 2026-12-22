@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-22T15:10:03.896021+09:00",
+ "generated_at": "2026-12-22T15:30:07.577402+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-22T12:46:50.062000+09:00",
+   "updated_at": "2026-12-22T14:42:50.246000+09:00",
    "items": [
+    {
+     "title": "M 4.9 - 41 km WSW of Carahue, Chile",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7uc",
+     "source": "USGS",
+     "dt": "2026-12-22T14:42:50.246000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 4.7 - 56 km ESE of Neiafu, Tonga",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7u1",
@@ -206,13 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7k7",
      "source": "USGS",
      "dt": "2026-12-21T15:54:06.166000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.5 - 85 km SSW of Finschhafen, Papua New Guinea",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7j0",
-     "source": "USGS",
-     "dt": "2026-12-21T13:11:00.728000+09:00",
      "cat": "quake"
     }
    ]
