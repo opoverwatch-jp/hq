@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T16:40:03.513289+09:00",
+ "generated_at": "2026-12-22T17:10:03.814673+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-22T16:24:01+09:00",
+   "updated_at": "2026-12-22T16:54:17+09:00",
    "items": [
+    {
+     "title": "【私的訓練】「違約金120万円求め、実際に支払せていた」元自衛官・阿部亮容疑者らが死亡隊員に対し…「過去の訓練でけがをしたことを家族に話した」長野・松本市の山中【25歳陸上自衛隊員死亡事件】（ＳＢＣ信越放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yemEzTU5UZlJTRlVDZV9zWUFIR2tnbWZMeFpOM3E4ZWliRkw3S0lCWjhiMjV1OGpacWlBb2ktT1Jpa2V5U3RKVkt0YzFYcTRCNTNIVTk2VWpJVE1zaGVzckRrYkRrSmlwXzFBazJZQVBMenpmcktUd1BlaEpsdEE?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T16:54:17+09:00",
+     "cat": "gov"
+    },
     {
      "title": "【画像ギャラリー】作業性と安全性を向上！ 新明和工業の新型2～3トン車級「アームロール」 - bestcarweb.jp",
      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SLWRkbk1pdXdkSzR5R3JkOUFOQkhxUVFxeGlJczBjdkJ4dHBNSzFxa2FfT1lzdUlDb3BMVEQtZlhGT2wzMlhtQzR0VzRfUQ?oc=5",
@@ -411,24 +418,17 @@
      "cat": "gov"
     },
     {
+     "title": "“全身に無数のアザ”メールの報告に…小泉大臣「格闘によりできたアザではないかという印象」「類推できる十分な情報がなかった」「想像が至らなかった」 “私的訓練”自衛官が死亡（FNNプライムオンライン） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44Ql9XRW0tdFBrME9RdXVtN2xicEhBTHdPdkJwVkdvYnBPaWc5M3VIUEg4UEd1XzBYNHZxbm10bE9TNnN0MHpIekRwX3JLNjR5b2NZY0sxZG9rTVhWZUVjU2lfakhoam5BbkgxVGF1TWVnV0R1dXc0WkRfRTk2X0E?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T11:51:25+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "H3ロケット12号機、来年2月27日打ち上げ 防衛省の宇宙領域把握衛星を搭載（産経新聞） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44bm5hWUpGU2RIcTZYLWp2T1o5VXVlbEdnenItM3VzU2FYUG53ZXZVY3hyWEpxc1pzY2JsWU5jVFBONDB3cnExZDIwMDd4N1c0cjVYcW9WVWlnV3R6V1lfWjZFVTR2Z0c5LVFGZHZjT2NQajlYb3lyWG1OOTFFZDg?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T11:43:33+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "世界遺産・姫路城で迎春準備 自衛隊が出動、「クリーン作戦」を城内全域に展開（産経新聞） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wUGYtZkl4Tm14OERPOFVUaG1DdzRfWHIwRDI3WmN1d2VQX1Q2ODl4aE02ajQ1MlNDTUFVZ05LTzkxR3J6MG9CS1FzdnVJUVhEM3lWaEFpT3RQR3h0WUxCZkFpQXNGdXBZbnB5b3RZZ3JSaW8zaGtYWXRmTExEZVk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T11:43:10+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "防衛省衛星、来年２月打ち上げ＝宇宙領域把握、Ｈ３・１２号機で - 時事通信ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTdnIybjhxSmVockYtTk9XM3luTUEtakJKM1ZZWWdTdjd1WFJHOFFiTmF0STJvbkhVZFBTOHR4TnUycElUbWlBbUZ5X3FlZjJRYy13Yw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T11:42:00+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-22T15:42:15+09:00",
+   "updated_at": "2026-12-22T16:40:00+09:00",
    "items": [
+    {
+     "title": "米軍、キューバ近海で訓練中 南方軍が発表 - CNN.co.jp",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBENDFqVWxxNENxZG51alJRZ0lZZDlBejFBZHB4Ry1UMXhzeXdlaS1aRlBBcXBfa3ZibkFzNEN3bHNzRmJSZGY2TVhDSVctcG83?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-22T16:40:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "米軍、キューバのグアンタナモ湾周辺で演習 緊張高まる - Reuters",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlTWlfLWpOYWRudlg2NUxtM0xzWGtqeW0weHJacFlwNk9FWVBST1pkQWZkMWF1MTJRMWprcURHRjRiLURFcmhXOUxBc194RjQ0dnRwQ3ZBTjFmRkdfUVUya0lBV3luLWJJZ281ZUJzbENDVTA0YVlPSzU1QjdhWFk?oc=5",
@@ -855,25 +862,18 @@
      "source": "GN:米軍",
      "dt": "2026-12-22T06:53:00+09:00",
      "cat": "military"
-    },
-    {
-     "title": "DOD awards 6 seats on $500M trusted chip foundry contract - Washington Technology",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZjJvV2ZvWVBiZ0x6X2lrWTdKVjZ4RGRuMVE5Q0w0Rl9mazBVbzVnNzZ6ZGNxNHgzN1BwblA5T2xoSzJsb21qMmdJLTVkaElidjZRWUtyS0piQkotS293QjRtLUhRWmhMT1ZYZ2xQaWpZWTl6dzcwd1BzaGFhdFB4eFUtSGdBNDk1aG13a3g1ZS04MUNtYTM5cXRUVFptT2VpbVVoTXpZQzRxUGtZYS1XTVJraG9yZkFzSVI5TEx0bzFXdHNKV3lpS0FTcGNQNTBmQ3JIcWV3?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-22T05:29:31+09:00",
-     "cat": "contracts"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-22T14:00:00+09:00",
+   "updated_at": "2026-12-22T17:00:00+09:00",
    "items": [
     {
      "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261222050039_0_VFVO53_010000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261222080031_0_VFVO53_010000.xml",
      "source": "気象庁",
-     "dt": "2026-12-22T14:00:00+09:00",
+     "dt": "2026-12-22T17:00:00+09:00",
      "cat": "jma"
     },
     {
