@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-23T00:10:02.795328+09:00",
+ "generated_at": "2026-12-23T00:40:02.842100+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-22T22:42:24+09:00",
+   "updated_at": "2026-12-23T00:22:12+09:00",
    "items": [
+    {
+     "title": "Germany places order for 75 Leopard 2 A8 tanks, bringing total to nearly 200",
+     "link": "https://www.defensenews.com/global/europe/2026/12/22/germany-places-order-for-75-leopard-2-a8-tanks-bringing-total-to-nearly-200/",
+     "source": "Defense News",
+     "dt": "2026-12-23T00:22:12+09:00",
+     "cat": "defense"
+    },
     {
      "title": "Analysis: Chinese satellite weapon test marks ‘Sputnik moment’ in new space race",
      "link": "https://www.defensenews.com/space/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race/",
@@ -271,6 +278,13 @@
      "cat": "gov"
     },
     {
+     "title": "「議員を辞職すべき」女優・キムラ緑子、自衛隊員死亡事件で防衛大臣を批判し賛否 | スマートニュース - SmartNews",
+     "link": "https://news.google.com/rss/articles/CBMiswRBVV95cUxQaWR1OHk4eGhCdm5XTjRPSFBfSVF5d3dRNkR2SHFCQmRSWVEyUnlYZ0pyQjY4QlRHWTVwdzl1RzR4SDF1ZDJMS1NmYkxoOURfWHJYX0lYRVBjeEFOSjBnWDQ5QUVVdDdNRDBGZ0R3ZExTOXV6YkZTVG5sdEhlS3dZaGdqMTVUR2trc3RLN3hSa0M5R1VnNU03T0FxUFpzR2lsQy1HOEZ5OXRfZnIyQkN0bnpNMjlBc2pkQzRlRnNTbnktSWwzSkUxZWYtaTdsZkZPd2htS2dPTElvOV9sS0tCTlFnZVpXLXZtcXZsUmo3UnZzYUVTVXcwZVc4X3JiRmxQdUw0cEloRHdwbjYzdXdzb0NRcHpOcmhXcnZVMXBmcGxvU3I2UV9sdEdiRUtDcUNpWEQ1d1pHM05Sdi1FdTI2THJxc0p1SnE2c3Y1MlptUXdpX1RfbVV1alZqX0ltT2poczBmdEpqYVdnWGVNcEtPQ3ZaRWQ2dlgwVFV4Rl93WXRnVXlqSmV0aU43SW1GREFsR0Q0TkU0RVdSMFFFdklDdzlZNG1kaHp0amZ1SFhISmxDenA3Vy02SXJTeDVNM0dYaUdLUnQ0TU0wcXNkb1JJYzZlNU1WamdKdzVmTW5qR0MxZ0N0a2dTWW83MXZaaGtqdWNmQ3dkVlptUC10MVFRMHBPU0NKRjNNbUFhMWRYZG9qQW1POUtfMENKdWFHUDZodGh4N2dIczZHWDJjYTlKT0R1WQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T17:58:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "【参院外防委】田島、辻元両議員が自衛官死亡事案で小泉防衛大臣に報告内容と政府の対応ただす - 立憲民主党",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDYTRhclc0NTBHU1V0bzJpVnJsVHN2V3BkSGJNT3ljY3RzcWJUWE50cW1VcTJmQUtFb2s1Y2s0M0p4VzF3SnJwRzlRX1QybzBJ?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -289,6 +303,13 @@
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzandYQ0Z5ZDhjOFpqRWJvaEpnOTM5dVJZa1Q5cXRLYzg0emVVMUNwZVVCU3pRRjVYcHVSc05KQUFyd2hZZk5hVmh0UVpCcXE5bDZfMVA5OU16bXZibE43SXgtVzFkZ1dUZFJZZEV0dkVvQQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T17:48:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸自関係者「背広組は何していた」 小泉氏“擁護論”から変化も - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LdkxXS0ZqaGNJR3h4YnpBeWQ5VDZuNHFnSGswakR1SDJleTlZaUxTZEJPVG9YT3VkbnNfM0hrbkl4anEwZEd2VTkwX1htNmNzUDd3UVJ3REM3dDNuZDJfR1M1YWx5bUNMbGc4Skx1bmJyVW8?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T17:45:11+09:00",
      "cat": "gov"
     },
     {
@@ -387,20 +408,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xNXFkcVhQamFYTE1hZkNJYWxqUnR2RDcxd0x0R0tUQ3FrdzE3Ti1KM21mdExWaU01OGsyWVNCczlzX1hxcHZhaDhzTnJ1OFJkbUNRUkw0NFRmV0VOemlmdTVYa3B3NXlFRF9oNmdMTFJEUkZXejdWalQzWW80Xzg?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T15:45:44+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "株式会社ベイカレント 執行役員 松本 恭典氏によるセミナーを2027年2月2日(火)に開催!!",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.livedoor.com/pr_topics/detail/33124268/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2jncW_0D_Ba1z872dmY01L",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-22T15:33:45+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "松本駐屯地に「逮捕された隊員以外の誰かがいた」 大谷・新井容疑者の居室がある隊舎内で、2人以外を目撃 当日の警衛担当「3尉が敷地内に搬送される様子は見ていない」 陸上幕僚長「さらに詳しく調査」（FNNプライムオンライン） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4ydWU5eURIa3BkRTRmRXJoTVkzS2RjdnRPUVFxTlJ5bGhVeDc5MGZ4Z0dWb3RTc0xZLWZHbVIxTGRpeU56YjdVTEhvU3l2c2pPQmFPVm02V2I5RFVNSlhaUks4emhqTU1FODJhMGQ0ajkzd1RxdVBGRmtkYVpzN1U?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T15:31:20+09:00",
      "cat": "gov"
     }
    ]
