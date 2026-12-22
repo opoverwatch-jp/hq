@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T06:00:04.007576+09:00",
+ "generated_at": "2026-12-23T06:10:02.025613+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -675,6 +675,13 @@
      "cat": "military"
     },
     {
+     "title": "PFAS 180万人飲用 県内水道水 76年以降 本紙特約通信員が推計 初の米兵含む長期積算 - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ybU9Cbmdfb2pnV0RIWU5GT3pXZHhDWklaM1QtWV9udXpvWFJQS1dyRzZlZ1FQVUozTEJTYWdlcG5rNHdLVHFVYmZOTERGLU92aEgzRVlvTzBCOHR5OGc?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T04:00:00+09:00",
+     "cat": "military"
+    },
+    {
      "title": "Can the US leash Elon Musk before SpaceX eats the Pentagon?",
      "link": "https://www.defenseone.com/policy/2026/12/elon-musk-spacex-pentagon/417954/",
      "source": "Defense One",
@@ -686,6 +693,13 @@
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BbGYxNGVvVFBHNVhDanJwMHUzeGRMTjM1Mlp1SExnT3ZvcktaX2x3VGdpVGZ6Qjd6WmptVjV2cnBGRFJka3Q2X19EQ1dtei1wdXZjSi1WaThSalQzeEE?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-23T03:59:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍F22戦闘機 2機が緊急着陸 嘉手納基地 - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZVmRNcDc0aXVrVEVGWG9GeUZzSzhvSUZQNFljamUzRVVMc3hZMzlNWi1pZkhZb3FpTHo3WDJsRC0zQU9xeUNGbVZnVjloYjJpRExvVXM3VWVUTGdScFE?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T03:57:00+09:00",
      "cat": "military"
     },
     {
@@ -848,20 +862,6 @@
      "source": "GN:DoD Contracts",
      "dt": "2026-12-22T15:17:58+09:00",
      "cat": "contracts"
-    },
-    {
-     "title": "Boeing lands $255 million Apache attack helicopter contract modification for Mesa plant - ABC15 Arizona",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR2hOZkpKUEoxc1A4UFVDQXNaRFRXdmtjTkpHakd6MFVsSUJSOVJTMWFQczIxQ0FHMmM4QjBJSGFLbDc0WUtfVHFDdTRmSS1FclU1VUJ1U3B4R0RTal9qUzdMMW5kUTdxTDFDNG4wRWctZy1STGtEUFNaRkdpNzM1ZDFoMV9LbVJYeC1IOVppVHM0bl80MVR6bFNWQ0FDRnlFRnNsQ1R5Q3hFZUZBUW5BZFJZUGYyb2J0LVBGQi1KMA?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-22T14:19:00+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "イラン クウェートの米軍施設攻撃 南部攻撃の報復と主張 - テレ朝NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HWTVjVXhKQWNSYTR4LUFfX3Q5U1NyY0NCNVRWWXJpT29PRTN3emFheG42YUtqT2V3LU5UcG1nSlZtZlI5ck8zbHgzdHpRNlBoU1MxRnF3aVJ6ckZMZzVwRWdZOTg2NEJvM3RqTWgwRmwySjg2cml3S1JR?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-22T14:13:12+09:00",
-     "cat": "military"
     }
    ]
   },
