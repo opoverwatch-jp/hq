@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T04:10:02.420690+09:00",
+ "generated_at": "2026-12-23T04:40:02.528890+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -651,8 +651,29 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-23T03:30:44+09:00",
+   "updated_at": "2026-12-23T04:03:39+09:00",
    "items": [
+    {
+     "title": "米軍のベネズエラ侵攻、まもなく1年 キューバ威圧に既視感 - 日本経済新聞",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6bkRKdEwxcG1jVTVzSHBPZlBUVlVrMVVvZGdYUHpKWk5NYi1SWVFfcVR3RUxUdDhzN0pwd2dpN2VFUkdLSFI3XzBlRjdkNFRscjlxUHJkTUhnSzFwUmNVR0EyVHVnLVBjMFEycg?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T04:03:39+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "住民に騒音や事故リスク 米軍北部訓練場返還10年 東村高江 ヘリパッド「機能強化」 - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zdW5FNGVnWUxncHR3R08zT2pQX0VES01RWnBIcGxFRGJMLUNwT0FMWUExdmtURTNFMFlLQi1qVjJhcnppMmUySERqY0ZoUkd0bnQ2NzdvVTdZaS1rdmc?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T04:00:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "Can the US leash Elon Musk before SpaceX eats the Pentagon?",
+     "link": "https://www.defenseone.com/policy/2026/12/elon-musk-spacex-pentagon/417954/",
+     "source": "Defense One",
+     "dt": "2026-12-23T03:59:01+09:00",
+     "cat": "military"
+    },
     {
      "title": "WidePoint Soars on Contract Re-Award - The Motley Fool",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMndXMnV1WlRyTUxoclI3akxkaEF4RXYyRmZUUGpnLVJfNU9janhMa1A1Z01NdmJIdnVobml1Sk1HUmRvc2wwQ0hxa2tYX205OWk4dFFLYUFILWhoa2tQM24wMG1scENnTUp6RUszaDFLT3Qta2dPZkFidjVwZ185X3dxTnpvQQ?oc=5",
@@ -840,27 +861,6 @@
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uQnZuMC1OTUJQc3FrQldSWU1NNnFDcFpBSTVocGsyd2x5R25fd014Z1IzTUdzdS1RVkZtN0NEY3lNZXpja2hxd3ZxUGVTTWlPWXYzakRn?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-22T13:56:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "イラク南部でドローン攻撃、4人死亡 米軍が攻撃認める 米報道（毎日新聞） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MZ3RhZUxJWjQ3clM0ZFoxSzJzVThleHVpbkRJS3VfZ1hyZFgwdUFYam0yMGQtbV80ZWlGb29ObC1hR1JCRjFWb1JlZkx1Q3BGdzF4OGducjRLNHM5R2U0Z096RFVKVnFkTU54bnZTdFVhbXJWdXRjRTliWUlDNVU?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-22T13:07:49+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "イラク南部でドローン攻撃、4人死亡 米軍が攻撃認める 米報道 - 毎日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyRmRQZ2hCbGR5eF9yTnRGeUtxTm1YMWFaSzZIOVcwSjA1cEl4ck1XeGdPUl9MMUJubEEtM0dNcElRY2FLeWdSYTFfZEpzc3JQQnZ1TWE0LVNHTFExTEpqRFRCcGJkSnRm?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-22T13:07:32+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍岩国基地周辺の住宅防音工事の助成対象「第１種区域」縮小を説明…防衛省が岩国市議会と和木町議会に - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FbGc5dkxXUXVieEtvM2hjSFllVG94X2lteXI2OEtwRnJIWFphYk81b3l2UFhPR25kRTV2Mk1GLWpKRGdQWXAyS3lJMlgwMWRUMEhqREs3eGlUU2dzbjFVNy1lTUV2dldKdktCdVZwSjZRc2xGa3dPeVptMXB5Vkk?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-22T12:23:09+09:00",
      "cat": "military"
     }
    ]
