@@ -1,10 +1,24 @@
 {
- "generated_at": "2026-12-22T12:10:03.213737+09:00",
+ "generated_at": "2026-12-22T12:20:03.259977+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-22T10:16:19.029000+09:00",
+   "updated_at": "2026-12-22T11:39:40+09:00",
    "items": [
+    {
+     "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+     "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-22T11:39:40+09:00",
+     "cat": "cyber"
+    },
+    {
+     "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+     "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-22T11:26:28+09:00",
+     "cat": "cyber"
+    },
     {
      "title": "M 4.9 - 176 km SE of Vilyuchinsk, Russia",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7tf",
@@ -200,20 +214,6 @@
      "source": "USGS",
      "dt": "2026-12-21T10:48:45.915000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "M 4.8 - 149 km NW of Puerto Villamil, Ecuador",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ic",
-     "source": "USGS",
-     "dt": "2026-12-21T09:06:19.993000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-     "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "dt": "2026-12-21T01:23:27+09:00",
-     "cat": "incident"
     }
    ]
   },
