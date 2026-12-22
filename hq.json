@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T21:40:02.805327+09:00",
+ "generated_at": "2026-12-22T21:50:03.071478+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -11,6 +11,13 @@
      "source": "The Hacker News",
      "dt": "2026-12-22T21:00:00+09:00",
      "cat": "cyber"
+    },
+    {
+     "title": "M 4.5 - 203 km ESE of Ust’-Kamchatsk Staryy, Russia",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7vj",
+     "source": "USGS",
+     "dt": "2026-12-22T20:33:18.465000+09:00",
+     "cat": "quake"
     },
     {
      "title": "M 5.0 - 111 km SW of Bandar Lampung, Indonesia",
@@ -207,13 +214,6 @@
      "source": "Defense News",
      "dt": "2026-12-21T21:39:14+09:00",
      "cat": "defense"
-    },
-    {
-     "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-     "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-     "source": "The Hacker News",
-     "dt": "2026-12-21T20:30:25+09:00",
-     "cat": "cyber"
     }
    ]
   },
