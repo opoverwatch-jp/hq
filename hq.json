@@ -1,10 +1,24 @@
 {
- "generated_at": "2026-12-23T02:30:03.218978+09:00",
+ "generated_at": "2026-12-23T02:40:02.385637+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-23T01:32:35.699000+09:00",
+   "updated_at": "2026-12-23T02:11:51+09:00",
    "items": [
+    {
+     "title": "Houthis and Yemen government trade blame after strike kills 17",
+     "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "dt": "2026-12-23T02:11:51+09:00",
+     "cat": "incident"
+    },
+    {
+     "title": "M 4.6 - Carlsberg Ridge",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7x8",
+     "source": "USGS",
+     "dt": "2026-12-23T01:37:59.594000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 4.8 - 2 km WNW of Agrón, Spain",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7x6",
@@ -200,27 +214,20 @@
      "source": "Defense News",
      "dt": "2026-12-22T01:50:03+09:00",
      "cat": "defense"
-    },
-    {
-     "title": "Defense bill stalls in Senate, leaving it for Democratic-controlled Congress",
-     "link": "https://www.defensenews.com/congress/budget/2026/12/21/defense-bill-stalls-in-senate-leaving-it-for-democratic-controlled-congress/",
-     "source": "Defense News",
-     "dt": "2026-12-22T01:47:55+09:00",
-     "cat": "defense"
-    },
-    {
-     "title": "M 4.5 - 20 km SE of Ōfunato, Japan",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lr",
-     "source": "USGS",
-     "dt": "2026-12-21T22:15:54.068000+09:00",
-     "cat": "quake"
     }
    ]
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-23T00:14:07+09:00",
+   "updated_at": "2026-12-23T01:12:42+09:00",
    "items": [
+    {
+     "title": "経団連会長「私的な訓練」後に自衛官が死亡した事件に「到底許容されるものではない」（FNNプライムオンライン（フジテレビ系）） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBTTRtX2dNMVh5cVh5eGlyWnFQa1c4eE0wTW1LcWgxcml0RXFLa2l1cDVFdDBHV2hjbU5WbHNNODREbS12c25MUGpHbWxMUHFMWDJNZ3d3Z3BOSzRpcVNGNnMtQWZmMm5GSWkycURkNWVnY3V6VDZWMVBnY2ppa0U?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T01:12:42+09:00",
+     "cat": "gov"
+    },
     {
      "title": "パラオに港湾保安機材供与＝ＯＳＡで６．６億円 - Nippon.com",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.nippon.com/ja/articles/-/59379&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw27238cz1LoAwU5RzDoNaVB",
@@ -355,6 +362,13 @@
      "cat": "gov"
     },
     {
+     "title": "【画像まとめ】自衛隊“私的訓練”に目撃者 衛生科隊員が現場に 逮捕の現役自衛官、かつての姿は - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NSzk2QWN4M0xZcE5OVFJ3YURpeHRfZmFZT0RNUU9WdUJpaGF5cHhDQmtKelB2MXVMcjR6MlJYR3Nua1J0U2xxYTFlSl9Ua2RfWFljQUFQQm00d3JVdGhzbDJJMndBT0Z0QWNWZWY5TElpb2lDZWpxUElNSQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T17:48:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "自衛隊“私的訓練”に目撃者 衛生科隊員が現場に 逮捕の現役自衛官、かつての姿は - テレ朝NEWS",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzandYQ0Z5ZDhjOFpqRWJvaEpnOTM5dVJZa1Q5cXRLYzg0emVVMUNwZVVCU3pRRjVYcHVSc05KQUFyd2hZZk5hVmh0UVpCcXE5bDZfMVA5OU16bXZibE43SXgtVzFkZ1dUZFJZZEV0dkVvQQ?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -415,20 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwWjUwQXBLcG9iRkk4YXlNNy1pTm11Qm5Xc0Q2S3VYWGNtc2o0NFVTb042WVhuZ19fbEEzdFRnd01HckRNQ1J5Wi1TTHBvX3kyc05vaTdZaXBMTUllSUxuTFBGcDhDenVLNUpydXJ6X2lOOWZVeWpNSWdBMXRWSG8?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T17:18:32+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自第7師団の新師団長が着任会見 自衛官死亡の私的訓練に東千歳駐屯地の隊員も参加 けがの程度など明言避ける - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aamU1UHF3Y0dSVG9lV283TjBDMklQVVR4LWlGUnRSSEtqTFp4aW5mNlV1RGRlQldpdXV3MklqdENoOHBmRGhuX01uOU5ZMW40YmN6LTk3R29nRTI1TzBXS09fZGhQTUtaYi1CVExMcFlyRXZYY1dXRlVFTGV3OXc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T17:18:17+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "［国会答弁］自衛隊の階級、服制及び職種等の国際標準化に関する質問答弁 - J ディフェンス ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wRm1XTXFwVlBMQUVTQ0RaaDdReGx4TnNVdU82bzN3TUg1bV9LNkl1Y1Z2bE1lNlVKQUd3R25yRjViUE5GYWRUVXgtZHZhemRQcFpSYk02MjhaYWM2?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T17:15:00+09:00",
      "cat": "gov"
     }
    ]
