@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T08:50:03.133739+09:00",
+ "generated_at": "2026-12-22T09:00:04.250878+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -984,8 +984,15 @@
   },
   "kokunai": {
    "label": "国内重大事件",
-   "updated_at": "2026-12-22T07:40:28+09:00",
+   "updated_at": "2026-12-22T08:00:21+09:00",
    "items": [
+    {
+     "title": "駅で男性切りつけか 女子高校生逮捕 2人は知人関係か 名古屋 - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NQndiMmozOEdIMUxkb0h6WlVRVjV1VGFTWW1XVjQwZklHcEdoRTJLam5jdklkMklqcEo1RjhTSzktVDlFV1owZk5SdnA0MUFaSTF6cUp2blV0eVFRT01UQmFUWVJKbllJRFg3VzdyWHlMZw?oc=5",
+     "source": "テレ朝NEWS",
+     "dt": "2026-12-22T08:00:21+09:00",
+     "cat": "station"
+    },
     {
      "title": "「相手にけがをさせたい気持ちで…」殺人未遂の疑いで女子高校生(18)逮捕 駅構内で男性(31)の頭を包丁で切りつけか 名古屋・緑区 - au Webポータル",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LLWZCRGkza1NoZi0tV0p4cGNTN1pwRUVTLTV0YzdjbVlxanh6dERtNXQyLWx6b1NFM1hTaURBMHQ4b0ZhZTRWaE10QUR5NURkZlBwS2QwNDZGRFUyelIxTEc1d1lUSzVCYkN4Rl9n?oc=5",
@@ -1188,13 +1195,6 @@
      "source": "TBS NEWS DIG",
      "dt": "2026-12-20T05:28:21+09:00",
      "cat": "station"
-    },
-    {
-     "title": "JR京都駅近くのイオンモールで不審物騒ぎ 爆発物処理班が出動（読売テレビ） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHTGUtYVZJSjltcDFxQ3F6S1FidDFYaXkwOHJOclFaQ3ZkWU9lenNsVWJOeXcxSTgzYWlwWC1OM1MwQzZ5LTIydFBvTFFVQjgwajl4MWI3aWQ5YkNkck05QnBXVHlnVUkzNWQ0eWcwelhZd1hma1NPTWE5TlZkUWc?oc=5",
-     "source": "Yahoo!ニュース",
-     "dt": "2026-12-18T00:07:00+09:00",
-     "cat": "suspicious"
     }
    ]
   }
