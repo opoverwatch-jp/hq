@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T07:40:02.894041+09:00",
+ "generated_at": "2026-12-23T08:10:02.512040+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,29 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-23T07:00:16+09:00",
+   "updated_at": "2026-12-23T07:23:22+09:00",
    "items": [
+    {
+     "title": "韓国、国産の戦術橋を4年で開発…米国も関心｜Infoseekニュース",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.infoseek.co.jp/article/koreawave_3668669/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0bHZOnPVo_aYZL4zVYpfR6",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-23T07:23:22+09:00",
+     "cat": "alert"
+    },
+    {
+     "title": "自衛隊に信頼される組織であってほしいと願うから問い続ける 陸自「思想調査」問題 熊日取材班・植木泰士（熊本日日新聞） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aSHdqd01yUEVaQUJwRWJpNmlYdW1hbkJEU1B6d2QyQzdxQXlMNlMxM1JXaWdVU2ZUVTliVFFMN1VuSEwyTFFOTFUxWkZ4YV9VR0pkWmxkY1czSF9yb2g5Z3o3ZDlnbnlCRUl3YnlFbGFoWDZlRjN6X3VKUDU3SDQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T07:15:58+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「こんなことをして何の意味があるんですか」上官に反発し終わった私的訓練 元自衛官が訴える環境改善（MRT宮崎放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUWTJKUGpJeVFXN0lGYWE0N1RXQ0tPbWtyU2xrMHVMNXdJYlNWdjdQQzNMeWF1LWNBUDFwekVPSE92OWZrYmV6ZWNrdUYzN2JCeEVSRVBQbzU5NXJRc1U1dGhkNGt2cG1BSjFBWFFwY2VaanZFcWJSNHBqZmdJckE?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T07:05:13+09:00",
+     "cat": "gov"
+    },
     {
      "title": "自衛隊に信頼される組織であってほしいと願うから問い続ける 陸自「思想調査」問題 熊日取材班・植木泰士 - 熊本日日新聞社",
      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9nRnBHQmhleHZ4ZTFteFVBNERzLTYyNlk4NS1NRnNKREdPRC1kcWZGLVdMdHBJRGczQ2RQRHhvSGc5NDh0a1JCbmZNWWlxd2M?oc=5",
@@ -243,6 +264,13 @@
      "cat": "gov"
     },
     {
+     "title": "防研セミナー 時代を読み解く シリーズ＜60＞ AI幕僚システムの登場 開発の鍵握る「民生と防衛の循環」 - 朝雲デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzT1RXQmdlV0JqTGRVSHJWVl84WUhGVlBjdnhsWW5nbEpSVFE3bGVwTXRjcFN1eHVJQzRsaGJkb2N0Y2c0LUl3dEtwWVZVYmhXSDYxdGQyaHo4eTA?oc=5",
+     "source": "GN:防衛研究所",
+     "dt": "2026-12-23T06:59:52+09:00",
+     "cat": "rd"
+    },
+    {
      "title": "［スキャナー］防衛省・陸自で相当数の幹部ら情報把握、重大性認識できず対応後手に…私的訓練死亡 - 読売新聞",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SQjN5VkhDdGVlRnFXaW9QN0lsRENZRGd3YmV0SHZ2ci1MU0owVEJDb2VndVFXQjVjRWIyTDVhRWRWS3R0Tld3NUVaakZzbzVMb1hkNV9BeG96UjZlTXlVNWJXQmI2Zw?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -255,6 +283,13 @@
      "source": "GA:式/装備/防衛",
      "dt": "2026-12-23T06:33:59+09:00",
      "cat": "alert"
+    },
+    {
+     "title": "小泉進次郎氏「分からなかった」では済まない自衛隊の秩序崩壊 下士官が上官に暴行の衝撃（東スポWEB） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yZFFEVktaQXIyYTNTS2pUTmVlam9uZDNxcFBndHhBOE13OUJwMXJWT3Azc1RnMkcyQTJtTGhhRkNHNTNqQU1mcnp5RnN2VFgxQzdxelFKSnBjQWRHYlluQ1N0bjc2TVNTRDdueUlKRnJpY3NGY291MS1vd0xlTU0?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T06:07:14+09:00",
+     "cat": "gov"
     },
     {
      "title": "京都府が舞鶴港の「特定利用」受け入れへ 自衛隊訓練想定し整備「あくまで民生利用が主」要請 - 京都新聞デジタル",
@@ -355,6 +390,13 @@
      "cat": "alert"
     },
     {
+     "title": "海上自衛隊、ハラスメントで減給処分 懇親会で部下に「○○を抱けるか」 不適切な指導も 木更津（千葉日報オンライン） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xV3pJTFRtdk9CRk45aGR1cU9lT09KY1RuMFNHZV9qazdOTHNwaFpkekJsLXRrWi1oMGF3ZlBLTVBjanFOa3Nnb2IxMXdUb0tHZ1lLYkVfdUNNX0Rtd3BzSzQta1lRYkJJenZFMEtNUURfYnpVTHliZGdwN1JGUW8?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T19:03:44+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "【動画】世界遺産・姫路城で迎春準備 自衛隊が出動、「クリーン作戦」を城内全域に展開 - 産経ニュース",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb3dMbkN4TmRnZVdJWmY4bzlYc25QbGxsTzZrc09ZSGlITFNuaUc1cVNzaVY4M2phUUgyMUN6NmNPei01andOcTBOSm03ZmhQNXB6TGt5WE1ZNzROdGFKWE9lSkoyS0N5cTctYVhEUkNFQkF5VmdfVGtKMzgtM3BoTE15dVphRW5JT2pzeA?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -387,48 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56T3BrYlFqNW50ck95OWl6XzdwY0FDbkJFZDZMRDJic0QtZWZzSW14MGUwMGlRTmxiQTl2UzJXVVdwQzg3bFhOV2tGX01qN2M5bWVxQ2FGSFBwYnN3VXE4SHNDemlvR1dKTkJBZHBEalZkMzdUUy1fQ1FSWC1oQnM?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T18:40:20+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "パラオに港湾保安機材供与 ＯＳＡで６．６億円：時事ドットコム",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.jiji.com/jc/article%3Fk%3D2026122200774%26g%3Dpol&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0X9WlqrGt-tkWkzJmrwbqp",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-22T18:21:31+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "まずは砲塔から「人」をなくす！ 世界で売れる韓国戦車の大胆な改良構想 さらにその先を見据えた ...",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.infoseek.co.jp/article/trafficnews_739180/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw171H5VC0rZk3pOe0voocPe",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-22T18:18:28+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "現役陸自リンチ事件》「生活費は母親頼み」“いじめっ子のリーダー”阿部亮容疑者が「陸自の駐屯地とも取引」の会社を作った経緯 知人「ほぼ素人のミリオタでは」（NEWSポストセブン - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GNWxuUGFiaENtZkF6b09pR2MwMkVZS0lxYUJGUi1jbnljY0xxZUpFMVJwZlJLWGJWS1AtNkdSSnc5b1M1WjRiOUNIcjliY3JmWUQxRkZJQjRyS3UyOVdlVlRSLW45N0FZUU5YNldhNFZCSmxPMnV2bTkyWXNzd00?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T17:59:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「議員を辞職すべき」女優・キムラ緑子、自衛隊員死亡事件で防衛大臣を批判し賛否 | スマートニュース - SmartNews",
-     "link": "https://news.google.com/rss/articles/CBMiswRBVV95cUxQaWR1OHk4eGhCdm5XTjRPSFBfSVF5d3dRNkR2SHFCQmRSWVEyUnlYZ0pyQjY4QlRHWTVwdzl1RzR4SDF1ZDJMS1NmYkxoOURfWHJYX0lYRVBjeEFOSjBnWDQ5QUVVdDdNRDBGZ0R3ZExTOXV6YkZTVG5sdEhlS3dZaGdqMTVUR2trc3RLN3hSa0M5R1VnNU03T0FxUFpzR2lsQy1HOEZ5OXRfZnIyQkN0bnpNMjlBc2pkQzRlRnNTbnktSWwzSkUxZWYtaTdsZkZPd2htS2dPTElvOV9sS0tCTlFnZVpXLXZtcXZsUmo3UnZzYUVTVXcwZVc4X3JiRmxQdUw0cEloRHdwbjYzdXdzb0NRcHpOcmhXcnZVMXBmcGxvU3I2UV9sdEdiRUtDcUNpWEQ1d1pHM05Sdi1FdTI2THJxc0p1SnE2c3Y1MlptUXdpX1RfbVV1alZqX0ltT2poczBmdEpqYVdnWGVNcEtPQ3ZaRWQ2dlgwVFV4Rl93WXRnVXlqSmV0aU43SW1GREFsR0Q0TkU0RVdSMFFFdklDdzlZNG1kaHp0amZ1SFhISmxDenA3Vy02SXJTeDVNM0dYaUdLUnQ0TU0wcXNkb1JJYzZlNU1WamdKdzVmTW5qR0MxZ0N0a2dTWW83MXZaaGtqdWNmQ3dkVlptUC10MVFRMHBPU0NKRjNNbUFhMWRYZG9qQW1POUtfMENKdWFHUDZodGh4N2dIczZHWDJjYTlKT0R1WQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T17:58:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【参院外防委】田島、辻元両議員が自衛官死亡事案で小泉防衛大臣に報告内容と政府の対応ただす - 立憲民主党",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDYTRhclc0NTBHU1V0bzJpVnJsVHN2V3BkSGJNT3ljY3RzcWJUWE50cW1VcTJmQUtFb2s1Y2s0M0p4VzF3SnJwRzlRX1QybzBJ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T17:56:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊“私的訓練”に目撃者 衛生科隊員が現場に 逮捕の現役自衛官、かつての姿は（テレビ朝日系（ANN）） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTXBXT2owanpWZEx4RjVaMUxGdkV6Q295alRyZjFydmRQQTlJZU5YeHBTZG90Y3N4NUZ5UF85S25ieDlHMWtJMHhFYXdTRnRJbWVBU25WVVRBNVJWV0tKOGNwWFAtYXVvMG1JQWpkZlB2Wml5ekxmVGVCbkRGTU44eXNMWS1ZQlY1?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T17:51:16+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,22 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-23T06:59:20+09:00",
+   "updated_at": "2026-12-23T07:54:12+09:00",
    "items": [
+    {
+     "title": "米軍、キューバの米軍基地周辺で上陸訓練−ベネズエラ急襲から約1年 - ｄメニューニュース",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YT3JiWmtCenhpWkZxVW1fNEtNR0huUU1sZDVqejJTUkpBVmFWUVgwT0laLWlnX2dlaWZaazRRakRRUkg2TFJuT1M3aXVuWGNaRjc3bl9ReG12TndkRjRqdjJoYXBTaUhNOXlJVTBpVkYxaDJLakdvTjd30gF_QVVfeXFMUFBGdUc4a0wtY0dCcWhlWE9KRzVVOG1LMG9wY3N2aVdOclpKXzBVMnV4R1JtZWtuRTN1NUdxby1wRVJvV0l4R3FXRTFkWWhzdGg1eXFSSVozVm9CZXdRbmhGbXExYl9NR1p0LWtleUU3emFWMThrZmowcHMtNV9PNA?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T07:54:12+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "イラン、クウェートの米軍防空システム攻撃 領空侵犯に対抗措置（毎日新聞） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FVnVseFJPOGdwMFVGb19MXzd5WHhtSDFDa1hsN1pNZFdkVmg4Z3A0WXJTOVZBUExZeWt2YlBPTkRQQ1RteXpQSEEtNFVNQk1WTjVhV3pBbmZkWTFNZVJveEpMT3M0TlZnM2hlWllvTUZmM1ZpcFdXWUFCZ2pnbVE?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T07:42:28+09:00",
+     "cat": "military"
+    },
     {
      "title": "来年80歳“スパーク娘\" 幼少期から生活費のために米軍キャンプで歌→父への複雑な思いも【徹子の部屋】 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByeHdnbW1GRFlXS0VkaFZnSk1PbzIzdjc5ZW0zcEpfa096OGY3UHlkN2J0SDEtR0VSamdQWGJOWHRPRHJoNVZELURXbmpZSVhycmlzV0xGaTFJVjNGU2Q0cXVwUGVEVTZrN29NX0pTU0hhR1Q3OEFhVHFUeXJ1X3M?oc=5",
@@ -665,6 +679,20 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT0hLQnhSVV8wcmE3N3hFTzNrUF9SOUd5M2xNNlhEbGtORnp5a0lENVVodHZlNlVrN1dNX0tWRmpOUm5SWHk3d2FUQWg5ZFRLSGJJZ3V2SHVnbHh3ZjlCZ0ZBMHlNWWhrby0wODAwOHFWMENFNmNieE8tc3RZMnZQV2ZwU2ZSYTdLSHR1QWVR?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-23T06:35:50+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍、キューバの米軍基地周辺で上陸訓練－ベネズエラ急襲から約1年 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfSnZrM1ZiUjRiZFFxbzBZbUJ4dEczWlNKTUtrVno4OUFLdVp2VVlkRXkxbmhGZjhqWUpLZFdlR1phYU1ZOFFqT1ZPdk5YaFliaUFxeDJ1aGlmcUplTVdaQnd5cWJUdm8?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T06:35:50+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍、キューバ周辺で演習 近く海兵隊を派遣と報道（共同通信） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95UDd5d2YwWEhmUXNiODRPcWxiZVJyQXZSSDgxZTFVcDE1SnJfYy1nTGxvT1I5S0FTb1FBVktMb0NleHlDU2tXcV94bU5MeUw0Vl9rUThxejZNbWJ3M2pfLWNmWGh3ZUZJd0VQVjlacEZnSVdhbGpRUlVtWXlObWs?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T06:33:55+09:00",
      "cat": "military"
     },
     {
@@ -834,46 +862,18 @@
      "source": "GN:米軍",
      "dt": "2026-12-22T19:57:27+09:00",
      "cat": "military"
-    },
-    {
-     "title": "U.S. Army Sustains Avenger Air Defense System With FLIR Sensors to Boost Short-Range Defense - Army Recognition",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOV0pTS0tlVlI5SnJ1bDBQVHBLZUxidUc5ZU1JYTNvdDhfZUNKWkhMWTNoV2tnNk9LQjZ4UGZxTWdUTGttV25xczRFQVJlMVJoUlZsTWxyVmQ5dF9xYlhzT1A3OXBPdzdjc3BicU5BalA1VE56MllyZ21NT3FHM2FxRl9UbUNsR0NjVWZJQ1I4WWNYdWJoSUdfa1NueWNUUHhVYU9WOTJIdDcxRkc3aDhGY1hrcC04UDR0RFpNV1UxYThDdW1jd3lnSUZLakhPeTBBQTdBaFlnYlRKTEk?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-22T19:24:14+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "米軍の水爆実験で被ばく「ビキニ事件」から72年 元船員や遺族らが国に《責任》問う裁判 結審【高知】（高知さんさんテレビ） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GNlRsMXkyMF8xb2RzQkE3ZkIzQUNtaURfTFhWY3VldlhlaWZLWG81NjR2TUNfOUl6aWg4TFlwRVhjYlV4WlVPbkM4c05aeWtqNEl6eG1LOXZEMXU3OFpLdEpBSzhoU244Y21oaldaNlE2RGFnVXNXZHc3anBXV1E?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-22T19:12:01+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍の水爆実験で被ばく「ビキニ事件」から72年 元船員や遺族らが国に《責任》問う裁判 結審【高知】（高知さんさんテレビ） - ｄメニューニュース",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNm1rZ1JHRUJSaDg5cnBZMDdkUW0zZDN2UHNkV3UwQl80MW10Q3dPWVJ1TDZ0VHV1djZUYzhUbW50VkhvZHg4Sk94b0plYW0xNTFRUF9iMzVBY09lT3ZpNUNmVkV0bVBSNFFQZFhIam44MzV4MUJHQXlxcERQb01vcTJ6VUpDZFlqWnlkalpTQQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-22T19:11:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍の水爆実験で被ばく「ビキニ事件」から72年 元船員や遺族らが国に《責任》問う裁判 結審【高知】 - FNNプライムオンライン",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5KUm9NVldLR1FTWThJVW5WOGE2cnQ2aldsUEpaaEFEYWtGY0VMUlgwektVOHhqM1VQNC1tZ2ZocWVqOFplUlRjTHNtTm05UQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-22T19:04:00+09:00",
-     "cat": "military"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-23T05:00:00+09:00",
+   "updated_at": "2026-12-23T08:00:00+09:00",
    "items": [
     {
      "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261222200039_0_VFVO53_010000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261222230030_0_VFVO53_010000.xml",
      "source": "気象庁",
-     "dt": "2026-12-23T05:00:00+09:00",
+     "dt": "2026-12-23T08:00:00+09:00",
      "cat": "jma"
     },
     {
