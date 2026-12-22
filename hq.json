@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T14:40:03.152549+09:00",
+ "generated_at": "2026-12-22T15:00:05.619894+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -1040,8 +1040,15 @@
   },
   "kokunai": {
    "label": "国内重大事件",
-   "updated_at": "2026-12-22T08:00:21+09:00",
+   "updated_at": "2026-12-22T14:35:44+09:00",
    "items": [
+    {
+     "title": "中標津空港で爆破予告対応訓練 警察が不審物判定手順確認 - 北海道新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GS21SMGZyZmpDSE5GRHE1bkhVVjd5ODk2Nk9admR4clF6N0JQTzF3MzF6WTdDMWt6U3dQZkM3c3FVUzIyTEdfSHVPSzVGXzZpMy11S2MzejhBa2JmWkJmd0FoX0M?oc=5",
+     "source": "北海道新聞デジタル",
+     "dt": "2026-12-22T14:35:44+09:00",
+     "cat": "suspicious"
+    },
     {
      "title": "駅で男性切りつけか 女子高校生逮捕 2人は知人関係か 名古屋 - テレ朝NEWS",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NQndiMmozOEdIMUxkb0h6WlVRVjV1VGFTWW1XVjQwZklHcEdoRTJLam5jdklkMklqcEo1RjhTSzktVDlFV1owZk5SdnA0MUFaSTF6cUp2blV0eVFRT01UQmFUWVJKbllJRFg3VzdyWHlMZw?oc=5",
@@ -1244,13 +1251,6 @@
      "source": "読売新聞",
      "dt": "2026-12-21T09:21:00+09:00",
      "cat": "arson"
-    },
-    {
-     "title": "包丁突き刺し逃走のベトナム人技能実習生（２４）を殺人未遂で逮捕 神戸三宮駅近くのベトナム料理店で 「身を守るために包丁を振り回した」と容疑を否認（関西テレビ） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SaVI1Mmt4TWp5cGhwUkNNc2V6bXNtZEN0cnc3TWVpck5zMll6NUU4aVVpWXVMVkhteGRHNE5ZZW1mWnRNdDM0UVFpN3gtNTkzQ0d3TktfdW1IQXpoeW8yTS1sVWlJeE5SbVJ0SUk4Z1plSlZOejlVNHUwaGRPZEU?oc=5",
-     "source": "Yahoo!ニュース",
-     "dt": "2026-12-20T21:47:01+09:00",
-     "cat": "station"
     }
    ]
   }
