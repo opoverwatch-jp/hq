@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T11:40:03.342866+09:00",
+ "generated_at": "2026-12-22T12:10:03.213737+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,36 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-22T10:53:46+09:00",
+   "updated_at": "2026-12-22T11:43:10+09:00",
    "items": [
+    {
+     "title": "世界遺産・姫路城で迎春準備 自衛隊が出動、「クリーン作戦」を城内全域に展開（産経新聞） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wUGYtZkl4Tm14OERPOFVUaG1DdzRfWHIwRDI3WmN1d2VQX1Q2ODl4aE02ajQ1MlNDTUFVZ05LTzkxR3J6MG9CS1FzdnVJUVhEM3lWaEFpT3RQR3h0WUxCZkFpQXNGdXBZbnB5b3RZZ3JSaW8zaGtYWXRmTExEZVk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T11:43:10+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "元自衛官・阿部亮容疑者、拷問想定した内容を主導して考えたか…【私的訓練】「指導役」現役隊員らが数日間にわたり交代で暴行を加え…長野・松本市の山中【25歳陸上自衛隊員死亡事件】（ＳＢＣ信越放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85SzlXWnRxakNUaVhxTmI0TXJBbUMyYUdmNFhTcE1FOWJfeUlDLW5RejY0cks5eFRNM3lZRHJybGc4YVRFaTN6RlB5NzdpZ2ExVkNqX05oRjVlSHlnWHhrczRHR1VKa0xHX0c5dU02R0paQzBfU29ZMjF5MFIwam8?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T11:36:18+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "元自衛官・阿部亮容疑者、拷問想定した内容を主導して考えたか…【私的訓練】「指導役」現役隊員らが数日間にわたり交代で暴行を加え…長野・松本市の山中【25歳陸上自衛隊員死亡事件】 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ldER3cmUydGxxNXF2WGVzQTg1X3VBbzdHYmJLeHFkdldES29ucVhsRnRPeThOV3VxY2dURkFLZ3BQd2F4MGpHUUJZOGlodngxcUYwdXdOVUZDOWthMFNMRTdTbGRheUE?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T11:33:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "他国の人工衛星を監視する「ＳＤＡ衛星」、初号機を２月２７日にもＨ３ロケットで打ち上げへ（読売新聞オンライン） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JS0NNWmhVSDA1ZWdTejh2LU1HdmJBWHpXYWFOQUFfc2pTMnY4UXEtNlNCQUtfSnFTNE4ybGlucXNfUE9NTUNsSWgySGRTaUl6VHJNblhHVmhBUkJ0RVhoRkMycEF3dEhlVE5iRDhPWGUyY1d1aTI2b1VmeFA0NWc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T10:54:40+09:00",
+     "cat": "gov"
+    },
     {
      "title": "【速報】3尉死亡、統幕長に報告せずと防衛省幹部 - 47NEWS",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1wZTk3aHdYd2I5MGlvaWxJcEtWYnVYMnY0MW5CUzJPOFNCZVJjUExRZTJYSXdpWWJkU1k5cVQ2M05BVi1RN2FURi15RQ?oc=5",
@@ -231,6 +259,13 @@
     {
      "title": "３尉死亡、統幕長に報告せずと防衛省幹部 - 沖縄タイムス社",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1EazN3T2ZRTEs2RVhLeDIzUzRBN1ItaC1TbHk4SDBKNmpmMkE4MWloOGl1a2pseWVaUUdDbHJYemx4cmUzOWo0eV9wc1hhNXQ2M3hVWlgxczRmeWltR1E?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T10:53:46+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "３尉死亡、統幕長に報告せずと防衛省幹部 - 京都新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WZDRXY0RkUURlbWJoRFNNTG5PVG1yNjNqNWJYSFBESGQ5RTMwY3p0cTJUQWJVVnExWmRFU2ZCdHJfTU9LYWRrQ1hDcEpWa3BKelE3LS0zTWg?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T10:53:46+09:00",
      "cat": "gov"
@@ -264,6 +299,13 @@
      "cat": "gov"
     },
     {
+     "title": "捜査情報流出しないよう配慮と防衛省幹部 - カナロコ",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lQ2Y5ZnZzVURKX0VJNHo0VUwtV2twcWlXeUE0OWlYczF1MUlQUUlYNzdnZW5Dd0h4V0o4RlltM0o2a2NJQjJQYWJPdzRoZ3ZhQU9vSU1BOVFhSlMtMlJ3U2xreUdMZGlZV2czLQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T10:22:21+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "陸上自衛隊の徳永勝彦・西部方面総監が着任「隊員の命・安全を守ることを最優先」…私的訓練事件を受け（読売新聞オンライン） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FNG9WSnRzT196c2otb2lSMHNLcnA5aDY5c2p3YTFLNXdBZFhscTctSzBZYUgxQlVIT2dneVUxeGtfQ0htcHFrZ3lNdWEzal8wNzNjUzZkTURHWDJLUFFOejEtWTg3eHk1MUMtZHY1b0swTFpLS21rRG4xci0xekk?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -282,6 +324,13 @@
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5qTzlPX3B6WGpBdW1vYTQ5eUlhSUZZQXU1RzJPbEUzdEo3elBJT28wVkh4Q09abWctMUxiWGpMSWdKdTk5THNQd2c1SQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T10:10:18+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "小泉進次郎氏側に「特別速報」も直接報告せず…陸自トップ「緊急度、重要度、重大性高い」（産経新聞） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Yc1JhYXlmbFE4NXhHcGRDY194Smliamc0d0VlRl9YM19lVnViOTRpZlJ2NzlmRk5BQVAtYnV5cGFEMGp1V0pDdk50anNiQkZTUnVQbjJqeTdVaFhCQkg5d19NSExNd2FYM1FaU3N0NWhPWENWZWxwbFlqNmVhNGc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T10:01:26+09:00",
      "cat": "gov"
     },
     {
@@ -380,55 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBZWklyTkJEaHUwakhFY1FVay00Wko0Y1o3N1BJZ2hERHY5MFBTUzl1SmIzQVRXYjlrdGpEVlFZN3F1NlNYaTVDY0NB?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T07:18:45+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "ＮＡＴＯ加盟国、ルーマニアに対ドローン<b>装備</b> 黒海の商船攻撃受け＝政府筋 - Infoseek",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.infoseek.co.jp/article/21reutersJAPAN_KBN3XQ298/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw23-yLwglj7t6eUt93AQnFo",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-22T06:56:42+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "小泉防衛相へのメールで「全身アザ」「捜査実施」「逮捕も」詳細報告 自衛官死亡巡り22日質疑へ（日刊スポーツ） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tYm5ydXJQZ0tKdXR6ekhzczM4d3I0MExoOHphUGlpUEhEdlFZcFJ4NUVNU1VpaEE4b1Vxa1RYVE84aG80Y3k2LUU4VXB2UzV2RVRyNFhScU1MeUhReUl1UVNGcWV3VVM2NTJBR1pnRmpCWWNxZTFOWk1jRHpkNVk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T06:37:32+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "小泉大臣への報告に「全身に無数のアザ」記載 2回目のメール「特別速報」 きょう国会で説明へ 「私的訓練」陸自隊員死亡事件 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10UWp0V3NsREJEcmUtMENTM3ZOMkVhOGUxOGJpWXZPNzktdzF1UDkxZDVFRW0wNHZ6U1FlYU5iWUdpWWkxOVZqSDhXS3hXb0lLb2F3eHBuMl9BbjBOaXBCdGxrOUh2TjJUeWt2aVZocTVHZ1dnd1RQOTFKZHlqNlk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T06:34:18+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「ずっと“なめられていた”」小泉進次郎防衛相に届かなかった陸自3尉死亡事件の真相…元レンジャー隊員が指摘する自衛隊の「隠蔽体質」（女性自身） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrbV8zeTF0OW9lOC1yWUNXbmZnZDlfNDJJb093Vlp5Rnh5Z1Q0b1lPMFVaSUhaeFh3dWhYQ1lFRlVRQzl0WjlRS1M3ZVJvXzZ2V3h5VDVPOTJGTU5WQ0JaajhPWTNPWXRpN0xvZ1dTQl9xb3JoekcwZzN0T3pXLVU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T06:07:25+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "<b>防衛</b>費5年で66兆円超、AI・無人機重点…<b>防衛</b>力整備計画の中身 - ｄメニューニュース",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/article/newswitch/business/newswitch-51152&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw07I4UBlTQxeUcAvb0N5giQ",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-22T06:04:54+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "防衛省／新計画／施設強靱化、１・２５倍の５兆円 - 日刊建設工業新聞",
-     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5CM3p1WS0tS3V1c21ZclBzS1pudEJ4Q0hLWHlvLTQtNkdVZkJsQy1MVlM4NjJSMG1aQjgzdG45TTRPSHlZY053?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T06:02:20+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【小泉大臣への報告メール(3)全文】「参加した現役自衛官4人に対し、警察の捜索・差し押さえが行われた」と報告 10/19の報告メール（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zVXZmd2t3d0RtZEk1Y0VwajlWV1pYemV3VWZkYWZ6TkdnSWYtT2hiYVdaOFdweGxNYXpzNmZLWjlWVmVKRFlpOEhnNkVkTzZSSTM0TlZVWDRXbFNmeWZYbkFBWXdSLXB0Mk9ETkk0YVpURnVvMXpieEJlQnc2cGM?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T05:35:58+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-22T10:03:01+09:00",
+   "updated_at": "2026-12-22T11:47:02+09:00",
    "items": [
+    {
+     "title": "米軍岩国基地関連の交付金 国が山口・和木町議会に説明 騒音調査をもとに段階的に減らす措置で２０３２年度に打ち切る方針 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KSlU0SG4yLW45Mk1WdEl0NHBtNEFTZk94a0RkZ01YZjJVUThlQklWWlR4aWRMUWhKWXJ3dTFIUk9JQ3RpejZ2M2NUWkg2V3luN3RMQUwxNU9EZTRhUXRUVTRjY093cTdFTmJ0WHluaHFJSDFjcHVwRW5zWHBLUjQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-22T11:47:02+09:00",
+     "cat": "military"
+    },
     {
      "title": "イランは米軍基地を攻撃したと主張し、レッドラインについて警告した。 - Vietnam.vn",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeGotdXg2U1BKWnhNV1pveDFianhtb2pNeXlkVnJIZ3RNenFjb0dDc2tFLWZLRzBHU21RWHZ0UFVVenJSTnNoTWE1QVRldkQyVnRoMVRSX1JFckRzRm51VEhacElPMEtIZEgtT09icE01U25rdXlZWkpNellyQUR2eWtpRjVfZzdYSlM4eWs5ZTc?oc=5",
@@ -854,13 +861,6 @@
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42T1lDYUxST3BuOWhwNEd3MGFCdmF4NU8yRDNWS2NmWFBHeTYxS2VaMzhkYlZHdGRBUTNBaDZlYkdua0h4OXV4cmM5bHZ3Uks2ZFdLUjR0Rld5UmpMYWc?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-21T21:40:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "在日米軍駐留経費負担の推移 - 【独自】米軍駐留費の負担1兆円台後半 27年度から5年間、過去最大に - 写真・画像(1/1) - 西日本新聞me",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5VTk5XbmFYQm5EeGJkaDlSZFB4azdTQWJHTmVJVUxBbVl6S2czeVFvNUMwTjJ1Q3dqa1FINkpIajR2eHdvRVY2N3liQmo3eGFrVkNCMjRLMA?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T21:38:41+09:00",
      "cat": "military"
     }
    ]
