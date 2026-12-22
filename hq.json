@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T18:40:04.219514+09:00",
+ "generated_at": "2026-12-22T19:00:06.304902+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -1054,12 +1054,26 @@
   },
   "kokunai": {
    "label": "国内重大事件",
-   "updated_at": "2026-12-22T18:20:00+09:00",
+   "updated_at": "2026-12-22T18:24:51+09:00",
    "items": [
+    {
+     "title": "列車内の“刃物男”を想定 年末年始を前に駅で不審者対応訓練 さすまたの使い方や対処の心構えを指導 JR九州と警察 福岡 - 福岡TNCニュース",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hSUc4Rm9wU0pZOVl0NWV3eHBzTWkyckNJNW5tM2ZaU3lYTlBNZTlwUG9WaGNKdVhteDFhOFRTNEZwZTg3ZnF4czVjb0dlZVQ4UWRJMERDeWdmSlFwUmJyQjNoSQ?oc=5",
+     "source": "福岡TNCニュース",
+     "dt": "2026-12-22T18:24:51+09:00",
+     "cat": "station"
+    },
     {
      "title": "愛知県東海市の立てこもり事件・初公判、男が起訴内容認める 名古屋地裁で - 中日新聞Web",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56VC11NnhWUGF6YVk3YUQ1SWNXUHVUMHN6Zk9QS1QzWG1pUHdaUlJCbjBoMlpoZHc5VEx2cjZOeHhJb2g3RUhDeGlNcEhWT2JhT1g2VA?oc=5",
      "source": "中日新聞Web",
+     "dt": "2026-12-22T18:20:00+09:00",
+     "cat": "barricade"
+    },
+    {
+     "title": "愛知県東海市の立てこもり事件・初公判、男が起訴内容認める 名古屋地裁で - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96cG4wN296eWdWZTI5R0FwcWJsbkd3d29QRk9URTlKc012WTUwRFpYMk1KZGJScG9tWTUwaWlEUXJweVVNYjhIdUcybw?oc=5",
+     "source": "47NEWS",
      "dt": "2026-12-22T18:20:00+09:00",
      "cat": "barricade"
     },
@@ -1075,6 +1089,20 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Vc1NaQmpJMVRPRlF6Zm5XNlBJU21MN3VOQ0plT1Y5dGEzY1hXUjJSNERKeVdHVGJXeFZBX1FqUWhveUN5cWlDWDRzSEwtUkdMeHFrcW5zempVTGU5czZkcWk2WG1ERG9LbHVZR0dzUE5LaThDUFJIRnI2UFo3MW8?oc=5",
      "source": "Yahoo!ニュース",
      "dt": "2026-12-22T16:57:01+09:00",
+     "cat": "barricade"
+    },
+    {
+     "title": "名鉄鳴海駅の殺人未遂事件 逮捕された女子高校生“石川の自宅から包丁持参か” 名古屋市・緑区（中京テレビＮＥＷＳ） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52TF9lMlA1RnhRdzRleDdZVkVVSXN0bl9vcWhjaWkxNVNyN2tsZE9haTRQU3FYcEtKdFlwRmxwTEZKZE5ucWwySHp5dXlkelNWXzVxdWxIS254eEdHRlBOb0NzTFpYTGx1dDlSbVpoOW9od2hYamIyWGxmZFVETTA?oc=5",
+     "source": "Yahoo!ニュース",
+     "dt": "2026-12-22T16:43:00+09:00",
+     "cat": "station"
+    },
+    {
+     "title": "愛知・東海市の人質立てこもり事件の初公判 被告の男は起訴内容を認める (2026年12月22日掲載) - ライブドアニュース",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzNTVpbExLNUN1NnRybWJiZjVQZnl1b0NaalRmQmk2MTVnYTFJaG9QOVd6c3Jod3pnWDdrdzZVYzA4NlhPQUdmX2FwaVVVLTgzRGhtbm5SUWg1WlNXd1E?oc=5",
+     "source": "ライブドアニュース",
+     "dt": "2026-12-22T16:37:00+09:00",
      "cat": "barricade"
     },
     {
@@ -1236,34 +1264,6 @@
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FTmtxUEFSNElqUW5aQWJfQ1E0eG4yemp2azVNNmVVQ1ZuNTJnREIwN2FZanpvUU9uUG5OLXVKLXJIN0VWbDFmeTE5YlBUZjhKN3JzQWdfVFVRWDE2UkctWklzWmtkRTJHeDFIMTFuYk80Zw?oc=5",
      "source": "テレ朝NEWS",
      "dt": "2026-12-21T17:00:03+09:00",
-     "cat": "station"
-    },
-    {
-     "title": "車内で刃物を持った不審者がいることを想定した訓練 警察官ら20人が参加 名古屋市営地下鉄 - 名古屋テレビ【メ～テレ】",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xSmZxNGpkVVpkUEVUdDhNT091S21KQU9wd2xVRUhrRDUtU2F0RkNNZDJxclp5YjR0dmtZOUgxSHUxSzhheHVYZVU1Wnp2QWRYNXfSAWRBVV95cUxNQVozeWJ2dEJDZGctSzVnRjcwR2hzaWd6dWRET2dTdDRFVVJ5ekZ4SUR0cUlRbm1TMjJMQ2YwdG9NZ1pnWXVzRm0xYzJ3Rko1ZklJLXBtVzRnaVhoendLNlF4Yldq?oc=5",
-     "source": "名古屋テレビ【メ～テレ】",
-     "dt": "2026-12-21T17:00:00+09:00",
-     "cat": "station"
-    },
-    {
-     "title": "【速報】「男性が女性から包丁で頭を切りつけられた」名古屋･緑区の名鉄鳴海駅（CBCテレビ） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84QTdjNkp5Mzl5UnhvRWwxWDNMYlhYcHhFcklSSnV6VFVFQ2xzek1BVWtPMTZ4T0ZfNXRSYXMtXzl6eEpKcER1TE92Xzd6ejJEQWRzZFN6U0lvTWpuV25lQWVaWWZzaWRra1dtWW94a2R3ZHhHZVI0OFFJUUNmUUk?oc=5",
-     "source": "Yahoo!ニュース",
-     "dt": "2026-12-21T16:32:14+09:00",
-     "cat": "station"
-    },
-    {
-     "title": "【速報】20代男性が駅で18歳女子高校生に切りつけられたか 病院に搬送 殺人未遂の疑いで現行犯逮捕 名古屋･緑区の名鉄鳴海駅（CBCテレビ） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84QTdjNkp5Mzl5UnhvRWwxWDNMYlhYcHhFcklSSnV6VFVFQ2xzek1BVWtPMTZ4T0ZfNXRSYXMtXzl6eEpKcER1TE92Xzd6ejJEQWRzZFN6U0lvTWpuV25lQWVaWWZzaWRra1dtWW94a2R3ZHhHZVI0OFFJUUNmUUk?oc=5",
-     "source": "Yahoo!ニュース",
-     "dt": "2026-12-21T16:32:14+09:00",
-     "cat": "station"
-    },
-    {
-     "title": "【速報】「男性が女性から包丁で頭を切りつけられた」名古屋･緑区の名鉄鳴海駅 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55ZlRMczNGdklDbTlSS0E4b1M2Ujd2cjlxd3RBNFc0TjRidWFLZkFyVVVvbWVXR2ZyWGVHRzB0MFNwRWIwMXdSSWxCVmtOYjlib1lwT2wxcw?oc=5",
-     "source": "TBS NEWS DIG",
-     "dt": "2026-12-21T16:30:00+09:00",
      "cat": "station"
     }
    ]
