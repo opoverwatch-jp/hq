@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-22T22:10:03.248717+09:00",
+ "generated_at": "2026-12-22T22:20:03.454847+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-22T21:00:00+09:00",
+   "updated_at": "2026-12-22T21:47:13+09:00",
    "items": [
+    {
+     "title": "Iran blames US for deadly drone strike in Iraq",
+     "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "dt": "2026-12-22T21:47:13+09:00",
+     "cat": "incident"
+    },
     {
      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
      "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
@@ -207,13 +214,6 @@
      "source": "USGS",
      "dt": "2026-12-21T21:40:37.432000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "Vietnam scrambles to shake up its mix of weapon suppliers",
-     "link": "https://www.defensenews.com/global/asia-pacific/2026/12/21/vietnam-scrambles-to-shake-up-its-mix-of-weapon-suppliers/",
-     "source": "Defense News",
-     "dt": "2026-12-21T21:39:14+09:00",
-     "cat": "defense"
     }
    ]
   },
@@ -1092,6 +1092,13 @@
      "cat": "barricade"
     },
     {
+     "title": "列車内の“刃物男”を想定 年末年始を前に駅で不審者対応訓練 さすまたの使い方や対処の心構えを指導 JR九州と警察 福岡 - FNNプライムオンライン",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE90VGdmTEpDRjhQc3BsWUg3Z3lFaWRCOS1KTGgyWkpiV0tpMlFyUm9uc1drNEduRFNXeXo1WWRZLWVUOVhxMWUta1BRYWQtQQ?oc=5",
+     "source": "FNNプライムオンライン",
+     "dt": "2026-12-22T18:20:00+09:00",
+     "cat": "station"
+    },
+    {
      "title": "愛知・東海市の人質立てこもり事件の初公判 被告の男は起訴内容を認める - 名古屋テレビ【メ～テレ】",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VQTM5OUpNVGV6a3lwelZRZ2xQcU8yanRZTmsweWR1TUZiai15eTBGSzhYaGViOUF2cndhSW44dG9Ea3ZQRkpPQnRaNldXakdUMXfSAWRBVV95cUxQaGc0RVZNYUNUZmRoZXlXYzJBQkRsUXkxM0FYOFVXRlNXRjJjUkEzSGtIUGxhdlJSYlJ3dXVacEJqenpSb1NOTTBnbFdPam9DYlQ2ZGlISkQ3V2Z2MUh3Y2ZIUW9j?oc=5",
      "source": "名古屋テレビ【メ～テレ】",
@@ -1257,13 +1264,6 @@
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xUW5OTzR3T1FJYjBOZDhPSjJveklWLUpYS0oxSHB1SVdmTDkzSFNRMDk4QmlRdGhCLXMwRk9KOG5tN0dPRmh3Y3Qxc3N1Z1gzdDVCWDRtNjVNem5RWU1B?oc=5",
      "source": "Infoseek",
      "dt": "2026-12-21T17:18:42+09:00",
-     "cat": "station"
-    },
-    {
-     "title": "男性の頭を包丁で切りつけ、殺人未遂容疑で女子高校生逮捕 名古屋市緑区の名鉄鳴海駅、知人関係か - 中日新聞Web",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzQkV6ZkJQUTI3V1FSOV9pQTl4X3VZbHp5NlA5YzVpZkNhckFLbmRyeGZoMjJVV2VHWDFFeFRFcW5hN2ExX1N4QXBkblNFZzJYZ09ITw?oc=5",
-     "source": "中日新聞Web",
-     "dt": "2026-12-21T17:08:49+09:00",
      "cat": "station"
     }
    ]
