@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T16:10:03.614229+09:00",
+ "generated_at": "2026-12-22T16:40:03.513289+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,29 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-22T15:30:33+09:00",
+   "updated_at": "2026-12-22T16:24:01+09:00",
    "items": [
+    {
+     "title": "【画像ギャラリー】作業性と安全性を向上！ 新明和工業の新型2～3トン車級「アームロール」 - bestcarweb.jp",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SLWRkbk1pdXdkSzR5R3JkOUFOQkhxUVFxeGlJczBjdkJ4dHBNSzFxa2FfT1lzdUlDb3BMVEQtZlhGT2wzMlhtQzR0VzRfUQ?oc=5",
+     "source": "GN:新明和工業",
+     "dt": "2026-12-22T16:24:01+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "H3ロケット12号機打ち上げ 防衛省単独初「SDA衛星」宇宙空間の監視力強化 鹿児島（MBC南日本放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ySFAtMW80bGVlbl9FclZwcnhiOGdySXVJSTVQem1Sa3NWZFY3VFlpN0tERjJ3cF9rOGJteTFad1Bpbkc1Skt2YTE5d3FDbXZ3bXppU1RPdE9fVi1GcmpFaFRwVmVIUl9jTmQ2alROV1dVb3lyUzF3T3otSUNxMXM?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T16:04:11+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "H3ロケット12号機打ち上げ 防衛省単独初「SDA衛星」宇宙空間の監視力強化 鹿児島 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5OLVljR3JYRnZ1b0NJTkpyVVpqaGFkckVtTUZvSXFkQThUU3ZKa0ZUVTlJRGRjRGplT2wycU4wanpjc29VcFFqSWhBVFAwR3NVQnpwZUhuNA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T15:59:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "私的訓練で３等陸尉死亡、陸上幕僚長が姿勢を大きく転換…会見２時間超・「後手」批判に危機感 - 読売新聞",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zUW9BeTY3d0ZVNzl3alJCenIxcl96WXhoNC0tQm00d05Wek5uZGNRVnQ5czlXd0ZoNFNRanl6MjZ0Z0pNZVlSZXlCdy1JcFZoa2tGQ1V0d1pNMXdIa0VQSnQ1Q0FWdw?oc=5",
@@ -275,6 +296,13 @@
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzUWJrbFNndk8zanRkbDE0MS11OUx1NFRJdmdILWE0ZFBOQllUM1dNR01XbEN0WlBDM0E3RGxKUFJ2N2VvLTlZUFVrMWZ0a3FSakdsYzY4c1pDQ2NGLUZxdzRtVTlEeTZJLVpRbzN6U3BKYmpITjh6OFNYYkc?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T13:24:01+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「天の声があったんちゃうか」立民・辻元清美氏、陸自3尉死亡対応で首相官邸の関与を推測（産経新聞） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xZ1dwQjNWVEVZNHVZczVGQndhNUk2UUx5aFdRZ3JxUlZEaGtvZTR5ejI3OHc3OHlVYklKVFZDR1ktQVQzTkNZSVd0c0FYZ1IzdlNjZnFxX2QzUzI5eGlsQ2V1b090UTh4N0VfbTRxc1F0ejBKSHNfZDVGTVM1ZlU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T13:17:28+09:00",
      "cat": "gov"
     },
     {
@@ -402,41 +430,20 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T11:42:00+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "元自衛官・阿部亮容疑者、拷問想定した内容を主導して考えたか…【私的訓練】「指導役」現役隊員らが数日間にわたり交代で暴行を加え…長野・松本市の山中【25歳陸上自衛隊員死亡事件】（ＳＢＣ信越放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85SzlXWnRxakNUaVhxTmI0TXJBbUMyYUdmNFhTcE1FOWJfeUlDLW5RejY0cks5eFRNM3lZRHJybGc4YVRFaTN6RlB5NzdpZ2ExVkNqX05oRjVlSHlnWHhrczRHR1VKa0xHX0c5dU02R0paQzBfU29ZMjF5MFIwam8?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T11:36:18+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "元自衛官・阿部亮容疑者、拷問想定した内容を主導して考えたか…【私的訓練】「指導役」現役隊員らが数日間にわたり交代で暴行を加え…長野・松本市の山中【25歳陸上自衛隊員死亡事件】 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ldER3cmUydGxxNXF2WGVzQTg1X3VBbzdHYmJLeHFkdldES29ucVhsRnRPeThOV3VxY2dURkFLZ3BQd2F4MGpHUUJZOGlodngxcUYwdXdOVUZDOWthMFNMRTdTbGRheUE?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T11:33:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "死亡の3尉を集中的に暴行か 別の参加隊員は重傷負わず（共同通信） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBILTg5SDNEblhrdUo1X2FvUWJRbmNzNzRmVTNwbUdIWXcxRlV2dUxIQUktV3FuQ2ZKb0gyR2NoRHNGWW42VEd6NmpqTVpNckozdmtvZ0g4RF9kVXRBSmw0ZUU0U0FZcDloR1VOSWliLW9QV3g3QlRNTnZvdUNqMWs?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T11:25:09+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "他国の人工衛星を監視する「ＳＤＡ衛星」、初号機を２月２７日にもＨ３ロケットで打ち上げへ（読売新聞オンライン） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JS0NNWmhVSDA1ZWdTejh2LU1HdmJBWHpXYWFOQUFfc2pTMnY4UXEtNlNCQUtfSnFTNE4ybGlucXNfUE9NTUNsSWgySGRTaUl6VHJNblhHVmhBUkJ0RVhoRkMycEF3dEhlVE5iRDhPWGUyY1d1aTI2b1VmeFA0NWc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T10:54:40+09:00",
-     "cat": "gov"
     }
    ]
   },
   "cyber": {
    "label": "サイバー監視",
-   "updated_at": "2026-12-18T15:31:00+09:00",
+   "updated_at": "2026-12-22T15:58:00+09:00",
    "items": [
+    {
+     "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (公開)",
+     "link": "https://www.jpcert.or.jp/at/2026/at260042.html",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-22T15:58:00+09:00",
+     "cat": "jpcert"
+    },
     {
      "title": "注意喚起: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起  (公開)",
      "link": "https://www.jpcert.or.jp/at/2026/at260041.html",
@@ -639,13 +646,6 @@
      "source": "JPCERT/CC",
      "dt": "2026-12-16T09:09:00+09:00",
      "cat": "jpcert"
-    },
-    {
-     "title": "Weekly Report: 複数のSAP製品に脆弱性",
-     "link": "https://www.jpcert.or.jp/wr/2026/wr261216.html#15",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-16T09:09:00+09:00",
-     "cat": "jpcert"
     }
    ]
   },
@@ -707,6 +707,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MZ3RhZUxJWjQ3clM0ZFoxSzJzVThleHVpbkRJS3VfZ1hyZFgwdUFYam0yMGQtbV80ZWlGb29ObC1hR1JCRjFWb1JlZkx1Q3BGdzF4OGducjRLNHM5R2U0Z096RFVKVnFkTU54bnZTdFVhbXJWdXRjRTliWUlDNVU?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-22T13:07:49+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "イラク南部でドローン攻撃、4人死亡 米軍が攻撃認める 米報道 - 毎日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyRmRQZ2hCbGR5eF9yTnRGeUtxTm1YMWFaSzZIOVcwSjA1cEl4ck1XeGdPUl9MMUJubEEtM0dNcElRY2FLeWdSYTFfZEpzc3JQQnZ1TWE0LVNHTFExTEpqRFRCcGJkSnRm?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-22T13:07:32+09:00",
      "cat": "military"
     },
     {
@@ -854,13 +861,6 @@
      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZjJvV2ZvWVBiZ0x6X2lrWTdKVjZ4RGRuMVE5Q0w0Rl9mazBVbzVnNzZ6ZGNxNHgzN1BwblA5T2xoSzJsb21qMmdJLTVkaElidjZRWUtyS0piQkotS293QjRtLUhRWmhMT1ZYZ2xQaWpZWTl6dzcwd1BzaGFhdFB4eFUtSGdBNDk1aG13a3g1ZS04MUNtYTM5cXRUVFptT2VpbVVoTXpZQzRxUGtZYS1XTVJraG9yZkFzSVI5TEx0bzFXdHNKV3lpS0FTcGNQNTBmQ3JIcWV3?oc=5",
      "source": "GN:DoD Contracts",
      "dt": "2026-12-22T05:29:31+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "DISA, USPTO move to finalize $800M in sole-source awards with Akamai - Washington Technology",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMU9iRmwtc202Z05rV29lbkcxVXFzWThHUEJSOEdwdktKVlRsXzFKYnJhdTR6VVBlWmdGb3g2QUpZenVsQ1FvVWllcVoxdjZKU3VMM2dEdGtiOUQxM3NDOHhNdnc1UEZFa2tyNjlYUmVTZjQ2TTRpZ191Q3FkN1Z2TVJralBodHFEMXlUeERQQ1RCejZwbDRIMThuYlgtYUVwOG9tUlRNSTViT01IYTdzazl5a3RybW5ySU5RanRaUnJtVWJuMkp3WUxxeHUzUkU?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-22T05:22:31+09:00",
      "cat": "contracts"
     }
    ]
@@ -1026,6 +1026,13 @@
      "title": "中国海軍ミサイル駆逐艦「唐山」、フリゲート「大慶」など3艦、宮古海峡を北西進し東シナ海へ 海自P-1が警戒監視 - フネコ - Funeco",
      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1bEdfbFMzWE9KeXRwb3VJcEJfQjRaUi1PTjRyeGhSQ29ZUk9CU3FNT0drQ0VoTVlQaUpfVGRfSUEyZ1VvYkVlNllR?oc=5",
      "source": "フネコ - Funeco",
+     "dt": "2026-10-20T16:00:00+09:00",
+     "cat": "china"
+    },
+    {
+     "title": "中国海軍ミサイル駆逐艦「唐山」、フリゲート「大慶」など3艦、宮古海峡を北西進し東シナ海へ 海自P-1が警戒監視 - Funeco",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1bEdfbFMzWE9KeXRwb3VJcEJfQjRaUi1PTjRyeGhSQ29ZUk9CU3FNT0drQ0VoTVlQaUpfVGRfSUEyZ1VvYkVlNllR?oc=5",
+     "source": "Funeco",
      "dt": "2026-10-20T16:00:00+09:00",
      "cat": "china"
     },
