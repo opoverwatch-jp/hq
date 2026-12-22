@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T12:20:03.259977+09:00",
+ "generated_at": "2026-12-22T12:40:02.939584+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,13 +219,27 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-22T11:43:10+09:00",
+   "updated_at": "2026-12-22T12:03:01+09:00",
    "items": [
+    {
+     "title": "世界遺産に命綱つけ…約400人の自衛隊員が訓練兼ねて年末の大掃除「姫路城クリーン作戦」 - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNGZ6cFpHMzNuUU5GNGxkWHljcFdmMGNLemlIdGphQm5HcmhjNTgzbVY1TUJ5blh4TWhrdUZPYUNGMGpOdVVKU01FZWhlUzktenQtQUJzSXFhX0F6bVdlX1BTMk5kdkdZbWtZQUM1WGpaanVNR3k0MTBzWlVGbTVXNE4zUTFkMms?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T12:03:01+09:00",
+     "cat": "gov"
+    },
     {
      "title": "世界遺産・姫路城で迎春準備 自衛隊が出動、「クリーン作戦」を城内全域に展開（産経新聞） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wUGYtZkl4Tm14OERPOFVUaG1DdzRfWHIwRDI3WmN1d2VQX1Q2ODl4aE02ajQ1MlNDTUFVZ05LTzkxR3J6MG9CS1FzdnVJUVhEM3lWaEFpT3RQR3h0WUxCZkFpQXNGdXBZbnB5b3RZZ3JSaW8zaGtYWXRmTExEZVk?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T11:43:10+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "防衛省衛星、来年２月打ち上げ＝宇宙領域把握、Ｈ３・１２号機で - 時事通信ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTdnIybjhxSmVockYtTk9XM3luTUEtakJKM1ZZWWdTdjd1WFJHOFFiTmF0STJvbkhVZFBTOHR4TnUycElUbWlBbUZ5X3FlZjJRYy13Yw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T11:42:00+09:00",
      "cat": "gov"
     },
     {
@@ -376,6 +390,13 @@
      "cat": "gov"
     },
     {
+     "title": "【時系列まとめ】衛生隊員が一部を目撃 小泉大臣への報告内容が判明 「私的訓練」で暴行受けた陸自隊員死亡 3カ月間の経緯 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXSG9OZGdneWw5QU50NUI3NDhRZGNERFBiMFM5OTgwS21VWm5ZeE1NZDh1OE4zSHVIV0NBZzEteTNWMTJZbkJQUUh5b0dxRHRBTURISGdQV3pYaVNXQ1RNbEZUUndDNFJnWURiNHVVQy15N0pySFozXzZtUFRvd3M?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T08:44:19+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "金正恩氏「核戦力の強化堅持」、新型兵器の<b>装備</b>も表明 党中央委総会（朝日新聞）",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/article/asahi/nation/ASVDP7S4SVDPUHBI008M&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1LWzlvYnATtXq5ShPcWWp4",
      "source": "GA:式/装備/防衛",
@@ -408,27 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJUVFJS2V4ZXg0WHpTanZhRm8zX0g1LW5QSHpqSjY1SGlyUTJueE5vVVJPN1ZvTWhLWWh4RjNwS29zTVhtNTdhTUpWYWdLTm9GdlZsUlJWWEtMYUZnVWgtODY5TQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T07:45:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸尉 松本駐屯地で既に意識なし - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZN2xVTlJ5MUtsTW5fV2pGeklTWXVycjVXM2FVaGt2YUlBSHVOcHRTcGpydVBzMUdpZ1NLeGxEaDRQMkVvT1daWUVLdzZnWU1u?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T07:43:15+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊・陸尉死亡 健全な組織統治徹底せよ - 福井新聞社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xU242aU1kYWExckZsZkdpbnEwS250OHRaSGR3QXZPeXRvSXpEQzdpbTZIdlNNVFZWcnRMbGNQNUtXSGFXSHltN0ttUWxoaUh6ZzdTNXVPeXYzUVNBS2c?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T07:30:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊の訓練は本当に厳しい？レンジャー密着と戦国自衛隊をU-NEXTで見る - BANGER!!!（バンガー!!!）映画評論・情報サイト",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBZWklyTkJEaHUwakhFY1FVay00Wko0Y1o3N1BJZ2hERHY5MFBTUzl1SmIzQVRXYjlrdGpEVlFZN3F1NlNYaTVDY0NB?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T07:18:45+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-22T11:47:02+09:00",
+   "updated_at": "2026-12-22T12:23:09+09:00",
    "items": [
+    {
+     "title": "米軍岩国基地周辺の住宅防音工事の助成対象「第１種区域」縮小を説明…防衛省が岩国市議会と和木町議会に - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FbGc5dkxXUXVieEtvM2hjSFllVG94X2lteXI2OEtwRnJIWFphYk81b3l2UFhPR25kRTV2Mk1GLWpKRGdQWXAyS3lJMlgwMWRUMEhqREs3eGlUU2dzbjFVNy1lTUV2dldKdktCdVZwSjZRc2xGa3dPeVptMXB5Vkk?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-22T12:23:09+09:00",
+     "cat": "military"
+    },
     {
      "title": "米軍岩国基地関連の交付金 国が山口・和木町議会に説明 騒音調査をもとに段階的に減らす措置で２０３２年度に打ち切る方針 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KSlU0SG4yLW45Mk1WdEl0NHBtNEFTZk94a0RkZ01YZjJVUThlQklWWlR4aWRMUWhKWXJ3dTFIUk9JQ3RpejZ2M2NUWkg2V3luN3RMQUwxNU9EZTRhUXRUVTRjY093cTdFTmJ0WHluaHFJSDFjcHVwRW5zWHBLUjQ?oc=5",
@@ -855,13 +862,6 @@
      "source": "GN:DoD Contracts",
      "dt": "2026-12-21T21:54:34+09:00",
      "cat": "contracts"
-    },
-    {
-     "title": "嘉手納でF22ステルス戦闘機2機が緊急着陸 旧海軍駐機場でホットピット給油も - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42T1lDYUxST3BuOWhwNEd3MGFCdmF4NU8yRDNWS2NmWFBHeTYxS2VaMzhkYlZHdGRBUTNBaDZlYkdua0h4OXV4cmM5bHZ3Uks2ZFdLUjR0Rld5UmpMYWc?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T21:40:00+09:00",
-     "cat": "military"
     }
    ]
   },
@@ -936,8 +936,15 @@
   },
   "periphery": {
    "label": "周辺事態",
-   "updated_at": "2026-12-22T09:13:31+09:00",
+   "updated_at": "2026-12-22T12:13:55+09:00",
    "items": [
+    {
+     "title": "北朝鮮・金正恩総書記「核態勢を強化」 日本の長射程ミサイル念頭か - KSBニュース",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BbFNrTlV3d3VLSnE3QjdkTTE1bGg3QXF4WU1DMlBLZFVRVEloMnZKSFQtSlJqREh3NFJsSzNWNzRxakpZS25FQTkyN2RwbU1CNFFLWkpB?oc=5",
+     "source": "KSBニュース",
+     "dt": "2026-12-22T12:13:55+09:00",
+     "cat": "nk"
+    },
     {
      "title": "中国海軍ミサイル駆逐艦「斉斉哈爾」と高速戦闘支援艦「呼倫湖」、奄美大島と横当島の間を南西進し東シナ海へ 護衛艦「はるさめ」等が警戒監視 - フネコ - Funeco",
      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9wekVINm9XNXBraGsyaUxYZ1FDZ0JNanI0LWJuay1TaEdHVlA3NnJYaHpTMDZwbERPTjFUTUdkdmJyUWlwMzg3TkxB?oc=5",
