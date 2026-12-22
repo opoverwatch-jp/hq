@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T06:40:02.078506+09:00",
+ "generated_at": "2026-12-23T07:10:02.336873+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,11 +219,32 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-23T05:00:00+09:00",
+   "updated_at": "2026-12-23T06:46:43+09:00",
    "items": [
+    {
+     "title": "［スキャナー］防衛省・陸自で相当数の幹部ら情報把握、重大性認識できず対応後手に…私的訓練死亡 - 読売新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SQjN5VkhDdGVlRnFXaW9QN0lsRENZRGd3YmV0SHZ2ci1MU0owVEJDb2VndVFXQjVjRWIyTDVhRWRWS3R0Tld3NUVaakZzbzVMb1hkNV9BeG96UjZlTXlVNWJXQmI2Zw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T06:46:43+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "韓国<b>防衛</b>産業、弱点克服へ「日本製ミサイル」をベンチマーク（金賢） - Yahoo!ニュース",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.yahoo.co.jp/expert/articles/112443c5fa53d5fb4cd04fcbfbd1049308b23316&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0dkEwwHjgXUCALi8N8vpH4",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-23T06:33:59+09:00",
+     "cat": "alert"
+    },
     {
      "title": "京都府が舞鶴港の「特定利用」受け入れへ 自衛隊訓練想定し整備「あくまで民生利用が主」要請 - 京都新聞デジタル",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42UUVYTkIweG1iSm5EY0hGbk9qSm11VDMyTDdwZnk0dGd0QmtiR2RpY3dSZEdBd3VyeEVvS2lybWlhcXREWVVhY0tRNmxOUHBvQklXQnZSd0w?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T05:00:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸自3尉死亡「いじめやリンチだと思った」私的訓練目撃の衛生科隊員 [長野県] - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wOEFxVG5zTFhJa0NyMF9GYm1zQUJKY0xvSkNqY1ZQR1lVV2RXd1F2Wi04bWROTUZXTjd5MDlQQmxIM2RXOEpFM21KVGJ6SExZLXpXOTlaSThiWUVHRHoyakVXY0RBQ0k?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T05:00:00+09:00",
      "cat": "gov"
@@ -241,6 +262,13 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T01:12:42+09:00",
      "cat": "gov"
+    },
+    {
+     "title": "パーティーとの認識なく出席 防衛研究官、関文科相から依頼 - 山陽新聞",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MSnRUNXRLYjRNWUJoUEdfMU9LaGJVczQ0V191eHByZllFd3ItMXFDdXc5MUROX1MwQTNiLWhzT0pNVE95TkRfbV9QMHhtWERYbXNvblpMVWRYMjRuNHhwSUpmVQ?oc=5",
+     "source": "GN:防衛研究所",
+     "dt": "2026-12-23T01:04:20+09:00",
+     "cat": "rd"
     },
     {
      "title": "パラオに港湾保安機材供与＝ＯＳＡで６．６億円 - Nippon.com",
@@ -401,34 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9leU1OckFzVi1VcUwzMENzZGpxUjVnZmhzbmY2eVpxbHB6dngwbDE2S25QNF9nbWVocEtseVpURWZTaXdBSG1ZbzRHVDBmMFVpVzZZb01EZ2tfY3J1?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T17:45:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【解説】隊員死亡の「特別速報」は最高位の緊急メール 重要性なぜ届かず 小泉大臣「速報も様々な案件」 特別防衛監察、今週にも初期報告（FNNプライムオンライン（フジテレビ系）） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QME1iZ0FmSm9HLWVFXzJmWlNaaVJ1MTBrRVV2Qko3UXBmUWVSMzJWRTI2bi1Uc0lfU3g5YmhNNm83cjMtOHU2bHo1ZUFVZE0ySzZzYmdVcE1TZU5BNlZZR2NCZTduai03dlplU2JoUGNobXJINWhuV3RCQ0ZKYUE?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T17:35:30+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "防衛省、27年2月に監視衛星打ち上げへ 中ロの「キラー衛星」警戒 - 日本経済新聞",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54d1BmMUdPOFdNMDJaN3VSWVIxbHlOcDVFSmJwS1FtTldOa1AxRGxmOGpBYTdiV1pmN1JDYmV6YUgtZGFKNnJZWDJ3YWotVURhS2thOW5OdWhaWFJNUHBXSkl4MjluVXlhUzdEZw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T17:30:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "宇宙の安全守る防衛省の衛星、2月27日にH3ロケットで打ち上げへ - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96LWNHaFZVRTBKVVpLc09qWUQ5SXU1akNLbE5tVWdUNTJhVFRkWWdjeDFXZW8teHdsWWNMT083dWQ0RHFtRzJUZnM1Szhmb3o4T1c3RXItblRmRHhGcUM2bEJzcEdiSjQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T17:26:57+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "宇宙の安全守る防衛省の衛星、2月27日にH3ロケットで打ち上げへ（朝日新聞） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBNGlrU1F6dVBrTjhjOFFJWjcxaml5YjdUdTA2XzhnZ1BBOFlkNERfYl9jYkdkQjdtZ0w3NzBsQkw1SWFPSkxaYVlrcFlOd1hUZ3dZSktaTDJBNXNzMEFqSHc4bjlpZEY3d2RMQU8wd21ZY0FCYkljeEJtYmdPT0k?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T17:26:57+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-23T06:25:00+09:00",
+   "updated_at": "2026-12-23T06:35:50+09:00",
    "items": [
+    {
+     "title": "米軍、キューバの米軍基地周辺で上陸訓練－ベネズエラ急襲から約1年 - Bloomberg.com",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT0hLQnhSVV8wcmE3N3hFTzNrUF9SOUd5M2xNNlhEbGtORnp5a0lENVVodHZlNlVrN1dNX0tWRmpOUm5SWHk3d2FUQWg5ZFRLSGJJZ3V2SHVnbHh3ZjlCZ0ZBMHlNWWhrby0wODAwOHFWMENFNmNieE8tc3RZMnZQV2ZwU2ZSYTdLSHR1QWVR?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T06:35:50+09:00",
+     "cat": "military"
+    },
     {
      "title": "イランのドローンにNvidiaチップ、米軍攻撃に使用と報道 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JaVJ6TEp0ejg4aWFYRzk0UmxQMktXbmxaWEVzbkFVTG1nRzQ1RU5ScW5jTUF6LWlycDhLb0VXWWxkN3FXb2NTYVd5eW1tTVFqSXVJNXpGU2xvSlJ2ZTVBaW1XNm1md2RxSmtrQXdCWS0?oc=5",
@@ -672,6 +679,13 @@
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYcE52cGVfNTRKSDltZWI3VU9lWGJsYlpTNFVxUVRBYXhUdEUyZjNCWUpZQzlZa09GSFM4TUVkWlEzTjFXUmFwU3ViaGhVUEZsWm5sX3lDTjhoVk9B?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-23T06:15:34+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍、キューバ周辺で演習 近く海兵隊を派遣と報道 - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBMSXpXQ1d0djlDN1o4Mm1JenNSMXlBdnBTYmZKR281cE40YmxzOVNMc0xiRVZuRWJXVFZKYjUxMUNwR3lmOHU2T2x5QQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T06:15:11+09:00",
      "cat": "military"
     },
     {
@@ -698,6 +712,13 @@
     {
      "title": "米軍、イラン港湾封鎖で貨物船攻撃 - 徳島新聞デジタル",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QdWd4S3ZBc091TzhGUC01eHVWbjVsb3JEM25OQmxPNENvZXVLNzZjdkMyZjRxQmxQdm83eUhieDFFbm5pT1dTTDZoZ2JhNzhOWHZzNnRR?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T06:08:23+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍、イラン港湾封鎖で貨物船攻撃 - ライブドアニュース",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNa1NZbGZ5YWlGbUMzRlJEdWVmT3k5eVdSR3dZU0d6SnBqY0dOM2VaX0Niek4yOU1JT2tIQ1F3aUNRcU1DUUtYM1ExU25wX0xHRUc1RkRBdjVDbFY3UlpF?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-23T06:08:23+09:00",
      "cat": "military"
@@ -841,27 +862,6 @@
      "source": "GN:DoD Contracts",
      "dt": "2026-12-22T19:03:50+09:00",
      "cat": "contracts"
-    },
-    {
-     "title": "Raytheon wins $692 million US contract to supply four NASAMS air defense systems to Egypt - Army Recognition",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbHhyZWdMM2JFcHNacndDN3Vta3I5a1BDVTdITTVIQ0FaUmlwNFlEdEhyLTdBS29Ta3IxTExzLVdsYkdycWYzWU9KYmJnVFBsRmVRQlFDUTJXTWFfVVNYYVBER3F6eWY2SVlPZnp3eHdieFlnVVF2MVp2eERnZVI0N1BHQzFFcFkxbFN1MUNqeUoyQ1QtQ01CcE01dW5vQzViUTVGcUVtMjJsNUVBNjU2YnV3WmpZRjllS2IwOXVLTDM3dUk1cHEzSGotV3A4RDVEUlpDbGlNNA?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-22T18:58:19+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "イラン「革命防衛隊」、クウェートにある米軍「パトリオット」配備地点をミサイル攻撃か…被害不明 - 読売新聞",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1TUoyTllLV2FmdVBreGZtLTZVejFkOGZQYm5hWXNHZWdWdzVjLWFOX2tjWGVBNGRweEFJQ0JCTUpDUERSME9aTkxnV1drNnhjSlVwejEwbEUySC1aYVlQdVpn?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-22T18:58:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍基地に爆破物設置の疑い、中国へ逃亡の男を移送 米司法省発表 | スマートニュース - SmartNews",
-     "link": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxOWFgxWi1SQkRuVGVpOGtxS2RuS2Z5Y3FVZTVHaE1IM1RUZUZxQzFsNjhRYVJJcFJNSUtiS005Tnoya2JfMGNZS0RrdFlUUzVMSERBYUM0bzhUekpKVFlOT3V6SXV0NEhKLU5HRmlNaU1iSW9UX296cEl1R3l2SktOMnB2NTM3SUhPeURHVk5JM18yN05xOVpuRElZWElXWmpONDctN1BHYkFydHpHaWFNOUd6dVVxdVVHUXNFTUtmWEJVdlBHTzdXREZtUDlJelhrcHNyZVpoVUw5ZGhiMHJTNWZuYzI5YkhTclhfU2MzcEt4Sm5UMXY2X0pYVFNSc3dOSUhJZ1hpZWNVM0ZBbEpWY2hOazQ4Nml5THlpUHJrakFuZnlOUWdNYXJ3QlR4WDhxWmEzNU9aN0JELTU3TnFXeWpBOXBMcEdnN1FLUDhQLUZYSUVIVUNhdUotR0piWEVZLXFCYkxXUlZib3d4N20yN0lLMDRIRkw3SGZvY0xFZ3ZVTlRwNFNWUm0xLWFsczFORFpsQVhtbFI5REl1eG1pREtmN1dwaEQ5U1pBXzEwM2NTQ3NOcUdpa0hQRHJ1enRfd29mRWdsU3h6Z2g4VTFSdWZTZUFVLVpSSHpiYmZhTQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-22T17:35:00+09:00",
-     "cat": "military"
     }
    ]
   },
