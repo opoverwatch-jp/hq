@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T21:30:04.617257+09:00",
+ "generated_at": "2026-12-22T21:40:02.805327+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -285,6 +285,13 @@
      "cat": "gov"
     },
     {
+     "title": "自衛隊“私的訓練”に目撃者 衛生科隊員が現場に 逮捕の現役自衛官、かつての姿は（テレビ朝日系（ANN）） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTXBXT2owanpWZEx4RjVaMUxGdkV6Q295alRyZjFydmRQQTlJZU5YeHBTZG90Y3N4NUZ5UF85S25ieDlHMWtJMHhFYXdTRnRJbWVBU25WVVRBNVJWV0tKOGNwWFAtYXVvMG1JQWpkZlB2Wml5ekxmVGVCbkRGTU44eXNMWS1ZQlY1?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T17:51:16+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "自衛隊“私的訓練”に目撃者 衛生科隊員が現場に 逮捕の現役自衛官、かつての姿は - テレ朝NEWS",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzandYQ0Z5ZDhjOFpqRWJvaEpnOTM5dVJZa1Q5cXRLYzg0emVVMUNwZVVCU3pRRjVYcHVSc05KQUFyd2hZZk5hVmh0UVpCcXE5bDZfMVA5OU16bXZibE43SXgtVzFkZ1dUZFJZZEV0dkVvQQ?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -423,13 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T14:59:01+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "プレスリリース：グロービス、日本最大級の人事イベント「HRカンファレンス2026-秋-」の「ベストセッション」に選出 NECとAI時代のミドルマネジメントに求められる役割を議論（PR TIMES） - 毎日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CcS1FQm00TVk0NURtTURjSEJDdnoxZ3ozOF9VVUJRMzhkWTEtT2JHZ0lzT2psN3JuUFgyVkJ4ckZfQU12YmlwREtmd2EtTC1YX1BKd3V5ZjNnT1hBRzN4U3otS2NKQ3FC?oc=5",
-     "source": "GN:NEC",
-     "dt": "2026-12-22T14:53:04+09:00",
-     "cat": "corp"
     }
    ]
   },
@@ -651,8 +651,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-22T19:57:27+09:00",
+   "updated_at": "2026-12-22T21:08:24+09:00",
    "items": [
+    {
+     "title": "米海軍に最新鋭原潜「アーカンソー」引き渡し 建造に9年近く、新型は1隻8000億円規模（高橋浩祐） - エキスパート - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeTg5OGVrVVZkOEZtQWxWMVg2dHJBNmt6RWpCeG53SnJfUjFwaUtVWVFCaDRyS1BrQlN2ellQN1pseXhzSFJvVXBBX1FDbHdza0F0a0FCa2pvTTYteENSbW5PZ2tBQ3hzNTFqdE51NFhQNldDNTJsdFhkM1hfbFZYS2JrTDVrQ1ZH?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-22T21:08:24+09:00",
+     "cat": "military"
+    },
     {
      "title": "イラン革命防衛隊、クウェートの米軍関連基地を攻撃と発表 - 日本経済新聞",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zc2JCSTNTS2g1UmRLeVl5eGk2Y0xjdzV0Z1htMUk4U0VmX0JKNWp6SE5WNmh3WHRnQVRmM093X3h2UjRfaFRjSXBYZUtGSFNXQkdtQWdsZkp6NTRzMWROZE9NY243WGxoaEpiRw?oc=5",
@@ -735,6 +742,13 @@
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oZDJxUFJhYlFaRmtvR2FfLU1KVHktSWdlNFpmTkMtMkF3b0tIRWRzaU9IVGR2UzBvVWFNN0N3bnVfSjhrSWdCYkpSWXNlU3NIOUZaUUp6MERJeGFXcmtxOUVwc2wybTVscHJUY1FR?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-22T15:41:58+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍、キューバのグアンタナモ湾周辺で演習 緊張高まる - ニューズウィーク日本版",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02bFFJVklWNTFpd2NLWC1jWHhsclBORFhBdmszajZDMkduZ2pjcElqWW5pLTcwU0pkYUhHTkVRR0ZVSWF5M2tEeTZqU2t5UVFlZFpraldyNzFpdw?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-22T15:41:00+09:00",
      "cat": "military"
     },
     {
@@ -847,20 +861,6 @@
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMYTFJNks2VGszT1B3NjQxLThxSXhzVnFRZnFRWlBaMTRiVjZkQV9IU3FDTW4xYzdZWWFCM05iV2xwOXFKZ1B3cmlIT1Y1ZENGR0Nnb3NIVUcxM094dzZHemdLU1I2X2tXckJEcTR3?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-22T08:16:28+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "グリーンランド首相「米軍による拘束恐れた」、ベネズエラ急襲受け - Howl.link",
-     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5IbER3MVZXNWtSakZ2QVhRYUJDU2w2NmRLQi1KTm96dHA5cG9PaXRJcWl1aEl1QUluS1hR?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-22T08:16:28+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "グリーンランド首相「米軍による拘束恐れた」、ベネズエラ急襲受け - ニューズウィーク日本版",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VUlpWQ2FhOXRRaXg4Rmt6VmVzVEVIbVFfNzA2ZGdVcFpvZ2VGWGlCUlZydnl6QmlVNzN0TGVQeTVjV1FydEZnc0c4eThJUUh5bjkxVXN6bnZFdw?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-22T08:16:00+09:00",
      "cat": "military"
     }
    ]
