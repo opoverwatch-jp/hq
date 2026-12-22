@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T21:00:05.218090+09:00",
+ "generated_at": "2026-12-22T21:10:03.358868+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -229,6 +229,13 @@
      "cat": "gov"
     },
     {
+     "title": "姫路城を自衛隊が年末大掃除 兵庫 - NHKニュース",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jMzJqUkxqMGczQ0RFSllaUzdBMkwtSmcyWlExcVhmVHhDTkx4OTI0cVZnaW1NZjdQamUzZV9LRFpsNEZOM3VDQ2h2V01TZkg4bk52ZEFob21WOEQzLTg0?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T19:36:49+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "日パラオ首脳会談、初のOSA供与 対中念頭、島嶼国と海洋安保協力 - 朝日新聞",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.asahi.com/articles/ASVDQ34HWVDQUTFK013M.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1jZ-VP0VBqCn-Ui7aya9SK",
      "source": "GA:式/装備/防衛",
@@ -390,6 +397,13 @@
      "cat": "alert"
     },
     {
+     "title": "松本駐屯地に「逮捕された隊員以外の誰かがいた」 大谷・新井容疑者の居室がある隊舎内で、2人以外を目撃 当日の警衛担当「3尉が敷地内に搬送される様子は見ていない」 陸上幕僚長「さらに詳しく調査」（FNNプライムオンライン） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4ydWU5eURIa3BkRTRmRXJoTVkzS2RjdnRPUVFxTlJ5bGhVeDc5MGZ4Z0dWb3RTc0xZLWZHbVIxTGRpeU56YjdVTEhvU3l2c2pPQmFPVm02V2I5RFVNSlhaUks4emhqTU1FODJhMGQ0ajkzd1RxdVBGRmtkYVpzN1U?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T15:31:20+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "私的訓練で３等陸尉死亡、陸上幕僚長が姿勢を大きく転換…会見２時間超・「後手」批判に危機感 - 読売新聞",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zUW9BeTY3d0ZVNzl3alJCenIxcl96WXhoNC0tQm00d05Wek5uZGNRVnQ5czlXd0ZoNFNRanl6MjZ0Z0pNZVlSZXlCdy1JcFZoa2tGQ1V0d1pNMXdIa0VQSnQ1Q0FWdw?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -416,20 +430,6 @@
      "source": "GN:NEC",
      "dt": "2026-12-22T14:53:04+09:00",
      "cat": "corp"
-    },
-    {
-     "title": "辻元清美氏「委員長、止めてください。ふざけてます」「高市総理が知らなかったことにするために、知らなかった官僚の数がどんどん増えていく」 陸自隊員死亡で防衛省・警察庁幹部らを追及（ABEMA TIMES） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PTG1oTGluN1l2Z3h4emJFMkpDVzQwYTZvZ2g5R19nb2VicFpuZEJLVkY1MGgxQVV4VzhlZXY2a0FCMXZXN0tUNW5xaXFZZkFPYU5SUnlYdU1fR2tDOWxfcUVmelM3Mzh1b0RvbmFHV0UtczBNay1uUnZybEFFeDg?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T14:33:16+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "防衛省SDA衛星 来年2月打ち上げ - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6UVc2T1EzUmVRakpRZV83NjlkUzhCdWxYeE5JTmV5cHZaOUF0OERZUHVuUDd2VmJDS3JuQWF3UE9fR3BQYUV2MnloSnY1QlBY?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T14:15:48+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -867,20 +867,20 @@
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-22T20:00:00+09:00",
+   "updated_at": "2026-12-22T21:04:34+09:00",
    "items": [
+    {
+     "title": "震源・震度に関する情報",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261222120434_0_VXSE53_010000.xml",
+     "source": "気象庁",
+     "dt": "2026-12-22T21:04:34+09:00",
+     "cat": "jma"
+    },
     {
      "title": "降灰予報（定時）",
      "link": "https://www.data.jma.go.jp/developer/xml/data/20261222110030_0_VFVO53_010000.xml",
      "source": "気象庁",
      "dt": "2026-12-22T20:00:00+09:00",
-     "cat": "jma"
-    },
-    {
-     "title": "震源・震度に関する情報",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261222091347_0_VXSE53_270000.xml",
-     "source": "気象庁",
-     "dt": "2026-12-22T18:13:46+09:00",
      "cat": "jma"
     },
     {
