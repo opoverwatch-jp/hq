@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T12:50:02.989580+09:00",
+ "generated_at": "2026-12-22T13:10:02.810786+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-22T12:03:01+09:00",
+   "updated_at": "2026-12-22T12:28:21+09:00",
    "items": [
+    {
+     "title": "防衛省 「SDA衛星」来年2月27日打ち上げを発表 宇宙空間の物体の能力を推定可能 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1QUGxBLVowMExJT2V4SGZvN1NNR0JQa3ZIUkpLNjg5NTJjSGpWSHhnbW5mdmlpS1J5eE16M0MySmRBdk04UUtRNmEta2gwcHRjZUdWaUZ4WQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T12:28:21+09:00",
+     "cat": "gov"
+    },
     {
      "title": "世界遺産に命綱つけ…約400人の自衛隊員が訓練兼ねて年末の大掃除「姫路城クリーン作戦」 - 日テレNEWS NNN",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNGZ6cFpHMzNuUU5GNGxkWHljcFdmMGNLemlIdGphQm5HcmhjNTgzbVY1TUJ5blh4TWhrdUZPYUNGMGpOdVVKU01FZWhlUzktenQtQUJzSXFhX0F6bVdlX1BTMk5kdkdZbWtZQUM1WGpaanVNR3k0MTBzWlVGbTVXNE4zUTFkMms?oc=5",
@@ -362,6 +369,20 @@
      "cat": "corp"
     },
     {
+     "title": "小泉進次郎氏側に「特別速報」も直接報告せず…陸自トップ「緊急度、重要度、重大性高い」 - 産経ニュース",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VRVhsQUNkOC1LdUFoRnBEdVlCUVh0M29rLVo4cV9wOGxOTkR0T2ZMTWtIWUk3V0M4UEdtUjlaM1ZzeklvOG1iTTlfYU41UEdzdTB5QzlrTVVVR0hrUkJFRm1ZX0pHY0dEemZsdl8xLURFS3ZZdHc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T09:55:39+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「私的訓練」陸自隊員死亡 「十分な情報なかった」発言の小泉大臣、メールに「全身に無数のアザ」「警察の捜索」記載 きょう国会で説明へ（FNNプライムオンライン（フジテレビ系）） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xMVROUUg4VFlPeGx2QW5vaXg0YUg5Z0xMWnpiXzZjUGdzVEM2aEsxWnVJYkRMNUdJUndlaEdPSFZEWllPaDJDUlZ2UTYxNlVqN2NBbmt1aGdWU1oxdlhNcWJSQmJlNVk5SklGMnJNVHh2QkpFTGd5bVBKOGpYX1E?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T09:30:41+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "プライベートスペース大幅拡充！ ついに捉えた「イージス・システム搭載艦」の全貌【後編】 船は ...",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://trafficnews.jp/post/738542&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2fJkJ6BnusROkII_ttZNsJ",
      "source": "GA:式/装備/防衛",
@@ -408,27 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1FYjg1S2xrYlpyTXBGOWg2TzRVMWprYUNlb3BZYWtZNUlGVlgzaGdCbzhuR3NUUUM3LWdGSXRsVDN5UWRabXFKeHJ3?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T08:43:27+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自隊員死亡 防衛省内メールで「無数のアザ」 - Howl.link",
-     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9BMXk0cTBvMmVoTG1WZG9VeFA2RzVBYnBIbFdMaGM0ajlpa2ViNDBIUjdKY1lHenEwSkRz?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T08:28:07+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "垂直ミサイル潜水艦整備に433億円 防衛省の9年度予算案判明 総額は13兆円超の公算 - 産経ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRjF3OTJ4d281NnFubU9yUEZ5NjhYUktqdVpwS29SNHFuQjVkQUpwUHJ5d3JGSVZnLVBBVmpBYWVTZkkyaVJkYTlaSGp4STVWR2Z1M3VtRUhFV09DUXNwS1AxQVhOT1RGSEEyWHFHclo2Y3drODZYSkg4R1VuV3QyUVQ5cjJVUEdJNS13cjRxaEJzNkM4eGVoUnU1UmNOblhKX0g1NnZiby0?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T08:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【独自】３尉、松本駐屯地で意識ない状態 死亡当日朝に「休暇」届け：時事ドットコム - 時事ドットコム",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJUVFJS2V4ZXg0WHpTanZhRm8zX0g1LW5QSHpqSjY1SGlyUTJueE5vVVJPN1ZvTWhLWWh4RjNwS29zTVhtNTdhTUpWYWdLTm9GdlZsUlJWWEtMYUZnVWgtODY5TQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T07:45:00+09:00",
      "cat": "gov"
     }
    ]
@@ -759,6 +759,13 @@
      "cat": "military"
     },
     {
+     "title": "US Air Force Awards GE Aerospace $44.8 Million to Boost F-15EX Engine Production - Aviation A2Z",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTGd4WXBvamdFaVo4VmxWMXpteklPQzFvcDNZZEUyU2xRZmlyaXFpR093a3FaMnU5dm1xb0VIZElNLXdMRlllNGk4a0lQT2x4QkVWRjUtWFAyRU5pRzhuTElVSjd6WVlfZzdaZi1XRC10YWlyOFdadHpFTmJjTHE0NHpyalJCMU8tVDRfemhhWVdnUVI5WFVZcUpmT09aX2VwbE80aEItZXVaSkJrczBXeFBYRUVxTHdT?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-22T07:07:00+09:00",
+     "cat": "contracts"
+    },
+    {
      "title": "トランプ氏の「米軍撤収」発言よりも困惑させられる米議会の沈黙（中央日報日本語版） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0RXpzTmR3cDFpLXcwYktJMExjQ1BNTll1NmVqODJTYkkyMHlNRUxiaWphc2tkT3pEOTNtOGJtdGdxM040T0RTbkdyU2RZYWZXUDNvb0loRl80OENTLUZad3dncTU3dTZzSnVLMG0xZjhiblg0NS1iYjliNFNjRkU?oc=5",
      "source": "GN:米軍",
@@ -854,13 +861,6 @@
      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZWx5N3c2S3M2Zzd5dlVraldKdkdMdFpJMkpSQm95Rm52ODhXSVV5TVVLSGZnX1FFV0UwWXBpZmJaX1liU2FYV1lEbzdIRjh5YmxIa2hDWFpLTllBUmx5RTNaRGMtX2VHUkhTenBPbTdlLU1pNlJpUE9SeDNKOTNiWGJSRzBmcVRjaUd0UGpzeHM0a2Zkc2dEM1FmcVFwLVItM1hQYnctd3E5cGl1dEt1aTJrVjNyQ0pyYXV3VTkxR1NiUDZWY1BGSGVTTmh3Vml2bmtVZHU1WHFuLVlBNnNKa2tkVE1wUQ?oc=5",
      "source": "GN:DoD Contracts",
      "dt": "2026-12-21T21:57:35+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "SD3IT Awarded NASA SEWP VI Prime Contracts, Expanding Its Role in Federal Technology Acquisition - Milwaukee Journal Sentinel",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVWRDaWRYN1pzT3RjVE0wY2pBQndiNmZVQ3lSVnItRVBFcEdLNmhyeHFvUVFMYm5PRGxINFFySjh0RWVEXzYwekRIcjRGd1RNdWVUdVNUVWF4dEFDeTV6NVROc3hVYUotcDZXU1JzMlVFZEZmSmN1V0NqWXRwWFBJYkJVdmNiQ3B1Mzd1aWR3b1VabDhtV0JyZ0p1N0RCWXE4Q0RaaDF2a3M5U0FuOEl0SlRrWldPMms3TVRqM3V5ZkR4VVhDd2RqZ1NWVjJndGRHQ3hXZTN3ZkpLNFdNSk1fMlZn?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-21T21:54:34+09:00",
      "cat": "contracts"
     }
    ]
@@ -999,6 +999,13 @@
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE83NE5kckJKWjZST21Ob1FQYkEyRjloN0t1Y182MHZsMEp4RldPT0NkVjNfZnFzNWNvNHQzYzRGV3I4ZW16RE5RSXRaaVRWSGph?oc=5",
      "source": "風傳媒日本語版",
      "dt": "2026-11-12T17:00:00+09:00",
+     "cat": "taiwan"
+    },
+    {
+     "title": "Taiwan Deploys Jets, Missile Systems as Chinese Ships Approach - ClashReport",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaVAxV0g2UzgyUkxOZzFFQmx3NE9EOTFQaGJWZWE5Wm5MYk5DUFJKSFZCMFNJVjQzbHJIWXZBOHNKcHNsTFYzUkNMckQxR3h0aHdyV1pGZDRDb010REZHdkx1VXBqeGZrM3JVdnAxaU90bEZXdVUzeWJObTNNcEY4S08xVXlHY2ZlSHJkc0hMTUdibEg3NVN4clFtaGJCRTNGeUdhc2RIX3FlRmRnUkJteS1B?oc=5",
+     "source": "ClashReport",
+     "dt": "2026-11-09T17:00:00+09:00",
      "cat": "taiwan"
     },
     {
