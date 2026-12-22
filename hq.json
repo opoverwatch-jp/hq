@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T17:30:03.635201+09:00",
+ "generated_at": "2026-12-22T17:40:03.515860+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,29 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-22T16:54:17+09:00",
+   "updated_at": "2026-12-22T17:18:47+09:00",
    "items": [
+    {
+     "title": "兵庫 姫路 世界遺産の姫路城で自衛隊員が年末の大掃除 - NHKニュース",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fNjVQZWRvNUExUmR3cUM0clRXNWdkaWJxQ0ZqdW9WeGhsd1hJa3VVYWFUNndXWmNVQUFLc3lmblk5VzF5TkNLc05HNUJ3cXlJU1c2QzFkZ21TTGtlY0tV?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T17:18:47+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "2月に宇宙監視衛星打ち上げ 防衛省、H3ロケットで（共同通信） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwWjUwQXBLcG9iRkk4YXlNNy1pTm11Qm5Xc0Q2S3VYWGNtc2o0NFVTb042WVhuZ19fbEEzdFRnd01HckRNQ1J5Wi1TTHBvX3kyc05vaTdZaXBMTUllSUxuTFBGcDhDenVLNUpydXJ6X2lOOWZVeWpNSWdBMXRWSG8?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T17:18:32+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "［国会答弁］自衛隊の階級、服制及び職種等の国際標準化に関する質問答弁 - J ディフェンス ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wRm1XTXFwVlBMQUVTQ0RaaDdReGx4TnNVdU82bzN3TUg1bV9LNkl1Y1Z2bE1lNlVKQUd3R25yRjViUE5GYWRUVXgtZHZhemRQcFpSYk02MjhaYWM2?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T17:15:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "【私的訓練】「違約金120万円求め、実際に支払せていた」元自衛官・阿部亮容疑者らが死亡隊員に対し…「過去の訓練でけがをしたことを家族に話した」長野・松本市の山中【25歳陸上自衛隊員死亡事件】（ＳＢＣ信越放送） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yemEzTU5UZlJTRlVDZV9zWUFIR2tnbWZMeFpOM3E4ZWliRkw3S0lCWjhiMjV1OGpacWlBb2ktT1Jpa2V5U3RKVkt0YzFYcTRCNTNIVTk2VWpJVE1zaGVzckRrYkRrSmlwXzFBazJZQVBMenpmcktUd1BlaEpsdEE?oc=5",
@@ -248,6 +269,13 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T15:59:00+09:00",
      "cat": "gov"
+    },
+    {
+     "title": "株式会社ベイカレント 執行役員 松本 恭典氏によるセミナーを2027年2月2日(火)に開催!!",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.livedoor.com/pr_topics/detail/33124268/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2jncW_0D_Ba1z872dmY01L",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-22T15:33:45+09:00",
+     "cat": "alert"
     },
     {
      "title": "私的訓練で３等陸尉死亡、陸上幕僚長が姿勢を大きく転換…会見２時間超・「後手」批判に危機感 - 読売新聞",
@@ -318,6 +346,13 @@
      "source": "GA:防衛装備庁/新明和工業",
      "dt": "2026-12-22T13:06:56+09:00",
      "cat": "alert"
+    },
+    {
+     "title": "３尉本人が休暇申請したか調査中と防衛省 - 下野新聞社",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UZ2ZTTngyUERiRXRuc3ZYYlI2QldBOUJPVS0tM0hHLW90YWx5eDNkX05LNkl5U2dmTjhvaE9vUmduMDV4MjE1dVhPZzB5WXJ5QzZZejQxYkgxZXM?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T12:52:17+09:00",
+     "cat": "gov"
     },
     {
      "title": "３尉本人が休暇申請したか調査中と防衛省 - 沖縄タイムス社",
@@ -394,41 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNGZ6cFpHMzNuUU5GNGxkWHljcFdmMGNLemlIdGphQm5HcmhjNTgzbVY1TUJ5blh4TWhrdUZPYUNGMGpOdVVKU01FZWhlUzktenQtQUJzSXFhX0F6bVdlX1BTMk5kdkdZbWtZQUM1WGpaanVNR3k0MTBzWlVGbTVXNE4zUTFkMms?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T12:03:01+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「私的訓練」自衛官死亡 報告メール 小泉大臣「追加確認する判断に至らず」 - テレ朝NEWS",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vbURGQmJXV1BCS2xJdS0tZHZRRFhQNF9MUGlZNXNjbzB2RWstamhrMmNxRmpWclBNemJLcTNPYkhUbWthUTgxd2p5QlBLSWpCM0pNcm5sUVd5ZnR0Mk5qbks0UEdLWWxkV241MTR6OWJOOUk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T12:01:06+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "<b>防衛</b>省、管理職隊員の再就職状況を公表 令和8年7～9月分（12月18日） - J ディフェンス ニュース",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://j-defense.ikaros.jp/docs/mod/006522.html&ct=ga&cd=CAIyHmVlM2Y2ZWZjMGQ0YWMxNDk6Y28uanA6amE6SlA6Ug&usg=AOvVaw1JONlvE_XLRmgP1S23lX99",
-     "source": "GA:防衛装備庁/新明和工業",
-     "dt": "2026-12-22T12:00:28+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "【独自】｢失神した自衛官に蘇生措置」松本駐屯地の衛生担当、松本市の｢訓練｣現場で（信濃毎日新聞デジタル） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jSTIzcFc0RV9lV1YxMWJ6RDBtb24xc09TbkkwOFV0QVBWakVRdnFDNmkwUzRJWC16QUxYSkZ2SHZ5LU1PZjJPQ1VPWWowb29qekdHakNkd1ExMDhLYW5NMzFaZU9Ra3p0S3NZVzJNeTBxc01tV1dfUWIzRWxDOTQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T11:58:07+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "“全身に無数のアザ”メールの報告に…小泉大臣「格闘によりできたアザではないかという印象」「類推できる十分な情報がなかった」「想像が至らなかった」 “私的訓練”自衛官が死亡（FNNプライムオンライン） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44Ql9XRW0tdFBrME9RdXVtN2xicEhBTHdPdkJwVkdvYnBPaWc5M3VIUEg4UEd1XzBYNHZxbm10bE9TNnN0MHpIekRwX3JLNjR5b2NZY0sxZG9rTVhWZUVjU2lfakhoam5BbkgxVGF1TWVnV0R1dXc0WkRfRTk2X0E?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T11:51:25+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "H3ロケット12号機、来年2月27日打ち上げ 防衛省の宇宙領域把握衛星を搭載（産経新聞） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44bm5hWUpGU2RIcTZYLWp2T1o5VXVlbEdnenItM3VzU2FYUG53ZXZVY3hyWEpxc1pzY2JsWU5jVFBONDB3cnExZDIwMDd4N1c0cjVYcW9WVWlnV3R6V1lfWjZFVTR2Z0c5LVFGZHZjT2NQajlYb3lyWG1OOTFFZDg?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T11:43:33+09:00",
      "cat": "gov"
     }
    ]
