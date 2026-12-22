@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T13:40:02.709296+09:00",
+ "generated_at": "2026-12-22T14:10:03.881401+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,11 +219,39 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-22T12:42:12+09:00",
+   "updated_at": "2026-12-22T13:31:06+09:00",
    "items": [
+    {
+     "title": "“小泉大臣個人の問題ではなく、防衛省・自衛隊という組織の問題だ” 自衛隊員死亡事件めぐり自民・鈴木幹事長 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zdVBLN185R3NjOFBtbEhyaWtUVXlDdE1EaXA2bU5tR0p1ckFDdjZOMENCUF9USHpLLUJnWHY0c0xFbVEtSi1nZkdSYW0xUkFxT0JGNy0wTQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T13:31:06+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "“小泉大臣個人の問題ではなく、防衛省・自衛隊という組織の問題だ” 自衛隊員死亡事件めぐり自民・鈴木幹事長 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tZlVJMU9qcmRpRkVvSUowLUVVc3EzXzZFcDlTMFFKcUZIbDdrd0NxX3BlMkxmNmhuN04zcmZjcnphemxlY1YxckpSLXZuaEJKY2R5dy00Rk1JLXBrLU9DZE5ZdDNlaElfVko5OXZoY2dSbHcyazl4Y2s5T2Npb28?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T13:29:43+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "自衛隊の重要施設周辺の土地・建物取得 外国人、外国系法人の取得が3％に 昨年度の調査 中国が最多（日テレNEWS NNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDdWxYLTJRNHhyOWhvU0haSk1lM2dBNVNFN3d5Z1JFcVR3SW84OTRZZDNMaDdrZUdJdU9rSGQzR3JCakRtMTdLRzhkVE1sYkszdzRMNmNjT2NHb05fT0FSR1YzZTVwbXF2dzRCNThNME9YMnNLZ2dPakZMZTJLR3c?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T13:24:01+09:00",
+     "cat": "gov"
+    },
     {
      "title": "３尉本人が休暇申請したか調査中と防衛省 - 沖縄タイムス社",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1UzRuc3FUcjNGeEhRRWowcktpNmRJYnMtVFVaX2thT0FLTDVMRjBfc0M4My01bW0wdkVwZ3BTU0ZqTG1EcXpZVVNpS3dOMFBFQ0EzdlhHWGFFbjBOcmc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T12:42:12+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【速報】3尉本人が休暇申請したか調査中と防衛省 - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzWjhJLUlmako2TEVBbVV0dTR5QWJnS19ReVlMV0VadzZBdHI2S2hKODlzYm1GUURUQUdRaHpUWGpCM2Q4WXpYYUhNaw?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T12:42:12+09:00",
      "cat": "gov"
@@ -233,6 +261,20 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TbjAwSlF3dlc2dlkzQU1nNWJFd25sclBWTC0xUDRNTVdKMk5SVng4WGNOd0RaZ0lDRGVnLWxUN2tDWm83UUNJdVpTSEJIMTFiNUhESGZEdHJjU3BlSUd3cVlkVXdWM3RnYU5hcUJfelk1Yk54TjZzZFNvcUZhWms?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T12:40:27+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "合否を取り違えてＨＰ掲載、「合格者」からの連絡で判明…自衛官採用試験、本来の結果に訂正（読売新聞オンライン） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SMEVDVU1QQ2RiQUtYU1BZRFloeWYyaThLYWhiOXltSkhuT3Q5WXlXZVhhT2JJN2RfeklRUWVESl90MGdlTDI1OUZwazR6SUtsVHVDQnZXc3g5dU45SFBib0luT3dYSkpsSWE2eTcza29aeFRPWGF1UWc2M0diMFU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T12:33:57+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「白鷺」すす払い、輝き新たに 年末恒例、姫路城で自衛隊実施 - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE94UFc0dkcwZ1BpYWtiUmxiTE1sQkh4eXRmMU9nYlpzamdzdFRHd2dxTS1yWjNidVNhVHFPbkd6T2duZExodElrRnRnTQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T12:29:00+09:00",
      "cat": "gov"
     },
     {
@@ -254,6 +296,13 @@
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNGZ6cFpHMzNuUU5GNGxkWHljcFdmMGNLemlIdGphQm5HcmhjNTgzbVY1TUJ5blh4TWhrdUZPYUNGMGpOdVVKU01FZWhlUzktenQtQUJzSXFhX0F6bVdlX1BTMk5kdkdZbWtZQUM1WGpaanVNR3k0MTBzWlVGbTVXNE4zUTFkMms?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T12:03:01+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「私的訓練」自衛官死亡 報告メール 小泉大臣「追加確認する判断に至らず」 - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vbURGQmJXV1BCS2xJdS0tZHZRRFhQNF9MUGlZNXNjbzB2RWstamhrMmNxRmpWclBNemJLcTNPYkhUbWthUTgxd2p5QlBLSWpCM0pNcm5sUVd5ZnR0Mk5qbks0UEdLWWxkV241MTR6OWJOOUk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T12:01:06+09:00",
      "cat": "gov"
     },
     {
@@ -380,55 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Yc1JhYXlmbFE4NXhHcGRDY194Smliamc0d0VlRl9YM19lVnViOTRpZlJ2NzlmRk5BQVAtYnV5cGFEMGp1V0pDdk50anNiQkZTUnVQbjJqeTdVaFhCQkg5d19NSExNd2FYM1FaU3N0NWhPWENWZWxwbFlqNmVhNGc?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T10:01:26+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "アーム可動域を拡大し作業性を向上!! 新明和工業が2〜3トン車級脱着ボデートラック「アームロール」の新モデルを発売 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oU2IwSmI3WmRRSjZFVWJ3V1A1cjEzOHIyWnJkQnFoN1VZOEVOUEhWNXl2cWhRbWZ6YVp2RDlsbzFjQjcwdU9uaFdaRFRnU1Z2eGpaZm9lMnBDX0tRaEo0Wk5GMDdIYlRhcUp0RUNYSkYtYnZYN2FOaVZocU4yeFE?oc=5",
-     "source": "GN:新明和工業",
-     "dt": "2026-12-22T10:00:59+09:00",
-     "cat": "corp"
-    },
-    {
-     "title": "アーム可動域を拡大し作業性を向上!! 新明和工業が2～3トン車級脱着ボデートラック「アームロール」の新モデルを発売 - https://fullload.bestcarweb.jp/",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SSGNieWwwYW9sWExCLVJITmJtNVRsNzVYM1NuZzl6RzNGc1d0YzVZTWg4LWJ6aGxUSG9DdTR4YWxVQ2F4czBsT2o1aFc5T0ZGS3RMTQ?oc=5",
-     "source": "GN:新明和工業",
-     "dt": "2026-12-22T10:00:00+09:00",
-     "cat": "corp"
-    },
-    {
-     "title": "小泉進次郎氏側に「特別速報」も直接報告せず…陸自トップ「緊急度、重要度、重大性高い」 - 産経ニュース",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VRVhsQUNkOC1LdUFoRnBEdVlCUVh0M29rLVo4cV9wOGxOTkR0T2ZMTWtIWUk3V0M4UEdtUjlaM1ZzeklvOG1iTTlfYU41UEdzdTB5QzlrTVVVR0hrUkJFRm1ZX0pHY0dEemZsdl8xLURFS3ZZdHc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T09:55:39+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「私的訓練」陸自隊員死亡 「十分な情報なかった」発言の小泉大臣、メールに「全身に無数のアザ」「警察の捜索」記載 きょう国会で説明へ（FNNプライムオンライン（フジテレビ系）） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xMVROUUg4VFlPeGx2QW5vaXg0YUg5Z0xMWnpiXzZjUGdzVEM2aEsxWnVJYkRMNUdJUndlaEdPSFZEWllPaDJDUlZ2UTYxNlVqN2NBbmt1aGdWU1oxdlhNcWJSQmJlNVk5SklGMnJNVHh2QkpFTGd5bVBKOGpYX1E?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T09:30:41+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "プライベートスペース大幅拡充！ ついに捉えた「イージス・システム搭載艦」の全貌【後編】 船は ...",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://trafficnews.jp/post/738542&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2fJkJ6BnusROkII_ttZNsJ",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-22T09:01:49+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "【解説人語】私的「訓練」だけじゃない 情報収集が示す自衛隊の問題 - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2ZmlxejBMc2dpUWtKdEhSQTJlS1lvWmoybGVwdDJDTWR0eHl1NER2Nk90TVl0bWdockR0QXpFeXBwZnFFUDFDMWpYWHJrcHRJdmFOTkFQZ1hBcXJvUHF6WlBHTEhFS0E?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T09:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自「現地情報隊」が示す問題 識者「個人情報保護法に抵触の疑い」 - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tVFM0c2c1V25vWEdiWVRkRlRGdWFHVkZVY1pPVjlCWi1mMEZzWExSa1NKMkJlREs1NnZZWWNLRFVlR3R1UlhuMmlQTmNoejRvbzlvMGFPUHJiWEJkdE1QWWZRcnA3eE0?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T09:00:00+09:00",
      "cat": "gov"
     }
    ]
@@ -668,6 +668,13 @@
      "cat": "military"
     },
     {
+     "title": "米軍岩国基地周辺の住宅防音工事の助成対象「第１種区域」縮小を説明…防衛省が岩国市議会と和木町議会に - 読売新聞",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKUHpWWHVIOERkUGJsQVcyMUZ2V1VTampHRGdNcXliSjBTQjhrVGpCd0t1UngxRVFxbWxwVkFvOGtvNHd5SkZOX1E2WVRheFM2UVNxckVmLU1pNk5fUFpWc1I0WTd6V2M1azQtRGZUNTdRUQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-22T12:22:00+09:00",
+     "cat": "military"
+    },
+    {
      "title": "米軍岩国基地関連の交付金 国が山口・和木町議会に説明 騒音調査をもとに段階的に減らす措置で２０３２年度に打ち切る方針 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KSlU0SG4yLW45Mk1WdEl0NHBtNEFTZk94a0RkZ01YZjJVUThlQklWWlR4aWRMUWhKWXJ3dTFIUk9JQ3RpejZ2M2NUWkg2V3luN3RMQUwxNU9EZTRhUXRUVTRjY093cTdFTmJ0WHluaHFJSDFjcHVwRW5zWHBLUjQ?oc=5",
      "source": "GN:米軍",
@@ -855,25 +862,18 @@
      "source": "GN:米軍",
      "dt": "2026-12-22T00:07:25+09:00",
      "cat": "military"
-    },
-    {
-     "title": "米軍がキューバでの作戦を計画と報道―キューバ議長「侵略者には地獄」と警告 - 財経新聞",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtRFQ4T0N1RE1fcTRIOGNSdnpiZ1d2dU1nd21Db1VDRWFINDFhY1Q5LURlWkdyYnA4ZzIxQjRDTzBQa3prcFdLSG9yUlBFdzFjU0hhaVRnRUk3dmhQMEx3WExsb9IBaEFVX3lxTE5DdmFxbl9rZzl6enFscnpjYTh4dVYzMXdtdHoxNTVhWUlNNzFLeG9hSW5BMkg3cGp6cnRubXlOVFI3RlcyYUE0V2lDQVRKQ05yRjYzSkhCVTlyUGtMMXVVRnVCNFlqa25C?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-21T23:09:10+09:00",
-     "cat": "military"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-22T11:00:00+09:00",
+   "updated_at": "2026-12-22T14:00:00+09:00",
    "items": [
     {
      "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261222020039_0_VFVO53_010000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261222050039_0_VFVO53_010000.xml",
      "source": "気象庁",
-     "dt": "2026-12-22T11:00:00+09:00",
+     "dt": "2026-12-22T14:00:00+09:00",
      "cat": "jma"
     },
     {
