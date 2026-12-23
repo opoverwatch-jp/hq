@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T04:30:05.005944+09:00",
+ "generated_at": "2026-12-24T05:10:02.496177+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -644,8 +644,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-24T03:19:09+09:00",
+   "updated_at": "2026-12-24T04:00:00+09:00",
    "items": [
+    {
+     "title": "［リポート’26 うるま発］新市道 「沖縄市へ延伸を」 米軍に接収された楚南集落 地主ら 軍道跡整備で要望 - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90SUxXTng3QkowdHJaOG9yRENlUFdiX1pnWGVSS3RwMFFBMGpGS1VNMnRBQW9EQ2x1YVNQZ0JpT3A4b1RqOXdiNjZNU1hzTWhEaDB3cVU1QmRSNEdTY2c?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-24T04:00:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "New counter-drone handbook lays out lessons—and unsolved problems",
      "link": "https://www.defenseone.com/threats/2026/12/new-counter-drone-handbook-lays-out-lessonsand-unsolved-problems/417977/",
@@ -848,25 +855,18 @@
      "source": "GN:米軍",
      "dt": "2026-12-23T19:17:00+09:00",
      "cat": "military"
-    },
-    {
-     "title": "米国 沖縄の少女暴行事件で在日米軍撤退に危機感 - NHKニュース",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Dc3Fpb1lTUmU4cHhXY2s4bmRiamVpTFNTOEJJZXhuMEl4dzBRdGx6VGZWT2ttUU1YSWtxTUMzRUlTcl9vMk50aVo0a3I1b0VOWDk5Qmp2MW1pVS1RanFz?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T19:16:11+09:00",
-     "cat": "military"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-24T02:00:00+09:00",
+   "updated_at": "2026-12-24T05:00:00+09:00",
    "items": [
     {
      "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261223170030_0_VFVO53_010000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261223200030_0_VFVO53_010000.xml",
      "source": "気象庁",
-     "dt": "2026-12-24T02:00:00+09:00",
+     "dt": "2026-12-24T05:00:00+09:00",
      "cat": "jma"
     },
     {
