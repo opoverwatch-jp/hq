@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-23T22:10:03.140909+09:00",
+ "generated_at": "2026-12-23T22:40:03.351886+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-23T21:02:52.275000+09:00",
+   "updated_at": "2026-12-23T22:06:54.991000+09:00",
    "items": [
+    {
+     "title": "M 5.0 - north of Svalbard",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u82u",
+     "source": "USGS",
+     "dt": "2026-12-23T22:06:54.991000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 4.5 - 33 km NE of Okhotsk, Russia",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u82k",
@@ -207,25 +214,53 @@
      "source": "USGS",
      "dt": "2026-12-22T12:46:50.062000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-     "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-     "source": "The Hacker News",
-     "dt": "2026-12-22T11:39:40+09:00",
-     "cat": "cyber"
     }
    ]
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-23T21:38:44+09:00",
+   "updated_at": "2026-12-23T22:19:41+09:00",
    "items": [
+    {
+     "title": "自衛隊員死亡で高市首相「私にもう少し早い報告があれば良かったというのが正直な気持ちだ」（読売新聞オンライン） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZVEw5TkVmTFBnU1ktcGJYbTlhVnhqblR4a3NqOUtWbkFBeEF6ckFTZHQyQ2lTRVpJXzdZZ2F4Wnp2ZWpydWp5TDVLN0tIMm5fZnN0SHYtNG56NVpObE5oNXdFQmZyNzJLai04dUxDa0toS29pcTEyNGtNTmNET0E?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T22:19:41+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "高市首相 陸自死亡事件「もう少し早く報告あればよかった」 - NHKニュース",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JS3FGMnAtSEQ3Y2ZYRDB4Z09KaS1jZ0hDMWRJTk40bjlWSGF1ck0zUWhyVVpjNF9JcUpsREtWbXI4WmtMMTBIYWs4cmtodHQzbE5rS2c4cUYyanhzMnR3?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T22:05:57+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "高市首相、防衛省報告遅れ批判 - 佐賀経済新聞",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ENlYzeGlmRE8xM2dJcWlwd3g3ZmNKQUZyUlo1Z0JPbGJBVnkycUZsWFRyZzBkZTNKMDZJMjdJVXVCMTZ2TXlSNVVjclBUdkJr?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T22:02:02+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "高市首相、防衛省報告遅れ批判（時事通信） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RQ3E4WW9tN0pLbEVCR3REVHpHWHlyYmt2NlR6YkZOUDZWQUpTcDBMZC0wZ001VzhZUjhzTTNYRXAxbUVsaXpwX1VGbXBEWFhTTWtYZnFUZkV5RWx2TmJ2MzQtY2dLYndVRWtnLUVNOEZSVmhEVWNJYUhtMzkxaDg?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T21:39:27+09:00",
+     "cat": "gov"
+    },
     {
      "title": "高市首相、防衛省報告遅れ批判 - au Webポータル",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9sbzkzb2VTam96NXV0T0dLdDBIdGVPcXBMOUVOdGlKbVgtbFoxZjJJaHZKek5LN3lkQ1J2bzdIaWE1NjFLMUl0NmtmUlBVb2xEZXI3WDNrT2w1QWVBQWt4QVAzRnJsX09FODZXdk9n?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T21:38:44+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "高市首相、防衛省報告遅れ批判 ３等陸尉死亡巡り - 時事ドットコム",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sVkJJaEtPV2h5Q2FYbUllR24tSkcxYzJUNDlkWkY5Z01DZ2NtLUlvZXo1QkdNTDY5N1BUaTFGMVdLTFlxT0c4SVdWM3YyY1ZjY3BHelRSUmk3LUJ6QmNFemJQbw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T21:32:00+09:00",
      "cat": "gov"
     },
     {
@@ -289,6 +324,13 @@
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwYVNOMXRtcDdiSFVsZlF3Z0ZCV0wxSWRsZ2V2VjBiajR1WHVuUU0wbUZrY0VCcGpwS01vNy1wM0ZscVl5c0VXZDB4TUxpTTZBSkRjYzZkcU5LdkR1?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T20:20:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「上官にとんでもない訓練だと伝えた」 阿部容疑者に誘われた現職自衛官が証言 「訓練と呼べるものではない」（AERA DIGITAL） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tVGNhVkdvUWNwdWZBVDFGVFpYZmgzbWg2MTh0YkVsNUxMYzNqWXdyb01nS3VORm5sS3BSdVBySElELVhiUWNCWHYxdXBCaHN4R0pOS2doYmJyQmFVb3BjNkZLZnBCT2I0emItbUU3N0M2SXZpT0p5THoyWUp6T2c?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T20:00:37+09:00",
      "cat": "gov"
     },
     {
@@ -387,48 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sRmFDRHFIc1gzYzVucU1Yc0VUTHJQcG9qaUxKVTVPWHZieUJKT0FnYXRVN3VBRnRsODVwRjB4NnNINjdaVG5mcHhyRllRN3ExVFhNVEI4Q0VRZnBnemdiNlk5enZUdF94UU5LT1N2cXZFak9Bc2tEVkVVZFJ0RVk?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T18:00:53+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "性器で“ちょんまげ”、防衛大学校でエアガンも》「自衛隊には非常に暴力的な体質がある」自衛官の人権弁護団長が明かす“常識外れの風土”（女性自身 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IaGkyQ3RwUFBRS1I3eVJlZVNNZjdZczZsZWVXcVdYbTVpZXNmaUVQc2FmYUt2SGJDODVYSXJUNVFmaUlvRUcyZkZ3LWNBNk4wWk5uVnV0SFQ1RF9zQkl4TTJDc3FpaWYtcDgzSi1qdVQ1ek9Qc1RldWFVLUxZd2c?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T18:00:02+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "ラサール石井氏、高市政権続けば自衛隊が国民に銃を突きつけると主張 定数削減反対デモで - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vYTRfWkJuR3RJcE80Q3g1WndISTNHOVFrb3dNMUo1c0pSSnBjYlJMc0NhSVVVQUEzaXp3VmNLVXFKUVVoelpfemlmX0l0bFlDRFZIY2lWcVVMUmlNb2ctVUZkUkh0RDRtVEtYbkJvN05kX0xBVGluYVlDdS1BWkk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T18:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "私的訓練事件の重大性、副大臣も「類推できず」 格闘イベントと誤認 - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mVUV0ajNOaEhSOGFkUXBfdk5aelQ0eWtITnBBM1pCbExGbEdRNm9kajl1QTk5Z2duZ0k4cTh5eFl4ZEhVakNkWWw0QjVzemJGVEUyTnZzVC03czFaUWwzUjNQZ21taHc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T18:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「もうコレ、移動<b>式</b>リビングだろ⋯」充実の快適<b>装備</b>でほぼ住めるレベル！ あえての“引き算”が ...",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://carview.yahoo.co.jp/news/detail/bec2b5c997b18a8bd42f6866316f4aa18668a38a/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3CqLLYyugYpOlVfGpgbiK0",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-23T17:56:51+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "「読めばヤバいと普通は思うはず」小泉防衛大臣側に届いていた重大事故を示す『特別速報』とは 自衛隊員が私的訓練後に死亡した事件 問われる大臣の認識と初動対応 - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUHpxX0cxRWNhVjFjV2dyMzVYZU5xTmdBbGFVMndneWEwMmsxWm53WkJyZHFCZENqQ1kxdVlMUGRSbkRkYWRYd3Q4UFhrOVFlSHJEWEg5RlpWNmlhVHA0aTB5NXAyb0FvY0tqeTBDZWhKQXZWXzNuYUQzU05JYURkWXktYkU5Wm5i?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T17:38:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「読めばヤバいと普通は思うはず」小泉防衛大臣側に届いていた重大事故を示す『特別速報』とは 自衛隊員が私的訓練後に死亡した事件 問われる大臣の認識と初動対応 （2026年12月23日掲載）｜YTV NEWS NNN - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRFdmLVBkMXRSVlcxLTlqSkZ3ZjBobzFBTVctN2NEMWZQc3FSX3I4VHd1QjM3MFRXSkJEQ1NzQXJabWtJR1hSdTVtV2dxNFZIOWVQZEFJQ1hKa21saHVicW80S195RldwRmsxMlZHaWh4dEo2VHRjSzJkSmpiREt0eg?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T17:38:00+09:00",
      "cat": "gov"
     }
    ]
@@ -633,6 +633,13 @@
      "cat": "military"
     },
     {
+     "title": "180万人にPFAS汚染の恐れ 沖縄・米軍基地周辺、米紙報道 (2026年12月23日掲載) - ライブドアニュース",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00NDBjaW1VYXhFRU1EMVBzSHVYamRLMjdHSjlQeWt6R0RNbzBJUGxsYlBrNWM0Z2lIN3F6cTdwVFR5Vk1uLUdTTkVWOUc0WUVNM1RlTE9GMGxQNC1NMFE?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T21:34:08+09:00",
+     "cat": "military"
+    },
+    {
      "title": "在日米軍基地 駐留経費 大幅増額で合意へ – Quebee キュエビー - QAB 琉球朝日放送",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MajVsZWcybmlvQ2hCMV9XV3hDQ0JrTUlPcEVmNXZEWXFoZnh5OVZuZEtxQmJBaFYxQkx3Qm5DVUtjNnd3eVh1YjhITG9ESEpZZnluWFB2Rl8?oc=5",
      "source": "GN:米軍",
@@ -827,13 +834,6 @@
      "source": "GN:米軍",
      "dt": "2026-12-23T17:13:57+09:00",
      "cat": "military"
-    },
-    {
-     "title": "沖縄のPFAS汚染規模、住民・米軍180万人か 米大学が推計発表 [PFAS問題] - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBULUFCc19SMGgydXlwSm8tZFJqTVlxOWxXbnNxRnRLb3RTd0U1cGROWFFHYXVfUUpudDBtUDNZekE1X3JpODZGQTRtODRJQkxMcUJsaHpfcnJjN3oyblZLNnA0dlBOUmc?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T17:00:00+09:00",
-     "cat": "military"
     }
    ]
   },
@@ -964,6 +964,13 @@
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaMFZSMDJKLVdmaVNoSFpBcUJJSGxHdE9NT0s0OWRKZDRRV0tIX2M0WUVYWEpnVkdnS054NWFoZlh3dUhwN1UtbklHUVZuMDRIOFFKS19jSFpweG9j?oc=5",
      "source": "J ディフェンス ニュース",
      "dt": "2026-12-23T20:00:00+09:00",
+     "cat": "china"
+    },
+    {
+     "title": "中国海軍艦艇が奄美大島・横当島間を南西進（12月18・19日、ルーヤンⅢ級、フユ級） - J ディフェンス ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yMmxVcXdEUFBsX0FBa25QZVVVdlozc0F1QTFNbS1VSGpJN0NPX1k2MW00SU9SWk9keEpzZlZ6ay1IYUhHd3pWcFhDdGl3OFJ6NW0zNnNsaDdjQjVl?oc=5",
+     "source": "J ディフェンス ニュース",
+     "dt": "2026-12-23T19:40:00+09:00",
      "cat": "china"
     },
     {
