@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T09:00:04.322943+09:00",
+ "generated_at": "2026-12-23T09:10:02.143038+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -390,6 +390,13 @@
      "cat": "gov"
     },
     {
+     "title": "自衛官死亡事件、松本駐屯地に司令の記者会見開催を再び申し入れ 報道各社 - 信濃毎日新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xQzdmZWktUDFJcHlNT2tTR3ZCT1lvUlBGMzVKTlZIWXZxS2VMSUZmakNfWmlPNTVTZ0UyRGt4UzgzcG1kV0VacmI1eEUzZ2dzY3o5ODYzQmtjc3pVSEdIU0hPM1BUZTRoMjEyYmtaRUY?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-22T20:15:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "【毎年恒例】国宝・姫路城を自衛隊員が大掃除 冷え込む朝に冬恒例の「クリーン作戦」 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WZjVKVFZ5MnR5Qk9jSk91VGNLLWg5MjNZTl9WRWwtdHctVTBvdVZoc0Q5ZHc0VkZucWpFdXUtT0h1NXRySWdUdVhtN0ZSRTgxNWdlMHNSRl9Bd1E2cmU4bUM0TUpmLXJ0WFFMdWxlT0FQSDFWX0EwRjFzdnBzYUU?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -423,13 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T19:02:48+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "金正恩氏「国家核態勢を強化」 敵対勢力を抑止 - 北國新聞",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.hokkoku.co.jp/articles/-/2328918&ct=ga&cd=CAIyHjFlY2RkOGY3YmFhYTc4NzE6Y28uanA6amE6SlA6Ug&usg=AOvVaw2weVlXUxfagDsTjGfkGBOo",
-     "source": "GA:高速滑空弾/研究",
-     "dt": "2026-12-22T18:57:15+09:00",
-     "cat": "alert"
     }
    ]
   },
@@ -651,8 +651,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-23T07:54:12+09:00",
+   "updated_at": "2026-12-23T08:30:00+09:00",
    "items": [
+    {
+     "title": "米空母異例の動きに驚き 横須賀基地の定点観測から垣間見る世界情勢 [神奈川県] - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZdjYzdHBuSUFvNDhwSzJ2T0RFT21GblJKazNFeDFnNm4yeEVfN3hMcWhrYU5wazcwY0M3T1dtZG05YXZUR2ZZU2hnWTdyU2RJU3BqY3JLUnZ2em0xS2QzYWx0ai0yOXc?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T08:30:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "米軍、キューバの米軍基地周辺で上陸訓練−ベネズエラ急襲から約1年 - ｄメニューニュース",
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YT3JiWmtCenhpWkZxVW1fNEtNR0huUU1sZDVqejJTUkpBVmFWUVgwT0laLWlnX2dlaWZaazRRakRRUkg2TFJuT1M3aXVuWGNaRjc3bl9ReG12TndkRjRqdjJoYXBTaUhNOXlJVTBpVkYxaDJLakdvTjd30gF_QVVfeXFMUFBGdUc4a0wtY0dCcWhlWE9KRzVVOG1LMG9wY3N2aVdOclpKXzBVMnV4R1JtZWtuRTN1NUdxby1wRVJvV0l4R3FXRTFkWWhzdGg1eXFSSVozVm9CZXdRbmhGbXExYl9NR1p0LWtleUU3emFWMThrZmowcHMtNV9PNA?oc=5",
@@ -665,6 +672,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FVnVseFJPOGdwMFVGb19MXzd5WHhtSDFDa1hsN1pNZFdkVmg4Z3A0WXJTOVZBUExZeWt2YlBPTkRQQ1RteXpQSEEtNFVNQk1WTjVhV3pBbmZkWTFNZVJveEpMT3M0TlZnM2hlWllvTUZmM1ZpcFdXWUFCZ2pnbVE?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-23T07:42:28+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "イラン、クウェートの米軍防空システム攻撃 領空侵犯に対抗措置 - 毎日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ubnNaTldFU2xoeG5rUTR1RFc1ZEFDaEJweEVPdDY4QjFVbXgyV0lJYXk5d0xXNFdNNXZmelFMV3hNU2RnVlZGbFJMRVBhXy1jRUNScWVPSFhXRGNsVWU3RHRYSk5nb0Jh?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T07:37:24+09:00",
      "cat": "military"
     },
     {
@@ -848,20 +862,6 @@
      "source": "GN:DoD Contracts",
      "dt": "2026-12-22T23:08:00+09:00",
      "cat": "contracts"
-    },
-    {
-     "title": "米海軍に最新鋭原潜「アーカンソー」引き渡し 建造に9年近く、新型は1隻8000億円規模（高橋浩祐） - エキスパート - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeTg5OGVrVVZkOEZtQWxWMVg2dHJBNmt6RWpCeG53SnJfUjFwaUtVWVFCaDRyS1BrQlN2ellQN1pseXhzSFJvVXBBX1FDbHdza0F0a0FCa2pvTTYteENSbW5PZ2tBQ3hzNTFqdE51NFhQNldDNTJsdFhkM1hfbFZYS2JrTDVrQ1ZH?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-22T21:08:24+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "イラン革命防衛隊、クウェートの米軍関連基地を攻撃と発表 - 日本経済新聞",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zc2JCSTNTS2g1UmRLeVl5eGk2Y0xjdzV0Z1htMUk4U0VmX0JKNWp6SE5WNmh3WHRnQVRmM093X3h2UjRfaFRjSXBYZUtGSFNXQkdtQWdsZkp6NTRzMWROZE9NY243WGxoaEpiRw?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-22T19:57:27+09:00",
-     "cat": "military"
     }
    ]
   },
