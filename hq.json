@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T01:10:03.501936+09:00",
+ "generated_at": "2026-12-24T01:40:02.407027+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -264,6 +264,13 @@
      "cat": "gov"
     },
     {
+     "title": "防衛省対応、現時点で評価段階にないと首相 - 下野新聞社",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yWk90Z3AyNmZUV0xqbGxGeE1mVnpLaFA4MEVMU0FQYnBubmxkb3JETGZKbnhoQjZKSmstVjlFVGlkc2NHcFdoclJpRGhmcEk0T3VSN2FKUEpMYWM?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T22:10:37+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "高市首相 陸自死亡事件「もう少し早く報告あればよかった」 - NHKニュース",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JS3FGMnAtSEQ3Y2ZYRDB4Z09KaS1jZ0hDMWRJTk40bjlWSGF1ck0zUWhyVVpjNF9JcUpsREtWbXI4WmtMMTBIYWs4cmtodHQzbE5rS2c4cUYyanhzMnR3?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -331,6 +338,13 @@
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tY2xHQUxPWjZKN21XaWkxQTRiUkdCNVlhLTU4SFJhdjZkUTBYNHExYmIwNm4tV2xXZHlFWlNGd1NEM2pic3JTcHdxNDJoeUZYenhmM3Y3bjU?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T20:36:35+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "頭に袋、棒で殴打…動画データに 死亡３尉、「訓練」６回参加―陸自ＯＢら逮捕１週間 - 時事ドットコム",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mNXM0bkxDRFVvLVVtcnZXVU9yMndHSk1lSVlqQmVEU3FqQ3gwc3dtT3ZNRGF6cHl1NWxsRWRJdlNzckVlb2VNNkdNU0lENGNoZXRneGN1d3A0WlN2UEFycHZNbw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T20:34:00+09:00",
      "cat": "gov"
     },
     {
@@ -415,20 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nenJNTHEyQ2NtMG94Y3BHMzJMNGc4SThUWDludGowU2tsWDFicVhHWG9VT3J5ZjUtZjgzS0ZsRTVNVUhmTXZZRlRIQUdTaV9Bdmc3cW8wd0gwUzV1?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T19:07:13+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自“私的訓練”死亡事件で小泉防衛相に浮上する「辞任論」 自衛隊の文民統制の問題も - AERA DIGITAL",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hTFpPNjVHWlRjTEhKVkRWNENlLUhrbU1zV2RhaUFRdGRhSy1tWUw2T1YwejRsVjRCSXNXVnA1YzRTak02NUp4ckVwU2hqbnBl?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T19:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "航空自衛隊 幹部候補生学校卒業式（奈良テレビ放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SdGgyUDdRbWRLdGN3S2M5Y1dQOVY1OVlDUmhaaDhjdmNJUWtQRDhoMWdXUHp0OGhvd2I2MTFDMzAyWUlaRWV6T2xVc3lxTjJBZE9wNXNiUU16dzJPV2w4MEM0ZlAtZU13aFZrc3N4X2FzRmJ6bDNOTFR1NDI5UWs?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T18:52:00+09:00",
      "cat": "gov"
     }
    ]
@@ -724,6 +724,13 @@
      "cat": "military"
     },
     {
+     "title": "米軍新庁舎に２２５０億円負担 - 下野新聞社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OQzdzczFmQ0xIaS1pbk9ST3MwNWVLVXlLdGFwZlNoZjBRVGRteVlzTEFyVkxENG5yTnF6dEFqdkRuWU5QVUxqTHpGZFlna3hTcWxrSFR3WFFtM1I2eVE?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T19:17:54+09:00",
+     "cat": "military"
+    },
+    {
      "title": "米軍新庁舎に２２５０億円負担 統合司令部、３４年度完成 - 日本海新聞",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05Nl9scHh3Q1AyUE9CaDN0M05UaDN5SkxVWHoxcEMxVGgtbXE4dXAtQm5mMnNVa3VleVB1c3F4TWYyYUtpb2lmVTg0cnJhZGVU?oc=5",
      "source": "GN:米軍",
@@ -817,13 +824,6 @@
     {
      "title": "米軍新庁舎建設関連費２２５０億円負担へ - 沖縄タイムス社",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ybzFzTDNzbllGZEh5cl9XSG5fWDNkUVhuR0Jpa0pkQ1Q3M2tOUWpnY19pOGJ2ZTRuMThkSGNiVXk0WVROODMtaExjZXhQVjdmNEZlU08tb2gwOXJ3b3c?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T18:44:54+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "【速報】米軍新庁舎建設関連費2250億円負担へ - 47NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ZNy1YYW5IOHdiYjA3SFNXSmpfa0pYMDRBTHd3NGNCRUs2Rll1bjlTWnFQN05VWEo2LWhySm5CeG1ObVFsSWp5X0pYcw?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-23T18:44:54+09:00",
      "cat": "military"
