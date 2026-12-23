@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T10:10:02.006276+09:00",
+ "generated_at": "2026-12-23T10:40:02.489371+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-23T09:37:35+09:00",
+   "updated_at": "2026-12-23T10:12:00+09:00",
    "items": [
+    {
+     "title": "陸自隊員死亡、「私的な訓練」でも国が責任を問われるか “断れない状況”なら勤務時間外でも安全配慮義務を負う可能性 弁護士指摘 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kOGwtTlpQc0VJRmZoZEtaaThBU2lWWUszVWtuSTdSZXNjR0trZF9JNFg3MFNxdXdxN0RFWUJhT0JVcE9yWndQZlhwZm5LYXFrZWNvMG1oZ0ZhNm5aWGpmNVY2U3FUQ2tXcEpROVpJZXI3dVBiMV9sVTJnc1pnbnc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T10:12:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "【陸上自衛隊３等陸尉死亡事件】小泉防衛相、危機感の欠如露呈 - 山陰中央新報デジタル",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCWG5vTFdSUVRacENSVTIxTEpXOGlOUUk3ZUEyTU9CYjJaRzNIZEJpeG8wQnJVMEkwSC00TkVhSF8yVU1BRDgxRHZTMlpNQ042d2E2Tno3NGJCZWc?oc=5",
@@ -231,6 +238,13 @@
     {
      "title": "【陸上自衛隊3等陸尉死亡事件】小泉防衛相、危機感の欠如露呈 弁明連発、野党批判強める - 西日本新聞me",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjVTlCaXZSUW5rR1NFRXJqWGNDcktqYUlXdzVoeUhlNU5lbFNuRTBpVkh3ajN2eWVPMTF4Z0taZzUzaHlCNjJGRmk4VTA3M0VjUU9xTTN3?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T09:37:35+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【陸上自衛隊３等陸尉死亡事件】小泉防衛相、危機感の欠如露呈 弁明連発、野党批判強める - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JQXpoUlZuemxnMzJ4ZTRwSEJ5ZEtrN2liaVNXd1h1eS1DVUpTWnJ1X09NTHhLN0R5Q0xvTmVGaktDUDB2YWUtVlF6M3NycWxTekFFRFoxbWFUcUNhenc?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T09:37:35+09:00",
      "cat": "gov"
@@ -318,6 +332,13 @@
      "source": "GN:防衛研究所",
      "dt": "2026-12-23T06:59:52+09:00",
      "cat": "rd"
+    },
+    {
+     "title": "私的訓練死亡、逮捕の隊員「人が恐怖する内容が聞きたい」…不穏なメッセージに友人が胸騒ぎ覚える（読売新聞オンライン） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fcnFRYW9NSlROZHdPV3ZXa09FRUtVQUNMX3lWLXIxOGQzdHkxSDY0R2tONl9HdzlxWUhXMHdFWTNDRjJNT2NLMVFobzlTT2Q4TXlKN0pLVE5ZcmZzT0hwSFpKNVh3UEd2YzVqbUZPemplZ0lTN05lTXV5cWo1OWM?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T06:53:33+09:00",
+     "cat": "gov"
     },
     {
      "title": "［スキャナー］防衛省・陸自で相当数の幹部ら情報把握、重大性認識できず対応後手に…私的訓練死亡 - 読売新聞",
@@ -408,27 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Wajlfa3ZLMjVXTVFHZGhTeVBIN2c4ZlBUMnYyZ3VrOEJFRU8zVXYxZzZjSERYOU9EYUFhbmR1Ui1nN0c5M2JOX2FrRjdwaHlvdW5zT1RFSEx6amxWdmNxZ2Zoc1hVT1NUMGhCVTJtUdIBd0FVX3lxTFA5QXlfUndoQWVROFNxUW9QeUhSdEwxX2dhZmpDN0E2SnVQY3FYOFNkOUlkUktnb0U2M1dfa2dHVFBwMXJLTmlnOGRVb3djdGVfQWZCQXNjY0ZDMG5kVzZWVEdWT0owa2tFOHpETjF3OVFTQjZtcmo0?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T22:27:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "正恩氏、核戦力の強化堅持 新型兵器の<b>装備</b>言及 党中央委総会 - 朝日新聞",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.asahi.com/articles/DA3S16612843.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1rn1mlaGwilDYE3TrVq-E4",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-22T21:33:55+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "行政ニュース パラオに港湾保安機材供与＝ＯＳＡで６．６億円 2026/12/22 15:18 - iJAMPポータル",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://portal.ijamp.jiji.com/portal/news/detail/2026122200774&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2ipaLcKcbEdbT-7u5RqMQO",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-22T21:22:31+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "私的訓練死亡、小泉防衛相への「特別速報」今年度３件のみ…「凄惨な事案だと想像つくような情報量なかった」 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16Z1BfUVE4X3BoMnctbVZVRXJTS2hESnowNlFCRHNXdFJ2eXl6d0NfY2I2VURQX0ZaV3Zlc05IODVyVkFpQTF1eFRfLWtOaVV0QV85THcxOEcxX21KWkIwbDM1WktrY1RXTTZDTGtuVmFPTVpPMTU4dTVzZFQ4NUU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T21:21:27+09:00",
      "cat": "gov"
     }
    ]
@@ -623,13 +623,41 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-23T09:44:10+09:00",
+   "updated_at": "2026-12-23T10:06:52+09:00",
    "items": [
+    {
+     "title": "沖縄の少女暴行事件で在日米軍撤退に危機感 外交文書公開 - NHKニュース",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBabDJNQkYzOTJEV0hHRW1Pc1Fpd0VMWHBlLXB1aWxoTl9JeTRSYWFib0d3NTdCWHRNWE5CbkhjNlZOV3dFM2lvd2w3dlVBQUJYWFBzamlpbVdpUERDbk1F?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T10:06:52+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "橋本副総理、沖縄米軍「北海道に」 外交文書公開、95年に米側に伝達 鈴木宗男氏に検討指示 - 北海道新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XWmNlRlA3SjdfTTZsNzhZNkJUSnRZeG1qRk9VVnJBVzRUaHg1S1NrMW1INlJoTTR4a2xTNGtadVRKdF9jVHhBV24zZ3Bsc2tvTmx4cmhXellHUQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T10:00:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "日米共同統合演習「KS27」から見えた米軍の\"本気\"と自衛隊のやるべき事とは？（週プレNEWS） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByM2twVGktTUpKUmlQMkJ2R2g5RlZBYXZhZV9TVEFoQWE5S1k2VHkzOGNKeVY1ZHZWUHFYTl9RSThvRnhlODkySzdKZXc0Nmh0OXJOZWk1SDdVbnlzWWhla09TOXd1eWt3SE5JSWJ5aG1Qa29qMWRIMjFOSXJkbzg?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-23T09:44:10+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "日米共同統合演習「KS27」から見えた米軍の″本気″と自衛隊のやるべき事とは？ - ライブドアニュース",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hWXF4cFBoRzRKbHA4Q0E3X09iNDNqcnk2bkliSkp6X2VON1VENDNBM3hCVGZ1aUt0REtLMjFGbDROZ0dzS2tGV2ZscGxOVjM1SUQzczhqZHZMZm16cVNR?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T09:30:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "イラン、エヌビディア製チップ搭載ドローンで米軍攻撃か - 조선일보",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPS182aVk4N2NaOVFBRThZTW9aeHBBN1FVRDh2S2pwWGFqLXJxWmpOSlhGcmd6Q0NWN1ptUUNLaVJPNGdEX01yb2N5ZVRQbUhWWHNhUVFJVU5VR0d1eS03bXNVdWRaaEYyYndvTXY2aUlzT2NLM0NHcjlIdlJwOXRNZGRoT09xc0k2?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T09:26:00+09:00",
      "cat": "military"
     },
     {
@@ -806,34 +834,6 @@
      "source": "GN:米軍",
      "dt": "2026-12-23T04:00:00+09:00",
      "cat": "military"
-    },
-    {
-     "title": "Can the US leash Elon Musk before SpaceX eats the Pentagon?",
-     "link": "https://www.defenseone.com/policy/2026/12/elon-musk-spacex-pentagon/417954/",
-     "source": "Defense One",
-     "dt": "2026-12-23T03:59:01+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "「米軍が対策取るべき」 推計180万人に県民衝撃 - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BbGYxNGVvVFBHNVhDanJwMHUzeGRMTjM1Mlp1SExnT3ZvcktaX2x3VGdpVGZ6Qjd6WmptVjV2cnBGRFJka3Q2X19EQ1dtei1wdXZjSi1WaThSalQzeEE?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T03:59:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍F22戦闘機 2機が緊急着陸 嘉手納基地 - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZVmRNcDc0aXVrVEVGWG9GeUZzSzhvSUZQNFljamUzRVVMc3hZMzlNWi1pZkhZb3FpTHo3WDJsRC0zQU9xeUNGbVZnVjloYjJpRExvVXM3VWVUTGdScFE?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T03:57:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "WidePoint Soars on Contract Re-Award - The Motley Fool",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMndXMnV1WlRyTUxoclI3akxkaEF4RXYyRmZUUGpnLVJfNU9janhMa1A1Z01NdmJIdnVobml1Sk1HUmRvc2wwQ0hxa2tYX205OWk4dFFLYUFILWhoa2tQM24wMG1scENnTUp6RUszaDFLT3Qta2dPZkFidjVwZ185X3dxTnpvQQ?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-23T03:30:44+09:00",
-     "cat": "contracts"
     }
    ]
   },
