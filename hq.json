@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-24T06:10:03.346142+09:00",
+ "generated_at": "2026-12-24T06:40:04.071277+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-24T05:12:15.246000+09:00",
+   "updated_at": "2026-12-24T05:58:29.083000+09:00",
    "items": [
+    {
+     "title": "M 4.5 - 96 km S of Adak, Alaska",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zjdtlb",
+     "source": "USGS",
+     "dt": "2026-12-24T05:58:29.083000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 5.1 - 124 km S of Kokopo, Papua New Guinea",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u85u",
@@ -207,20 +214,41 @@
      "source": "USGS",
      "dt": "2026-12-23T01:37:59.594000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "M 4.8 - 2 km WNW of Agrón, Spain",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7x6",
-     "source": "USGS",
-     "dt": "2026-12-23T01:32:35.699000+09:00",
-     "cat": "quake"
     }
    ]
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-24T05:00:00+09:00",
+   "updated_at": "2026-12-24T06:07:37+09:00",
    "items": [
+    {
+     "title": "「関連文書はほとんど黒塗り」過去にも幹部候補生の転落死で説明が二転三転…識者が指摘する自衛隊の“閉鎖体質” - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tcF9SeW54NHRYdTRxZGlzYkt6Q2wyZWFTelg2TUJUdVd5SFF3NllnX0l5ajM0Nk5GdjlDTnRZd2lQWWNnX3F3U1BfYjBDM3JVM0hkUGdvb1loQjVBVDVyVlh1b1pUNm5PZ3lQcXE3VFdheksydk1BNmdRQUNnNFk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-24T06:07:37+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【自衛隊リンチ死事件】「大事な話は口頭で…」語るに落ちた「荒井陸幕長」の隠蔽意図 - 新潮QUE",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE04R0tIZ3dzSFhZbXpPbzV4NkQwMS1nSzZUUEE2UUtzclFfS0JNSGhzdktPTU1yWUJtcE5FLXJESEdsMEVfd0xUR011Nllla0Fn?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-24T06:02:06+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "自衛隊員の死亡事件で目を引くことになった - 奈良新聞",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56cVBEZEtBWVU2S01yY2JnR2hKaTJIcWRDcXFhd2RCT2ZwM09uMTBWYldnbHU5NThWY2l1WXE4UDFGdVhaUmUyZmF2cnhTa0ppRFQ0UHVsYWVYVEk2MWgw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-24T06:00:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "私的訓練での3尉死亡が映す自衛隊の病理 将官候補もコンサルに流出､防衛費66兆円や原潜導入の前に問うべき｢人と組織｣ - 東洋経済オンライン",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmdEcxNDd2YWlVd0EwekdOQmpzVHVLYnZ3WTUxcWNQZ3A3SWxaTDZKX3ZzX1hGaGROTmFIa0lMNXFDVXVYXzcyUFdiZnE3OGxxWHB2X2tCb3VmdWJmTEh3?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-24T06:00:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "「むちで50回以上たたいた」逮捕の元自衛官が供述 陸自3尉死亡 [長野県] - 朝日新聞",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxZHppTW9zNVI2bG5ENVNHamRYSVVDakZvVHc0RVp4VzQwbEdTUXdrOE5XZ2NuSnhIZmY2WnBWVzM2Z3lnbk1qUHFMV2JOMnY2bTZTcFpKc3ZhTUpJNFJCUkFsemhRdTA?oc=5",
@@ -401,34 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mZS1heVVzaGpmTndvOFFfRER0THdQQWN5Y21Cc0Q1M1RURlJtVEhXNWYwQXF2THV5ZElhTkR6N3kzQWtRVGZ1UzVuVUxlR1lOYVZ6LQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T20:23:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "中国軍機が男女群島南方沖・沖縄本島北西沖を往復（12月21日、Y-9） - J ディフェンス ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwYVNOMXRtcDdiSFVsZlF3Z0ZCV0wxSWRsZ2V2VjBiajR1WHVuUU0wbUZrY0VCcGpwS01vNy1wM0ZscVl5c0VXZDB4TUxpTTZBSkRjYzZkcU5LdkR1?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T20:20:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「上官にとんでもない訓練だと伝えた」 阿部容疑者に誘われた現職自衛官が証言 「訓練と呼べるものではない」（AERA DIGITAL） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tVGNhVkdvUWNwdWZBVDFGVFpYZmgzbWg2MTh0YkVsNUxMYzNqWXdyb01nS3VORm5sS3BSdVBySElELVhiUWNCWHYxdXBCaHN4R0pOS2doYmJyQmFVb3BjNkZLZnBCT2I0emItbUU3N0M2SXZpT0p5THoyWUp6T2c?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T20:00:37+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "中国海軍4隻が沖縄周辺海域を航行（12月18・19日、クズネツォフ級空母「遼寧」、レンハイ級ほか） - J ディフェンス ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaMFZSMDJKLVdmaVNoSFpBcUJJSGxHdE9NT0s0OWRKZDRRV0tIX2M0WUVYWEpnVkdnS054NWFoZlh3dUhwN1UtbklHUVZuMDRIOFFKS19jSFpweG9j?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T20:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "航空自衛隊新田原基地 去年9月に飲酒運転した隊員を停職3カ月の懲戒処分 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ROTN6VUxlaDRYRVBpY2Z3RGc3ZUp2RWlXeVNRYmUyM2NOeXN2WjExVnR6cW4zZjZRQ0IyTEswQVBBUS1mOFByNWpmQk9qMHBpcTVzZTV2Q19pUXJFYTVZcGpfOTA4VVRjYlJudWhyNENIZjhuWkI2ODNCQ3QyMmM?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T19:45:02+09:00",
      "cat": "gov"
     }
    ]
@@ -644,8 +644,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-24T05:15:58+09:00",
+   "updated_at": "2026-12-24T06:00:00+09:00",
    "items": [
+    {
+     "title": "沖縄基地負担「日本国内で調整」 95年米軍少女暴行事件後の日米合意 外交文書公開 - 西日本新聞me",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNMDctN2ZCUXYtdUR2NmhrS3daVWhVd3dTM1l5NzcyQjhMVC1sOFdEQXVWcmdhS2R3XzJ5RUpXWGhKWG4xaHBucWdERkNTX05vVTE4WHBB?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-24T06:00:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "米軍の信頼を勝ち取ったSIG SAUERから保護カバーにまで ”削り出しチタン” を採用！堅牢性を追求した実物ダットサイト『ROMEO8T-AMR SHROUD』が2026年12月下旬に登場！ - AERA DIGITAL",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qMUZsd2pTbEhuYXpjazhGWS1ZWHBkQ3R2NTlsdV92Z0NnMktYeTlhRW1GQU5YV1B1bFVybEt4Nm5MYXVsZThGZTd1UlFOMXU1?oc=5",
@@ -665,6 +672,20 @@
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82aWJjdFEzUG5EYWV0bXNld1Qtc2ZNNWd2YXdvS01JNXBFeGVPNkJkYVdnU2VYVEprLWEtNkw3bXd0akt1aFlkUUhNZHk3NEpocVFuYzJ6LWtDUQ?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-24T05:00:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍、キューバ周辺で演習｜四国新聞WEB朝刊 - 四国新聞",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sUWFmMzBqSlI4YXBHRDF5bjZNQWlpc3YySUNqdkR6UFdFVTgzc0ZSdDlkRFVMOU54ZWxwTlBWRnR1bXF2cjZ1RF9nazNId0FWLWI1Vm9uai0wV3VJVUdObldFU19SOU83OWJwVVktbEg4enpyQnpF0gF8QVVfeXFMUGZfQ0tiN3hpd0FLOVpKYjAwakpMYl95elIyY29BRjBCUXpFWENlbWI3QVNpYkx2WGlOZXY5XzBYTW1EM3E0aWJvVzU5cnhEU3BOY1lwVENJVDNaWFo3QTh1MkxaUUdFWjB3OEYyZndYbG5LSXA2azFXUWdLNQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-24T04:59:36+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "「思いやり予算」全容　５年で１．６兆円　米軍新庁舎に２２５０億円、３４年度完成｜四国新聞WEB朝刊 - 四国新聞",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4yUWs5cDN6LWJmYU44LV9CRlF5UEhscVhfRHE4MWZQV0o3YTR4dUsteDlCR3hVeXVqSWJzaU9NSlBRMWdZWUZtb1VLSWZXcjRKUml3M0NNenhXckJIZmRnMFAycXl4T0IzZVlLNE9YcFpPNlc3OGFV0gF8QVVfeXFMTXJJa0VJMVBLcVMyRVlBQUZGcEljelp4S3ZNNWQxeVBFcUYxUGNVNGhjb00tVlZDY05vNFdKZlgyQUxXWmY2Ty1COWFIQlRuclRKQ2ZFMk1rWlZoMWRMaHhVUG1VSVpvc0gyTlkwVkRLUU9CRUR6YlNkXzZ5UQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-24T04:39:17+09:00",
      "cat": "military"
     },
     {
@@ -833,27 +854,6 @@
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfdWUwanp3VVVzd2hsLVU4V3dLM2Rla3B5QWNGQXczWkxoZzdSdFg1enpycFN6ZG9IckJ0TzBGZHg5b1N6eG1vLXZMWmVJSDlNREFVRVVKMkVtX2NMRDlpUmFQWHlia0tDczNCdlRLQWc?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-23T19:18:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍新庁舎に２２５０億円負担 - 下野新聞社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OQzdzczFmQ0xIaS1pbk9ST3MwNWVLVXlLdGFwZlNoZjBRVGRteVlzTEFyVkxENG5yTnF6dEFqdkRuWU5QVUxqTHpGZFlna3hTcWxrSFR3WFFtM1I2eVE?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T19:17:54+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍新庁舎に２２５０億円負担 統合司令部、３４年度完成 - 日本海新聞",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05Nl9scHh3Q1AyUE9CaDN0M05UaDN5SkxVWHoxcEMxVGgtbXE4dXAtQm5mMnNVa3VleVB1c3F4TWYyYUtpb2lmVTg0cnJhZGVU?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T19:17:54+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍新庁舎に２２５０億円負担 - 中国新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tWnlrMC1uc3hfWXZ2RmpZN0YycUFRVWRtZGl0RUcxcU4yTDlFbk9qQldJaHhGYTFRbnR5LXg3VEpRX2hnV1VBNWlHTmNNM3pRYmtodkJoUFJLUQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T19:17:52+09:00",
      "cat": "military"
     }
    ]
