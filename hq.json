@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T11:30:03.609077+09:00",
+ "generated_at": "2026-12-23T11:40:02.816437+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,14 +219,35 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-23T10:45:44+09:00",
+   "updated_at": "2026-12-23T11:00:00+09:00",
    "items": [
+    {
+     "title": "GNSSコンパス「JLR-41」が第23回／2026年“超”モノづくり部品大賞「生活・社会課題ソリューション関連部品賞」を受賞",
+     "link": "https://www.jrc.co.jp/news/2026/1223-1",
+     "source": "日本無線",
+     "dt": "2026-12-23T11:00:00+09:00",
+     "cat": "corp"
+    },
+    {
+     "title": "静止軌道を監視する防衛省の「SDA衛星」 H3ロケット12号機で2027年2月打ち上げへ（sorae 宇宙へのポータルサイト） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxNUJ2aGMtQVU0UnRseXJ1M3RIczlUanVHRTFhellBNmlucHdwc09xbTlfMEJ4bGtibUwtWS1idGE1cE5ZX3FZdDZqX25lcGNKWFlIWUhrQi05TjlDWHVzemZHLWN4RF9NNFAybFFaRDhxRHhMNnZjX3Z6WWJfeE0?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T10:55:22+09:00",
+     "cat": "gov"
+    },
     {
      "title": "静止軌道を監視する防衛省の「SDA衛星」 H3ロケット12号機で2027年2月打ち上げへ - sorae 宇宙へのポータルサイト",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBfVHJmbE9TZDFTaHNqdk5yeVBIMjJYREpDNnlsLTBqc3NYWlN4ZjFBTW1LVGRwcmJlUC1KUWZTYndyUlFvMFBZQ0VlYUlLUmktNE9zY3V6TQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T10:45:44+09:00",
      "cat": "gov"
+    },
+    {
+     "title": "プレスリリース：富士通がAIエージェントで実践してきた「仕事の変え方」とは。人とAIの役割分担から業務への組み込み方まで、富士通 伊藤百花氏が事例で解説＜イプロスAI 2027 冬・1/27・聴講無料＞（PR TIMES） - 毎日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zWURZeXFlUS16bHVHWEV0QVZGUTg4X1lReDl3VkRFQjE0emFXZXNLM2o3eWVHc2V6SXdwNVFvaUhjLXVheWNLcUpRLWVTdXR3NXpQeFd0bVRpaU44cG9Ma25fZkx3d3Zo?oc=5",
+     "source": "GN:富士通",
+     "dt": "2026-12-23T10:23:31+09:00",
+     "cat": "corp"
     },
     {
      "title": "陸自隊員死亡、「私的な訓練」でも国が責任を問われるか “断れない状況”なら勤務時間外でも安全配慮義務を負う可能性 弁護士指摘 - Yahoo!ニュース",
@@ -409,27 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T02:01:15+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "【“私的訓練”で陸自隊員死亡】小泉防衛大臣側への報告メール件名に“特別速報”も…「メール3通で本当に想像つくでしょうか」 情報共有のあり方は【news23】（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mbk8zWkJtSmtBWTdvN0tHR19rVWVtTERkUkEyN1BtSG5BTFJXV29QbjB2UEp1NjVFalZtLVpHY2hhSkxIRlRsek03NDFSQVh0ZWNCSzZ0c2RzWUk5emtENmIyNjEzVHRiMnZDeGZSc3NvTmc3WDFHNEtJdVBVcTA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T01:52:57+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "経団連会長「私的な訓練」後に自衛官が死亡した事件に「到底許容されるものではない」（FNNプライムオンライン（フジテレビ系）） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBTTRtX2dNMVh5cVh5eGlyWnFQa1c4eE0wTW1LcWgxcml0RXFLa2l1cDVFdDBHV2hjbU5WbHNNODREbS12c25MUGpHbWxMUHFMWDJNZ3d3Z3BOSzRpcVNGNnMtQWZmMm5GSWkycURkNWVnY3V6VDZWMVBnY2ppa0U?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T01:12:42+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "パーティーとの認識なく出席 防衛研究官、関文科相から依頼 - 山陽新聞",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MSnRUNXRLYjRNWUJoUEdfMU9LaGJVczQ0V191eHByZllFd3ItMXFDdXc5MUROX1MwQTNiLWhzT0pNVE95TkRfbV9QMHhtWERYbXNvblpMVWRYMjRuNHhwSUpmVQ?oc=5",
-     "source": "GN:防衛研究所",
-     "dt": "2026-12-23T01:04:20+09:00",
-     "cat": "rd"
     }
    ]
   },
