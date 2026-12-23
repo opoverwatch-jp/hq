@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T10:40:02.489371+09:00",
+ "generated_at": "2026-12-23T11:10:02.883753+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-23T10:12:00+09:00",
+   "updated_at": "2026-12-23T10:45:44+09:00",
    "items": [
+    {
+     "title": "静止軌道を監視する防衛省の「SDA衛星」 H3ロケット12号機で2027年2月打ち上げへ - sorae 宇宙へのポータルサイト",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBfVHJmbE9TZDFTaHNqdk5yeVBIMjJYREpDNnlsLTBqc3NYWlN4ZjFBTW1LVGRwcmJlUC1KUWZTYndyUlFvMFBZQ0VlYUlLUmktNE9zY3V6TQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T10:45:44+09:00",
+     "cat": "gov"
+    },
     {
      "title": "陸自隊員死亡、「私的な訓練」でも国が責任を問われるか “断れない状況”なら勤務時間外でも安全配慮義務を負う可能性 弁護士指摘 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kOGwtTlpQc0VJRmZoZEtaaThBU2lWWUszVWtuSTdSZXNjR0trZF9JNFg3MFNxdXdxN0RFWUJhT0JVcE9yWndQZlhwZm5LYXFrZWNvMG1oZ0ZhNm5aWGpmNVY2U3FUQ2tXcEpROVpJZXI3dVBiMV9sVTJnc1pnbnc?oc=5",
@@ -397,6 +404,13 @@
      "cat": "alert"
     },
     {
+     "title": "社説：自衛官死亡と小泉氏 不自然な答弁に募る疑義 - 毎日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTZnFtNFoyUjNwM2V1TUdHaml1Y1p2TVFlRm5CU1hMS0dpSFBxZFhhc1ZoeHRBMlh6UDNybHFBUG9VbUI2SmFHMFQ5bjVXX0t2MUJSbE9iYWdpa1YtcHozZFo0TzVFUy1l?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T02:01:15+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "【“私的訓練”で陸自隊員死亡】小泉防衛大臣側への報告メール件名に“特別速報”も…「メール3通で本当に想像つくでしょうか」 情報共有のあり方は【news23】（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mbk8zWkJtSmtBWTdvN0tHR19rVWVtTERkUkEyN1BtSG5BTFJXV29QbjB2UEp1NjVFalZtLVpHY2hhSkxIRlRsek03NDFSQVh0ZWNCSzZ0c2RzWUk5emtENmIyNjEzVHRiMnZDeGZSc3NvTmc3WDFHNEtJdVBVcTA?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -416,20 +430,6 @@
      "source": "GN:防衛研究所",
      "dt": "2026-12-23T01:04:20+09:00",
      "cat": "rd"
-    },
-    {
-     "title": "パラオに港湾保安機材供与＝ＯＳＡで６．６億円 - Nippon.com",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.nippon.com/ja/articles/-/59379&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw27238cz1LoAwU5RzDoNaVB",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-23T00:14:07+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "維新・吉村洋文代表「ねじ曲がった報告」自衛隊の対応批判「小泉氏が組織改革を」 - 日刊スポーツ",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Wajlfa3ZLMjVXTVFHZGhTeVBIN2c4ZlBUMnYyZ3VrOEJFRU8zVXYxZzZjSERYOU9EYUFhbmR1Ui1nN0c5M2JOX2FrRjdwaHlvdW5zT1RFSEx6amxWdmNxZ2Zoc1hVT1NUMGhCVTJtUdIBd0FVX3lxTFA5QXlfUndoQWVROFNxUW9QeUhSdEwxX2dhZmpDN0E2SnVQY3FYOFNkOUlkUktnb0U2M1dfa2dHVFBwMXJLTmlnOGRVb3djdGVfQWZCQXNjY0ZDMG5kVzZWVEdWT0owa2tFOHpETjF3OVFTQjZtcmo0?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T22:27:00+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -623,8 +623,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-23T10:06:52+09:00",
+   "updated_at": "2026-12-23T10:41:00+09:00",
    "items": [
+    {
+     "title": "エヌビディア製品がイラン製ドローンに搭載、中東で米軍への攻撃に使用…中国や東南アジア経由で密輸か - 読売新聞",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Wc2ZCamllZ09QcTJwWnVQaG4tRkJ4ZkV2SkVkc2tWQWZyS0I4cnY4UmI5LWVlSXpVcjMyVGJVUy1UZ2lVSXZUcFB4WkFJckNoMWNOeXhXcmtpZG8ydGMtZlNR?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T10:41:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "沖縄の少女暴行事件で在日米軍撤退に危機感 外交文書公開 - NHKニュース",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBabDJNQkYzOTJEV0hHRW1Pc1Fpd0VMWHBlLXB1aWxoTl9JeTRSYWFib0d3NTdCWHRNWE5CbkhjNlZOV3dFM2lvd2w3dlVBQUJYWFBzamlpbVdpUERDbk1F?oc=5",
@@ -827,25 +834,18 @@
      "source": "GN:米軍",
      "dt": "2026-12-23T04:00:00+09:00",
      "cat": "military"
-    },
-    {
-     "title": "PFAS 180万人飲用 県内水道水 76年以降 本紙特約通信員が推計 初の米兵含む長期積算 - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ybU9Cbmdfb2pnV0RIWU5GT3pXZHhDWklaM1QtWV9udXpvWFJQS1dyRzZlZ1FQVUozTEJTYWdlcG5rNHdLVHFVYmZOTERGLU92aEgzRVlvTzBCOHR5OGc?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T04:00:00+09:00",
-     "cat": "military"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-23T08:00:00+09:00",
+   "updated_at": "2026-12-23T11:00:00+09:00",
    "items": [
     {
      "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261222230030_0_VFVO53_010000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261223020030_0_VFVO53_010000.xml",
      "source": "気象庁",
-     "dt": "2026-12-23T08:00:00+09:00",
+     "dt": "2026-12-23T11:00:00+09:00",
      "cat": "jma"
     },
     {
