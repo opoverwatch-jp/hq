@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T17:40:02.831813+09:00",
+ "generated_at": "2026-12-23T18:10:03.369186+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-23T17:14:26+09:00",
+   "updated_at": "2026-12-23T17:38:00+09:00",
    "items": [
+    {
+     "title": "「読めばヤバいと普通は思うはず」小泉防衛大臣側に届いていた重大事故を示す『特別速報』とは 自衛隊員が私的訓練後に死亡した事件 問われる大臣の認識と初動対応 - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUHpxX0cxRWNhVjFjV2dyMzVYZU5xTmdBbGFVMndneWEwMmsxWm53WkJyZHFCZENqQ1kxdVlMUGRSbkRkYWRYd3Q4UFhrOVFlSHJEWEg5RlpWNmlhVHA0aTB5NXAyb0FvY0tqeTBDZWhKQXZWXzNuYUQzU05JYURkWXktYkU5Wm5i?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T17:38:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "田母神俊雄元幕僚長 自衛隊〝私的訓練〟死亡事件に「日本を揺るがす大事件というほどではない」 - au Webポータル",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WQTNVZUF2NWN3b3RqYkU3S2VmbXluY0FLY3RaOHdST3dieDFzY0ZvalZ2S05tbXRMbE96VTJlcGc1My15YzRRTUtBN2J6TEc1MWo0S3N0UWRmeGlvaWp2cmMtTW53aU9QbGEtVnJn?oc=5",
@@ -423,13 +430,6 @@
      "source": "GN:富士通",
      "dt": "2026-12-23T10:23:31+09:00",
      "cat": "corp"
-    },
-    {
-     "title": "陸自隊員死亡、「私的な訓練」でも国が責任を問われるか “断れない状況”なら勤務時間外でも安全配慮義務を負う可能性 弁護士指摘 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kOGwtTlpQc0VJRmZoZEtaaThBU2lWWUszVWtuSTdSZXNjR0trZF9JNFg3MFNxdXdxN0RFWUJhT0JVcE9yWndQZlhwZm5LYXFrZWNvMG1oZ0ZhNm5aWGpmNVY2U3FUQ2tXcEpROVpJZXI3dVBiMV9sVTJnc1pnbnc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T10:12:00+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -623,8 +623,22 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-23T13:05:00+09:00",
+   "updated_at": "2026-12-23T17:13:57+09:00",
    "items": [
+    {
+     "title": "沖縄米軍「北海道に」95年に米側へ伝達 外交文書公開 鈴木宗男氏へ検討指示 - 北海道新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XWmNlRlA3SjdfTTZsNzhZNkJUSnRZeG1qRk9VVnJBVzRUaHg1S1NrMW1INlJoTTR4a2xTNGtadVRKdF9jVHhBV24zZ3Bsc2tvTmx4cmhXellHUQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T17:13:57+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "沖縄のPFAS汚染規模、住民・米軍180万人か 米大学が推計発表 [PFAS問題] - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBULUFCc19SMGgydXlwSm8tZFJqTVlxOWxXbnNxRnRLb3RTd0U1cGROWFFHYXVfUUpudDBtUDNZekE1X3JpODZGQTRtODRJQkxMcUJsaHpfcnJjN3oyblZLNnA0dlBOUmc?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T17:00:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "米軍攻撃ドローンにNVIDIA製半導体 対イラン制裁をすり抜け密輸 - BigGo ファイナンス",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HQUtWMzZrN3NSTnRBczAyQU1JODVRQllzS1RwVVV3N0FZMV9HcHItOV9YXzZZWEdhRDNUVU5FdHI5TV80UjZlRV9feXEyRnZkNkJsNVBiYzAwVEpRclk1X3gwRDRtcnh0cVZOSTBYZWZmNXRp?oc=5",
@@ -644,6 +658,13 @@
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DVDY3OVhqMVQ0Z1NxWW1FcWN1ZVRfSmk3RkUwRXl0VjVIU2Z0WEpiWE1tc2J5ZVlab1Utd3I3M0pjRjQzUE16dHpBbkFHNUEwN21qRW1MTTF2cWtORHU1WUI4YXh2OWNoaGNOMw?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-23T12:35:29+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍、キューバ周辺で演習 - 下野新聞社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XZm4tS2xpOE95czM2SlIxeFA2b0NETmJwbm1hRk85amUxeVEyNVZJMl9CbFYtN0JHSVBkY2xKVHVFNW0wMEFnQnhhSnhMOF94ZFdrMnhvaDM0VjVHUWc?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T12:25:22+09:00",
      "cat": "military"
     },
     {
@@ -686,6 +707,13 @@
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ1FyR2hKLVNGZEt1ZnhYU1NxSWhYSklYS3hUZXo5cjF1akpRU3lYbTBUQ0NZMnhSTWZoQWQ3ZWNzNmZuVmhfTHBmUWExTjZPU3Z3UDk4MWxUS2ZteFp0MDNpWlNIak9oVmRPWlRsbFpZNXdadUV5QTNGUlZjaXp3aDB5U3cyR3fSAYwBQVVfeXFMTmtwUnJLRGxGS3FuREhtblhvVUdWYy1CRVlZeDA0eDFpdGZyNnBVWGsxenltaWQ2ZzNyYmthVEtEeEFVbVNsWnVjaWhKOHRBWWgyd1BydHdvM3RUZ2FNd1ZXWnVyZ0hXN080R0lmM1pYQUJnWWlPel9lRDNlb0huMVFLeXRfTjlMYXViZUQ?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-23T11:45:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍基地を狙ったイラン製ドローンからNvidiaのAIチップを押収…米議会、対中半導体規制法を電撃可決 - BigGo ファイナンス",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03S1RiVkdUQUpnYmE2OEE5RzlzcGY2eE1oalBzemw1c3R6QlBGVno1dzMwdkRORV9SdmdQZ05JTXNFdElVbzJCQ0RfM2FtYVJWbTl3RENnUWo3TjNEOEFaWU1KVlpaVjBfUVBiV0VtTzFDTklD?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T11:26:00+09:00",
      "cat": "military"
     },
     {
@@ -805,34 +833,6 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT0hLQnhSVV8wcmE3N3hFTzNrUF9SOUd5M2xNNlhEbGtORnp5a0lENVVodHZlNlVrN1dNX0tWRmpOUm5SWHk3d2FUQWg5ZFRLSGJJZ3V2SHVnbHh3ZjlCZ0ZBMHlNWWhrby0wODAwOHFWMENFNmNieE8tc3RZMnZQV2ZwU2ZSYTdLSHR1QWVR?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-23T06:35:50+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍、キューバの米軍基地周辺で上陸訓練－ベネズエラ急襲から約1年 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfSnZrM1ZiUjRiZFFxbzBZbUJ4dEczWlNKTUtrVno4OUFLdVp2VVlkRXkxbmhGZjhqWUpLZFdlR1phYU1ZOFFqT1ZPdk5YaFliaUFxeDJ1aGlmcUplTVdaQnd5cWJUdm8?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T06:35:50+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍、キューバ周辺で演習 近く海兵隊を派遣と報道（共同通信） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95UDd5d2YwWEhmUXNiODRPcWxiZVJyQXZSSDgxZTFVcDE1SnJfYy1nTGxvT1I5S0FTb1FBVktMb0NleHlDU2tXcV94bU5MeUw0Vl9rUThxejZNbWJ3M2pfLWNmWGh3ZUZJd0VQVjlacEZnSVdhbGpRUlVtWXlObWs?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T06:33:55+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "イランのドローンにNvidiaチップ、米軍攻撃に使用と報道 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JaVJ6TEp0ejg4aWFYRzk0UmxQMktXbmxaWEVzbkFVTG1nRzQ1RU5ScW5jTUF6LWlycDhLb0VXWWxkN3FXb2NTYVd5eW1tTVFqSXVJNXpGU2xvSlJ2ZTVBaW1XNm1md2RxSmtrQXdCWS0?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T06:25:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍、キューバ周辺で演習 - 下野新聞社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XZm4tS2xpOE95czM2SlIxeFA2b0NETmJwbm1hRk85amUxeVEyNVZJMl9CbFYtN0JHSVBkY2xKVHVFNW0wMEFnQnhhSnhMOF94ZFdrMnhvaDM0VjVHUWc?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T06:23:07+09:00",
      "cat": "military"
     }
    ]
