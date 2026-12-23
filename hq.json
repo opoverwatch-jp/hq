@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-23T21:10:03.420707+09:00",
+ "generated_at": "2026-12-23T21:20:02.882708+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-23T18:11:12.351000+09:00",
+   "updated_at": "2026-12-23T20:41:17+09:00",
    "items": [
+    {
+     "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+     "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-23T20:41:17+09:00",
+     "cat": "cyber"
+    },
     {
      "title": "M 4.6 - 99 km E of La Tirana, Chile",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u820",
@@ -207,13 +214,6 @@
      "source": "The Hacker News",
      "dt": "2026-12-22T11:26:28+09:00",
      "cat": "cyber"
-    },
-    {
-     "title": "M 4.5 - 53 km WSW of Carahue, Chile",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7tr",
-     "source": "USGS",
-     "dt": "2026-12-22T11:20:41.181000+09:00",
-     "cat": "quake"
     }
    ]
   },
