@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-23T19:40:02.726124+09:00",
+ "generated_at": "2026-12-23T19:50:02.334988+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-23T17:06:55+09:00",
+   "updated_at": "2026-12-23T18:11:12.351000+09:00",
    "items": [
+    {
+     "title": "M 4.6 - 99 km E of La Tirana, Chile",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u820",
+     "source": "USGS",
+     "dt": "2026-12-23T18:11:12.351000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
      "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
@@ -206,13 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7tr",
      "source": "USGS",
      "dt": "2026-12-22T11:20:41.181000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 4.9 - 176 km SE of Vilyuchinsk, Russia",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7tf",
-     "source": "USGS",
-     "dt": "2026-12-22T10:16:19.029000+09:00",
      "cat": "quake"
     }
    ]
