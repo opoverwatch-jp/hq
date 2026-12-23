@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T13:10:02.930092+09:00",
+ "generated_at": "2026-12-23T13:40:02.901313+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -418,18 +418,18 @@
      "cat": "gov"
     },
     {
+     "title": "私的訓練死亡、逮捕の隊員「人が恐怖する内容が聞きたい」…不穏なメッセージに友人が胸騒ぎ覚える - 読売新聞",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JaXRZT2xIeXZHTkk0VExaQW1OUzktU2JtMU5jQnVUSkJ6V0JEMkVrYktGREpPeGJoT1RxcS1OUFV5eF9ZNERuQkRpNjlSazRsMW1jRE1LM2xTUlRsbXdQODJPekZpcjdqUDNoMTRJRmt2QQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T06:53:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "［スキャナー］防衛省・陸自で相当数の幹部ら情報把握、重大性認識できず対応後手に…私的訓練死亡 - 読売新聞",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SQjN5VkhDdGVlRnFXaW9QN0lsRENZRGd3YmV0SHZ2ci1MU0owVEJDb2VndVFXQjVjRWIyTDVhRWRWS3R0Tld3NUVaakZzbzVMb1hkNV9BeG96UjZlTXlVNWJXQmI2Zw?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T06:46:43+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "韓国<b>防衛</b>産業、弱点克服へ「日本製ミサイル」をベンチマーク（金賢） - Yahoo!ニュース",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.yahoo.co.jp/expert/articles/112443c5fa53d5fb4cd04fcbfbd1049308b23316&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0dkEwwHjgXUCALi8N8vpH4",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-23T06:33:59+09:00",
-     "cat": "alert"
     }
    ]
   },
@@ -623,8 +623,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-23T12:25:00+09:00",
+   "updated_at": "2026-12-23T13:05:00+09:00",
    "items": [
+    {
+     "title": "米軍攻撃ドローンにNVIDIA製半導体 対イラン制裁をすり抜け密輸 - BigGo ファイナンス",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HQUtWMzZrN3NSTnRBczAyQU1JODVRQllzS1RwVVV3N0FZMV9HcHItOV9YXzZZWEdhRDNUVU5FdHI5TV80UjZlRV9feXEyRnZkNkJsNVBiYzAwVEpRclk1X3gwRDRtcnh0cVZOSTBYZWZmNXRp?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T13:05:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "１９９５年の米兵少女暴行時、米軍基地移転先は「沖縄および国内」で国外は検討されず…外交文書公開 - au Webポータル",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KUGFFRjV5OFNOZUFCM0drVEJOMnkxVjBLVllxLUpWcWpvSnFHUGdob3hfRENQaDRqN2hOeHFXdUI1VElERlJ4T3ZOWlZ5b2h2WWVVY3M4Y2dibmVrRVUtOXRsYkR3bDlFMXpGNFZB?oc=5",
@@ -824,13 +831,6 @@
     {
      "title": "米軍、キューバ周辺で演習 近く海兵隊を派遣と報道 | | 全国のニュース - 佐賀新聞",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40ZGMtWDZQMHRQZ3FCLUhXQUJyNGQ5dHZxcTIxck05SkcxUWd0WERqUnVRNjI4UWhxd3pZYnEyczhlVzZFMDNad0hQWU53NE90bDJ2WTRB?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T06:15:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍、キューバ周辺で演習 近く海兵隊を派遣と報道 - Excite エキサイト",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrSWxNZWlwUkZOTGljeXF0NldsVUZhMkNSeTJ3Z2wyWGN2S0V4WHdTdUhKWklJQ3k0ZnQ3aXhRaTJJVGV2TUNTNURRNGxyaGNJT3F6bi14V25BVjVNWWNwaWZCTFVxejF1b3l1RXNaeTU?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-23T06:15:00+09:00",
      "cat": "military"
