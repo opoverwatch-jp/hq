@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T23:50:03.577674+09:00",
+ "generated_at": "2026-12-24T00:00:03.874914+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -202,18 +202,18 @@
      "cat": "quake"
     },
     {
-     "title": "M 4.9 - 41 km WSW of Carahue, Chile",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7uc",
-     "source": "USGS",
-     "dt": "2026-12-22T14:42:50.246000+09:00",
-     "cat": "quake"
+     "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+     "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-22T11:39:40+09:00",
+     "cat": "cyber"
     },
     {
-     "title": "M 4.7 - 56 km ESE of Neiafu, Tonga",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7u1",
-     "source": "USGS",
-     "dt": "2026-12-22T12:46:50.062000+09:00",
-     "cat": "quake"
+     "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+     "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-22T11:26:28+09:00",
+     "cat": "cyber"
     }
    ]
   },
@@ -596,13 +596,6 @@
      "link": "https://www.jpcert.or.jp/wr/2026/wr261223.html#23",
      "source": "JPCERT/CC",
      "dt": "2026-12-23T09:10:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (公開)",
-     "link": "https://www.jpcert.or.jp/at/2026/at260042.html",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-22T15:58:00+09:00",
      "cat": "jpcert"
     },
     {
@@ -1016,10 +1009,87 @@
      "cat": "china"
     },
     {
+     "title": "Taiwan tracks 6 Chinese ships - Taiwan News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Fd0V0UTNFT1NZaDVTOUdPYlBqU2VVVV9ZYV80ZkFsTGhoM3k0a2o0SHFJWUhQQWJYQktoQ2ZjVEJHTl81YzdwWGVBVzdqbTBVMkZYczVZMzg?oc=5",
+     "source": "Taiwan News",
+     "dt": "2026-12-20T12:31:10+09:00",
+     "cat": "taiwan"
+    },
+    {
+     "title": "Taiwan tracks 2 Chinese military planes and 6 ships - Taiwan News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BRk9XdEVOVEY0OHpNdHNBcHhOUDNkU0hTbFpzbnFobUN3ekNtVHNhSGJDV1ZHUTBmQ19qY3RZLVA2VWowa1ptcEpwbEU1R0J0ZDNhMzFoYVU?oc=5",
+     "source": "Taiwan News",
+     "dt": "2026-12-19T12:04:00+09:00",
+     "cat": "taiwan"
+    },
+    {
+     "title": "北朝鮮 黄海へ弾道ミサイル数発発射＝米中・韓米の動きに軍事力誇示か - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WVVh2Y25pQmVPUDRxWHdLWVNmQjItWmVaVENZN25Fa0xIemhSUjBxR0MyQTB5azVsZTBZYnU5LWhMbS0ydGdkSUI4VnNiYWpWSVZucE5EOV9QMVo3V1ZqTEx6WTdCYU5xbDFlT2pqZXdyNDFyekRPbHExOEp4M2s?oc=5",
+     "source": "Yahoo!ニュース",
+     "dt": "2026-12-16T18:47:57+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮、西岸沖へ短距離弾道ミサイル数発発射＝韓国軍（ロイター） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkZzhtdkhjTkk4cGIxSjR5NHVGZnNSdjA0VHNYRmtRV3NqWnJTaVI0WUsxQ3VVTVVmc1dYNjdWakFfYlc4TldvQXZHbXBZX0hfdWJBRlNUVTd5bktNdF9WYTU4LWJ1NVZDYkFscDZyMXo4MTc0QzVKOExWbzZSZUE?oc=5",
+     "source": "Yahoo!ニュース",
+     "dt": "2026-12-16T18:44:40+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮が弾道ミサイル発射 北西部・定州から黄海に - 北海道新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmcFRVOUk1cXUtaHY3dWxvRDFKVzNsOF9WNEx3aEl5YVpMR3ZNcHNTMk5wNjhUQzRfMmh5cm5OczQ3cC1mV0R5cm8xN2xCTndSNkpiSkdhWG5hQQ?oc=5",
+     "source": "北海道新聞デジタル",
+     "dt": "2026-12-16T18:17:12+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮が弾道ミサイル発射 - 下野新聞社",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aam02ZklEZjV5Nk5GeUIwSmxENm95Ti1UaUQwQWRtSFR4NlcyUzFCbXFxb2NBT1JyTTM5Y1RNRVZQaGZZbG1rV1pDY2pUUmdvWGI5ZFdHNnBhVWM?oc=5",
+     "source": "下野新聞社",
+     "dt": "2026-12-16T18:08:41+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "Taiwan Navy gives warship ‘Yueh Fei’ Christmas makeover - Taiwan News",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hdm1QWWx5R1RKcnFUelpWdzA4N1NWZTBLdnNxbEJuOHpERS0zaU9vblhKQ3hPZ2F2aHpyblJZc0tSb2c3MnJRX3JLV3ZmZW50TnJuaQ?oc=5",
+     "source": "Taiwan News",
+     "dt": "2026-12-14T17:46:00+09:00",
+     "cat": "taiwan"
+    },
+    {
+     "title": "Taiwan Tracks Nine Chinese Ships as Military Pressure Persists - ClashReport",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRFdxTjZyTDhtaDVEcnRNSUhVTWJsekN0REhVRTFXbWFlMlJpZW9vT2VWZ3VqMmdjZDUwb2dNMmJIMWJYcXdWcGI1clc1bGx1MDJwS0J0cUdJSFJJa3pjenRkN2pJWUFJTXdHY0RXWVA0VU4yMG92S192Zkx0ZDBrXzk1YjY2MXVaMWZkLWVpMW0xRmdXYUZPY0NRRVZuSFdla1h4Y1hVa1pBVTN5ZzlLRVdURQ?oc=5",
+     "source": "ClashReport",
+     "dt": "2026-12-13T10:23:00+09:00",
+     "cat": "taiwan"
+    },
+    {
+     "title": "北朝鮮、短距離弾数発＝平壌から日本海に連日 - iJAMPポータル",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sdnJvOTYzVXlBVkwtZ0x0U2MyTDNTYW9lVFEwcjFVOEpUU0Z4SFoxUzNLX1g0Sk15Sl84QTc4bEFWaTh2TWdnTkJKd19RWS1tR0g2ZDRwU1ROZ0c4Q2s1VmJia3ZWb084a0o4VnBlZw?oc=5",
+     "source": "iJAMPポータル",
+     "dt": "2026-12-10T19:03:00+09:00",
+     "cat": "nk"
+    },
+    {
      "title": "北朝鮮、短距離弾数発 平壌から日本海に連日：時事ドットコム - 時事ドットコム",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBqMlVxQS1KZWUxOGdOeW95MmE2NDhFamprTWV6Z2ZDYlExWUFKcWljNXU2RjdJSVpnNEgwUGp0WnlaNzdDMFY5U0hGbjc0dTJsOWpodWJaRHJQQVc5dElIRzQ1VQ?oc=5",
      "source": "時事ドットコム",
      "dt": "2026-12-10T17:00:00+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮が弾道ミサイルの可能性があるものを発射 EEZ外に落下か 変則軌道で飛翔の可能性も 防衛省（FNNプライムオンライン） - ｄメニューニュース",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CRXh2X3Y3Ujl3cE9XR25HM0szWW5OSG0wOVZiVjFWc1VmcmhLMmFsV0xDYTZtZUhLSWtYc3lQMzloVGZIbFBhTUJneTBZX21sWjh5VUdCNExYU3RIdkxURWNmU0VScnhCTVpsaGk4SQ?oc=5",
+     "source": "ｄメニューニュース",
+     "dt": "2026-12-10T16:10:00+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮が少なくとも2発の弾道ミサイル発射…既に落下とみられる 政府、厳重に抗議し強く非難 - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BTVFzV3BJeTNZQVN6MlVtdnNydFhiYnhNNkdiVHFsY1EtQU9kYU80QW0wd2pJTEV4UkpHWUs3UWdaWUNSbXFvSE1ZVnRpWGZoZnV0OHVlTHNIZUlxaVVZQ3VMU1NucFlsNnJHWDM4ekx1bkQ5QzE4M3VzcmlYZw?oc=5",
+     "source": "日テレNEWS NNN",
+     "dt": "2026-12-09T20:14:00+09:00",
      "cat": "nk"
     },
     {
@@ -1030,11 +1100,53 @@
      "cat": "nk"
     },
     {
+     "title": "北朝鮮“ミサイル”発射 高市首相「情報収集・分析に全力」など指示（2026年12月9日掲載）｜日テレNEWS NNN - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwcGpQNUZ1dGVXd0x0cXFJaVl0dlh3Y0NTMDl0RnNnc1V4WGJrZ2cxUERWMGRZNGdkbjlCc2ViTXVlaHRfR0R1V0xSZE9DWVFDYkx1cE0tVlJVSlhvNkQ2cmo0RmRVUk1Id1BRcHFhUkpHWHFoQVlWWmZVZTJrQQ?oc=5",
+     "source": "日テレNEWS NNN",
+     "dt": "2026-12-09T17:00:00+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "北朝鮮弾道ミサイル2発発射いずれも日本のEEZ外に落下か被害確認されず防衛省 - ABCテレビ",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XOWZGMkpxUGo5dUhnRjhGM2tsLTFxNC13ZG1fcWhiUVdGYllxU2lpTDdBaHNsTG13U1ZrTmFUa21YV3NRRWpwYndkZTBfb1I4cUJBUWZVT2xPb1Y5RTN0R19OOWRWWkE?oc=5",
+     "source": "ABCテレビ",
+     "dt": "2026-12-09T17:00:00+09:00",
+     "cat": "nk"
+    },
+    {
+     "title": "中国海軍ミサイル駆逐艦「拉薩」「西寧」とフリゲート「塩城」、対馬海峡を南西進し東シナ海へ ミサイル艇「しらたか」等が警戒監視 - Funeco",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA5cUNDRDVBdWFLSGtsNHhpNHNTOUVFVHZiQWN4clZ3Z0E3c20wMUFGWDNmRXNRczlHaUZweFNfeUEwSDl2VzVXOUhR?oc=5",
+     "source": "Funeco",
+     "dt": "2026-12-03T08:14:20+09:00",
+     "cat": "china"
+    },
+    {
      "title": "中国海軍ミサイル駆逐艦「拉薩」「西寧」とフリゲート「塩城」、対馬海峡を北東進し日本海へ ミサイル艇「しらたか」等が警戒監視 - フネコ - Funeco",
      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBuSTJncXZSNG8tbEI2LXBHMHUzU0ZYbG42UGd3bm40Skl5T09lMDk4clhlcTdxQUtXQU0wV1BUa3hNZ0FaSDVBbHZ3?oc=5",
      "source": "フネコ - Funeco",
      "dt": "2026-11-28T17:00:00+09:00",
      "cat": "china"
+    },
+    {
+     "title": "Japan Reports Airspace Breach, Taiwan Tracks Russian Planes - Kyiv Post",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBtM1Q0ZkVTUm53YzhFMi1ibXRRZ2x2cC1zUkRLblBvaWJSS1FqV2VDa3ZuLW5sRC1KNEh1ZnhCbER6eDBISHcySkdQQQ?oc=5",
+     "source": "Kyiv Post",
+     "dt": "2026-11-17T17:00:00+09:00",
+     "cat": "taiwan"
+    },
+    {
+     "title": "ロシア機２機が福岡沖領空侵犯か - 福井新聞社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QYlRZVTVrRkE4b29hbUlUa200c1FLUXBjQVhxUkNjYzBaYUFhc2pjN283VVVlejVDdm4yckVGbTluOXkwZEZseExDNEUteDNRUkJzaVFld2xKSGhnemc?oc=5",
+     "source": "福井新聞社",
+     "dt": "2026-11-17T17:00:00+09:00",
+     "cat": "airspace"
+    },
+    {
+     "title": "ロシア機か…航空機2機が日本の領空侵犯 空自の戦闘機が緊急発進 福岡・沖ノ島周辺（2026年11月16日掲載） - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9OYzJzMEJYUi1hcnlfRW1aRjhCcHRJUkZIOUdtbERoZGxJMVZhSnMzMjliaUdYQU1JbzFROFlYU1JtN1ZlUFcxeGRxSVpXWHA4dkJZTmV2aUJVMXU5bHlxU2hHcENkV0oxRHdZNDN6XzN1RDRXeXdDTG1nR1VaQQ?oc=5",
+     "source": "日テレNEWS NNN",
+     "dt": "2026-11-16T17:00:00+09:00",
+     "cat": "airspace"
     },
     {
      "title": "戦争リスクが日常に入り込む台湾 市民は有事にどう備えるのか、米誌が24人に取材 | 国際センター | ニュース - 風傳媒日本語版",
@@ -1049,20 +1161,6 @@
      "source": "ClashReport",
      "dt": "2026-11-09T17:00:00+09:00",
      "cat": "taiwan"
-    },
-    {
-     "title": "中国海軍ミサイル駆逐艦「唐山」、フリゲート「大慶」など3艦、宮古海峡を北西進し東シナ海へ 海自P-1が警戒監視 - フネコ - Funeco",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1bEdfbFMzWE9KeXRwb3VJcEJfQjRaUi1PTjRyeGhSQ29ZUk9CU3FNT0drQ0VoTVlQaUpfVGRfSUEyZ1VvYkVlNllR?oc=5",
-     "source": "フネコ - Funeco",
-     "dt": "2026-10-20T16:00:00+09:00",
-     "cat": "china"
-    },
-    {
-     "title": "中国海軍ミサイル駆逐艦「唐山」、フリゲート「大慶」など3艦、宮古海峡を北西進し東シナ海へ 海自P-1が警戒監視 - Funeco",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1bEdfbFMzWE9KeXRwb3VJcEJfQjRaUi1PTjRyeGhSQ29ZUk9CU3FNT0drQ0VoTVlQaUpfVGRfSUEyZ1VvYkVlNllR?oc=5",
-     "source": "Funeco",
-     "dt": "2026-10-20T16:00:00+09:00",
-     "cat": "china"
     }
    ]
   },
@@ -1085,13 +1183,6 @@
      "cat": "suspicious"
     },
     {
-     "title": "新幹線ホームで刃物持った男らが…米原駅で不審者対応訓練 駅員と警察の連携を強化 （BBCびわ湖放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrenA3aThzc2tRWGNRMTZZTFM5MHF2a1JSNnBnaEtiWDNhTmppck85bmo4YTZIT2NubUhLNEs1M0UzRTE5cjlHaEVVaUVBYTNMblI0T3NoZGN3UFBOdW9HN1Q4b1F1UXYyTzlvNjNOdHdtME81UC1yRUl5ODhwWFU?oc=5",
-     "source": "Yahoo!ニュース",
-     "dt": "2026-12-22T19:51:19+09:00",
-     "cat": "station"
-    },
-    {
      "title": "新幹線ホームで刃物持った男らが…米原駅で不審者対応訓練 駅員と警察の連携を強化 - au Webポータル",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zUUJxOC1pLTg1Vm5FeXZCQjZaVXdvb0R2UVhJdVVYTl9tenVjbVJ4QXc5RldtTVBVRU9FTExEbEdaZG5DbUU2UWptVzZHZnJDQUQ0NEt4U0trV2NDbHRnX25hcDJZazRmaVM5Qk1B?oc=5",
      "source": "au Webポータル",
@@ -1099,171 +1190,10 @@
      "cat": "station"
     },
     {
-     "title": "列車内の“刃物男”を想定 年末年始を前に駅で不審者対応訓練 さすまたの使い方や対処の心構えを指導 JR九州と警察 福岡 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIYmNNZXA0NHNNY2dsQnU4T3RNUEpfN1gtb1dEWVdRTkNxTG1ramI1ajJZeEI5UDRwV0I4bXhzSWZ4Mkt1YzZ2TUlxd1RRZmNUeFJLZjZyM1hSSFBaX2F3bUswYVE4a2IzMk5qVXpEUUY5UzBRbUhNcDhvbkRNc28?oc=5",
-     "source": "Yahoo!ニュース",
-     "dt": "2026-12-22T18:34:01+09:00",
-     "cat": "station"
-    },
-    {
-     "title": "列車内の“刃物男”を想定 年末年始を前に駅で不審者対応訓練 さすまたの使い方や対処の心構えを指導 JR九州と警察 福岡 - 福岡TNCニュース",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hSUc4Rm9wU0pZOVl0NWV3eHBzTWkyckNJNW5tM2ZaU3lYTlBNZTlwUG9WaGNKdVhteDFhOFRTNEZwZTg3ZnF4czVjb0dlZVQ4UWRJMERDeWdmSlFwUmJyQjNoSQ?oc=5",
-     "source": "福岡TNCニュース",
-     "dt": "2026-12-22T18:24:51+09:00",
-     "cat": "station"
-    },
-    {
-     "title": "愛知県東海市の立てこもり事件・初公判、男が起訴内容認める 名古屋地裁で - 中日新聞Web",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56VC11NnhWUGF6YVk3YUQ1SWNXUHVUMHN6Zk9QS1QzWG1pUHdaUlJCbjBoMlpoZHc5VEx2cjZOeHhJb2g3RUhDeGlNcEhWT2JhT1g2VA?oc=5",
-     "source": "中日新聞Web",
-     "dt": "2026-12-22T18:20:00+09:00",
-     "cat": "barricade"
-    },
-    {
-     "title": "愛知県東海市の立てこもり事件・初公判、男が起訴内容認める 名古屋地裁で - 47NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96cG4wN296eWdWZTI5R0FwcWJsbkd3d29QRk9URTlKc012WTUwRFpYMk1KZGJScG9tWTUwaWlEUXJweVVNYjhIdUcybw?oc=5",
-     "source": "47NEWS",
-     "dt": "2026-12-22T18:20:00+09:00",
-     "cat": "barricade"
-    },
-    {
-     "title": "列車内の“刃物男”を想定 年末年始を前に駅で不審者対応訓練 さすまたの使い方や対処の心構えを指導 JR九州と警察 福岡 - FNNプライムオンライン",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE90VGdmTEpDRjhQc3BsWUg3Z3lFaWRCOS1KTGgyWkpiV0tpMlFyUm9uc1drNEduRFNXeXo1WWRZLWVUOVhxMWUta1BRYWQtQQ?oc=5",
-     "source": "FNNプライムオンライン",
-     "dt": "2026-12-22T18:20:00+09:00",
-     "cat": "station"
-    },
-    {
-     "title": "愛知・東海市の人質立てこもり事件の初公判 被告の男は起訴内容を認める - 名古屋テレビ【メ～テレ】",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VQTM5OUpNVGV6a3lwelZRZ2xQcU8yanRZTmsweWR1TUZiai15eTBGSzhYaGViOUF2cndhSW44dG9Ea3ZQRkpPQnRaNldXakdUMXfSAWRBVV95cUxQaGc0RVZNYUNUZmRoZXlXYzJBQkRsUXkxM0FYOFVXRlNXRjJjUkEzSGtIUGxhdlJSYlJ3dXVacEJqenpSb1NOTTBnbFdPam9DYlQ2ZGlISkQ3V2Z2MUh3Y2ZIUW9j?oc=5",
-     "source": "名古屋テレビ【メ～テレ】",
-     "dt": "2026-12-22T16:59:00+09:00",
-     "cat": "barricade"
-    },
-    {
-     "title": "愛知・東海市の人質立てこもり事件の初公判 被告の男は起訴内容を認める（メ〜テレ（名古屋テレビ）） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Vc1NaQmpJMVRPRlF6Zm5XNlBJU21MN3VOQ0plT1Y5dGEzY1hXUjJSNERKeVdHVGJXeFZBX1FqUWhveUN5cWlDWDRzSEwtUkdMeHFrcW5zempVTGU5czZkcWk2WG1ERG9LbHVZR0dzUE5LaThDUFJIRnI2UFo3MW8?oc=5",
-     "source": "Yahoo!ニュース",
-     "dt": "2026-12-22T16:57:01+09:00",
-     "cat": "barricade"
-    },
-    {
-     "title": "名鉄鳴海駅の殺人未遂事件 逮捕された女子高校生“石川の自宅から包丁持参か” 名古屋市・緑区（中京テレビＮＥＷＳ） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52TF9lMlA1RnhRdzRleDdZVkVVSXN0bl9vcWhjaWkxNVNyN2tsZE9haTRQU3FYcEtKdFlwRmxwTEZKZE5ucWwySHp5dXlkelNWXzVxdWxIS254eEdHRlBOb0NzTFpYTGx1dDlSbVpoOW9od2hYamIyWGxmZFVETTA?oc=5",
-     "source": "Yahoo!ニュース",
-     "dt": "2026-12-22T16:43:00+09:00",
-     "cat": "station"
-    },
-    {
-     "title": "名鉄鳴海駅の殺人未遂事件 逮捕された女子高校生“石川の自宅から包丁持参か” 名古屋市・緑区 - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWW5rLTI0LWkwa0ZlSktDeWJHVHVQLUthVnZVWlgtYzdlZlZfOWtNTTRMc1lCTVhTTFd3TlFxekQ1eV8wUHY5X2pVT3A5VVJibTA3VERHc3FjRDN0UXV6MkxLSFRLazhRYThqdHE0UjNZMGtaMW1zUDFZNGdBN0oxUHgzdVYydE0?oc=5",
-     "source": "日テレNEWS NNN",
-     "dt": "2026-12-22T16:43:00+09:00",
-     "cat": "station"
-    },
-    {
-     "title": "愛知・東海市の人質立てこもり事件の初公判 被告の男は起訴内容を認める (2026年12月22日掲載) - ライブドアニュース",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzNTVpbExLNUN1NnRybWJiZjVQZnl1b0NaalRmQmk2MTVnYTFJaG9QOVd6c3Jod3pnWDdrdzZVYzA4NlhPQUdmX2FwaVVVLTgzRGhtbm5SUWg1WlNXd1E?oc=5",
-     "source": "ライブドアニュース",
-     "dt": "2026-12-22T16:37:00+09:00",
-     "cat": "barricade"
-    },
-    {
-     "title": "中標津空港で爆破予告対応訓練 警察が不審物判定手順確認 - 北海道新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GS21SMGZyZmpDSE5GRHE1bkhVVjd5ODk2Nk9admR4clF6N0JQTzF3MzF6WTdDMWt6U3dQZkM3c3FVUzIyTEdfSHVPSzVGXzZpMy11S2MzejhBa2JmWkJmd0FoX0M?oc=5",
-     "source": "北海道新聞デジタル",
-     "dt": "2026-12-22T14:35:44+09:00",
-     "cat": "suspicious"
-    },
-    {
      "title": "名鉄鳴海駅で男性の頭を包丁で切りつけ、18歳女子高校生を現行犯逮捕「殺すつもりではやっていない」と一（石川テレビ） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZcTBXYmx2WXh3YnpxLUE3WGVZY3VlcWtTN1l6RGtRcmE3UnJwV2s3cnNNekxWcEhqVlVHSE9UUlhaQTVPcGxEa0sxSHlQaDN3aG5pcnhQTUhBbjUtRUt3dnF2RUhBRm13Tks5Rk5qbEtCbzR6VVFXX2dQak9LVWM?oc=5",
      "source": "Yahoo!ニュース",
      "dt": "2026-12-22T12:08:01+09:00",
-     "cat": "station"
-    },
-    {
-     "title": "駅で男性切りつけか 女子高校生逮捕 2人は知人関係か 名古屋 - テレ朝NEWS",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NQndiMmozOEdIMUxkb0h6WlVRVjV1VGFTWW1XVjQwZklHcEdoRTJLam5jdklkMklqcEo1RjhTSzktVDlFV1owZk5SdnA0MUFaSTF6cUp2blV0eVFRT01UQmFUWVJKbllJRFg3VzdyWHlMZw?oc=5",
-     "source": "テレ朝NEWS",
-     "dt": "2026-12-22T08:00:21+09:00",
-     "cat": "station"
-    },
-    {
-     "title": "「相手にけがをさせたい気持ちで…」殺人未遂の疑いで女子高校生(18)逮捕 駅構内で男性(31)の頭を包丁で切りつけか 名古屋・緑区（中京テレビＮＥＷＳ） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iYmd2aGRBZjFIR3N4Y3ZIWjhJcHJqTm5mZEt3QllhSGN0T3JabTUyRGtRcW96VmJxZkJoZ0JZSGh6RkZPQzJMWXBuckRoYTJxNTF0UVoxQlRWWEJuWmtXQmlub1AzSU9sRHVlYVlVV1FSMUlpQXEyRW5iUjFCTzg?oc=5",
-     "source": "Yahoo!ニュース",
-     "dt": "2026-12-22T07:45:15+09:00",
-     "cat": "station"
-    },
-    {
-     "title": "「相手にけがをさせたい気持ちで…」殺人未遂の疑いで女子高校生(18)逮捕 駅構内で男性(31)の頭を包丁で切りつけか 名古屋・緑区 - au Webポータル",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LLWZCRGkza1NoZi0tV0p4cGNTN1pwRUVTLTV0YzdjbVlxanh6dERtNXQyLWx6b1NFM1hTaURBMHQ4b0ZhZTRWaE10QUR5NURkZlBwS2QwNDZGRFUyelIxTEc1d1lUSzVCYkN4Rl9n?oc=5",
-     "source": "au Webポータル",
-     "dt": "2026-12-22T07:40:28+09:00",
-     "cat": "station"
-    },
-    {
-     "title": "名鉄鳴海駅で男性切り付けた疑い 石川県の女子高校生を逮捕 殺人未遂容疑 容疑を一部否認（メ〜テレ（名古屋テレビ）） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LdjUzUVdlSktJZGgtR1NkMUhabEhLOU9wZHFjLThtREVqSTB3clRNcGhHWVc4dlQwcWw4azE1bEhFamdvMEw5X1dSYUpGTHhFbkh0M1BaekRycGxoV1E4aDJmdUVxTGh6bVo0bWJLLWRrTnVOdlVkWjZteDNBVmc?oc=5",
-     "source": "Yahoo!ニュース",
-     "dt": "2026-12-22T07:02:34+09:00",
-     "cat": "station"
-    },
-    {
-     "title": "名鉄鳴海駅で男性切り付けた疑い 石川県の女子高校生を逮捕 殺人未遂容疑 容疑を一部否認 - 名古屋テレビ【メ～テレ】",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43UG5EdzZUcnhhNXFXN0dmS2V1SjZMOGEzbXZ6NkVjSndkWGdkVU9uMEpBUHVUSXdrb3I3OWlYc3UxTHBPOG5sUmJmMkZnQTRFazdSUndNUEFFbld4c09DN0lqaXjSAWRBVV95cUxON1BuRHc2VHJ4YTVxVzdHZktldUo2TDhhM212ejZFY0p3ZFhnZFVPbjBKQVB1VEl3a29yNzlpWHN1MUxwTzhubFJiZjJGZ0E0RWs3UlJ3TVBBRW5XeHNPQzdJaml4?oc=5",
-     "source": "名古屋テレビ【メ～テレ】",
-     "dt": "2026-12-22T07:00:00+09:00",
-     "cat": "station"
-    },
-    {
-     "title": "逮捕の女子高校生「ケガ負わせたい気持ちで包丁振り回した」31歳男性が駅で切りつけられた殺人未遂事件 2人は面識ありか - FNNプライムオンライン",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE92czI2UU9JVHR2SExTTXFiVXg1Z3ZPUUgzYnRwT3ZtRi15NEtQV2h2c2xtUkI5QTNEQkV1TkdON2JtWktNVkpESHJpLXh3QQ?oc=5",
-     "source": "FNNプライムオンライン",
-     "dt": "2026-12-22T06:01:07+09:00",
-     "cat": "station"
-    },
-    {
-     "title": "名古屋市 18歳女子高校生を殺人未遂容疑で逮捕 駅で男性を包丁で切りつけか - テレ朝NEWS",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vNzdfOWl0UGV3SmVubDc4OGZNRDJpOUFtYTVFX09EMldpYUhJZkFFYlBsazd4bzVpSk9XQXoyVWY5d0hyUjVaUmxKeG9ONE1PdjljYVNyOUc0cXd5R1l2OUZKYUdVaGRRU0RFeXppV1RnQQ?oc=5",
-     "source": "テレ朝NEWS",
-     "dt": "2026-12-21T23:59:24+09:00",
-     "cat": "station"
-    },
-    {
-     "title": "【速報】男性が駅で18歳女子高校生に切りつけられたか 病院に搬送 女子高校生を殺人未遂の疑いで現行犯逮捕 名古屋･緑区の名鉄鳴海駅 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55ZlRMczNGdklDbTlSS0E4b1M2Ujd2cjlxd3RBNFc0TjRidWFLZkFyVVVvbWVXR2ZyWGVHRzB0MFNwRWIwMXdSSWxCVmtOYjlib1lwT2wxcw?oc=5",
-     "source": "TBS NEWS DIG",
-     "dt": "2026-12-21T19:25:00+09:00",
-     "cat": "station"
-    },
-    {
-     "title": "「男性を殺しに来た」 10代少女を殺人未遂容疑で逮捕 名鉄鳴海駅の刃物切り付け事件 名古屋 - ライブドアニュース",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41MGlsNWc1OXd2SXl1d3ZUUk54VnBpVFFHQ3B2VDF0Q1ZyOHl5ZzlRZkdqRWZGSFc3VHozVUZzenlkOW92Z0MwNnZWX2ZaMmZ6TFhpM0JKZXU5LVVGbnBr?oc=5",
-     "source": "ライブドアニュース",
-     "dt": "2026-12-21T19:13:21+09:00",
-     "cat": "station"
-    },
-    {
-     "title": "駅構内で10代半ばとみられる少女が20代男性の頭を切りつけ 現場から包丁1本を押収 名古屋市の名鉄鳴海駅 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IWlRnTDIxZmRONzk0Xzl5TGIxNm1mUUJqenhmVzViZnZtdkJQY01iSVhlTTRweHhhZTRvM0RFaDdjSFI1c2ozT1JBcUhjRE5WTk9zNGFNM3F5Q010ZjlWME0wQzluN3FNM2Z0SUc0MnlvVlVrc3c0Z1VUaUFFYVU?oc=5",
-     "source": "Yahoo!ニュース",
-     "dt": "2026-12-21T18:54:23+09:00",
-     "cat": "station"
-    },
-    {
-     "title": "駅で男性頭部切られけが、名古屋 18歳女子高生逮捕（共同通信） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YM3NOdkxEaWFmSXZqYzhjcVlEWnZ6TTFOQ0pqbWtGQzlQYThfZlFLSldqT18xdG1oNW5zWUF3VVlHUnhsaWZoVWxmRVFQelFhSi1Mc1lxRWhoZzdWVG9hMVhNUVZHUUV0WUUyWnlxMXBPSmNPZzE1ZFg0N0JoMlE?oc=5",
-     "source": "Yahoo!ニュース",
-     "dt": "2026-12-21T17:53:25+09:00",
-     "cat": "station"
-    },
-    {
-     "title": "男性の頭を包丁で切りつけ、殺人未遂容疑で女子高校生逮捕 名古屋市緑区の名鉄鳴海駅、知人関係か - 中日新聞Web",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzQkV6ZkJQUTI3V1FSOV9pQTl4X3VZbHp5NlA5YzVpZkNhckFLbmRyeGZoMjJVV2VHWDFFeFRFcW5hN2ExX1N4QXBkblNFZzJYZ09ITw?oc=5",
-     "source": "中日新聞Web",
-     "dt": "2026-12-21T17:08:49+09:00",
      "cat": "station"
     },
     {
@@ -1274,11 +1204,39 @@
      "cat": "arson"
     },
     {
-     "title": "「従業員が胸を刺された」神戸三宮駅近くの繁華街 ベトナム料理店で殺人未遂事件発生か 現場に包丁 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TdlBRbFJ6LU5sY19IakVielVmbUU5MXZfQlowOTlvLTZsWENpNmRMeWk2NVBrZzF1MGNSaEx2R1pqbC1QWFp2cGFJWGhlUXJ5NzAxd2lSbmhlNzFrdklkSjE2bzVfaEE?oc=5",
+     "title": "26人犠牲の北新地ビル放火5年 遺族ら手を合わせ「安らかに」 - 北海道新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12anI5dG1GZkVhR0hjclFHRlU4TXBGdXllbmtmM1kwR0laWjAzVGo0WWZLSlBSd3V3RHZ3QmhNWjZLR2lCNWQyVGhkT0lwMzMzbDZkS0U2THJZUQ?oc=5",
+     "source": "北海道新聞デジタル",
+     "dt": "2026-12-17T10:16:19+09:00",
+     "cat": "arson"
+    },
+    {
+     "title": "福島県会津若松市：パチンコ店に包丁持った男が立てこもり、１時間半後に確保…首を自ら傷つけ搬送 - 読売新聞",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Gd183N2Vnd0FGejFpTkhOb1l5Vnc0RUgtZGlJU3JBV3QzSDVrODluRTBvM3hBYkttdzk4ZTdlRUE2TGRDaVVPdE5vRWhIYmFRMWF4SVNRdHFQaUtJS2hCWGpEREVrWUNwVEk2WjBKTm5oQQ?oc=5",
+     "source": "読売新聞",
+     "dt": "2026-10-06T16:00:00+09:00",
+     "cat": "barricade"
+    },
+    {
+     "title": "収録中にアイドル号泣の立てこもり事件 明石家さんま呆然「悪かった…。悪かったな」（デイリースポーツ） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LVVlmZGxwbU1OWnRuTTdxbkRIUjNkZmVhNXZJaWRLZFgwZVZ3cWNianRPclA2NTBZOFo5ajhCQ0lHNTJqUTU2aDFrX056T3d4TkhMN2hBUnNiZVh1ZFNOb09SeWVlbmU0T3ltSWkzMXNuMmFrY0NyVlY2MnlmV1U?oc=5",
+     "source": "Yahoo!ニュース",
+     "dt": "2026-09-26T16:00:00+09:00",
+     "cat": "barricade"
+    },
+    {
+     "title": "美輪明宏さん死去、生前したためたメッセージ公開 闇バイト、通り魔、SNSによる誹謗中傷…「この世のすべての問題を解く鍵」【全文】 - 山陽新聞",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rSXlITkZTaXNoLWNRWXIwdVpIV1lDbXZIaUt1WnFCeXJmdlZXdFZ6N1VJOEtUNkpNYkdSU3B2NGJ5MTNLdkI2cDdZN0E5OUFmY2c?oc=5",
+     "source": "山陽新聞",
+     "dt": "2026-06-28T16:00:00+09:00",
+     "cat": "attack"
+    },
+    {
+     "title": "放火か 東京電力の事務所で火事 不審な人物の目撃情報も 複数か所から出火、油がまかれた跡 山梨 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85ZUs3VHJHN2dEWkV3Vnd6N2NfVndxWGFLMUVfMHBBVzdGYmZ0bGJsb0Q1MWpBdDktT0E0S1hSRTV4dUhtMEN4MHpTcHVJXzU0VHV1VlJhclFzZi01M3YtREluTl9USjg?oc=5",
      "source": "TBS NEWS DIG",
-     "dt": "2026-12-20T05:28:21+09:00",
-     "cat": "station"
+     "dt": "2025-04-04T16:00:00+09:00",
+     "cat": "arson"
     }
    ]
   }
