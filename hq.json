@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T05:10:02.496177+09:00",
+ "generated_at": "2026-12-24T05:40:03.129137+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -644,11 +644,25 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-24T04:00:00+09:00",
+   "updated_at": "2026-12-24T05:15:58+09:00",
    "items": [
+    {
+     "title": "米軍の信頼を勝ち取ったSIG SAUERから保護カバーにまで ”削り出しチタン” を採用！堅牢性を追求した実物ダットサイト『ROMEO8T-AMR SHROUD』が2026年12月下旬に登場！ - AERA DIGITAL",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qMUZsd2pTbEhuYXpjazhGWS1ZWHBkQ3R2NTlsdV92Z0NnMktYeTlhRW1GQU5YV1B1bFVybEt4Nm5MYXVsZThGZTd1UlFOMXU1?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-24T05:15:58+09:00",
+     "cat": "military"
+    },
     {
      "title": "［リポート’26 うるま発］新市道 「沖縄市へ延伸を」 米軍に接収された楚南集落 地主ら 軍道跡整備で要望 - 沖縄タイムス社",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90SUxXTng3QkowdHJaOG9yRENlUFdiX1pnWGVSS3RwMFFBMGpGS1VNMnRBQW9EQ2x1YVNQZ0JpT3A4b1RqOXdiNjZNU1hzTWhEaDB3cVU1QmRSNEdTY2c?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-24T04:00:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍新庁舎に２２５０億円計上 ３４年度完成 駐留費負担１．６兆円 - 山陰中央新報デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pNnRkQURvT0llTlBXa0pGZFU0T0IzMVpGeC11YW05bEtvMDBYdGxTbENzbjZKaWszcTNRWEhXY2Z5ZW9OSjRMT01Nd1ljZ2ltZ0NrRm90MkJPTlE?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-24T04:00:00+09:00",
      "cat": "military"
@@ -691,6 +705,13 @@
     {
      "title": "在日米軍の思いやり予算 27年度から過去最大に増額で実質合意 (2026年12月23日掲載) - ライブドアニュース",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1feE40YlVjMU94SHNkeGRNOHZpaGd4R01YSmxGMnFVa1VTZUJyd2tHeTlRWDZ1WThYdXc1NjZwdTQyNHBCTkRTSlZIWkVyaUEzdl92ZVQtNUxIS0hHX2c?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T23:41:01+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "在日米軍の駐留経費“思いやり予算”大幅増額へ（2026年12月23日掲載）｜日テレNEWS NNN - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01ZzJIb3dpWkhTckQ4d0ZBekpIbk1RRncxWTNVcXFJYUdjZ2dvSlhuaGtmV0F5YzA0VnJ5ZGFpTXBlWGlVb0VsOGkzVmxPMUJBOThvM2RiU3YzUGoxU2xCT2xIRGFpQUYwdzFuZHF6NGtGcjM4MmlUSUtNRHNpdw?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-23T23:41:01+09:00",
      "cat": "military"
@@ -780,6 +801,13 @@
      "cat": "military"
     },
     {
+     "title": "U.S. Navy Awards $192.8 Million Deal to Expand F-35 Block 4 Stealth Fighter Upgrades - Army Recognition",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVHBKaUZxN3k1Q0NpdzEzOC00UlRva1lYUzJId1BKZzlRd3oxd2xGUGZjNGxNZDVBRlRvUEs2MWhkaGlEdHozb1l1bWhISlJKb0xJT25tc1hWT1BmWHBmVTBYVVRMVUdEQWczTnJDOWZmQTl2NTc1blFnSFBzWXFEZERHTFJhTGFFS1ZuUjJPbFZoajZIOXpOdnFVM095R012eGV0LWRiVnhjMmdKMFF1d0ZVNVRZVnJxVHA0Sk1lc1pzWF9Md0liU1FnbkJrVEE?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-23T19:43:09+09:00",
+     "cat": "contracts"
+    },
+    {
      "title": "米軍新庁舎に2250億円負担 統合司令部、34年度完成 - 北海道新聞デジタル",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QNTA0TTR1MWtvLVVVNTlHc2o1YVMydFRTSVQ3WEM3OUtoVDNQUTEwdHpIcktMMzJKU0ZqenJxNzVDWE5DSl9TYU9HTU1LUHRSZzlGYzdwNktFUQ?oc=5",
      "source": "GN:米軍",
@@ -826,34 +854,6 @@
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Sc3E1WEltQUxXajFXOWFia1ZVTDJLOUNGMnJsckFoMmpTaUZYTHM2Qkh4c3NIOUpaT3VZNnNyMjhGRFFDSTZUMW9UTQ?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-23T19:17:52+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍新庁舎に2250億円負担 統合司令部、34年度完成 (2026年12月23日掲載) - ライブドアニュース",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BOC03LXJZb1FiX2F4VzdYcmI5TmJxbXpHZ3BMbi1PZUlxS0RPNnVXSnVsSVZfajZmUWhSeHZpOS1Ca0NyUmxuU1NaQnVKVjZmX0JVR2Z2SnB4TEFWZFE?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T19:17:52+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍新庁舎に２２５０億円負担 - 埼玉新聞",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFByTjh4aWpObndOZG13UC1LcHlYaVJDYWdLYnJ4ZUhMRi02WE9RTjBaUXcwQmdPYlpYenJFVk5UY3FrQjFGck5QcDhodkZkRkZ0dEJqYTZ4cw?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T19:17:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍新庁舎に2250億円負担　統合司令部、34年度完成 - ｄメニューニュース",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYngxZnN6eWZSY19SLXVHdkEtdjRWRmNSZjdsSXpjbEJ5VFNjbDlKdXlZVWpJN3lhcWgxOTA4TkxnRHBhb0MyWUE0QWhaZkpyM042d09LU0pfa1JaQVRYN25XbTg3VG9Mejhkc0RkbWMyd0M2dmhNTk94eVdaSUdzWUh1WlJTU3JreWxaNk930gGTAUFVX3lxTE16YUFnTlMwSkhtYUZhVzJDY0lueFM5bUJCLXE0MGxtTnJ1N3BCR0tpZG8wSUFnZk8zeEV6REVMcEk3ZEszZWFld0d3Q3JFZWpadlpqZWNrRzZEZHhoVnkzMmJYR0R1Q0NqUzNJU1FndkM3MzJSaXVON3ZDWVRZTFd2NmZCNldqNFVXam4tV2xhUGg3UQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T19:17:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍新庁舎に２２５０億円負担 統合司令部、３４年度完成 | | 全国のニュース - 佐賀新聞",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LYWVBSWd4ZVByaC1mY05ralhNLVViMUF2MkpPdjBGYnJTLU9mSXRRN3RSTy1nVU03U3pjTWRVLWQ5TjExNEdZbl9hT1V1bXpuYVhZekd3?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T19:17:00+09:00",
      "cat": "military"
     }
    ]
