@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-23T14:20:03.484643+09:00",
+ "generated_at": "2026-12-23T14:40:02.992398+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-23T09:05:05.160000+09:00",
+   "updated_at": "2026-12-23T09:45:13.918000+09:00",
    "items": [
+    {
+     "title": "M 4.7 - 7 km SE of El Cacao, Panama",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u804",
+     "source": "USGS",
+     "dt": "2026-12-23T09:45:13.918000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 4.7 - 62 km NW of Abra Pampa, Argentina",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7zv",
@@ -207,13 +214,6 @@
      "source": "Defense News",
      "dt": "2026-12-22T05:53:35+09:00",
      "cat": "defense"
-    },
-    {
-     "title": "M 5.2 - 52 km W of Atka, Alaska",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfliol",
-     "source": "USGS",
-     "dt": "2026-12-22T05:47:05.445000+09:00",
-     "cat": "quake"
     }
    ]
   },
@@ -334,6 +334,13 @@
      "cat": "gov"
     },
     {
+     "title": "【陸上自衛隊３等陸尉死亡事件】小泉防衛相、危機感の欠如露呈 弁明連発、野党批判強める | | プライムニュース - 佐賀新聞",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpbjFqZS00U2VKRUVycUNtWlhkQU8xQVMtLUM0WXEwODA0SFpPNzVaelNncE5xeFFfSldJd0JMMFpWWFJZQnZ5OU5kakl6UmdPR19fa2pB?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T09:37:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "日パラオ首脳会談、連携強化 ＯＳＡを初適用、対中念頭 - 朝日新聞",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.asahi.com/articles/DA3S16613046.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1MI7X17_mOfZJFx1n0gQAw",
      "source": "GA:式/装備/防衛",
@@ -422,13 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fcnFRYW9NSlROZHdPV3ZXa09FRUtVQUNMX3lWLXIxOGQzdHkxSDY0R2tONl9HdzlxWUhXMHdFWTNDRjJNT2NLMVFobzlTT2Q4TXlKN0pLVE5ZcmZzT0hwSFpKNVh3UEd2YzVqbUZPemplZ0lTN05lTXV5cWo1OWM?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T06:53:33+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "私的訓練死亡、逮捕の隊員「人が恐怖する内容が聞きたい」…不穏なメッセージに友人が胸騒ぎ覚える - 読売新聞",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JaXRZT2xIeXZHTkk0VExaQW1OUzktU2JtMU5jQnVUSkJ6V0JEMkVrYktGREpPeGJoT1RxcS1OUFV5eF9ZNERuQkRpNjlSazRsMW1jRE1LM2xTUlRsbXdQODJPekZpcjdqUDNoMTRJRmt2QQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T06:53:00+09:00",
      "cat": "gov"
     }
    ]
@@ -633,6 +633,13 @@
      "cat": "military"
     },
     {
+     "title": "イランのドローンにNVIDIA製半導体、米軍への攻撃に利用 - 日本経済新聞",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DVDY3OVhqMVQ0Z1NxWW1FcWN1ZVRfSmk3RkUwRXl0VjVIU2Z0WEpiWE1tc2J5ZVlab1Utd3I3M0pjRjQzUE16dHpBbkFHNUEwN21qRW1MTTF2cWtORHU1WUI4YXh2OWNoaGNOMw?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T12:35:29+09:00",
+     "cat": "military"
+    },
+    {
      "title": "１９９５年の米兵少女暴行時、米軍基地移転先は「沖縄および国内」で国外は検討されず…外交文書公開 - au Webポータル",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KUGFFRjV5OFNOZUFCM0drVEJOMnkxVjBLVllxLUpWcWpvSnFHUGdob3hfRENQaDRqN2hOeHFXdUI1VElERlJ4T3ZOWlZ5b2h2WWVVY3M4Y2dibmVrRVUtOXRsYkR3bDlFMXpGNFZB?oc=5",
      "source": "GN:米軍",
@@ -826,13 +833,6 @@
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBMSXpXQ1d0djlDN1o4Mm1JenNSMXlBdnBTYmZKR281cE40YmxzOVNMc0xiRVZuRWJXVFZKYjUxMUNwR3lmOHU2T2x5QQ?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-23T06:15:11+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍、キューバ周辺で演習 近く海兵隊を派遣と報道 | | 全国のニュース - 佐賀新聞",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40ZGMtWDZQMHRQZ3FCLUhXQUJyNGQ5dHZxcTIxck05SkcxUWd0WERqUnVRNjI4UWhxd3pZYnEyczhlVzZFMDNad0hQWU53NE90bDJ2WTRB?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T06:15:00+09:00",
      "cat": "military"
     }
    ]
