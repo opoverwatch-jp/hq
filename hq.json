@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-24T01:40:02.407027+09:00",
+ "generated_at": "2026-12-24T01:50:03.419800+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-24T00:43:34+09:00",
+   "updated_at": "2026-12-24T00:57:04.809000+09:00",
    "items": [
+    {
+     "title": "M 4.9 - 71 km SSE of Copiapó, Chile",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83i",
+     "source": "USGS",
+     "dt": "2026-12-24T00:57:04.809000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "Japan to fortify Iwo Jima with new military base",
      "link": "https://www.defensenews.com/global/asia-pacific/2026/12/23/japan-to-fortify-iwo-jima-with-new-military-base/",
@@ -207,13 +214,6 @@
      "source": "Defense News",
      "dt": "2026-12-22T22:42:24+09:00",
      "cat": "defense"
-    },
-    {
-     "title": "Iran blames US for deadly drone strike in Iraq",
-     "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "dt": "2026-12-22T21:47:13+09:00",
-     "cat": "incident"
     }
    ]
   },
