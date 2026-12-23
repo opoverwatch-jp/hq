@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:40:02.404543+09:00",
+ "generated_at": "2026-12-23T17:10:02.883687+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,29 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-23T15:30:01+09:00",
+   "updated_at": "2026-12-23T16:38:43+09:00",
    "items": [
+    {
+     "title": "自衛隊「私的訓練」事件の闇――週刊新潮編集部が残された「謎」を解く - 新潮QUE",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yNGl4cHByNEJuWlEwWTBkckVxTEhlMlotM3Y0cnhUeFA3Q1docWhZRkx4dzdySG9Hcm5kVW1kZE1QbTR6V3dUbi1RY2hCcGpHUDlUaFIxWnl6a1d1NDM4?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T16:38:43+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "“私的訓練”報告メールに残る謎 自衛官死亡「特別速報」重大性認識できず 大臣釈明 - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WU2xvRWw0TUUzcUw3bnQySGsxN242c1ZKXzdaSU9tR29yMmQyNlBPN0ZmU1lYRHRTVGc1WnV4YTZRVmEwTi1KQ1dsRG5fSm5na0NzUEk1MnZhY0RvNEtuMUJPOHhJUV9DWnREZWw1b21sZGs?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T16:36:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「異常性を感じる組織」TBS井上貴博アナ、自衛隊員死亡事件めぐる報道での発言がSNSで物議…局内で評価されてきた“熱い姿勢”（SmartFLASH） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIS1I1N2xBN21scW1vNTdSaDA4VWYwTEsybTRqYTNtZGFMZlZzcVEyUktpd1RmSFl5STV3OGpwd2g5cl94M2lLc3VLSm9RZkF6UjctbUpkd3VnSzhwZkVVUEpPMG9NUVg2ZUUyZGlCZk0tZ0hoV2xOaXplN1lGeWs?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T16:25:29+09:00",
+     "cat": "gov"
+    },
     {
      "title": "ZenmuTech、陸上自衛隊「令和8年度GTAイノベーションチャレンジ」採択案件に技術協力 - PR TIMES",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nY1prSFlzLUxmeGkwS0IweFQzVmZ1QzdFZkFMX20teHowbFVPekJuV3Mzd19UdndaQVdUdG9Dc0Q4UkljMVZtOEhhSS1HYWVXdEVuWlFnc2NRTU5nT29wellYM2hNYWFNQ0Fz?oc=5",
@@ -408,27 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JQXpoUlZuemxnMzJ4ZTRwSEJ5ZEtrN2liaVNXd1h1eS1DVUpTWnJ1X09NTHhLN0R5Q0xvTmVGaktDUDB2YWUtVlF6M3NycWxTekFFRFoxbWFUcUNhenc?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T09:37:35+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【陸上自衛隊３等陸尉死亡事件】小泉防衛相、危機感の欠如露呈 弁明連発、野党批判強める | | プライムニュース - 佐賀新聞",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpbjFqZS00U2VKRUVycUNtWlhkQU8xQVMtLUM0WXEwODA0SFpPNzVaelNncE5xeFFfSldJd0JMMFpWWFJZQnZ5OU5kakl6UmdPR19fa2pB?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T09:37:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "日パラオ首脳会談、連携強化 ＯＳＡを初適用、対中念頭 - 朝日新聞",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.asahi.com/articles/DA3S16613046.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1MI7X17_mOfZJFx1n0gQAw",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-23T08:28:10+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "【時系列まとめ】「私的訓練」で暴行受けた陸自隊員死亡 全身に「無数のアザ」報告も小泉大臣「想像つかず」 3カ月間の経緯 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvNF80dU9FOHVQU29tYlNFYVFHaS1qOVN4dTg1T1VJb0pudldKcFBSWDVUU1A5djVfSl9uTTJCeTREVHJGTnY0VWdkb0JxU1lPLXgzb0pIVmdjNVh3S2otZnlVc1FmRFRXdGgzdGxiUW52NGhrUXBReUJvdDdxSkk?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T08:27:21+09:00",
      "cat": "gov"
     }
    ]
@@ -633,6 +633,13 @@
      "cat": "military"
     },
     {
+     "title": "米軍の信頼を勝ち取ったSIG SAUERから保護カバーにまで ”削り出しチタン” を採用！堅牢性を追求した実物ダットサイト『ROMEO8T-AMR SHROUD』が2026年12月下旬に登場！ - インサイド",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBwbWxOZHVYVEVBRW5ZYmRvOFpUYTZ1cnliTHoweFhZTTdWY0lEVDhMbjhNNU5WUWtBZzRVWFgxaXU2OHNQY0R5LWNfMlpqOVpxVDdjSXdGOVJCLW9kcDRVRENlNE8xNjNIbk9YenAtVXREdw?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T13:00:00+09:00",
+     "cat": "military"
+    },
+    {
      "title": "イランのドローンにNVIDIA製半導体、米軍への攻撃に利用 - 日本経済新聞",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DVDY3OVhqMVQ0Z1NxWW1FcWN1ZVRfSmk3RkUwRXl0VjVIU2Z0WEpiWE1tc2J5ZVlab1Utd3I3M0pjRjQzUE16dHpBbkFHNUEwN21qRW1MTTF2cWtORHU1WUI4YXh2OWNoaGNOMw?oc=5",
      "source": "GN:米軍",
@@ -827,25 +834,18 @@
      "source": "GN:米軍",
      "dt": "2026-12-23T06:23:07+09:00",
      "cat": "military"
-    },
-    {
-     "title": "米軍、キューバ周辺で演習 近く海兵隊を派遣と報道 - 琉球新報デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYcE52cGVfNTRKSDltZWI3VU9lWGJsYlpTNFVxUVRBYXhUdEUyZjNCWUpZQzlZa09GSFM4TUVkWlEzTjFXUmFwU3ViaGhVUEZsWm5sX3lDTjhoVk9B?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T06:15:34+09:00",
-     "cat": "military"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-23T14:00:00+09:00",
+   "updated_at": "2026-12-23T17:00:00+09:00",
    "items": [
     {
      "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261223050030_0_VFVO53_010000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261223080039_0_VFVO53_010000.xml",
      "source": "気象庁",
-     "dt": "2026-12-23T14:00:00+09:00",
+     "dt": "2026-12-23T17:00:00+09:00",
      "cat": "jma"
     },
     {
@@ -965,6 +965,13 @@
      "source": "Taiwan News",
      "dt": "2026-12-23T12:20:31+09:00",
      "cat": "taiwan"
+    },
+    {
+     "title": "北朝鮮「日本列島全体が標的に」 安保3文書を批判「戦争国家へと変貌」 - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TSUdBaGplb19PZHJZMG5tckpuMklyOVluek9DN1JNQVhSVVJwcXJIenh6UDljNjcxREtHYzljaUhQN294M2RoUlByMC1CZVNkZHlFX1M1MUNTeVVDUTljVTYtYS1hRl9WeEhaTldVM2FsTTlHNXp0NFF3?oc=5",
+     "source": "テレ朝NEWS",
+     "dt": "2026-12-23T10:55:20+09:00",
+     "cat": "nk"
     },
     {
      "title": "北朝鮮・金正恩総書記「核態勢を強化」 日本の長射程ミサイル念頭か - KSBニュース",
