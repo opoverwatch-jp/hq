@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T08:50:02.879917+09:00",
+ "generated_at": "2026-12-23T09:00:04.322943+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -174,6 +174,13 @@
      "cat": "quake"
     },
     {
+     "title": "M 4.6 - 257 km W of Tual, Indonesia",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7tc",
+     "source": "USGS",
+     "dt": "2026-12-22T09:48:58.228000+09:00",
+     "cat": "quake"
+    },
+    {
      "title": "M 4.5 - 178 km NE of Nagqu, China",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7t6",
      "source": "USGS",
@@ -206,13 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7qu",
      "source": "USGS",
      "dt": "2026-12-22T05:47:04.311000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 5.1 - Izu Islands, Japan region",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7pn",
-     "source": "USGS",
-     "dt": "2026-12-22T03:55:31.717000+09:00",
      "cat": "quake"
     }
    ]
