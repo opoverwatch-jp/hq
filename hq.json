@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T13:40:02.901313+09:00",
+ "generated_at": "2026-12-23T14:10:02.658544+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-23T12:08:00+09:00",
+   "updated_at": "2026-12-23T13:38:32+09:00",
    "items": [
+    {
+     "title": "「阿部の訓練で死にかけた」 参加者が証言した「危険すぎる訓練内容」 「『殺人部隊」に憧れ、チームを結成」〈自衛隊リンチ事件〉 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LSGc4VzIyUmRqVnJnbXdjSDFJVkp4NWVHekxVWk1qRlRmbk5Wd2dfTXltZ1NzVGZsSGVOYXh6aUN3eVV1TWxRODgwSlR0NDBxaWFLOVdBTDJ4eEsyNDVtSWVCQW9nTEFuLV85c3ZaLUNDdDQzRDJoeWUwLTRKM2M?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T13:38:32+09:00",
+     "cat": "gov"
+    },
     {
      "title": "酒気帯び運転で2等空曹(50)を停職3か月の懲戒処分 航空自衛隊新田原基地 - TBS NEWS DIG",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YMFZNNnRSdFAwVndqd2t1Vnczc1NCRHNuOXdIYlkyXzBsM0lnbUtYekhQeDZROTZmSmsyakYyck5HYXFhTnVOa0hzUmh6TzYtSUtJTlZJRHM2QQ?oc=5",
@@ -422,13 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JaXRZT2xIeXZHTkk0VExaQW1OUzktU2JtMU5jQnVUSkJ6V0JEMkVrYktGREpPeGJoT1RxcS1OUFV5eF9ZNERuQkRpNjlSazRsMW1jRE1LM2xTUlRsbXdQODJPekZpcjdqUDNoMTRJRmt2QQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T06:53:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "［スキャナー］防衛省・陸自で相当数の幹部ら情報把握、重大性認識できず対応後手に…私的訓練死亡 - 読売新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SQjN5VkhDdGVlRnFXaW9QN0lsRENZRGd3YmV0SHZ2ci1MU0owVEJDb2VndVFXQjVjRWIyTDVhRWRWS3R0Tld3NUVaakZzbzVMb1hkNV9BeG96UjZlTXlVNWJXQmI2Zw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T06:46:43+09:00",
      "cat": "gov"
     }
    ]
@@ -839,13 +839,13 @@
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-23T11:00:00+09:00",
+   "updated_at": "2026-12-23T14:00:00+09:00",
    "items": [
     {
      "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261223020030_0_VFVO53_010000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261223050030_0_VFVO53_010000.xml",
      "source": "気象庁",
-     "dt": "2026-12-23T11:00:00+09:00",
+     "dt": "2026-12-23T14:00:00+09:00",
      "cat": "jma"
     },
     {
