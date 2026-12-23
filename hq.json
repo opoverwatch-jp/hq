@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-23T17:20:03.555417+09:00",
+ "generated_at": "2026-12-23T17:40:02.831813+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-23T16:10:52.179000+09:00",
+   "updated_at": "2026-12-23T17:06:55+09:00",
    "items": [
+    {
+     "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+     "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-23T17:06:55+09:00",
+     "cat": "cyber"
+    },
     {
      "title": "M 4.9 - south of the Fiji Islands",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u81e",
@@ -207,20 +214,34 @@
      "source": "USGS",
      "dt": "2026-12-22T10:16:19.029000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "M 4.6 - 257 km W of Tual, Indonesia",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7tc",
-     "source": "USGS",
-     "dt": "2026-12-22T09:48:58.228000+09:00",
-     "cat": "quake"
     }
    ]
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-23T16:38:43+09:00",
+   "updated_at": "2026-12-23T17:14:26+09:00",
    "items": [
+    {
+     "title": "田母神俊雄元幕僚長 自衛隊〝私的訓練〟死亡事件に「日本を揺るがす大事件というほどではない」 - au Webポータル",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WQTNVZUF2NWN3b3RqYkU3S2VmbXluY0FLY3RaOHdST3dieDFzY0ZvalZ2S05tbXRMbE96VTJlcGc1My15YzRRTUtBN2J6TEc1MWo0S3N0UWRmeGlvaWp2cmMtTW53aU9QbGEtVnJn?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T17:14:26+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "防衛省2027年度予算案、生産基盤と指揮統制に7000億円 - 日本経済新聞",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BVVhfUUVzMnA3R0dSakNWMUpwZ0Jfa0RISDRNbEN1UFFvaHNabUxPWm9sY1BWWlZZUVA3d3VncDlzSE0xR0h1SlZGSnJnTEprWGhGeXYwb0ZIVFdrVUJMUmVLeGZveVZVRlQycA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T17:14:21+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【自衛隊リンチ死事件】最高指導官なのに他人事 「高市首相」“報道で知った”は本当か - 新潮QUE",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YcVl3WnRHME5NYk5pNGdVSUhJUlZTLVpKdXFvLVlEYWs5M3BQX18yT3RNZ0pablh0aURXR0QtN2FyeE5fZ0RMTUJETlh1ZnNK?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T17:02:09+09:00",
+     "cat": "gov"
+    },
     {
      "title": "自衛隊「私的訓練」事件の闇――週刊新潮編集部が残された「謎」を解く - 新潮QUE",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yNGl4cHByNEJuWlEwWTBkckVxTEhlMlotM3Y0cnhUeFA3Q1docWhZRkx4dzdySG9Hcm5kVW1kZE1QbTR6V3dUbi1RY2hCcGpHUDlUaFIxWnl6a1d1NDM4?oc=5",
@@ -282,6 +303,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10QUg1c2hJMTFmSWY2SEZkZk9FY25fZjBiQUhEcTd4bkNUZ2lwdS12djZCRW9nNnVvNjVRVlJGTDA5Zi15TjJNNjQ2bFM4OTFtbFFQVy1mZFA2ZDdTbmFQUnJUOUZELUJnb2dRV0FiZUhjd2N1UEM1dXZuaFR5dGc?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T15:00:37+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【私的訓練】阿部亮容疑者がスタンガンあてる「暴行動画」か…複数容疑者のスマホに残る、警察はスマホを押収…長野・松本市の山中【陸上自衛隊員死亡事件】（ＳＢＣ信越放送） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pRmNwR1pXZGtwY1B2aGYtbmxkMnV4ODVWNUR5MUtiYktOaTI4SUZfcThJbERqZGFoU0tMbFE4MzluSWtHeFEzOTJBMEEyUnViR3Ixb3I4SzAtS0t5WWhUR0VTS2FKbnpYQnZ2UGlSazZlNkdJMWhfNU03TWxWQ1U?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T15:00:35+09:00",
      "cat": "gov"
     },
     {
@@ -401,34 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kOGwtTlpQc0VJRmZoZEtaaThBU2lWWUszVWtuSTdSZXNjR0trZF9JNFg3MFNxdXdxN0RFWUJhT0JVcE9yWndQZlhwZm5LYXFrZWNvMG1oZ0ZhNm5aWGpmNVY2U3FUQ2tXcEpROVpJZXI3dVBiMV9sVTJnc1pnbnc?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T10:12:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "民間商業宇宙ステーションの開発・運営を目指す米Starlab Spaceへ出資 - www.mitsubishielectric.co.jp",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQMnN3UlU3a2tyYURKdlBad1VlTS1WR3F4N2Z3SDMwZ2pLYnpUek9Ma3VMWFE1ekVraXRCUjg0VXZRQUVfMmJFUXJqLXRxLTVaakRSN3U0b2RQLU1IVjAwQ1d0eC1wTkE?oc=5",
-     "source": "GN:三菱電機",
-     "dt": "2026-12-23T09:48:16+09:00",
-     "cat": "corp"
-    },
-    {
-     "title": "【陸上自衛隊３等陸尉死亡事件】小泉防衛相、危機感の欠如露呈 - 山陰中央新報デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCWG5vTFdSUVRacENSVTIxTEpXOGlOUUk3ZUEyTU9CYjJaRzNIZEJpeG8wQnJVMEkwSC00TkVhSF8yVU1BRDgxRHZTMlpNQ042d2E2Tno3NGJCZWc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T09:37:35+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【陸上自衛隊3等陸尉死亡事件】小泉防衛相、危機感の欠如露呈 弁明連発、野党批判強める - 西日本新聞me",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjVTlCaXZSUW5rR1NFRXJqWGNDcktqYUlXdzVoeUhlNU5lbFNuRTBpVkh3ajN2eWVPMTF4Z0taZzUzaHlCNjJGRmk4VTA3M0VjUU9xTTN3?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T09:37:35+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【陸上自衛隊３等陸尉死亡事件】小泉防衛相、危機感の欠如露呈 弁明連発、野党批判強める - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JQXpoUlZuemxnMzJ4ZTRwSEJ5ZEtrN2liaVNXd1h1eS1DVUpTWnJ1X09NTHhLN0R5Q0xvTmVGaktDUDB2YWUtVlF6M3NycWxTekFFRFoxbWFUcUNhenc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T09:37:35+09:00",
      "cat": "gov"
     }
    ]
