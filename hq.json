@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T11:40:02.816437+09:00",
+ "generated_at": "2026-12-23T12:10:02.922772+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,29 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-23T11:00:00+09:00",
+   "updated_at": "2026-12-23T11:41:24+09:00",
    "items": [
+    {
+     "title": "【先出し全文公開】事件の謎を解く「秘密コイン」を入手 阿部亮容疑者が殺人部隊に憧れて作った「NORG」の正体【自衛隊リンチ死事件】 - 新潮QUE",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE83eUpPbVZGUkxpSG04N1JfNnJ1eEI5Q20wRFQxQm1kZFprUWxhRHpOdFVLdS1vZGRKb2JhUFVsMGJRT1BOZ2l2X0h0clYzaFZV?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T11:41:24+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "TBS男性アナの“お気持ち表明”が波紋、自衛隊員の死亡事件をめぐる私見に視聴者が覚えた違和感（週刊女性PRIME） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hVXRzbW04X1ZlMkxDc203U1RuUzFVSEtKeFJiVkkxN1AwX3JsdXl1Rm9wVGtBZ1RVeWtzMHFvLTlpSXU5NFk0WDQ5bE5XcHhXbDQ1cmdLbV9GX3Z4RVpJRWlmTHpCdWlQaG9mWlNXam1fV0Y0YUxUX29iT3k1a2M?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T11:30:34+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "自衛官の若年定年退職者給付金、2027年4月から計算の期間が63歳までに。俸給月額40万円・定年56歳ならいくら？（LIMO） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qOU9Yc21mZ0VNTHBoREUxVC1iaW1EWUVwelBoN21VeVVva0NWUXA4dlNKMi1nQVE5VUtSNnlNRmN1N2x3LU1KcE9XVWx1T19fR0dsZFg1TFE0ZEJLTmM2UWpRNHd5dW90T04wVHVjdnViMDRSSTFxN05nT24tcHM?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T11:01:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "GNSSコンパス「JLR-41」が第23回／2026年“超”モノづくり部品大賞「生活・社会課題ソリューション関連部品賞」を受賞",
      "link": "https://www.jrc.co.jp/news/2026/1223-1",
@@ -408,27 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42UUVYTkIweG1iSm5EY0hGbk9qSm11VDMyTDdwZnk0dGd0QmtiR2RpY3dSZEdBd3VyeEVvS2lybWlhcXREWVVhY0tRNmxOUHBvQklXQnZSd0w?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T05:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自3尉死亡「いじめやリンチだと思った」私的訓練目撃の衛生科隊員 [長野県] - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wOEFxVG5zTFhJa0NyMF9GYm1zQUJKY0xvSkNqY1ZQR1lVV2RXd1F2Wi04bWROTUZXTjd5MDlQQmxIM2RXOEpFM21KVGJ6SExZLXpXOTlaSThiWUVHRHoyakVXY0RBQ0k?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T05:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "データを預からず第三者が信頼性を証明 <b>NEC</b>が総務省のデータ信用保証機構構築事業に参画",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://novaist.jp/articles/nec-ai-data-trust-framework/&ct=ga&cd=CAIyHmY0NTg1OWI1NjAwMmI5OTA6Y28uanA6amE6SlA6Ug&usg=AOvVaw3EGYCVsVtyHRj4iUqNox6E",
-     "source": "GA:防衛装備庁/NEC",
-     "dt": "2026-12-23T03:44:27+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "社説：自衛官死亡と小泉氏 不自然な答弁に募る疑義 - 毎日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTZnFtNFoyUjNwM2V1TUdHaml1Y1p2TVFlRm5CU1hMS0dpSFBxZFhhc1ZoeHRBMlh6UDNybHFBUG9VbUI2SmFHMFQ5bjVXX0t2MUJSbE9iYWdpa1YtcHozZFo0TzVFUy1l?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T02:01:15+09:00",
      "cat": "gov"
     }
    ]
@@ -623,8 +623,22 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-23T10:41:00+09:00",
+   "updated_at": "2026-12-23T11:45:47+09:00",
    "items": [
+    {
+     "title": "米軍を攻撃したイラン製ドローンにエヌビディア製チップ…「中国・東南アジア経由で密輸」（中央日報日本語版） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0TkhvcldCekp1RlRUbVBleURzZTBFYm03al9PeHBXb3RyZWVVVHY5TTJfb1FpUVBaU0xSS2FzODdWcHp4VEMtQ0VsWVY4ZFdXTndoT0xVa3hXYllFdUVyUElMblBWeW4xZHQxY0RlMWZzelpQaDNESVl3SElOVlk?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T11:45:47+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "エヌビディア製品がイラン製ドローンに搭載、中東で米軍への攻撃に使用…中国や東南アジア経由で密輸か - Infoseek",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fQlFLbE1DMWc1R2g3WXB5MDNtWVA0YUZ0UWZLeWd5Yml6SkpWNHF3aUZYM0dsYmpMR0dFak14bW9ZdGdPSnptSjFnYzR0cW5MczJfTFk2T0JPOUVOYXlFY1FMOGpDRzg2RlpZOG9CZzQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T10:41:57+09:00",
+     "cat": "military"
+    },
     {
      "title": "エヌビディア製品がイラン製ドローンに搭載、中東で米軍への攻撃に使用…中国や東南アジア経由で密輸か - 読売新聞",
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Wc2ZCamllZ09QcTJwWnVQaG4tRkJ4ZkV2SkVkc2tWQWZyS0I4cnY4UmI5LWVlSXpVcjMyVGJVUy1UZ2lVSXZUcFB4WkFJckNoMWNOeXhXcmtpZG8ydGMtZlNR?oc=5",
@@ -819,20 +833,6 @@
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tYjNFMWV4bC1jSHlmcmQxZTRsNVFnTnpEMmRGRTB2bjlpV3M0eGM1dGVXaXYzSWlhYnZxVllXeURLTVkxRGdSMnd4aXB4bnZhU2RFMUpvcW1zX1cwbDk0Mw?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-23T05:00:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍のベネズエラ侵攻、まもなく1年 キューバ威圧に既視感 - 日本経済新聞",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6bkRKdEwxcG1jVTVzSHBPZlBUVlVrMVVvZGdYUHpKWk5NYi1SWVFfcVR3RUxUdDhzN0pwd2dpN2VFUkdLSFI3XzBlRjdkNFRscjlxUHJkTUhnSzFwUmNVR0EyVHVnLVBjMFEycg?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T04:03:39+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "住民に騒音や事故リスク 米軍北部訓練場返還10年 東村高江 ヘリパッド「機能強化」 - 沖縄タイムス社",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zdW5FNGVnWUxncHR3R08zT2pQX0VES01RWnBIcGxFRGJMLUNwT0FMWUExdmtURTNFMFlLQi1qVjJhcnppMmUySERqY0ZoUkd0bnQ2NzdvVTdZaS1rdmc?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T04:00:00+09:00",
      "cat": "military"
     }
    ]
