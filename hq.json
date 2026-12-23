@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-24T07:40:03.329778+09:00",
+ "generated_at": "2026-12-24T07:50:04.042572+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-24T06:58:43.595000+09:00",
+   "updated_at": "2026-12-24T07:20:51.743000+09:00",
    "items": [
+    {
+     "title": "M 5.0 - 27 km NNW of Port-Olry, Vanuatu",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u87h",
+     "source": "USGS",
+     "dt": "2026-12-24T07:20:51.743000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 4.8 - Kermadec Islands, New Zealand",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u87a",
@@ -207,13 +214,6 @@
      "source": "USGS",
      "dt": "2026-12-23T02:43:31.332000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "Houthis and Yemen government trade blame after strike kills 17",
-     "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "dt": "2026-12-23T02:11:51+09:00",
-     "cat": "incident"
     }
    ]
   },
