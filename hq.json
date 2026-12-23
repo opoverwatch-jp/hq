@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T11:10:02.883753+09:00",
+ "generated_at": "2026-12-23T11:30:03.609077+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -1040,8 +1040,15 @@
   },
   "kokunai": {
    "label": "国内重大事件",
-   "updated_at": "2026-12-22T19:51:19+09:00",
+   "updated_at": "2026-12-22T20:30:13+09:00",
    "items": [
+    {
+     "title": "爆発物処理専門家がビラ・ツェルクヴァ地域でロシアのドローンの弾頭を無力化した。 - Kyiv1",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUG84eDhyR0FVbWZmUWdxT202YU5sRHRWLU9RQkktd3FjVzROWElmRjlQLUpUd2FvX0I2SDREVGRyQ1k4WWh2dVJFRE85ZmVJaWRUQWlsWVJxa2VXanYyT3J6QUZ1X1EzMHZ6NjhrT0xwQWxzMFQ2a2lNMGpJdm5HUFVMUi1Mc09rR1ZLcU9jTDEwUjdxZTZOUmJIckxPWGxVUnFlQVA5Ykt4NlE?oc=5",
+     "source": "Kyiv1",
+     "dt": "2026-12-22T20:30:13+09:00",
+     "cat": "suspicious"
+    },
     {
      "title": "新幹線ホームで刃物持った男らが…米原駅で不審者対応訓練 駅員と警察の連携を強化 （BBCびわ湖放送） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrenA3aThzc2tRWGNRMTZZTFM5MHF2a1JSNnBnaEtiWDNhTmppck85bmo4YTZIT2NubUhLNEs1M0UzRTE5cjlHaEVVaUVBYTNMblI0T3NoZGN3UFBOdW9HN1Q4b1F1UXYyTzlvNjNOdHdtME81UC1yRUl5ODhwWFU?oc=5",
@@ -1242,13 +1249,6 @@
      "title": "JR京都駅近くのイオンモールで不審物騒ぎ 爆発物処理班が出動 - Infoseek",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KcXB5SXJCZnFrUjRWeDc5M1hWdDhmNzdwNi1CX3hQNjBxb3BCWjBHck9ybmVGeU5fQVVxdlBSTVNwWnZjSEViemc2WVBtNDBrNkdjSEwtTEg2Sk1UeVBRVTVjSWxwYU1r0gFuQVVfeXFMTnFaR3FWQzNpZ2FFMjRQZklsYTVFc3ItRllYTW5KTG9DTGR0OVlSajA1dmlfdVVwQkw3bVM1VWV6WnQzSkpjR1ZfSmVWYV95ZER0NHFCbGVJLXViRko4VTF3a3FCQm5TXzdMZGpiWXc?oc=5",
      "source": "Infoseek",
-     "dt": "2026-12-13T19:30:00+09:00",
-     "cat": "suspicious"
-    },
-    {
-     "title": "JR京都駅近くのイオンモールで不審物騒ぎ 爆発物処理班が出動 - ｄメニューニュース",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16LVhqX1prVEJVYTNuWnhxMUtwaV80eFFCVW91aWFQSGdUMzFzLS0wT0JZNUtrTlMyazhudVVZM2kxTFNXVXJMeVBzZ2pXTHYyczJSZ2lCVzc4Zmhoa3hsekFUUU4yaDRvRGo2WDNqWmZ1ajFHcFZ5dXZkZ9IBgAFBVV95cUxOeFJVSmtMSlRGbmxOcURMWTBOdV9fZmEwaFB5N19OT0FKU05CZmszMHkwMkdub0k2ZlQ0UU52MTVQRzRLZnhLUGp6dW56UkFQUWd5MFNUVnQ2WG4xZmRSU2R3aHlfNFhfLWVKQmFqWGFkU0k4Tzc2eU81Vk12THplUA?oc=5",
-     "source": "ｄメニューニュース",
      "dt": "2026-12-13T19:30:00+09:00",
      "cat": "suspicious"
     }
