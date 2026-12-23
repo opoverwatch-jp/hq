@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-24T00:00:03.874914+09:00",
+ "generated_at": "2026-12-24T00:10:02.978711+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-23T22:06:54.991000+09:00",
+   "updated_at": "2026-12-23T23:38:22.906000+09:00",
    "items": [
+    {
+     "title": "M 5.0 - Southwest Indian Ridge",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u837",
+     "source": "USGS",
+     "dt": "2026-12-23T23:38:22.906000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 5.0 - north of Svalbard",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u82u",
@@ -207,20 +214,20 @@
      "source": "The Hacker News",
      "dt": "2026-12-22T11:39:40+09:00",
      "cat": "cyber"
-    },
-    {
-     "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-     "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-     "source": "The Hacker News",
-     "dt": "2026-12-22T11:26:28+09:00",
-     "cat": "cyber"
     }
    ]
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-23T23:01:07+09:00",
+   "updated_at": "2026-12-23T23:12:21+09:00",
    "items": [
+    {
+     "title": "画像・写真：高市首相、防衛省報告遅れ批判：時事ドットコム - 時事ドットコム",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mZF9zMUpBUng3LUUwczBlX3BNcWlseVdzdGtjc3JWTk1QaVNuZlBfSV94M1NSSU53UWYxdmlidmpvb0tDRGcyWlpRNXNTdWxpMEpSdmtOcldDVzgwbTdFWnF0Vlg?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T23:12:21+09:00",
+     "cat": "gov"
+    },
     {
      "title": "「プーチン氏はこの冬に賭けている」。ウクライナ支援と変わる日本の<b>防衛</b>。「テラドローン ...",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://topics.smt.docomo.ne.jp/article/huffingtonpost/nation/huffingtonpost-6b2b2ab5e4b001816a7e5f89&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0DzBFdVjCfYeP-jLqokr8K",
@@ -423,13 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T18:40:00+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "橋下徹氏 小泉進次郎防衛相の対応に疑問「自衛隊はついていけないのでは？」 - au Webポータル",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1welc2R2E5ZGtyUkhiekEyMzJvalE3Q0tDOE5qZ3pSX2dFQXR5cmJlSFhFN1QyYXdqeVd5eThvblVuTGUyWWE0MXZOQ2dOMkNsQU1PSWVWaW5FTW0yZ1VBMllrbF9IY3BmM0dwTVBB?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T18:24:15+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -616,8 +616,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-23T21:49:00+09:00",
+   "updated_at": "2026-12-23T23:42:27+09:00",
    "items": [
+    {
+     "title": "在日米軍の駐留経費“思いやり予算”大幅増額へ - au Webポータル",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pODJuLTMzeHhrYXJvdkUydHA2YUM1a1JVcENmMFVFM0hxeGlZS0h2S0lQRWVDSUFjVGR2RmZGejUxX0dkSDFhSVJ1S1lhdlY0NXdWbDhOLWl0eGREZm9PellLanlYa0w2RFBEZl9n?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T23:42:27+09:00",
+     "cat": "military"
+    },
     {
      "title": "沖縄女児集団暴行後に来日のペリー国防長官「地位協定の文言の検討はパンドラの箱を開けるようなもの」…外交文書で判明 - au Webポータル",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtbkFvWVVJaVRjcmtjRkcwMnhjVGxZMzZKTzByUlltQnRhdE1BbWdNMEVaNjhQZ2p2Q0RkcVVfR0d5NHJUN2l3eDVubWxYa3dwdVJodGtwcEpndTJOeFVDLVpkbDE0Tk1kNDdWSVF3?oc=5",
@@ -819,13 +826,6 @@
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPREsxWTczYTd1V3VZb2NZV2o4XzFNWkl1N0c0UFVZby1NLW1pYWNseWRkcHVLaVp4UTR1QnR1RG9ZM2ZfTi1wV2o4TmY2aTFxTHZ2NFBIMGw0cm9IX0xybjFlczhrUkZlV182UG5GTGo2aGllQ2pnX2YwYzhqUlhhdmY4Mko4bXVpNkU0?oc=5",
      "source": "GN:DoD Contracts",
      "dt": "2026-12-23T18:05:48+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "Lockheed Martin secures two Navy AEGIS modifications totaling $78.5M - Seeking Alpha",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPazNpeVVGVE4yY0lJNVJwdHkzOU1zOEhBUGVseXNISDItUjRaWHV3NU84bXZ5eWhwWnVDQ241RXE4NFNXSHNPYzNzd1JZLTN6TG9QbFF0a2swYjdfcUliLWlva080X29EaU5QRjlYM0FkRzk5UXZpZXRfcTFLYzhkTTFDNXIxb2R2aGQ5ZUxfUWRfa25HX0ZvcGtQMUIzVDRvMGVqNUJ6Yw?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-23T17:25:48+09:00",
      "cat": "contracts"
     }
    ]
