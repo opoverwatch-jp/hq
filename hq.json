@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T07:00:08.706139+09:00",
+ "generated_at": "2026-12-24T07:10:03.193542+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -644,8 +644,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-24T06:00:00+09:00",
+   "updated_at": "2026-12-24T06:30:03+09:00",
    "items": [
+    {
+     "title": "Defense contracts roundup: MDA awards Auburn $15.4M modification; Agile nets $13.4M modification - Huntsville Business Journal",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdDBKTENPSzZDWDVxUHMwOElBZUVRNm1Kdk5COEpUeG5xaElKTXVaMXNqdnQ3bE4xa3Z2MjdXczF3V0Jra0QtWWRGQm8tcGI1bWpGYUhOSld0aWtIQkoyeHNDNXdCejAxNlRjM25yU0VqMTY3ZDAtU1FrRlltSzVDTXgyU2hKdGtQOEJfcmlDMDBEalZRbWJYWFpWY2otQVVRTHhxWjNxX1RuaGlaM1dmb3Z6T05maHBmX19pTzhodmdyUklGWVpVcFh5UXczN2tFRmFuYU1EWFdZY2hwd0s1Ug?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-24T06:30:03+09:00",
+     "cat": "contracts"
+    },
     {
      "title": "沖縄基地負担「日本国内で調整」 95年米軍少女暴行事件後の日米合意 外交文書公開 - 西日本新聞me",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNMDctN2ZCUXYtdUR2NmhrS3daVWhVd3dTM1l5NzcyQjhMVC1sOFdEQXVWcmdhS2R3XzJ5RUpXWGhKWG4xaHBucWdERkNTX05vVTE4WHBB?oc=5",
@@ -847,13 +854,6 @@
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QNTA0TTR1MWtvLVVVNTlHc2o1YVMydFRTSVQ3WEM3OUtoVDNQUTEwdHpIcktMMzJKU0ZqenJxNzVDWE5DSl9TYU9HTU1LUHRSZzlGYzdwNktFUQ?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-23T19:25:35+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍新庁舎に2250億円負担 統合司令部、34年度完成 - Excite エキサイト",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfdWUwanp3VVVzd2hsLVU4V3dLM2Rla3B5QWNGQXczWkxoZzdSdFg1enpycFN6ZG9IckJ0TzBGZHg5b1N6eG1vLXZMWmVJSDlNREFVRVVKMkVtX2NMRDlpUmFQWHlia0tDczNCdlRLQWc?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T19:18:00+09:00",
      "cat": "military"
     }
    ]
