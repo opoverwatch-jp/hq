@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T14:50:03.060852+09:00",
+ "generated_at": "2026-12-23T15:10:02.898423+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-23T13:38:32+09:00",
+   "updated_at": "2026-12-23T14:06:57+09:00",
    "items": [
+    {
+     "title": "「私的訓練」で幹部自衛官死亡…板妻駐屯地の自衛官も逮捕 勝又市長「極めて遺憾。信頼は揺らいでいない」 静岡・御殿場市 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nTVhnbWs4ZUFMZVRNQkpOcE5XZFJUQzFJUGp3dlcybzA5RVlBWGNSbFRJYmluUFFfUFVHZk8yTG9xVENJVXg5SWVGdE1nRHZMQzI1M0J5OG4wdS1ZQzNXcHBqdkYwbl9MZDB5RHNvWllSV0JKdFpDMVFOOTg3YWs?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T14:06:57+09:00",
+     "cat": "gov"
+    },
     {
      "title": "「阿部の訓練で死にかけた」 参加者が証言した「危険すぎる訓練内容」 「『殺人部隊」に憧れ、チームを結成」〈自衛隊リンチ事件〉 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LSGc4VzIyUmRqVnJnbXdjSDFJVkp4NWVHekxVWk1qRlRmbk5Wd2dfTXltZ1NzVGZsSGVOYXh6aUN3eVV1TWxRODgwSlR0NDBxaWFLOVdBTDJ4eEsyNDVtSWVCQW9nTEFuLV85c3ZaLUNDdDQzRDJoeWUwLTRKM2M?oc=5",
@@ -233,6 +240,13 @@
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YMFZNNnRSdFAwVndqd2t1Vnczc1NCRHNuOXdIYlkyXzBsM0lnbUtYekhQeDZROTZmSmsyakYyck5HYXFhTnVOa0hzUmh6TzYtSUtJTlZJRHM2QQ?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T12:08:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "“私的な訓練”自衛官死亡事件 複数の容疑者のスマホに“訓練を企画したとされる人物の暴行動画” 現役隊員ら5人逮捕 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2bWh3ejJ6eTJOX2ZCei0wOEFoYVFLck04MXk5QzNDVVdCYnh2UkNSeTFaYk1jMGFSUk5ZYnowNXd6OGM0T0NNUEVBR2FzNXFrcFJFSjdZSWVvVGhRWHZuZkpnNTBzQldCZVo1YmtuWEdaVHRIaEZlT1V0cE5zVTQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T11:52:08+09:00",
      "cat": "gov"
     },
     {
@@ -276,6 +290,13 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T11:01:00+09:00",
      "cat": "gov"
+    },
+    {
+     "title": "NEC、「PostgreSQLパッチサービス」にセキュリティ特化の新メニュー「Patch-D」を追加 | 日本電気株式会社のプレスリリース - PR TIMES",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfSWQwV3Q3UjMzNTdoZW9PdkRUSlFERnRVNFV6bTRVZ1NlUE9JcXpMM1ZMYl9CQ0x0NzdRMUNtYnkxa2lOdGNQTmQ4S1lPUzAtX2dhSXFxd1RJTmlHbEc3TFdFN1dLS2NPQXh3?oc=5",
+     "source": "GN:NEC",
+     "dt": "2026-12-23T11:00:02+09:00",
+     "cat": "corp"
     },
     {
      "title": "GNSSコンパス「JLR-41」が第23回／2026年“超”モノづくり部品大賞「生活・社会課題ソリューション関連部品賞」を受賞",
@@ -348,6 +369,13 @@
      "cat": "alert"
     },
     {
+     "title": "【時系列まとめ】「私的訓練」で暴行受けた陸自隊員死亡 全身に「無数のアザ」報告も小泉大臣「想像つかず」 3カ月間の経緯 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvNF80dU9FOHVQU29tYlNFYVFHaS1qOVN4dTg1T1VJb0pudldKcFBSWDVUU1A5djVfSl9uTTJCeTREVHJGTnY0VWdkb0JxU1lPLXgzb0pIVmdjNVh3S2otZnlVc1FmRFRXdGgzdGxiUW52NGhrUXBReUJvdDdxSkk?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T08:27:21+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "富士通がAIエージェントで実践してきた「仕事の変え方」とは。人とAIの役割分担から業務への組み込み方まで、富士通 伊藤百花氏が事例で解説＜イプロスAI 2027 冬・1/27・聴講無料＞ - PR TIMES",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16dWJUMUlWVjg1UDFrQmN6bXF2WjFiY3puOTJfNlp4eXJjZEpmSENRUnhyNldwNHR4bTRLZ2picDVmei1GLW9GU24xTUE1UmtaWFF2MEUtSTZ0MDZxRGhuTGItTzZ5NkYyU3RJ?oc=5",
      "source": "GN:富士通",
@@ -401,34 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9nRnBHQmhleHZ4ZTFteFVBNERzLTYyNlk4NS1NRnNKREdPRC1kcWZGLVdMdHBJRGczQ2RQRHhvSGc5NDh0a1JCbmZNWWlxd2M?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T07:00:16+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊に信頼される組織であってほしいと願うから問い続ける 陸自「思想調査」問題 熊日取材班・植木泰士 - 47NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE92LWZLRF84dnZPdGdLWEhFeTVtdS10VTF5Z2dOYnZVejZxb3Vfd1BSbEVRRWFhZl9NRXJiUzdXQUJ3Qm9oNUhfbFFxbw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T07:00:16+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「こんなことをして何の意味があるんですか」上官に反発し終わった私的訓練 元自衛官が訴える環境改善 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WR0hTa2Eza1dIYkdoZWtuckd1WFl2UFZqWlh1UFoxX24tenNTVW5nUkh5R1ZtQmF6RS1UTmxVQTBQc2FsS0tMWWZabHRxbm9zTHpaQ3BkcXFkb2tUZmN5UENVWFNrUnM?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T07:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "防研セミナー 時代を読み解く シリーズ＜60＞ AI幕僚システムの登場 開発の鍵握る「民生と防衛の循環」 - 朝雲デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzT1RXQmdlV0JqTGRVSHJWVl84WUhGVlBjdnhsWW5nbEpSVFE3bGVwTXRjcFN1eHVJQzRsaGJkb2N0Y2c0LUl3dEtwWVZVYmhXSDYxdGQyaHo4eTA?oc=5",
-     "source": "GN:防衛研究所",
-     "dt": "2026-12-23T06:59:52+09:00",
-     "cat": "rd"
-    },
-    {
-     "title": "私的訓練死亡、逮捕の隊員「人が恐怖する内容が聞きたい」…不穏なメッセージに友人が胸騒ぎ覚える（読売新聞オンライン） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fcnFRYW9NSlROZHdPV3ZXa09FRUtVQUNMX3lWLXIxOGQzdHkxSDY0R2tONl9HdzlxWUhXMHdFWTNDRjJNT2NLMVFobzlTT2Q4TXlKN0pLVE5ZcmZzT0hwSFpKNVh3UEd2YzVqbUZPemplZ0lTN05lTXV5cWo1OWM?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T06:53:33+09:00",
      "cat": "gov"
     }
    ]
