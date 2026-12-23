@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-23T16:10:02.231961+09:00",
+ "generated_at": "2026-12-23T16:40:02.404543+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-23T12:54:52+09:00",
+   "updated_at": "2026-12-23T16:10:52.179000+09:00",
    "items": [
+    {
+     "title": "M 4.9 - south of the Fiji Islands",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u81e",
+     "source": "USGS",
+     "dt": "2026-12-23T16:10:52.179000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
@@ -207,20 +214,20 @@
      "source": "USGS",
      "dt": "2026-12-22T09:48:58.228000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "M 4.5 - 178 km NE of Nagqu, China",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7t6",
-     "source": "USGS",
-     "dt": "2026-12-22T09:13:16.262000+09:00",
-     "cat": "quake"
     }
    ]
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-23T15:24:11+09:00",
+   "updated_at": "2026-12-23T15:30:01+09:00",
    "items": [
+    {
+     "title": "ZenmuTech、陸上自衛隊「令和8年度GTAイノベーションチャレンジ」採択案件に技術協力 - PR TIMES",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nY1prSFlzLUxmeGkwS0IweFQzVmZ1QzdFZkFMX20teHowbFVPekJuV3Mzd19UdndaQVdUdG9Dc0Q4UkljMVZtOEhhSS1HYWVXdEVuWlFnc2NRTU5nT29wellYM2hNYWFNQ0Fz?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T15:30:01+09:00",
+     "cat": "gov"
+    },
     {
      "title": "オリジナル フレーム切手「海上自衛隊 練習艦しまかぜ ～栄光の航跡～」の販売開始と発表式の開催 - 郵便局",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42RG83NVBTQ2RVMUFPM0F2N3ZuUVcycHpieEdFWXdORmZEX09WUVNMSzJBSzU1YTJaRDdTUHRvNHprdXRDMDN4dlAwd19KV2tRZkx0eEhIUUZSdHpZWlBlQnBYdnNKNEZDVjVYRjNwZHBGanllMERqaDJsNkVXYXM?oc=5",
@@ -240,6 +247,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpMjhacHdNY05OdmNHTFRITk1ha0VDekNOOFRfQi1TYzFOc1lsTEU4d3RSV25RQ0pqNDZyTTkzMmc1Z2h6LTh0TWlfbGRaWEVqTjkybWNMYW1EYkhhS2V6RDRxV1VTNDZGWk5JNVg5Vjg4T19ZU0VTR3RGVEt2dWs?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T15:20:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "橋下徹氏 陸自3尉死亡で私見 小泉進次郎防衛相の初手に疑問「自衛隊の全否定。絶対やっちゃいけない」（スポニチアネックス） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjS3RLazZLakxUSG5rU0Q4LWkwU013ZTVlT2E0TGdvQm9aZklBV0dsVm4tcjU4VkMxZGwzckRkUXk0ZDNkb21UU1B4MWNrazl5YjdWQ0hqU1NDRHZLWHo3eTVtN1dXWFRPcXNEZjFnZlNTNV9nb2ZWS0dBYzR3MnM?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T15:16:37+09:00",
      "cat": "gov"
     },
     {
@@ -416,20 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T08:27:21+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "富士通がAIエージェントで実践してきた「仕事の変え方」とは。人とAIの役割分担から業務への組み込み方まで、富士通 伊藤百花氏が事例で解説＜イプロスAI 2027 冬・1/27・聴講無料＞ - PR TIMES",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16dWJUMUlWVjg1UDFrQmN6bXF2WjFiY3puOTJfNlp4eXJjZEpmSENRUnhyNldwNHR4bTRLZ2picDVmei1GLW9GU24xTUE1UmtaWFF2MEUtSTZ0MDZxRGhuTGItTzZ5NkYyU3RJ?oc=5",
-     "source": "GN:富士通",
-     "dt": "2026-12-23T08:20:02+09:00",
-     "cat": "corp"
-    },
-    {
-     "title": "韓国<b>防衛</b>産業、弱点克服へ「日本製ミサイル」をベンチマーク - ライブドアニュース - Livedoor",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.livedoor.com/topics/detail/33130046/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2VVntMDDBekU-7JWS4FekB",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-23T08:07:21+09:00",
-     "cat": "alert"
     }
    ]
   },
