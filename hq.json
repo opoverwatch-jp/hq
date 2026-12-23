@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T03:20:03.468899+09:00",
+ "generated_at": "2026-12-24T03:40:03.705252+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -229,6 +229,13 @@
      "cat": "gov"
     },
     {
+     "title": "ハピネット「R/C 陸上自衛隊 10<b>式</b>戦車」レビュー BB弾発射の射撃アクション可能！ 泥の中も ...",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://hobby.watch.impress.co.jp/docs/review/2166956.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0qMGX8Pib7G9ZixTFhktru",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-24T00:11:35+09:00",
+     "cat": "alert"
+    },
+    {
      "title": "ハピネット「R/C 陸上自衛隊 10式戦車」レビュー BB弾発射の射撃アクション可能！ 泥の中も力強く走り、水洗いOK - hobby Watch",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81ZldScDJYZjNMSUw5TEtCVmpfSjBVRVdrOWMwRTc0OXJxWWJNei1MWFNndVFLaWZRczl5T0puNHB4VzhPZWx0YWw4WDN1dWh2MHhtc3djaEVvQXNmUkxWX1NEa3FQZzZmZ0E?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -318,6 +325,13 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T21:25:21+09:00",
      "cat": "gov"
+    },
+    {
+     "title": "03<b>式</b>中距離地対空誘導弾(改善型)能力向上の性能確認試験(第2次発射試験)に関する標的運用支援作業",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://bid-scope.jp/bids/8341040&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3vwO07k98-mTJdntcPGI10",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-23T20:59:55+09:00",
+     "cat": "alert"
     },
     {
      "title": "高市首相「もう少し早い報告があればよかった」 自衛隊員死亡めぐり - 朝日新聞",
@@ -415,20 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yMmxVcXdEUFBsX0FBa25QZVVVdlozc0F1QTFNbS1VSGpJN0NPX1k2MW00SU9SWk9keEpzZlZ6ay1IYUhHd3pWcFhDdGl3OFJ6NW0zNnNsaDdjQjVl?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T19:40:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "陸自“私的訓練”死亡事件で小泉防衛相に浮上する「辞任論」 自衛隊の文民統制の問題も（AERA DIGITAL） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNHI1LVp1dS1XQjlLa0VnU1ZjVTNRT2dCR0R0aExSQ1dZVHc0N2h0bnNRWWVOU1ljSTRhVGdMU014dDA3V0xvSGNDbGNPcHVIdmhkLWQ1eUc4U2U5c1pvRFZmQ3Ftc2VjYmdjemlIZ3g3eXNaRzlfRXNOdGtKeG94Y0NOclpZdTBm?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T19:30:37+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「自衛隊に自浄能力はない」元自衛官が20代隊員死亡事件に怒り…「暴力、セクハラは日常茶飯事」複数の証言が浮き彫りにする“構造問題” (女性自身) - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa2JBVWk5M0x2TGlfRDNFLW5JdmViWUlVMldGRVp0UERiWGVDVkJfeFF5T3lBVTFQOENiZUJhaVduSVF3bG9qNWtkendrOHdXRENWZjA2Ym1qR1h5VjJPZUtlWkk2aW5DcURNQUtiMVNjeEdONUExT1h2WjlSSWFvZWJXYTNYS19ISjZHSmVR?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T19:15:16+09:00",
      "cat": "gov"
     }
    ]
@@ -599,6 +599,34 @@
      "cat": "jpcert"
     },
     {
+     "title": "CVE-2026-156442: Quantum CatDV — Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-23T00:00:00+09:00",
+     "cat": "kev"
+    },
+    {
+     "title": "CVE-2026-156441: Quantum CatDV — Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-23T00:00:00+09:00",
+     "cat": "kev"
+    },
+    {
+     "title": "CVE-2026-125615: Six Apart Movable Type — Six Apart Movable Type OS Command Injection Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-23T00:00:00+09:00",
+     "cat": "kev"
+    },
+    {
+     "title": "CVE-2026-144980: Six Apart Movable Type — Six Apart Movable Type Observable Discrepancy Vulnerability",
+     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "source": "CISA KEV",
+     "dt": "2026-12-23T00:00:00+09:00",
+     "cat": "kev"
+    },
+    {
      "title": "CVE-2026-138442: ServiceNow ServiceNow AI Platform — ServiceNow AI Platform Unsafe Reflection Vulnerability",
      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
      "source": "CISA KEV",
@@ -616,8 +644,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-24T02:18:24+09:00",
+   "updated_at": "2026-12-24T03:19:09+09:00",
    "items": [
+    {
+     "title": "New counter-drone handbook lays out lessons—and unsolved problems",
+     "link": "https://www.defenseone.com/threats/2026/12/new-counter-drone-handbook-lays-out-lessonsand-unsolved-problems/417977/",
+     "source": "Defense One",
+     "dt": "2026-12-24T03:19:09+09:00",
+     "cat": "military"
+    },
     {
      "title": "The Pentagon has dozens of new projects on its docket. Tracking their progress has often been impossible.",
      "link": "https://www.defenseone.com/policy/2026/12/pentagon-has-dozens-new-projects-its-docket-tracking-their-progress-has-often-been-impossible/417970/",
@@ -686,6 +721,20 @@
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKMnl3RWdfWXN6RWtFZ3VIaGJZX21pMGljNi1YTHpQLXM2UDVabU0yRVFDeEFpNTZHY3ZSMjlTZTlaR1pkcExaamw5VGtrNHJjeGx5amJuZXRUQQ?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-23T20:58:18+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "１８０万人にＰＦＡＳ汚染の恐れ 沖縄・米軍基地周辺、米紙報道 - 日本海新聞",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5yWC1la1o2bmhUYTlwd2QxMVVvN2lzLWNBbDlESWRRSC1rUHVDS0VCb2J6RFhOZHZXcnRoOTBSMG1FMkM4QXdPRGhVZlZ2ZjNY?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T20:47:20+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "１８０万人にＰＦＡＳ汚染の恐れ 沖縄・米軍基地周辺、米紙報道 - 琉球新報デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tWHExUFV1cWJkY21NNE1jajg4TWJaSmYzVXpxUFBubjd5LTJhYXRweENlaDhhWHl6UmNvUGp6VjZoajY2dk5mTmR0dGh5OTZRTHV1Sm1Jazd2bWFM?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T20:47:20+09:00",
      "cat": "military"
     },
     {
@@ -805,27 +854,6 @@
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Dc3Fpb1lTUmU4cHhXY2s4bmRiamVpTFNTOEJJZXhuMEl4dzBRdGx6VGZWT2ttUU1YSWtxTUMzRUlTcl9vMk50aVo0a3I1b0VOWDk5Qmp2MW1pVS1RanFz?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-23T19:16:11+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "Boeing-Sikorsky JV Books Potential $913M USSOCOM Logistics Support IDIQ - GovCon Wire",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcVhHN2ZkUHdIaGJmODZvam9FMnVFa3lwUEhOczVLQWdjekNIWU9vX1YxbE1lV1ZpcTZWT1YyczZfWG9sY1licXlreGRCaUtJQ19aYzFCVjlQQ0NjZVpmQl9uZlE3RDFaNFVIcWxjT0U4eDF3eGlqdUVKZXk2ajRrWjhzY2hKRnRydndyWlE2RkxOTGxPUkc1cm1rVm0?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-23T19:01:46+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "沖縄県内で「少なくとも180万人」がPFAS汚染水を摂取と推計 住民108万人・米軍関係者72万人余…米ブラウン大学が報告書掲載 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HVlNIMVh4bk8wcEN3TzkxMmZwcl9sX3JIVVo2Vl82MkNCZ3F2Zm9UR01McTJabU1lQThhUXU0cWk5MUxEdUt1TDZtaFQwaE9hb1dMV2tMSQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T18:48:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍新庁舎建設関連費２２５０億円負担へ - 京都新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53cG84Wmp5TUU1WHBITmNMYlozY2xvMUJJdWd2S1BXZ0l4MldBTzNnME1hQ216OGZNWnJ4enBMcFBCaU5GaDdHYU1pdmJ4djdKQ0VPRlIyS1c?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T18:44:54+09:00",
      "cat": "military"
     }
    ]
