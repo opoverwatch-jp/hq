@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T09:40:01.923585+09:00",
+ "generated_at": "2026-12-23T10:10:02.006276+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,29 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-23T08:20:02+09:00",
+   "updated_at": "2026-12-23T09:37:35+09:00",
    "items": [
+    {
+     "title": "【陸上自衛隊３等陸尉死亡事件】小泉防衛相、危機感の欠如露呈 - 山陰中央新報デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCWG5vTFdSUVRacENSVTIxTEpXOGlOUUk3ZUEyTU9CYjJaRzNIZEJpeG8wQnJVMEkwSC00TkVhSF8yVU1BRDgxRHZTMlpNQ042d2E2Tno3NGJCZWc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T09:37:35+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【陸上自衛隊3等陸尉死亡事件】小泉防衛相、危機感の欠如露呈 弁明連発、野党批判強める - 西日本新聞me",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjVTlCaXZSUW5rR1NFRXJqWGNDcktqYUlXdzVoeUhlNU5lbFNuRTBpVkh3ajN2eWVPMTF4Z0taZzUzaHlCNjJGRmk4VTA3M0VjUU9xTTN3?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T09:37:35+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "日パラオ首脳会談、連携強化 ＯＳＡを初適用、対中念頭 - 朝日新聞",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.asahi.com/articles/DA3S16613046.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1MI7X17_mOfZJFx1n0gQAw",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-23T08:28:10+09:00",
+     "cat": "alert"
+    },
     {
      "title": "富士通がAIエージェントで実践してきた「仕事の変え方」とは。人とAIの役割分担から業務への組み込み方まで、富士通 伊藤百花氏が事例で解説＜イプロスAI 2027 冬・1/27・聴講無料＞ - PR TIMES",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16dWJUMUlWVjg1UDFrQmN6bXF2WjFiY3puOTJfNlp4eXJjZEpmSENRUnhyNldwNHR4bTRLZ2picDVmei1GLW9GU24xTUE1UmtaWFF2MEUtSTZ0MDZxRGhuTGItTzZ5NkYyU3RJ?oc=5",
@@ -241,6 +262,13 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T07:46:40+09:00",
      "cat": "gov"
+    },
+    {
+     "title": "韓国<b>防衛</b>産業、弱点克服へ「日本製ミサイル」をベンチマーク - トピックス｜Infoseekニュース",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.infoseek.co.jp/topics/dailynkjapan_324193/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3A3jWmT0em-rGEnOxeBjr4",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-23T07:44:20+09:00",
+     "cat": "alert"
     },
     {
      "title": "韓国、国産の戦術橋を4年で開発…米国も関心｜Infoseekニュース",
@@ -313,6 +341,13 @@
      "cat": "gov"
     },
     {
+     "title": "防衛装備品75%国産化に増やす理由、防衛省が産業基盤戦略 - ニュースイッチ by 日刊工業新聞社",
+     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1Lc0FUc3ZCVnIyUHBNdUowV3N4RzZLUThIb3lFN0VPUlRnZU9PVFM0S0w1YVNrWVh1aDVfU3ZnN0Zldw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T06:00:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "【検証】重大事案伝える『特別速報』で小泉大臣に報告メール…なぜ集団暴行と見抜けなかった?自衛官死亡で「無数のアザ」と記載 専門家「有事に備えた組織改革を」警鐘鳴らす（MBSニュース） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXOUY2eDZLOTRQZlBkQjdGc0Y0MVdkdlA2RnNwMElHQjAtSjVjWGpzbFJ1TUlXbmVHWEZhV01ISU5kQi1peDVlLVZZNk1uT3dpdWNkNzRfU0ozN2xrN01TYzFMcndWS3RpVU9GTkl2bUlsSjRmQU5Xczktd0hFdDg?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -339,6 +374,13 @@
      "source": "GA:防衛装備庁/NEC",
      "dt": "2026-12-23T03:44:27+09:00",
      "cat": "alert"
+    },
+    {
+     "title": "【“私的訓練”で陸自隊員死亡】小泉防衛大臣側への報告メール件名に“特別速報”も…「メール3通で本当に想像つくでしょうか」 情報共有のあり方は【news23】（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mbk8zWkJtSmtBWTdvN0tHR19rVWVtTERkUkEyN1BtSG5BTFJXV29QbjB2UEp1NjVFalZtLVpHY2hhSkxIRlRsek03NDFSQVh0ZWNCSzZ0c2RzWUk5emtENmIyNjEzVHRiMnZDeGZSc3NvTmc3WDFHNEtJdVBVcTA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T01:52:57+09:00",
+     "cat": "gov"
     },
     {
      "title": "経団連会長「私的な訓練」後に自衛官が死亡した事件に「到底許容されるものではない」（FNNプライムオンライン（フジテレビ系）） - Yahoo!ニュース",
@@ -388,55 +430,174 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T21:21:27+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "小泉防衛相「3通で想像つくでしょうか」「アザと格闘が私の中で認識としてあった」 “重大事案”の「特別速報」メールも…国会で追及続く 陸自隊員死亡 - 日テレNEWS NNN",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE40SFNnVWowSlRONWJhbjVGY1NFUVR3UHVCZWQ4MlczT1U5TXdpZHJkVUxHZmVhOUotLWgyUTFRcVpCVVEyZVp3STktREVPUE9lWUdtdEU2WEhwbHRBdktjekxCMjNFcDNSVmlCQzBKZDlCRDBmd0JlVWhIOTRKdw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T20:32:01+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛官死亡事件、松本駐屯地に司令の記者会見開催を再び申し入れ 報道各社 - 信濃毎日新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xQzdmZWktUDFJcHlNT2tTR3ZCT1lvUlBGMzVKTlZIWXZxS2VMSUZmakNfWmlPNTVTZ0UyRGt4UzgzcG1kV0VacmI1eEUzZ2dzY3o5ODYzQmtjc3pVSEdIU0hPM1BUZTRoMjEyYmtaRUY?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T20:15:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【毎年恒例】国宝・姫路城を自衛隊員が大掃除 冷え込む朝に冬恒例の「クリーン作戦」 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WZjVKVFZ5MnR5Qk9jSk91VGNLLWg5MjNZTl9WRWwtdHctVTBvdVZoc0Q5ZHc0VkZucWpFdXUtT0h1NXRySWdUdVhtN0ZSRTgxNWdlMHNSRl9Bd1E2cmU4bUM0TUpmLXJ0WFFMdWxlT0FQSDFWX0EwRjFzdnBzYUU?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T19:48:27+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "姫路城を自衛隊が年末大掃除 兵庫 - NHKニュース",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jMzJqUkxqMGczQ0RFSllaUzdBMkwtSmcyWlExcVhmVHhDTkx4OTI0cVZnaW1NZjdQamUzZV9LRFpsNEZOM3VDQ2h2V01TZkg4bk52ZEFob21WOEQzLTg0?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T19:36:49+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "日パラオ首脳会談、初のOSA供与 対中念頭、島嶼国と海洋安保協力 - 朝日新聞",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.asahi.com/articles/ASVDQ34HWVDQUTFK013M.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw1jZ-VP0VBqCn-Ui7aya9SK",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-22T19:26:49+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "海上自衛隊、ハラスメントで減給処分 懇親会で部下に「○○を抱けるか」 不適切な指導も 木更津（千葉日報オンライン） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xV3pJTFRtdk9CRk45aGR1cU9lT09KY1RuMFNHZV9qazdOTHNwaFpkekJsLXRrWi1oMGF3ZlBLTVBjanFOa3Nnb2IxMXdUb0tHZ1lLYkVfdUNNX0Rtd3BzSzQta1lRYkJJenZFMEtNUURfYnpVTHliZGdwN1JGUW8?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T19:03:44+09:00",
-     "cat": "gov"
     }
    ]
   },
   "cyber": {
    "label": "サイバー監視",
-   "updated_at": "2026-12-22T15:58:00+09:00",
+   "updated_at": "2026-12-23T09:10:00+09:00",
    "items": [
+    {
+     "title": "Weekly Report: Google Chromeに複数の脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261223.html#1",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-23T09:10:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: 複数のSonicWall製品に脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261223.html#2",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-23T09:10:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: ServiceNow AI Platformに複数の脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261223.html#3",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-23T09:10:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: WordPress用プラグインMeta Box AIOなどに不適切な権限管理の脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261223.html#4",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-23T09:10:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: ヤマハ製無線LANアクセスポイントに複数の脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261223.html#5",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-23T09:10:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: GroupSessionに複数の脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261223.html#6",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-23T09:10:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: Hinemosに認証不備の脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261223.html#7",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-23T09:10:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: Barracuda Email Security Gatewayに重要な機能に対する認証の欠如の脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261223.html#8",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-23T09:10:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: Drupal coreに不適切な権限チェックの脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261223.html#9",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-23T09:10:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: NECパーソナルコンピュータ製タブレットのAndroid Verified Boot機能に既知のテスト用鍵がそのまま使用されている問題",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261223.html#10",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-23T09:10:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: Apache Tomcatに複数の脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261223.html#11",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-23T09:10:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: MozillaのFirefoxにメモリ解放用関数の正しくない使用の脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261223.html#12",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-23T09:10:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: 複数のOracle製品に脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261223.html#13",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-23T09:10:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: GitLabにEvalインジェクションの脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261223.html#14",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-23T09:10:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: 複数のApple製品に脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261223.html#15",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-23T09:10:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: サイボウズ リモートサービスに重要な機能に対する認証の欠如の脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261223.html#16",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-23T09:10:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: 決済ナビEC-CUBE決済モジュールに複数の脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261223.html#17",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-23T09:10:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: Viteに出力に対する不適切なエンコード処理もしくはエスケープ処理の脆弱性",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261223.html#18",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-23T09:10:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: JPRSがサーバー証明書の失効および入れ替えに関する対応を呼びかけ",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261223.html#19",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-23T09:10:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261223.html#20",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-23T09:10:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: PHPにおける複数の脆弱性（CVE-2026-151113など）について",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261223.html#21",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-23T09:10:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261223.html#22",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-23T09:10:00+09:00",
+     "cat": "jpcert"
+    },
+    {
+     "title": "Weekly Report: JPCERT/CCが「AIエージェントを用いた .NET Frameworkの脆弱性（CVE-2026-142748）の悪用事例」を公開",
+     "link": "https://www.jpcert.or.jp/wr/2026/wr261223.html#23",
+     "source": "JPCERT/CC",
+     "dt": "2026-12-23T09:10:00+09:00",
+     "cat": "jpcert"
+    },
     {
      "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (公開)",
      "link": "https://www.jpcert.or.jp/at/2026/at260042.html",
@@ -457,202 +618,20 @@
      "source": "CISA KEV",
      "dt": "2026-12-22T00:00:00+09:00",
      "cat": "kev"
-    },
-    {
-     "title": "注意喚起: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起  (公開)",
-     "link": "https://www.jpcert.or.jp/at/2026/at260041.html",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-18T15:31:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "CVE-2026-152070: Acronis Acronis Backup — Acronis Backup Improper Authorization Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-18T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "CVE-2026-152079: Acronis Acronis Backup — Acronis Backup OS Command Injection Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-18T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "CVE-2026-146888: Mitel MiCollab — Mitel MiCollab OS Command Injection Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-18T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "CVE-2026-146879: Mitel MiCollab — Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-18T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "CVE-2026-146868: Mitel MiCollab and MiVoice — Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-18T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "CVE-2026-146859: Mitel MiCollab — Mitel MiCollab OS Command Injection Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-18T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "CVE-2026-146857: Mitel MiCollab — Mitel MiCollab SQL Injection Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-18T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "CVE-2026-155117: Mitel MiCollab — Mitel MiCollab Untrusted Search Path Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-18T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "CVE-2026-155111: Mitel MiCollab — Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-18T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "CVE-2026-155112: Mitel MiCollab — Mitel MiCollab OS Command Injection Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-18T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起  (公開)",
-     "link": "https://www.jpcert.or.jp/at/2026/at260040.html",
-     "source": "JPCERT/CC",
-     "dt": "2026-12-17T15:50:00+09:00",
-     "cat": "jpcert"
-    },
-    {
-     "title": "CVE-2026-151754: Barracuda Networks Email Security Gateway (ESG) — Barracuda Email Security Gateway OS Command Injection Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-17T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "CVE-2026-154269: Drupal Core — Drupal Core Missing Authorization Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-17T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "CVE-2026-133146: Ping Identity PingAM — Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-17T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "CVE-2022-32793: Apple Multiple Products — Apple Multiple Products Out-of-Bounds Write Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-16T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "CVE-2022-26771: Apple Multiple Products — Apple Multiple Products Out-of-Bounds Write Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-16T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "CVE-2024-3157: Google Chromium — Google Chromium Out-of-Bounds Write Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-16T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "CVE-2026-120017: SAP NetWeaver AS ABAP and ABAP Platform — SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-16T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "CVE-2025-29927: Vercel Next.js — Vercel Next.js Improper Authorization Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-16T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "CVE-2026-86934: Claris FileMaker Server — Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-16T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "CVE-2026-58072: Veeam Service Provider Console — Veeam Service Provider Console Path Traversal Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-16T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "CVE-2026-58073: Veeam Service Provider Console — Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-16T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "CVE-2026-41225: F5 BIG-IP — F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-16T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "CVE-2025-54249: Adobe Experience Manager — Adobe Experience Manager Server-Side Request Forgery Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-16T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "CVE-2025-4576: Liferay Portal and DXP — Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-16T00:00:00+09:00",
-     "cat": "kev"
-    },
-    {
-     "title": "CVE-2025-4123: Grafana Grafana — Grafana Cross-Site Scripting and Open Redirect Vulnerability",
-     "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-     "source": "CISA KEV",
-     "dt": "2026-12-16T00:00:00+09:00",
-     "cat": "kev"
     }
    ]
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-23T09:21:00+09:00",
+   "updated_at": "2026-12-23T09:44:10+09:00",
    "items": [
+    {
+     "title": "日米共同統合演習「KS27」から見えた米軍の\"本気\"と自衛隊のやるべき事とは？（週プレNEWS） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByM2twVGktTUpKUmlQMkJ2R2g5RlZBYXZhZV9TVEFoQWE5S1k2VHkzOGNKeVY1ZHZWUHFYTl9RSThvRnhlODkySzdKZXc0Nmh0OXJOZWk1SDdVbnlzWWhla09TOXd1eWt3SE5JSWJ5aG1Qa29qMWRIMjFOSXJkbzg?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T09:44:10+09:00",
+     "cat": "military"
+    },
     {
      "title": "エヌビディア半導体､米軍攻撃に使われたイラン製無人機から発見-米紙 - TBS NEWS DIG",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4Q1Z2WnhVYUhJc2YzTUlYZnBRelpVaUtVOHJfUU50LUxnWG9vdW1rd1V3Y3VCb3N0eWNQbWwyVjU1aVZsSWhSTmM5N1lvS08zUkVRYjhGM3I5U2tQa3U2bGpQMVBsZE5zdVhuZGNoUWhLMW1f?oc=5",
@@ -855,13 +834,6 @@
      "source": "GN:DoD Contracts",
      "dt": "2026-12-23T03:30:44+09:00",
      "cat": "contracts"
-    },
-    {
-     "title": "日本、在日米軍分担金を2倍近く増額へ…米圧力で - 조선일보",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY09oSlZtRmlhaGU4RDVjYkw3Wmw4MXlnUzZqbUJ1YmxCeURCYUFzTVBERWMyczdxMnpmZzMxelZibklFaFFLTHpHcFdZSmNWZzI2SFJHc0xCZlhXMno0djlmTUZwcU9TR0hoRXowaFhRb004Z2xYODRMZlNMdmszazZralJXTF80?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T00:43:00+09:00",
-     "cat": "military"
     }
    ]
   },
