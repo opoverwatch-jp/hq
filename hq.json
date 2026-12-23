@@ -1,16 +1,44 @@
 {
- "generated_at": "2026-12-24T00:40:02.675175+09:00",
+ "generated_at": "2026-12-24T01:00:05.016746+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-23T23:38:22.906000+09:00",
+   "updated_at": "2026-12-24T00:43:34+09:00",
    "items": [
+    {
+     "title": "Japan to fortify Iwo Jima with new military base",
+     "link": "https://www.defensenews.com/global/asia-pacific/2026/12/23/japan-to-fortify-iwo-jima-with-new-military-base/",
+     "source": "Defense News",
+     "dt": "2026-12-24T00:43:34+09:00",
+     "cat": "defense"
+    },
+    {
+     "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+     "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-24T00:43:25+09:00",
+     "cat": "cyber"
+    },
+    {
+     "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+     "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+     "source": "The Hacker News",
+     "dt": "2026-12-24T00:29:06+09:00",
+     "cat": "cyber"
+    },
     {
      "title": "M 5.0 - Southwest Indian Ridge",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u837",
      "source": "USGS",
      "dt": "2026-12-23T23:38:22.906000+09:00",
      "cat": "quake"
+    },
+    {
+     "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+     "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "dt": "2026-12-23T22:25:05+09:00",
+     "cat": "incident"
     },
     {
      "title": "M 4.5 - south of the Fiji Islands",
@@ -186,34 +214,6 @@
      "source": "BBC World",
      "dt": "2026-12-22T21:47:13+09:00",
      "cat": "incident"
-    },
-    {
-     "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-     "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-     "source": "CISA Advisories",
-     "dt": "2026-12-22T21:00:00+09:00",
-     "cat": "cyber"
-    },
-    {
-     "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-     "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-     "source": "The Hacker News",
-     "dt": "2026-12-22T21:00:00+09:00",
-     "cat": "cyber"
-    },
-    {
-     "title": "M 4.5 - 203 km ESE of Ust’-Kamchatsk Staryy, Russia",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7vj",
-     "source": "USGS",
-     "dt": "2026-12-22T20:33:18.465000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 5.0 - 111 km SW of Bandar Lampung, Indonesia",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7v7",
-     "source": "USGS",
-     "dt": "2026-12-22T18:30:13.456000+09:00",
-     "cat": "quake"
     }
    ]
   },
