@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T09:10:02.143038+09:00",
+ "generated_at": "2026-12-23T09:40:01.923585+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-23T08:07:21+09:00",
+   "updated_at": "2026-12-23T08:20:02+09:00",
    "items": [
+    {
+     "title": "富士通がAIエージェントで実践してきた「仕事の変え方」とは。人とAIの役割分担から業務への組み込み方まで、富士通 伊藤百花氏が事例で解説＜イプロスAI 2027 冬・1/27・聴講無料＞ - PR TIMES",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16dWJUMUlWVjg1UDFrQmN6bXF2WjFiY3puOTJfNlp4eXJjZEpmSENRUnhyNldwNHR4bTRLZ2picDVmei1GLW9GU24xTUE1UmtaWFF2MEUtSTZ0MDZxRGhuTGItTzZ5NkYyU3RJ?oc=5",
+     "source": "GN:富士通",
+     "dt": "2026-12-23T08:20:02+09:00",
+     "cat": "corp"
+    },
     {
      "title": "韓国<b>防衛</b>産業、弱点克服へ「日本製ミサイル」をベンチマーク - ライブドアニュース - Livedoor",
      "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.livedoor.com/topics/detail/33130046/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw2VVntMDDBekU-7JWS4FekB",
@@ -422,13 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xV3pJTFRtdk9CRk45aGR1cU9lT09KY1RuMFNHZV9qazdOTHNwaFpkekJsLXRrWi1oMGF3ZlBLTVBjanFOa3Nnb2IxMXdUb0tHZ1lLYkVfdUNNX0Rtd3BzSzQta1lRYkJJenZFMEtNUURfYnpVTHliZGdwN1JGUW8?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-22T19:03:44+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【動画】世界遺産・姫路城で迎春準備 自衛隊が出動、「クリーン作戦」を城内全域に展開 - 産経ニュース",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb3dMbkN4TmRnZVdJWmY4bzlYc25QbGxsTzZrc09ZSGlITFNuaUc1cVNzaVY4M2phUUgyMUN6NmNPei01andOcTBOSm03ZmhQNXB6TGt5WE1ZNzROdGFKWE9lSkoyS0N5cTctYVhEUkNFQkF5VmdfVGtKMzgtM3BoTE15dVphRW5JT2pzeA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-22T19:02:48+09:00",
      "cat": "gov"
     }
    ]
@@ -651,8 +651,22 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-23T08:30:00+09:00",
+   "updated_at": "2026-12-23T09:21:00+09:00",
    "items": [
+    {
+     "title": "エヌビディア半導体､米軍攻撃に使われたイラン製無人機から発見-米紙 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4Q1Z2WnhVYUhJc2YzTUlYZnBRelpVaUtVOHJfUU50LUxnWG9vdW1rd1V3Y3VCb3N0eWNQbWwyVjU1aVZsSWhSTmM5N1lvS08zUkVRYjhGM3I5U2tQa3U2bGpQMVBsZE5zdVhuZGNoUWhLMW1f?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T09:21:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "「米軍は防衛のみ、反撃は韓国軍が」 韓米連合作戦計画の変更を検討 - 동아일보",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfRVhfV182aDFaS0tFU3RncU8zRENJSmIzVE5HNGtCVFJjcGgzVjlnTE12U21JNFBlazdVendjX1U0a1MtM0NTSzNlcFp3dDZ2V2NMVTY5Qkt3Si1ETHcxd3VCNFJIZw?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T09:04:08+09:00",
+     "cat": "military"
+    },
     {
      "title": "米空母異例の動きに驚き 横須賀基地の定点観測から垣間見る世界情勢 [神奈川県] - 朝日新聞",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZdjYzdHBuSUFvNDhwSzJ2T0RFT21GblJKazNFeDFnNm4yeEVfN3hMcWhrYU5wazcwY0M3T1dtZG05YXZUR2ZZU2hnWTdyU2RJU3BqY3JLUnZ2em0xS2QzYWx0ai0yOXc?oc=5",
@@ -680,6 +694,13 @@
      "source": "GN:米軍",
      "dt": "2026-12-23T07:37:24+09:00",
      "cat": "military"
+    },
+    {
+     "title": "Contracts for Dec. 22, 2026 - U.S. Department of War (.gov)",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOFNqSTVJdEJjZUhIX1BfWU5JaG5BNGxzODZqOEFWblBCQTFYQlNPN1g2VWpEUXRtck03TU1oMTBiTHFIdnNKbVVQWXM4enVCV2VmUkUtZkhtQmEtR1M2VFFyX05YNUhhcFl5T0gxcXNTVkpSa1hvNm9kVVZuY1ZtNmNUVU1lMWVNTXU5WXlOUQ?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-23T07:09:34+09:00",
+     "cat": "contracts"
     },
     {
      "title": "来年80歳“スパーク娘\" 幼少期から生活費のために米軍キャンプで歌→父への複雑な思いも【徹子の部屋】 - Yahoo!ニュース",
@@ -841,27 +862,6 @@
      "source": "GN:米軍",
      "dt": "2026-12-23T00:43:00+09:00",
      "cat": "military"
-    },
-    {
-     "title": "U.S. Navy picks dozens of shipyards for $3.5 billion small boat program - The Defence Blog",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZDk5RUJQdmlBZEpfZ2FuSFRuTnhuOXR0WWxQWkdpV0RsNFNSbnVmZGF3TkdqbUJvS2s4aWlsc3pnYWtFVGFXTkJXSzJEYVpON3Y4QUdrSjJQZnV1X2tQSkRnYW43aDNuZVIyS3RDQVJxWnNxNFNTc3gzUkJFQ25mVDRlS0ZreGZiWVV5M3VHWGEyM3g2YzV4cWtOY9IB7wJBVV95cUxPV0xCb0swWW1ZV0J3T0FybDN6Rnc2aWd5Z2pLYXVMTVloQm5rN0VvckpKNkd5a1lqeU9zZnZSWFRQZVNyTDR6a013UnM4V1Q3Ty1jMnZNRTBPcF8xWmduaEE5dS1uVHB4NUstQzlQUElpeURuRHNSaWtYNmt2VXFXa2RQNTdiX0FaT2tzWVpZS0lMUnpSUUpuMWQ3SHZSZVFTbGoxTnQwZXU1Tnpfbi10SjByczJQUldzV1otSVIzRFhUUkJrOXpaMWFBWTVrMzRtOFlmNFh3blBOa3pCOEY2dWpuU0cwOVZwUDg0OUNhSDl5R1g5Y054Wklrbk1IY1dzVm03eklaYlNWbjdjbW9UVmgwSUVWT3p1WlVCMTROSDE2Zkp3UGdOdmQwMlRTclQ5NVQzalpKa3BYSExDOUw1QTdVRmZxb2lmeHZaTzFRWE0tOG9yVy01aXVFUUs5Q1JGTnFhMTMwZjJ5MmRkbnhn?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-23T00:35:38+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "Navy awards 40 contracts in $3.5 billion small boat and service craft program - WorkBoat",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeUlkaGxWVVdoMEszQVZUeUQyUS1HcUFJV0RxNjk5UHVXWGVkU1k5SzRDOXhsbVhnZnkycFJqa19xZkFQeFJmX0t4dG9mSm9MNGxzdFdtbFpqS0syRFlzVDVHVzNjLUhkd1dacG96NmtfQjZDUTVzZG5MRzZBX1doSFlLSjRUeGVaSHVrYl9VdDFySkhESmgtVVlhaUdzNERhbU1J?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-23T00:26:24+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "Motorola Solutions vs Ondas: 2 Counter-Drone Contract Wins, 2 Very Different Plays - 24/7 Wall St.",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNelVRank2WGJfQWtFVTBCWF9Ncl9WTl91V1ZoY2prLWxoZ05fQlg4QU94SGV1dUZiM0YxMy1hSnBsZllVS0prTVdzTERzVXhiTGhfMXZNWVNJZ0tWTElIWnBfaF9TRFpIejFIcXdfQ0tzY1ZFaVIwWEN2WGUzcHppSXBMSVZrWGliUnRZUVdvUEZUTGJlX3h0QmUxN09zbUhMUXFqOGxvMkhXSW56a3pBcFdZWERQVHh2b1Vua20xR2hGdw?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-22T23:08:00+09:00",
-     "cat": "contracts"
     }
    ]
   },
