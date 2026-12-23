@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T20:40:02.853536+09:00",
+ "generated_at": "2026-12-23T21:10:03.420707+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,43 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-23T20:23:00+09:00",
+   "updated_at": "2026-12-23T20:47:35+09:00",
    "items": [
+    {
+     "title": "高市首相「もう少し早い報告があればよかった」 自衛隊員死亡めぐり - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9VbW5XcGp5Ym51LXNoWmhDMXI1MFRoN3h3MGxBTlJxU1VCUWc3LW15LWpZWTJuYl9XdHk0dTlUejVOMnVWZ3ZXMFlxajNkZkh3a2lZa0R5cDZKRkczS1lkVmhfZkE5M1VoY3MyMU02eTdYZE01MV9UMjFJdlEyQQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T20:47:35+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【速報】防衛省対応、現時点で評価段階にないと首相 - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE15cG9yVmt3ZW1xOHJDNFFvYVJ6WE1paFhaaUVXVUZlSzFlWUVEbV81Ym1hSHUtXzRJWHhwOU5JWm1NbjliZGViVkNkTQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T20:36:35+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "防衛省対応、現時点で評価段階にないと首相 - 京都新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tY2xHQUxPWjZKN21XaWkxQTRiUkdCNVlhLTU4SFJhdjZkUTBYNHExYmIwNm4tV2xXZHlFWlNGd1NEM2pic3JTcHdxNDJoeUZYenhmM3Y3bjU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T20:36:35+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "国道通行止め訓練で「目立ったトラブルなし」 陸上自衛隊・東富士演習場めぐる南関東防衛局や地元の市長らの会議 陸自とインド陸軍の合同訓練を2027年2月実施へ=静岡（静岡放送（SBS）） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qZDM0THE5XzdQY2VBcHZ6TzRDUE5SMlVNOFBkVVNDS1IxXzlnVlRoeDg0S0JoejRrS3NXM3FrOU9nVS1CZW8wdm5ESzFIOVJHMm5LVmluSzFFRG03aktaNG5Nb29VT01NUTEyWkhZcWtkdXptalRoSVppUkwzbHM?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T20:32:12+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "国道通行止め訓練で「目立ったトラブルなし」 陸上自衛隊・東富士演習場めぐる南関東防衛局や地元の市長らの会議 陸自とインド陸軍の合同訓練を2027年2月実施へ＝静岡 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NRGdrSE4wZVB6TnVWb0t0QWdXQmtBbjhpb21oM2k4QUdSdVQzZU5LRGVYUzFYbWlOVGJoUzc3WXBPVWQtS3JNRXRVeDNLbXJ4UVJMMlp0MA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T20:30:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "高市首相、防衛省報告遅れを批判＝３等陸尉死亡事件で - 時事通信ニュース",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mZS1heVVzaGpmTndvOFFfRER0THdQQWN5Y21Cc0Q1M1RURlJtVEhXNWYwQXF2THV5ZElhTkR6N3kzQWtRVGZ1UzVuVUxlR1lOYVZ6LQ?oc=5",
@@ -394,41 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BVVhfUUVzMnA3R0dSakNWMUpwZ0Jfa0RISDRNbEN1UFFvaHNabUxPWm9sY1BWWlZZUVA3d3VncDlzSE0xR0h1SlZGSnJnTEprWGhGeXYwb0ZIVFdrVUJMUmVLeGZveVZVRlQycA?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T17:14:21+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【自衛隊リンチ死事件】最高指導官なのに他人事 「高市首相」“報道で知った”は本当か - 新潮QUE",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YcVl3WnRHME5NYk5pNGdVSUhJUlZTLVpKdXFvLVlEYWs5M3BQX18yT3RNZ0pablh0aURXR0QtN2FyeE5fZ0RMTUJETlh1ZnNK?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T17:02:09+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "AIで多数の機体を自律制御する「スウォームドローン」開発へ - ドローンジャーナル",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://drone-journal.impress.co.jp/docs/special/1189202.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0S6DDqurCKcrFNcahAo2Ji",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-23T16:47:31+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "自衛隊「私的訓練」事件の闇――週刊新潮編集部が残された「謎」を解く - 新潮QUE",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yNGl4cHByNEJuWlEwWTBkckVxTEhlMlotM3Y0cnhUeFA3Q1docWhZRkx4dzdySG9Hcm5kVW1kZE1QbTR6V3dUbi1RY2hCcGpHUDlUaFIxWnl6a1d1NDM4?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T16:38:43+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "“私的訓練”報告メールに残る謎 自衛官死亡「特別速報」重大性認識できず 大臣釈明 - テレ朝NEWS",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WU2xvRWw0TUUzcUw3bnQySGsxN242c1ZKXzdaSU9tR29yMmQyNlBPN0ZmU1lYRHRTVGc1WnV4YTZRVmEwTi1KQ1dsRG5fSm5na0NzUEk1MnZhY0RvNEtuMUJPOHhJUV9DWnREZWw1b21sZGs?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T16:36:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "辺野古埋め立て1.4％完了 米軍普天間飛行場移設で防衛省、沖縄県に初通知 - 産経ニュース",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tY3pXSk55bzNDWDZOLUNjYmYyNURaX0tLZWsyV0lreFNhNThxOExiNVRad05SUHplRWxOOC1jNXNuRjd4aG1VRHhVQUZiajZGV2R3LXlWa05Oa1ZDMXFZYjFTN2h1ME05ZXducWRhcDFkU0pCamc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T16:34:53+09:00",
      "cat": "gov"
     }
    ]
@@ -623,8 +623,22 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-23T19:25:35+09:00",
+   "updated_at": "2026-12-23T20:47:18+09:00",
    "items": [
+    {
+     "title": "【写真】１８０万人にＰＦＡＳ汚染の恐れ 沖縄・米軍基地周辺、米紙報道 - 南日本新聞",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FcENDRlZnNXNKX041b0p5NF9xcXBFZ3hvdjFEdWxpMy1EeHRLeEVvby16bU9HcHBBdXdPUHhWMWpzSERJT21DZjZRLXpmaDZBMjM3NEd0RXZlVEM1djRPUFhiX0lIMTB2?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T20:47:18+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "180万人にPFAS汚染の恐れ　沖縄・米軍基地周辺、米紙報道 - ｄメニューニュース",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSmlhU0FFaVo3WUdjNV8tY3o2bndySzZZY1hrY2NFeDl5LUVjS1d5MGRnaVNjVzNDTE1lVU94S2dTb3pZRzNkZ2M2d3BMQ2dLMklqcTZDNkMyVVFqR0xXQ3g4STROelQ3X05laWIwczRXVHFTdEliVjdmUVVmOEZHQjNlUkNMRENKRFZJcWJTN1pmQnNkNmZ2SE5kTGvSAY8BQVVfeXFMUHdHWWNLSEszb2hjbFN3ZjVCN0MyenQtVWRmYjlaY0dMejJLdHRjY0pLdmtuVUdJb05BUHFmMG1sam96OUZYNzQ0QjhUZ2JObExCZ3N2bmFDcUpXeGlSdTlYVlZIM1Q4MWtkZXdzNmNiUXZiTlctOTBJRzRrNFZ1aFE1djBfUFdtQ082bmJVM2c?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T20:47:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "米軍新庁舎に2250億円負担 統合司令部、34年度完成 - 北海道新聞デジタル",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QNTA0TTR1MWtvLVVVNTlHc2o1YVMydFRTSVQ3WEM3OUtoVDNQUTEwdHpIcktMMzJKU0ZqenJxNzVDWE5DSl9TYU9HTU1LUHRSZzlGYzdwNktFUQ?oc=5",
@@ -649,6 +663,20 @@
     {
      "title": "米軍新庁舎に2250億円負担 統合司令部、34年度完成（共同通信） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00WG93X2pJaC1VaFloQm14ZUZIMGh5NTVoY0piRHRuT1M5eF83SDJNQVFESXUzbG1adjV0cHpYcXZVdWhGRGVWR3Z4VTVxNURlVFNXTWtKZzhraWxjaVc0QVRHQ05FcjVUamJWMjlZRWMybWJCZFY1VWYwdVF3TFE?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T19:17:52+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍新庁舎に2250億円負担 統合司令部、34年度完成 - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Sc3E1WEltQUxXajFXOWFia1ZVTDJLOUNGMnJsckFoMmpTaUZYTHM2Qkh4c3NIOUpaT3VZNnNyMjhGRFFDSTZUMW9UTQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T19:17:52+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍新庁舎に2250億円負担 統合司令部、34年度完成 (2026年12月23日掲載) - ライブドアニュース",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BOC03LXJZb1FiX2F4VzdYcmI5TmJxbXpHZ3BMbi1PZUlxS0RPNnVXSnVsSVZfajZmUWhSeHZpOS1Ca0NyUmxuU1NaQnVKVjZmX0JVR2Z2SnB4TEFWZFE?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-23T19:17:52+09:00",
      "cat": "military"
@@ -805,34 +833,6 @@
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KUGFFRjV5OFNOZUFCM0drVEJOMnkxVjBLVllxLUpWcWpvSnFHUGdob3hfRENQaDRqN2hOeHFXdUI1VElERlJ4T3ZOWlZ5b2h2WWVVY3M4Y2dibmVrRVUtOXRsYkR3bDlFMXpGNFZB?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-23T12:25:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "１９９５年の米兵少女暴行時、米軍基地移転先は「沖縄および国内」で国外は検討されず…外交文書公開 - 読売新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfUXNnTzFJa1JfU0NGaGd3UG1YclFTQW4tcFVfSVg2UDVhLUJvV04ydW02cmdHb0lfU2ZXSWE3MVlWLWhIWndwc1ZmTmRfbUNBdW5iQVV0bE81dWpicnctcXdIN2puQQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T12:25:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "日本は防衛予算を増額し、駐留米軍の維持費も増加させた。 - Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbDIzcUR2X2x4dG9sRlA0Sy1aOWdvYzJnN0lXcnZTUE9nMVNRckY2Qms0QktscmVzV2J6WTR6Y05jempka1ZiY3YyYk8xY2c0YTBhaHBSRDduZ1FzRmNjTFFsc2tRdDRnR0dWQ2d0dmV1bGpuN0lMbDVpaHFvd01KNk9CWmluak5zR05rN25RbUd1dUhmQ1BYYTFLeXg1Y0taaVE?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T12:16:35+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍を攻撃したイラン製ドローンにエヌビディア製チップ…「中国・東南アジア経由で密輸」（中央日報日本語版） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0TkhvcldCekp1RlRUbVBleURzZTBFYm03al9PeHBXb3RyZWVVVHY5TTJfb1FpUVBaU0xSS2FzODdWcHp4VEMtQ0VsWVY4ZFdXTndoT0xVa3hXYllFdUVyUElMblBWeW4xZHQxY0RlMWZzelpQaDNESVl3SElOVlk?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T11:45:47+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍を攻撃したイラン製ドローンにエヌビディア製チップ…「中国・東南アジア経由で密輸」 - ライブドアニュース",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HWWhlUU1sdEZYNWxOa2ZjM2szS2w3VU9rUEJ3SW9ndDJsc1NLWkYwYm9oSV9meWdIWWc5RnMzMzlMWmtZMmVRRkFaTUMxNHZYQWh3SkVITGZYdC1PdWhn?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T11:45:44+09:00",
      "cat": "military"
     }
    ]
