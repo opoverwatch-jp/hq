@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-23T14:10:02.658544+09:00",
+ "generated_at": "2026-12-23T14:20:03.484643+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-23T05:21:08.767000+09:00",
+   "updated_at": "2026-12-23T09:05:05.160000+09:00",
    "items": [
+    {
+     "title": "M 4.7 - 62 km NW of Abra Pampa, Argentina",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7zv",
+     "source": "USGS",
+     "dt": "2026-12-23T09:05:05.160000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 5.2 - 229 km SE of Hihifo, Tonga",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y7",
@@ -206,13 +213,6 @@
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfliol",
      "source": "USGS",
      "dt": "2026-12-22T05:47:05.445000+09:00",
-     "cat": "quake"
-    },
-    {
-     "title": "M 5.5 - 54 km W of Atka, Alaska",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7qu",
-     "source": "USGS",
-     "dt": "2026-12-22T05:47:04.311000+09:00",
      "cat": "quake"
     }
    ]
