@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T21:40:02.763887+09:00",
+ "generated_at": "2026-12-23T22:10:03.140909+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,22 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-23T20:47:35+09:00",
+   "updated_at": "2026-12-23T21:38:44+09:00",
    "items": [
+    {
+     "title": "高市首相、防衛省報告遅れ批判 - au Webポータル",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9sbzkzb2VTam96NXV0T0dLdDBIdGVPcXBMOUVOdGlKbVgtbFoxZjJJaHZKek5LN3lkQ1J2bzdIaWE1NjFLMUl0NmtmUlBVb2xEZXI3WDNrT2w1QWVBQWt4QVAzRnJsX09FODZXdk9n?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T21:38:44+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "海上自衛隊、２等海士を停職処分 上司に暴言、同僚にセクハラ…万引きも - カナロコ",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1obFB2eGh3akloSHV0QlNJbFhDdmo1U3hZNE5TSnVROExhbmJzMFFudExFSG9OMlZNNEhSdC1maktLWTdoaDduR1RLdTViMHVSa3gzcVVESUVTaEttVUc1MGxNWElYNUU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T21:30:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "高市首相「もう少し早い報告があればよかった」 自衛隊員死亡めぐり - 朝日新聞",
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9VbW5XcGp5Ym51LXNoWmhDMXI1MFRoN3h3MGxBTlJxU1VCUWc3LW15LWpZWTJuYl9XdHk0dTlUejVOMnVWZ3ZXMFlxajNkZkh3a2lZa0R5cDZKRkczS1lkVmhfZkE5M1VoY3MyMU02eTdYZE01MV9UMjFJdlEyQQ?oc=5",
@@ -416,20 +430,6 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T17:38:00+09:00",
      "cat": "gov"
-    },
-    {
-     "title": "プレスリリース：バク、NECグループのシステム導入提案業務で、AIエージェント『Cobak』の有効性を検証（PR TIMES） - 毎日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hOTNlWHZmT1FwS2RNUHgxMWtUM3VHRldlOUJFa2QwWkZKVGIyOUprcmc3TWwzanNRbjJvNlRyekxuemdfYzljQjhseEZUei1SZjJNQ0JQMERKdUViTzFoWlNldmE3czNo?oc=5",
-     "source": "GN:NEC",
-     "dt": "2026-12-23T17:23:08+09:00",
-     "cat": "corp"
-    },
-    {
-     "title": "田母神俊雄元幕僚長 自衛隊〝私的訓練〟死亡事件に「日本を揺るがす大事件というほどではない」 - au Webポータル",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WQTNVZUF2NWN3b3RqYkU3S2VmbXluY0FLY3RaOHdST3dieDFzY0ZvalZ2S05tbXRMbE96VTJlcGc1My15YzRRTUtBN2J6TEc1MWo0S3N0UWRmeGlvaWp2cmMtTW53aU9QbGEtVnJn?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T17:14:26+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -623,11 +623,25 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-23T21:17:09+09:00",
+   "updated_at": "2026-12-23T21:49:00+09:00",
    "items": [
+    {
+     "title": "沖縄女児集団暴行後に来日のペリー国防長官「地位協定の文言の検討はパンドラの箱を開けるようなもの」…外交文書で判明 - au Webポータル",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtbkFvWVVJaVRjcmtjRkcwMnhjVGxZMzZKTzByUlltQnRhdE1BbWdNMEVaNjhQZ2p2Q0RkcVVfR0d5NHJUN2l3eDVubWxYa3dwdVJodGtwcEpndTJOeFVDLVpkbDE0Tk1kNDdWSVF3?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T21:49:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "在日米軍基地 駐留経費 大幅増額で合意へ – Quebee キュエビー - QAB 琉球朝日放送",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MajVsZWcybmlvQ2hCMV9XV3hDQ0JrTUlPcEVmNXZEWXFoZnh5OVZuZEtxQmJBaFYxQkx3Qm5DVUtjNnd3eVh1YjhITG9ESEpZZnluWFB2Rl8?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T21:17:09+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "在日米軍基地 駐留経費 大幅増額で合意へ - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vWXdpWFhsYXJ1Wk5seXJLQXZBdDZ6QldMZm1UTkxfcTNUQWtCZWlMZDQ3c29nZ2Y2elN0YjVfNVUtYUptUDlUeTVMdkEzTzMtdEV2UHdwT1RNaUlxZWVRdml0RjFwbGJGV25hWnNOS0J5czA?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-23T21:17:09+09:00",
      "cat": "military"
@@ -661,6 +675,13 @@
      "cat": "military"
     },
     {
+     "title": "180万人にPFAS汚染の恐れ 沖縄・米軍基地周辺、米紙報道 - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Xb3BmclFqZjNIdWUwOFBKVkxRdlU0RDNQbENPNUN5MUFrbjZzZ2ZMRFA1TUU5alZNYV9jdnlsR0tnN3Jsb0dnY0Jraw?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T20:47:18+09:00",
+     "cat": "military"
+    },
+    {
      "title": "180万人にPFAS汚染の恐れ　沖縄・米軍基地周辺、米紙報道 - ｄメニューニュース",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSmlhU0FFaVo3WUdjNV8tY3o2bndySzZZY1hrY2NFeDl5LUVjS1d5MGRnaVNjVzNDTE1lVU94S2dTb3pZRzNkZ2M2d3BMQ2dLMklqcTZDNkMyVVFqR0xXQ3g4STROelQ3X05laWIwczRXVHFTdEliVjdmUVVmOEZHQjNlUkNMRENKRFZJcWJTN1pmQnNkNmZ2SE5kTGvSAY8BQVVfeXFMUHdHWWNLSEszb2hjbFN3ZjVCN0MyenQtVWRmYjlaY0dMejJLdHRjY0pLdmtuVUdJb05BUHFmMG1sam96OUZYNzQ0QjhUZ2JObExCZ3N2bmFDcUpXeGlSdTlYVlZIM1Q4MWtkZXdzNmNiUXZiTlctOTBJRzRrNFZ1aFE1djBfUFdtQ082bmJVM2c?oc=5",
      "source": "GN:米軍",
@@ -679,6 +700,13 @@
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfdWUwanp3VVVzd2hsLVU4V3dLM2Rla3B5QWNGQXczWkxoZzdSdFg1enpycFN6ZG9IckJ0TzBGZHg5b1N6eG1vLXZMWmVJSDlNREFVRVVKMkVtX2NMRDlpUmFQWHlia0tDczNCdlRLQWc?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-23T19:18:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍新庁舎に２２５０億円負担 統合司令部、３４年度完成 - 日本海新聞",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05Nl9scHh3Q1AyUE9CaDN0M05UaDN5SkxVWHoxcEMxVGgtbXE4dXAtQm5mMnNVa3VleVB1c3F4TWYyYUtpb2lmVTg0cnJhZGVU?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T19:17:54+09:00",
      "cat": "military"
     },
     {
@@ -806,46 +834,18 @@
      "source": "GN:米軍",
      "dt": "2026-12-23T17:00:00+09:00",
      "cat": "military"
-    },
-    {
-     "title": "辺野古埋め立て1.4％完了　米軍普天間飛行場移設で防衛省、沖縄県に初通知 - イザ！",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBOS3lxVGl5WjhkM1U1M0Vmd1FSTmdOMEtpcFhncXdfa01yN1NEY3JSSGpZSkp0SXNvbjVWenJKdXh6QU9MV1lSMElfN0F6WnpNUTFUb1lvcVZHTDN3UE1sWnExY2FrNTFhaDdrcjIyQU82Zjgy0gGIAUFVX3lxTE1NTkc0NkFQWUNKaHNvX3dOUkNhSFNoWVAxbXhoZThwMFJkOWxETzJLU2xyaUZuZkliRk1zSV8wTVV1RXU0N044ZXVZaExxV3hMVGJWRWRVYmJCeGlEdVA3bVp3b3RIZXlEYmdxMzRjX2gyNF9heUpRTmt6dVNwaDg5eWdSRDE2Umg?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T16:34:53+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "辺野古埋め立て1.4％完了 米軍普天間飛行場移設で防衛省、沖縄県に初通知 - 産経ニュース",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tY3pXSk55bzNDWDZOLUNjYmYyNURaX0tLZWsyV0lreFNhNThxOExiNVRad05SUHplRWxOOC1jNXNuRjd4aG1VRHhVQUZiajZGV2R3LXlWa05Oa1ZDMXFZYjFTN2h1ME05ZXducWRhcDFkU0pCamc?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T16:34:53+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍攻撃ドローンにNVIDIA製半導体 対イラン制裁をすり抜け密輸 - BigGo ファイナンス",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HQUtWMzZrN3NSTnRBczAyQU1JODVRQllzS1RwVVV3N0FZMV9HcHItOV9YXzZZWEdhRDNUVU5FdHI5TV80UjZlRV9feXEyRnZkNkJsNVBiYzAwVEpRclk1X3gwRDRtcnh0cVZOSTBYZWZmNXRp?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T13:05:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍の信頼を勝ち取ったSIG SAUERから保護カバーにまで ”削り出しチタン” を採用！堅牢性を追求した実物ダットサイト『ROMEO8T-AMR SHROUD』が2026年12月下旬に登場！ - PR TIMES",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Ua05taFozTFJ5Y3Uzb0FJOFpGUkVMWFA4YjFUQ1ZiYmFuSVNrWUsySDhrZm94UEw1TlBPTFBadTlpZlkyTmZCU2NSWk1DYjU1VHlKZldoVzFteTRXb3g3M19fNmlpdlRyNGNN?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T13:00:02+09:00",
-     "cat": "military"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-23T21:29:49+09:00",
+   "updated_at": "2026-12-23T22:06:07+09:00",
    "items": [
     {
      "title": "震源・震度に関する情報",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261223122950_0_VXSE53_010000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261223130607_0_VXSE53_270000.xml",
      "source": "気象庁",
-     "dt": "2026-12-23T21:29:49+09:00",
+     "dt": "2026-12-23T22:06:07+09:00",
      "cat": "jma"
     },
     {
