@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-24T07:30:04.408471+09:00",
+ "generated_at": "2026-12-24T07:40:03.329778+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-24T05:58:29.083000+09:00",
+   "updated_at": "2026-12-24T06:58:43.595000+09:00",
    "items": [
+    {
+     "title": "M 4.8 - Kermadec Islands, New Zealand",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u87a",
+     "source": "USGS",
+     "dt": "2026-12-24T06:58:43.595000+09:00",
+     "cat": "quake"
+    },
     {
      "title": "M 4.5 - 96 km S of Adak, Alaska",
      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zjdtlb",
@@ -207,20 +214,34 @@
      "source": "BBC World",
      "dt": "2026-12-23T02:11:51+09:00",
      "cat": "incident"
-    },
-    {
-     "title": "M 4.6 - Carlsberg Ridge",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7x8",
-     "source": "USGS",
-     "dt": "2026-12-23T01:37:59.594000+09:00",
-     "cat": "quake"
     }
    ]
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-24T06:07:37+09:00",
+   "updated_at": "2026-12-24T07:00:00+09:00",
    "items": [
+    {
+     "title": "自衛隊統制「できていない」と見る人は「反対」多め 防衛費1.5倍 - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwQWtSdXpxb0p1aXRrc193dzJkQ2hydWtoUU5pVWNJdUxUTUNFa0l1RmJKdUxQajAtREdDOVJUbkZicC00cnlrRFphdmlBcGIwbDIxRDdBVWltalVwaE12ZFYtMzVXY0k?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-24T07:00:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「むちで50回以上たたいた」逮捕の元自衛官が供述 陸自3尉死亡 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LRTNYYTlkNFY0aWpXSkhsc180azllLXEyQjBHZDlYR25fN08yd0EtTHFCNVRYcmliQWl4N0UzVUMxVVpZX1duZFdxYWtqNWRO?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-24T06:49:31+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「私的訓練」自衛官死亡 小泉防衛相「類推できず」が安全保障に関わる理由 インテリジェンスの失敗とは #エキスパートトピ - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdjctSWNLYXByZ1hpWU1lZEdxRVFwc0kzclNHb2FHdE5TSWQxdDBzbndjaHVOYm8wdFh0Y2V2b2U1a19adXptMk9lS1FaWjlxNkdFVjhDc0FDTk02ZnQwbTdyckp6ZWROTzNfU2VSQTVCQTEyZjhKcmZ0LWpyeHZRckczeTZOeUdV?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-24T06:32:28+09:00",
+     "cat": "gov"
+    },
     {
      "title": "「関連文書はほとんど黒塗り」過去にも幹部候補生の転落死で説明が二転三転…識者が指摘する自衛隊の“閉鎖体質” - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tcF9SeW54NHRYdTRxZGlzYkt6Q2wyZWFTelg2TUJUdVd5SFF3NllnX0l5ajM0Nk5GdjlDTnRZd2lQWWNnX3F3U1BfYjBDM3JVM0hkUGdvb1loQjVBVDVyVlh1b1pUNm5PZ3lQcXE3VFdheksydk1BNmdRQUNnNFk?oc=5",
@@ -408,27 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mNXM0bkxDRFVvLVVtcnZXVU9yMndHSk1lSVlqQmVEU3FqQ3gwc3dtT3ZNRGF6cHl1NWxsRWRJdlNzckVlb2VNNkdNU0lENGNoZXRneGN1d3A0WlN2UEFycHZNbw?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T20:34:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "国道通行止め訓練で「目立ったトラブルなし」 陸上自衛隊・東富士演習場めぐる南関東防衛局や地元の市長らの会議 陸自とインド陸軍の合同訓練を2027年2月実施へ=静岡（静岡放送（SBS）） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qZDM0THE5XzdQY2VBcHZ6TzRDUE5SMlVNOFBkVVNDS1IxXzlnVlRoeDg0S0JoejRrS3NXM3FrOU9nVS1CZW8wdm5ESzFIOVJHMm5LVmluSzFFRG03aktaNG5Nb29VT01NUTEyWkhZcWtkdXptalRoSVppUkwzbHM?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T20:32:12+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "国道通行止め訓練で「目立ったトラブルなし」 陸上自衛隊・東富士演習場めぐる南関東防衛局や地元の市長らの会議 陸自とインド陸軍の合同訓練を2027年2月実施へ＝静岡 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NRGdrSE4wZVB6TnVWb0t0QWdXQmtBbjhpb21oM2k4QUdSdVQzZU5LRGVYUzFYbWlOVGJoUzc3WXBPVWQtS3JNRXRVeDNLbXJ4UVJMMlp0MA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T20:30:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "高市首相、防衛省報告遅れを批判＝３等陸尉死亡事件で - 時事通信ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mZS1heVVzaGpmTndvOFFfRER0THdQQWN5Y21Cc0Q1M1RURlJtVEhXNWYwQXF2THV5ZElhTkR6N3kzQWtRVGZ1UzVuVUxlR1lOYVZ6LQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T20:23:00+09:00",
      "cat": "gov"
     }
    ]
