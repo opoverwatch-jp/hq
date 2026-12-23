@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T15:10:02.898423+09:00",
+ "generated_at": "2026-12-23T15:40:02.877289+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,29 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-23T14:06:57+09:00",
+   "updated_at": "2026-12-23T15:24:11+09:00",
    "items": [
+    {
+     "title": "オリジナル フレーム切手「海上自衛隊 練習艦しまかぜ ～栄光の航跡～」の販売開始と発表式の開催 - 郵便局",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42RG83NVBTQ2RVMUFPM0F2N3ZuUVcycHpieEdFWXdORmZEX09WUVNMSzJBSzU1YTJaRDdTUHRvNHprdXRDMDN4dlAwd19KV2tRZkx0eEhIUUZSdHpZWlBlQnBYdnNKNEZDVjVYRjNwZHBGanllMERqaDJsNkVXYXM?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T15:24:11+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "自衛隊員が亡くなった事件、小泉防衛大臣は、メールでは事実を想像できなかったと話しました - やさしい朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zdDlJekZyNkdGdXJwQ2VPNGtIUDlDa1M5LXFWWnRQcVRSV0hBNTZrNlhXWnExcGJxeVQxRzJ4SldERG5HT2J4alpsdTRQYTZmdWhRLTN5d3dmZENaNUtjNXAzTDFQdzg?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T15:22:30+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "どうして「私的訓練」に参加？元自衛官が明かした“理想と現実”…ヒゲの隊長は「集団暴行だ」死亡事件を猛批判 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10QUg1c2hJMTFmSWY2SEZkZk9FY25fZjBiQUhEcTd4bkNUZ2lwdS12djZCRW9nNnVvNjVRVlJGTDA5Zi15TjJNNjQ2bFM4OTFtbFFQVy1mZFA2ZDdTbmFQUnJUOUZELUJnb2dRV0FiZUhjd2N1UEM1dXZuaFR5dGc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T15:00:37+09:00",
+     "cat": "gov"
+    },
     {
      "title": "「私的訓練」で幹部自衛官死亡…板妻駐屯地の自衛官も逮捕 勝又市長「極めて遺憾。信頼は揺らいでいない」 静岡・御殿場市 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nTVhnbWs4ZUFMZVRNQkpOcE5XZFJUQzFJUGp3dlcybzA5RVlBWGNSbFRJYmluUFFfUFVHZk8yTG9xVENJVXg5SWVGdE1nRHZMQzI1M0J5OG4wdS1ZQzNXcHBqdkYwbl9MZDB5RHNvWllSV0JKdFpDMVFOOTg3YWs?oc=5",
@@ -320,6 +341,13 @@
      "cat": "gov"
     },
     {
+     "title": "「すがすがしい気持ちで新年を」 陸自が兵庫・姫路城でクリーン作戦 [兵庫県] - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBucTZQSUxCSHRPbm5DRUdHWWZRY2QweFJiM3loVjE4ZUhFWmw0eFN3Nm82cEtyVlFCa0duRHpnMnFqM19iOHhmMUJwOWhaNzVKenFrenFYWVVVV2hxRVp1S3h1cml4Wmc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T10:45:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "プレスリリース：富士通がAIエージェントで実践してきた「仕事の変え方」とは。人とAIの役割分担から業務への組み込み方まで、富士通 伊藤百花氏が事例で解説＜イプロスAI 2027 冬・1/27・聴講無料＞（PR TIMES） - 毎日新聞",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zWURZeXFlUS16bHVHWEV0QVZGUTg4X1lReDl3VkRFQjE0emFXZXNLM2o3eWVHc2V6SXdwNVFvaUhjLXVheWNLcUpRLWVTdXR3NXpQeFd0bVRpaU44cG9Ma25fZkx3d3Zo?oc=5",
      "source": "GN:富士通",
@@ -332,6 +360,13 @@
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T10:12:00+09:00",
      "cat": "gov"
+    },
+    {
+     "title": "民間商業宇宙ステーションの開発・運営を目指す米Starlab Spaceへ出資 - www.mitsubishielectric.co.jp",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQMnN3UlU3a2tyYURKdlBad1VlTS1WR3F4N2Z3SDMwZ2pLYnpUek9Ma3VMWFE1ekVraXRCUjg0VXZRQUVfMmJFUXJqLXRxLTVaakRSN3U0b2RQLU1IVjAwQ1d0eC1wTkE?oc=5",
+     "source": "GN:三菱電機",
+     "dt": "2026-12-23T09:48:16+09:00",
+     "cat": "corp"
     },
     {
      "title": "【陸上自衛隊３等陸尉死亡事件】小泉防衛相、危機感の欠如露呈 - 山陰中央新報デジタル",
@@ -394,41 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TSDJjWGhKM1dwWDI5TlNXY25jYmd2MkJQVnFtNXpFX3Q4bHVYcVpzNFlPSDQ3UlE0Q2lPTE9relZ5aWpKSlR5b1RNV1RIMkNlTEMxMm05eER0c2ZUZUhYOWVWN05wS3BNdkZ5b1V3LWNZdUpKbkZRaFBlamkwVGc?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T07:46:40+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "韓国<b>防衛</b>産業、弱点克服へ「日本製ミサイル」をベンチマーク - トピックス｜Infoseekニュース",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.infoseek.co.jp/topics/dailynkjapan_324193/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3A3jWmT0em-rGEnOxeBjr4",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-23T07:44:20+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "韓国、国産の戦術橋を4年で開発…米国も関心｜Infoseekニュース",
-     "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.infoseek.co.jp/article/koreawave_3668669/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0bHZOnPVo_aYZL4zVYpfR6",
-     "source": "GA:式/装備/防衛",
-     "dt": "2026-12-23T07:23:22+09:00",
-     "cat": "alert"
-    },
-    {
-     "title": "自衛隊に信頼される組織であってほしいと願うから問い続ける 陸自「思想調査」問題 熊日取材班・植木泰士（熊本日日新聞） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aSHdqd01yUEVaQUJwRWJpNmlYdW1hbkJEU1B6d2QyQzdxQXlMNlMxM1JXaWdVU2ZUVTliVFFMN1VuSEwyTFFOTFUxWkZ4YV9VR0pkWmxkY1czSF9yb2g5Z3o3ZDlnbnlCRUl3YnlFbGFoWDZlRjN6X3VKUDU3SDQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T07:15:58+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「こんなことをして何の意味があるんですか」上官に反発し終わった私的訓練 元自衛官が訴える環境改善（MRT宮崎放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUWTJKUGpJeVFXN0lGYWE0N1RXQ0tPbWtyU2xrMHVMNXdJYlNWdjdQQzNMeWF1LWNBUDFwekVPSE92OWZrYmV6ZWNrdUYzN2JCeEVSRVBQbzU5NXJRc1U1dGhkNGt2cG1BSjFBWFFwY2VaanZFcWJSNHBqZmdJckE?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T07:05:13+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊に信頼される組織であってほしいと願うから問い続ける 陸自「思想調査」問題 熊日取材班・植木泰士 - 熊本日日新聞社",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9nRnBHQmhleHZ4ZTFteFVBNERzLTYyNlk4NS1NRnNKREdPRC1kcWZGLVdMdHBJRGczQ2RQRHhvSGc5NDh0a1JCbmZNWWlxd2M?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T07:00:16+09:00",
      "cat": "gov"
     }
    ]
@@ -675,6 +675,13 @@
      "cat": "military"
     },
     {
+     "title": "米軍を攻撃したイラン製ドローンにエヌビディア製チップ…「中国・東南アジア経由で密輸」 - ｄメニューニュース",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ1FyR2hKLVNGZEt1ZnhYU1NxSWhYSklYS3hUZXo5cjF1akpRU3lYbTBUQ0NZMnhSTWZoQWQ3ZWNzNmZuVmhfTHBmUWExTjZPU3Z3UDk4MWxUS2ZteFp0MDNpWlNIak9oVmRPWlRsbFpZNXdadUV5QTNGUlZjaXp3aDB5U3cyR3fSAYwBQVVfeXFMTmtwUnJLRGxGS3FuREhtblhvVUdWYy1CRVlZeDA0eDFpdGZyNnBVWGsxenltaWQ2ZzNyYmthVEtEeEFVbVNsWnVjaWhKOHRBWWgyd1BydHdvM3RUZ2FNd1ZXWnVyZ0hXN080R0lmM1pYQUJnWWlPel9lRDNlb0huMVFLeXRfTjlMYXViZUQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T11:45:00+09:00",
+     "cat": "military"
+    },
+    {
      "title": "エヌビディア製品がイラン製ドローンに搭載、中東で米軍への攻撃に使用…中国や東南アジア経由で密輸か - Infoseek",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fQlFLbE1DMWc1R2g3WXB5MDNtWVA0YUZ0UWZLeWd5Yml6SkpWNHF3aUZYM0dsYmpMR0dFak14bW9ZdGdPSnptSjFnYzR0cW5MczJfTFk2T0JPOUVOYXlFY1FMOGpDRzg2RlpZOG9CZzQ?oc=5",
      "source": "GN:米軍",
@@ -826,13 +833,6 @@
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYcE52cGVfNTRKSDltZWI3VU9lWGJsYlpTNFVxUVRBYXhUdEUyZjNCWUpZQzlZa09GSFM4TUVkWlEzTjFXUmFwU3ViaGhVUEZsWm5sX3lDTjhoVk9B?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-23T06:15:34+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍、キューバ周辺で演習 近く海兵隊を派遣と報道 - 47NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBMSXpXQ1d0djlDN1o4Mm1JenNSMXlBdnBTYmZKR281cE40YmxzOVNMc0xiRVZuRWJXVFZKYjUxMUNwR3lmOHU2T2x5QQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T06:15:11+09:00",
      "cat": "military"
     }
    ]
