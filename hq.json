@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T00:20:04.290494+09:00",
+ "generated_at": "2026-12-24T00:40:02.675175+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,22 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-23T23:12:21+09:00",
+   "updated_at": "2026-12-24T00:11:39+09:00",
    "items": [
+    {
+     "title": "ハピネット「R/C 陸上自衛隊 10式戦車」レビュー（HOBBY Watch） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaczFOZXc0XzY4NTdxSF9NaXhQYW85OVRmQThtQkJNcVcweF9YYmgzLUNhUHNUaEJpUWZSaUFGOUphU2drb1dHYVNFR2VoZGhBTzhIdG1CUy05Ty1zdjBvaE5DVVVoeHZrQVM3LXVadW0xQUhnOU0zVEtrQmxReEE?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-24T00:11:39+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "ハピネット「R/C 陸上自衛隊 10式戦車」レビュー BB弾発射の射撃アクション可能！ 泥の中も力強く走り、水洗いOK - hobby Watch",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81ZldScDJYZjNMSUw5TEtCVmpfSjBVRVdrOWMwRTc0OXJxWWJNei1MWFNndVFLaWZRczl5T0puNHB4VzhPZWx0YWw4WDN1dWh2MHhtc3djaEVvQXNmUkxWX1NEa3FQZzZmZ0E?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-24T00:00:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "画像・写真：高市首相、防衛省報告遅れ批判：時事ドットコム - 時事ドットコム",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mZF9zMUpBUng3LUUwczBlX3BNcWlseVdzdGtjc3JWTk1QaVNuZlBfSV94M1NSSU53UWYxdmlidmpvb0tDRGcyWlpRNXNTdWxpMEpSdmtOcldDVzgwbTdFWnF0Vlg?oc=5",
@@ -293,7 +307,7 @@
     },
     {
      "title": "高市首相「もう少し早い報告があればよかった」 自衛隊員死亡めぐり - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9VbW5XcGp5Ym51LXNoWmhDMXI1MFRoN3h3MGxBTlJxU1VCUWc3LW15LWpZWTJuYl9XdHk0dTlUejVOMnVWZ3ZXMFlxajNkZkh3a2lZa0R5cDZKRkczS1lkVmhfZkE5M1VoY3MyMU02eTdYZE01MV9UMjFJdlEyQQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxZHR2MmlURWNKbGkyc24wX2NHUVEzdTB1U1RTMExJemp0ZHFRb2dGNm05M2dSeUc5V212M3VHeEFLc3RUT1BhQUUyZU81YXFMY002dnhTRTk2Z1owb3dLcEQtZzRTQ1k?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T20:47:35+09:00",
      "cat": "gov"
@@ -369,10 +383,24 @@
      "cat": "gov"
     },
     {
+     "title": "中国海軍艦艇が奄美大島・横当島間を南西進（12月18・19日、ルーヤンⅢ級、フユ級） - J ディフェンス ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yMmxVcXdEUFBsX0FBa25QZVVVdlozc0F1QTFNbS1VSGpJN0NPX1k2MW00SU9SWk9keEpzZlZ6ay1IYUhHd3pWcFhDdGl3OFJ6NW0zNnNsaDdjQjVl?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T19:40:00+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "陸自“私的訓練”死亡事件で小泉防衛相に浮上する「辞任論」 自衛隊の文民統制の問題も（AERA DIGITAL） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoTFJmUmN2d2xVWWZmbm83cnFMMG5QZG1iLVR1dVc4S250YlF0aDAwcmNQUWYxVFVTQW5tNkhXQ3dqeGl2UFo0b3hCNmc5OTgteVU1MjUyNkpNeVJTM3BVZXVDdXk5NzZ5elY0Y3hKSFBJWWM2QlFYT3hzMGtTVGc?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T19:30:37+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "「自衛隊に自浄能力はない」元自衛官が20代隊員死亡事件に怒り…「暴力、セクハラは日常茶飯事」複数の証言が浮き彫りにする“構造問題” (女性自身) - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa2JBVWk5M0x2TGlfRDNFLW5JdmViWUlVMldGRVp0UERiWGVDVkJfeFF5T3lBVTFQOENiZUJhaVduSVF3bG9qNWtkendrOHdXRENWZjA2Ym1qR1h5VjJPZUtlWkk2aW5DcURNQUtiMVNjeEdONUExT1h2WjlSSWFvZWJXYTNYS19ISjZHSmVR?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T19:15:16+09:00",
      "cat": "gov"
     },
     {
@@ -401,34 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SdGgyUDdRbWRLdGN3S2M5Y1dQOVY1OVlDUmhaaDhjdmNJUWtQRDhoMWdXUHp0OGhvd2I2MTFDMzAyWUlaRWV6T2xVc3lxTjJBZE9wNXNiUU16dzJPV2w4MEM0ZlAtZU13aFZrc3N4X2FzRmJ6bDNOTFR1NDI5UWs?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T18:52:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊員死亡報道でTBS井上アナの発言が物議 | スマートニュース - SmartNews",
-     "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxORE9RY2RhTTFkNmN6WC1RUjFxZWpSa1JGSVBoQ2IzUS1DcDJ3YVdNZjlJVlViT3NxdXIyMk9KUmlUQ2R2dDlqWUxOaGVhcGVjbW9URFhJd0FiNWlwZVBpOHZOWEZqWDZFbUtIRHR6MmVUakxQaURjZDZ1OU04ZmxuS2pFQ1hlUkF6THFhWjhEeExtRkxzRENjVGlvSnZGVXNUZXZrenR5dXZVaHJXaU8wOThIcGxWZW1sTllSMnAzbEdsTkc0dk52UzFLczlpV1pSMktPWU9kT1R3ekFOZ3dIcHRWeHY3dnFVT09Pd3MwR1lkek11RnJ4MEVCaEdiclM1V3JYMUFXb3IwNnpGT2duWnhxWE9rRkw2U3d5VENLbU40S19sclNjRHdtSGhCZDdNOWNwdlZpREYtYThYbjJtT0ZUdDN2bm8zOExPdFhmY0U2RGc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T18:46:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "岩国基地騒音度調査で28項目の照会 防衛省に岩国市・山口県 - 中国新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13X0FSWi0zaGpkR0RzYkYzSHpSRmR4QTVGaFBPSGQ3bXc5VTNJS3cwUWlWUXloRnVsYURtT0otNDdBRnlwblVWSERLb2g3bnJEa3o1V1JhWmthUQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T18:41:01+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "岩国基地騒音度調査で28項目の照会 防衛省に岩国市・山口県 - 47NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Za1YyVWx1UDN2bHUwamx5andtb0tidUh5ZGhHQ1Bqc2RMOWdpbF9MTExRRDNkQ204NjNUMS1HbWgyak1yd0p3YkpQOA?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T18:41:01+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "令和8年度日米豪共同離島等統合防災訓練を2027年1月22～24日に実施予定（12月21日） - J ディフェンス ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xRVBQbjBFcEY0c0hWWS1nWTZxbVRTQ0lLWEtndG5sZ2liRDZueU5mLWVxeFRuVjlPbmxkaF9uU3gwZG9uaHUyUjYwR3lOa1NSczExWWxMNFN3YWZr?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T18:40:00+09:00",
      "cat": "gov"
     }
    ]
@@ -626,6 +626,20 @@
      "cat": "military"
     },
     {
+     "title": "在日米軍の駐留経費“思いやり予算”大幅増額へ（日テレNEWS NNN） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA3eUIwRG1kWmN3ZVJ3Zy1BQWxfV0xxcGZpNGNDU3FBTFJwdVdzd1lyYXlHR21lc3ZWOFl5NmJmRlh0eFJ5dE44WGtwRTg5amdrVGxlaW1TVUFSZTVodEMxNDFkZHUzRE12ODdaNzZ3dVdvZGxJTUx1UGYwRklMWEE?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T23:41:01+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "在日米軍の思いやり予算 27年度から過去最大に増額で実質合意 (2026年12月23日掲載) - ライブドアニュース",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1feE40YlVjMU94SHNkeGRNOHZpaGd4R01YSmxGMnFVa1VTZUJyd2tHeTlRWDZ1WThYdXc1NjZwdTQyNHBCTkRTSlZIWkVyaUEzdl92ZVQtNUxIS0hHX2c?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T23:41:01+09:00",
+     "cat": "military"
+    },
+    {
      "title": "沖縄女児集団暴行後に来日のペリー国防長官「地位協定の文言の検討はパンドラの箱を開けるようなもの」…外交文書で判明 - au Webポータル",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtbkFvWVVJaVRjcmtjRkcwMnhjVGxZMzZKTzByUlltQnRhdE1BbWdNMEVaNjhQZ2p2Q0RkcVVfR0d5NHJUN2l3eDVubWxYa3dwdVJodGtwcEpndTJOeFVDLVpkbDE0Tk1kNDdWSVF3?oc=5",
      "source": "GN:米軍",
@@ -813,20 +827,6 @@
      "source": "GN:米軍",
      "dt": "2026-12-23T18:44:00+09:00",
      "cat": "military"
-    },
-    {
-     "title": "US Orders $192.8M in F-35 Retrofit Work for Block 4, Life-Limit Upgrades - The Defense Post",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IUFJzVjFOaFNwRmRFSnVCUks2SUcwOEs1RUxPQUV2SnI3aXE4UmlmYjJtdkNBX0ZLd1EtR011dW1DUlpIMWpKOW5ZdW5WM2c2d3RVMFJWNm9CQ1lLdGE4aUNqYkJjQWVGSjg4Vg?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-23T18:07:12+09:00",
-     "cat": "contracts"
-    },
-    {
-     "title": "U.S. and allies spend $192.8M to retrofit F-35 fighter jets - The Defence Blog",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPREsxWTczYTd1V3VZb2NZV2o4XzFNWkl1N0c0UFVZby1NLW1pYWNseWRkcHVLaVp4UTR1QnR1RG9ZM2ZfTi1wV2o4TmY2aTFxTHZ2NFBIMGw0cm9IX0xybjFlczhrUkZlV182UG5GTGo2aGllQ2pnX2YwYzhqUlhhdmY4Mko4bXVpNkU0?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-23T18:05:48+09:00",
-     "cat": "contracts"
     }
    ]
   },
