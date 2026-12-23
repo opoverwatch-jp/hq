@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T12:10:02.922772+09:00",
+ "generated_at": "2026-12-23T12:40:02.483825+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,36 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-23T11:41:24+09:00",
+   "updated_at": "2026-12-23T12:08:00+09:00",
    "items": [
+    {
+     "title": "酒気帯び運転で2等空曹(50)を停職3か月の懲戒処分 航空自衛隊新田原基地 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YMFZNNnRSdFAwVndqd2t1Vnczc1NCRHNuOXdIYlkyXzBsM0lnbUtYekhQeDZROTZmSmsyakYyck5HYXFhTnVOa0hzUmh6TzYtSUtJTlZJRHM2QQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T12:08:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【写真】さつま弾薬庫2棟、計3000平方メートル――防衛省が設計入札公告 - 南日本新聞",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5uTDJnakdMQUZ0aHVnblRFRmhXcnFfR00xeUR0dy1wS3pPaUtucGtzTm5CamdfemZ4cjJuTUxDNEpZaE9ENk1hcFplWndxeUZSQkoyOS1HQQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T11:49:21+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【私的訓練】阿部亮容疑者がスタンガンあてる「暴行動画」か…複数容疑者のスマホに残る、警察はスマホを押収…長野・松本市の山中【陸上自衛隊員死亡事件】 - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tQnpZR1Q0UmhnM0JkTk1oei1RQW50QXFHVzlaREY5U0RYNjFvR3puUGdKTEtUVmV0ZnhTc21VTU9LeXA0NTNKS1ZTWS1tSXJFZVR5U2Nia1BSZw?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T11:47:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "【私的訓練後に自衛官死亡】松本駐屯地に記者会見の開催を再度申し入れ長野県内の報道機関【長野】 - 日テレNEWS NNN",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc09ZckEyMU5ZdDRsUjlfT1dBZ0YzZjB2UGNZRXc3c200bEcwR0NsN055R295clFvaFp5Yi1LT0kySjdocVBfb0NzaUVvcFhHQjJTNUUwN1F1SHpnVXJmcUV2dkI1X3g4Z1pQYjdRY2xQRDdkQU5RM0pXemN6X3gtZDdQdUMxQVE?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T11:44:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "【先出し全文公開】事件の謎を解く「秘密コイン」を入手 阿部亮容疑者が殺人部隊に憧れて作った「NORG」の正体【自衛隊リンチ死事件】 - 新潮QUE",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE83eUpPbVZGUkxpSG04N1JfNnJ1eEI5Q20wRFQxQm1kZFprUWxhRHpOdFVLdS1vZGRKb2JhUFVsMGJRT1BOZ2l2X0h0clYzaFZV?oc=5",
@@ -402,34 +430,6 @@
      "source": "GA:式/装備/防衛",
      "dt": "2026-12-23T06:33:59+09:00",
      "cat": "alert"
-    },
-    {
-     "title": "小泉進次郎氏「分からなかった」では済まない自衛隊の秩序崩壊 下士官が上官に暴行の衝撃（東スポWEB） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yZFFEVktaQXIyYTNTS2pUTmVlam9uZDNxcFBndHhBOE13OUJwMXJWT3Azc1RnMkcyQTJtTGhhRkNHNTNqQU1mcnp5RnN2VFgxQzdxelFKSnBjQWRHYlluQ1N0bjc2TVNTRDdueUlKRnJpY3NGY291MS1vd0xlTU0?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T06:07:14+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "防衛装備品75%国産化に増やす理由、防衛省が産業基盤戦略 - ニュースイッチ by 日刊工業新聞社",
-     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1Lc0FUc3ZCVnIyUHBNdUowV3N4RzZLUThIb3lFN0VPUlRnZU9PVFM0S0w1YVNrWVh1aDVfU3ZnN0Zldw?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T06:00:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【検証】重大事案伝える『特別速報』で小泉大臣に報告メール…なぜ集団暴行と見抜けなかった?自衛官死亡で「無数のアザ」と記載 専門家「有事に備えた組織改革を」警鐘鳴らす（MBSニュース） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXOUY2eDZLOTRQZlBkQjdGc0Y0MVdkdlA2RnNwMElHQjAtSjVjWGpzbFJ1TUlXbmVHWEZhV01ISU5kQi1peDVlLVZZNk1uT3dpdWNkNzRfU0ozN2xrN01TYzFMcndWS3RpVU9GTkl2bUlsSjRmQU5Xczktd0hFdDg?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T05:45:29+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "京都府が舞鶴港の「特定利用」受け入れへ 自衛隊訓練想定し整備「あくまで民生利用が主」要請 - 京都新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42UUVYTkIweG1iSm5EY0hGbk9qSm11VDMyTDdwZnk0dGd0QmtiR2RpY3dSZEdBd3VyeEVvS2lybWlhcXREWVVhY0tRNmxOUHBvQklXQnZSd0w?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T05:00:00+09:00",
-     "cat": "gov"
     }
    ]
   },
@@ -623,8 +623,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-23T11:45:47+09:00",
+   "updated_at": "2026-12-23T12:25:00+09:00",
    "items": [
+    {
+     "title": "１９９５年の米兵少女暴行時、米軍基地移転先は「沖縄および国内」で国外は検討されず…外交文書公開 - au Webポータル",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KUGFFRjV5OFNOZUFCM0drVEJOMnkxVjBLVllxLUpWcWpvSnFHUGdob3hfRENQaDRqN2hOeHFXdUI1VElERlJ4T3ZOWlZ5b2h2WWVVY3M4Y2dibmVrRVUtOXRsYkR3bDlFMXpGNFZB?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T12:25:00+09:00",
+     "cat": "military"
+    },
     {
      "title": "米軍を攻撃したイラン製ドローンにエヌビディア製チップ…「中国・東南アジア経由で密輸」（中央日報日本語版） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0TkhvcldCekp1RlRUbVBleURzZTBFYm03al9PeHBXb3RyZWVVVHY5TTJfb1FpUVBaU0xSS2FzODdWcHp4VEMtQ0VsWVY4ZFdXTndoT0xVa3hXYllFdUVyUElMblBWeW4xZHQxY0RlMWZzelpQaDNESVl3SElOVlk?oc=5",
@@ -794,6 +801,13 @@
      "cat": "military"
     },
     {
+     "title": "米軍、キューバ周辺で演習 近く海兵隊を派遣と報道 - Excite エキサイト",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrSWxNZWlwUkZOTGljeXF0NldsVUZhMkNSeTJ3Z2wyWGN2S0V4WHdTdUhKWklJQ3k0ZnQ3aXhRaTJJVGV2TUNTNURRNGxyaGNJT3F6bi14V25BVjVNWWNwaWZCTFVxejF1b3l1RXNaeTU?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T06:15:00+09:00",
+     "cat": "military"
+    },
+    {
      "title": "米軍、イラン港湾封鎖で貨物船攻撃 - ｄメニューニュース",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMmJPSU1CSEROdjdsVFlCekwzSzdxQ2ZfQXhZaHg3TVhqWHFtdHNSRDRZU3k0XzRSUHAxM090QUhuZUZvSVVCMjFheDRSV0hHU05yUW1qdUtZaEJIdlEwNVpVb3BYdnZpS2Ixem5ZMlVwOVlFaW1qRmNPV0J3bHJiV3RMWGEtalpQTEHSAY8BQVVfeXFMUDdwNjlaNTl0Q0VmeUhHNG43WmlVRG5VcG92dHZJZGVBdEEtbFNLMTRqbW5CSGc0SUF0ZEMzUHVtRmg1VEpRdzk5aEY5RFNBek44aXVnQ0hMQmVkanJpYXRnSWd1V1ZiZlZSbHR0SklmQWxMVWJ6VXRsdWFBUW5YQWRFTmhINmU2cy1TQW94R1U?oc=5",
      "source": "GN:米軍",
@@ -819,20 +833,6 @@
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNa1NZbGZ5YWlGbUMzRlJEdWVmT3k5eVdSR3dZU0d6SnBqY0dOM2VaX0Niek4yOU1JT2tIQ1F3aUNRcU1DUUtYM1ExU25wX0xHRUc1RkRBdjVDbFY3UlpF?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-23T06:08:23+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "Space-EyesがKMS Solutionsを買収する契約を締結、米海軍防衛事業を強化 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RVXNvUzEyZE50OG44N0M1eFJTajR3bDY3VlRDY19abklSc0lpQXpEeDNrMzVRSDZYZDZNWEI3Qm5QSjVZUGtoRm94X0o1cjU0d3pHdGM1eklvTml3TTFnbnZ6MS1TVERRRXcwNUZkMnk?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T06:05:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "軍属の飲酒運転 再発防止を要求 県、米軍と防衛局に - 琉球新報デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tYjNFMWV4bC1jSHlmcmQxZTRsNVFnTnpEMmRGRTB2bjlpV3M0eGM1dGVXaXYzSWlhYnZxVllXeURLTVkxRGdSMnd4aXB4bnZhU2RFMUpvcW1zX1cwbDk0Mw?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T05:00:00+09:00",
      "cat": "military"
     }
    ]
@@ -957,8 +957,15 @@
   },
   "periphery": {
    "label": "周辺事態",
-   "updated_at": "2026-12-22T12:13:55+09:00",
+   "updated_at": "2026-12-23T12:20:31+09:00",
    "items": [
+    {
+     "title": "Taiwan tracks 17 Chinese military aircraft, 6 naval ships - Taiwan News",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBmUmxqMTF1UUlSa002OUdDSVY1VzVDSlJUcWhVUWk4UXhSSml1cUJBQlk4Wm5lYVNaemwzOEM2NkJ1LV9NcHo2a2J1QmhJM2tvU1VhamtQYUU?oc=5",
+     "source": "Taiwan News",
+     "dt": "2026-12-23T12:20:31+09:00",
+     "cat": "taiwan"
+    },
     {
      "title": "北朝鮮・金正恩総書記「核態勢を強化」 日本の長射程ミサイル念頭か - KSBニュース",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BbFNrTlV3d3VLSnE3QjdkTTE1bGg3QXF4WU1DMlBLZFVRVEloMnZKSFQtSlJqREh3NFJsSzNWNzRxakpZS25FQTkyN2RwbU1CNFFLWkpB?oc=5",
@@ -1257,11 +1264,6 @@
  },
  "taiwan": [
   {
-   "date": "2026-12-08",
-   "vessels": 10,
-   "aircraft": 3
-  },
-  {
    "date": "2026-12-10",
    "vessels": 9,
    "aircraft": 0
@@ -1325,6 +1327,11 @@
    "date": "2026-12-22",
    "vessels": 6,
    "aircraft": 0
+  },
+  {
+   "date": "2026-12-23",
+   "aircraft": 17,
+   "vessels": 6
   }
  ]
 }
