@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T03:00:03.858972+09:00",
+ "generated_at": "2026-12-24T03:20:03.468899+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -1230,6 +1230,13 @@
      "source": "山陽新聞",
      "dt": "2026-06-28T16:00:00+09:00",
      "cat": "attack"
+    },
+    {
+     "title": "高岡市白金町の住宅火災で放火の可能性浮上 火元の2階クローゼットに火の気なし、1階窓ガラスが割られた跡…警察が検問でドラレコ映像などの情報提供呼びかけ - TBS NEWS DIG",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40c2swZ3paSUtRa1R2OTNYVmx1NFJVUVRZSV9Tb2Y3RDBsWVVUaVNaWmVHREliTkVJMTlNS2ZRN2IxNlBTVDc1Xy1tZkRHUmdrbkl1cmRNNjI5a3lNSTZHalNDNWEyV1k?oc=5",
+     "source": "TBS NEWS DIG",
+     "dt": "2026-06-11T16:00:00+09:00",
+     "cat": "arson"
     },
     {
      "title": "放火か 東京電力の事務所で火事 不審な人物の目撃情報も 複数か所から出火、油がまかれた跡 山梨 - TBS NEWS DIG",
