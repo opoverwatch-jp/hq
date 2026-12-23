@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T06:00:04.558439+09:00",
+ "generated_at": "2026-12-24T06:10:03.346142+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-24T00:11:39+09:00",
+   "updated_at": "2026-12-24T05:00:00+09:00",
    "items": [
+    {
+     "title": "「むちで50回以上たたいた」逮捕の元自衛官が供述 陸自3尉死亡 [長野県] - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxZHppTW9zNVI2bG5ENVNHamRYSVVDakZvVHc0RVp4VzQwbEdTUXdrOE5XZ2NuSnhIZmY2WnBWVzM2Z3lnbk1qUHFMV2JOMnY2bTZTcFpKc3ZhTUpJNFJCUkFsemhRdTA?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-24T05:00:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "ハピネット「R/C 陸上自衛隊 10式戦車」レビュー（HOBBY Watch） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaczFOZXc0XzY4NTdxSF9NaXhQYW85OVRmQThtQkJNcVcweF9YYmgzLUNhUHNUaEJpUWZSaUFGOUphU2drb1dHYVNFR2VoZGhBTzhIdG1CUy05Ty1zdjBvaE5DVVVoeHZrQVM3LXVadW0xQUhnOU0zVEtrQmxReEE?oc=5",
@@ -422,13 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ROTN6VUxlaDRYRVBpY2Z3RGc3ZUp2RWlXeVNRYmUyM2NOeXN2WjExVnR6cW4zZjZRQ0IyTEswQVBBUS1mOFByNWpmQk9qMHBpcTVzZTV2Q19pUXJFYTVZcGpfOTA4VVRjYlJudWhyNENIZjhuWkI2ODNCQ3QyMmM?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T19:45:02+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "中国海軍艦艇が奄美大島・横当島間を南西進（12月18・19日、ルーヤンⅢ級、フユ級） - J ディフェンス ニュース",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yMmxVcXdEUFBsX0FBa25QZVVVdlozc0F1QTFNbS1VSGpJN0NPX1k2MW00SU9SWk9keEpzZlZ6ay1IYUhHd3pWcFhDdGl3OFJ6NW0zNnNsaDdjQjVl?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T19:40:00+09:00",
      "cat": "gov"
     }
    ]
@@ -654,6 +654,20 @@
      "cat": "military"
     },
     {
+     "title": "米軍降下訓練の常態化に抗議 党沖縄県本部 2026.12.24付 - 公明新聞電子版プラス",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BcVZxOTAtZ2RNQmVaMDlrQ2t1a2M1RWtuVmd5cmhld0hHM3NUVUZtUldDcUZyNmhCTHlYUWQ1N1E0ZGxlSV9ZSGd2a2pkTFBhS3pLU180Y2RydXo2aHdVdkY3ZkJKdmNlUkZaa0F3?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-24T05:00:44+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "思いやり予算1．6兆円 来年度から5年 米軍新庁舎に2250億円 - 北海道新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82aWJjdFEzUG5EYWV0bXNld1Qtc2ZNNWd2YXdvS01JNXBFeGVPNkJkYVdnU2VYVEprLWEtNkw3bXd0akt1aFlkUUhNZHk3NEpocVFuYzJ6LWtDUQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-24T05:00:00+09:00",
+     "cat": "military"
+    },
+    {
      "title": "［リポート’26 うるま発］新市道 「沖縄市へ延伸を」 米軍に接収された楚南集落 地主ら 軍道跡整備で要望 - 沖縄タイムス社",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90SUxXTng3QkowdHJaOG9yRENlUFdiX1pnWGVSS3RwMFFBMGpGS1VNMnRBQW9EQ2x1YVNQZ0JpT3A4b1RqOXdiNjZNU1hzTWhEaDB3cVU1QmRSNEdTY2c?oc=5",
      "source": "GN:米軍",
@@ -838,20 +852,6 @@
     {
      "title": "米軍新庁舎に２２５０億円負担 - 中国新聞デジタル",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tWnlrMC1uc3hfWXZ2RmpZN0YycUFRVWRtZGl0RUcxcU4yTDlFbk9qQldJaHhGYTFRbnR5LXg3VEpRX2hnV1VBNWlHTmNNM3pRYmtodkJoUFJLUQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T19:17:52+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍新庁舎に2250億円負担 統合司令部、34年度完成（共同通信） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00WG93X2pJaC1VaFloQm14ZUZIMGh5NTVoY0piRHRuT1M5eF83SDJNQVFESXUzbG1adjV0cHpYcXZVdWhGRGVWR3Z4VTVxNURlVFNXTWtKZzhraWxjaVc0QVRHQ05FcjVUamJWMjlZRWMybWJCZFY1VWYwdVF3TFE?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T19:17:52+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍新庁舎に2250億円負担 統合司令部、34年度完成 - 47NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Sc3E1WEltQUxXajFXOWFia1ZVTDJLOUNGMnJsckFoMmpTaUZYTHM2Qkh4c3NIOUpaT3VZNnNyMjhGRFFDSTZUMW9UTQ?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-23T19:17:52+09:00",
      "cat": "military"
