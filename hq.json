@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T15:40:02.877289+09:00",
+ "generated_at": "2026-12-23T16:10:02.231961+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -111,6 +111,13 @@
      "cat": "cyber"
     },
     {
+     "title": "A sweeping veterans bill heads to Trump’s desk | Defense News Weekly Full Episode 12.22.26",
+     "link": "https://www.defensenews.com/video/2026/12/22/a-sweeping-veterans-bill-heads-to-trumps-desk-defense-news-weekly-full-episode-12-22-26/",
+     "source": "Defense News",
+     "dt": "2026-12-22T23:42:00+09:00",
+     "cat": "defense"
+    },
+    {
      "title": "Analysis: Chinese satellite weapon test marks ‘Sputnik moment’ in new space race",
      "link": "https://www.defensenews.com/space/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race/",
      "source": "Defense News",
@@ -207,13 +214,6 @@
      "source": "USGS",
      "dt": "2026-12-22T09:13:16.262000+09:00",
      "cat": "quake"
-    },
-    {
-     "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-     "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "dt": "2026-12-22T07:44:35+09:00",
-     "cat": "incident"
     }
    ]
   },
@@ -233,6 +233,13 @@
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zdDlJekZyNkdGdXJwQ2VPNGtIUDlDa1M5LXFWWnRQcVRSV0hBNTZrNlhXWnExcGJxeVQxRzJ4SldERG5HT2J4alpsdTRQYTZmdWhRLTN5d3dmZENaNUtjNXAzTDFQdzg?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T15:22:30+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "《私的訓練で自衛官死亡》“特別速報”メールの宛先は黒塗り、高市首相への報告ルートに疑惑…高市事務所に事実確認 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpMjhacHdNY05OdmNHTFRITk1ha0VDekNOOFRfQi1TYzFOc1lsTEU4d3RSV25RQ0pqNDZyTTkzMmc1Z2h6LTh0TWlfbGRaWEVqTjkybWNMYW1EYkhhS2V6RDRxV1VTNDZGWk5JNVg5Vjg4T19ZU0VTR3RGVEt2dWs?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T15:20:00+09:00",
      "cat": "gov"
     },
     {
@@ -423,13 +430,6 @@
      "source": "GA:式/装備/防衛",
      "dt": "2026-12-23T08:07:21+09:00",
      "cat": "alert"
-    },
-    {
-     "title": "私的“訓練”で自衛官死亡》「『暴力団の組長に“防弾グッズ”を売った』と豪語…」阿部亮容疑者の“イキり素顔”を知人が証言「実戦に向かない “逆手ナイフ”でスパーリング」も（NEWSポストセブン - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TSDJjWGhKM1dwWDI5TlNXY25jYmd2MkJQVnFtNXpFX3Q4bHVYcVpzNFlPSDQ3UlE0Q2lPTE9relZ5aWpKSlR5b1RNV1RIMkNlTEMxMm05eER0c2ZUZUhYOWVWN05wS3BNdkZ5b1V3LWNZdUpKbkZRaFBlamkwVGc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T07:46:40+09:00",
-     "cat": "gov"
     }
    ]
   },
