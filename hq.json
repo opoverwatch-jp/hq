@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T20:10:02.991355+09:00",
+ "generated_at": "2026-12-23T20:40:02.853536+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,13 +219,41 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-23T19:45:02+09:00",
+   "updated_at": "2026-12-23T20:23:00+09:00",
    "items": [
+    {
+     "title": "高市首相、防衛省報告遅れを批判＝３等陸尉死亡事件で - 時事通信ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mZS1heVVzaGpmTndvOFFfRER0THdQQWN5Y21Cc0Q1M1RURlJtVEhXNWYwQXF2THV5ZElhTkR6N3kzQWtRVGZ1UzVuVUxlR1lOYVZ6LQ?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T20:23:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "中国軍機が男女群島南方沖・沖縄本島北西沖を往復（12月21日、Y-9） - J ディフェンス ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwYVNOMXRtcDdiSFVsZlF3Z0ZCV0wxSWRsZ2V2VjBiajR1WHVuUU0wbUZrY0VCcGpwS01vNy1wM0ZscVl5c0VXZDB4TUxpTTZBSkRjYzZkcU5LdkR1?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T20:20:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "中国海軍4隻が沖縄周辺海域を航行（12月18・19日、クズネツォフ級空母「遼寧」、レンハイ級ほか） - J ディフェンス ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaMFZSMDJKLVdmaVNoSFpBcUJJSGxHdE9NT0s0OWRKZDRRV0tIX2M0WUVYWEpnVkdnS054NWFoZlh3dUhwN1UtbklHUVZuMDRIOFFKS19jSFpweG9j?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T20:00:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "航空自衛隊新田原基地 去年9月に飲酒運転した隊員を停職3カ月の懲戒処分 - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ROTN6VUxlaDRYRVBpY2Z3RGc3ZUp2RWlXeVNRYmUyM2NOeXN2WjExVnR6cW4zZjZRQ0IyTEswQVBBUS1mOFByNWpmQk9qMHBpcTVzZTV2Q19pUXJFYTVZcGpfOTA4VVRjYlJudWhyNENIZjhuWkI2ODNCQ3QyMmM?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T19:45:02+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸自“私的訓練”死亡事件で小泉防衛相に浮上する「辞任論」 自衛隊の文民統制の問題も（AERA DIGITAL） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoTFJmUmN2d2xVWWZmbm83cnFMMG5QZG1iLVR1dVc4S250YlF0aDAwcmNQUWYxVFVTQW5tNkhXQ3dqeGl2UFo0b3hCNmc5OTgteVU1MjUyNkpNeVJTM3BVZXVDdXk5NzZ5elY0Y3hKSFBJWWM2QlFYT3hzMGtTVGc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T19:30:37+09:00",
      "cat": "gov"
     },
     {
@@ -327,6 +355,13 @@
      "cat": "gov"
     },
     {
+     "title": "「もうコレ、移動<b>式</b>リビングだろ⋯」充実の快適<b>装備</b>でほぼ住めるレベル！ あえての“引き算”が ...",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://carview.yahoo.co.jp/news/detail/bec2b5c997b18a8bd42f6866316f4aa18668a38a/&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw3CqLLYyugYpOlVfGpgbiK0",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-23T17:56:51+09:00",
+     "cat": "alert"
+    },
+    {
      "title": "「読めばヤバいと普通は思うはず」小泉防衛大臣側に届いていた重大事故を示す『特別速報』とは 自衛隊員が私的訓練後に死亡した事件 問われる大臣の認識と初動対応 - 日テレNEWS NNN",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUHpxX0cxRWNhVjFjV2dyMzVYZU5xTmdBbGFVMndneWEwMmsxWm53WkJyZHFCZENqQ1kxdVlMUGRSbkRkYWRYd3Q4UFhrOVFlSHJEWEg5RlpWNmlhVHA0aTB5NXAyb0FvY0tqeTBDZWhKQXZWXzNuYUQzU05JYURkWXktYkU5Wm5i?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -369,6 +404,13 @@
      "cat": "gov"
     },
     {
+     "title": "AIで多数の機体を自律制御する「スウォームドローン」開発へ - ドローンジャーナル",
+     "link": "https://www.google.com/url?rct=j&sa=t&url=https://drone-journal.impress.co.jp/docs/special/1189202.html&ct=ga&cd=CAIyHjI3M2UzYjU3NjFhYzE5ZWI6Y28uanA6amE6SlA6Ug&usg=AOvVaw0S6DDqurCKcrFNcahAo2Ji",
+     "source": "GA:式/装備/防衛",
+     "dt": "2026-12-23T16:47:31+09:00",
+     "cat": "alert"
+    },
+    {
      "title": "自衛隊「私的訓練」事件の闇――週刊新潮編集部が残された「謎」を解く - 新潮QUE",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yNGl4cHByNEJuWlEwWTBkckVxTEhlMlotM3Y0cnhUeFA3Q1docWhZRkx4dzdySG9Hcm5kVW1kZE1QbTR6V3dUbi1RY2hCcGpHUDlUaFIxWnl6a1d1NDM4?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -387,48 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tY3pXSk55bzNDWDZOLUNjYmYyNURaX0tLZWsyV0lreFNhNThxOExiNVRad05SUHplRWxOOC1jNXNuRjd4aG1VRHhVQUZiajZGV2R3LXlWa05Oa1ZDMXFZYjFTN2h1ME05ZXducWRhcDFkU0pCamc?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T16:34:53+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「異常性を感じる組織」TBS井上貴博アナ、自衛隊員死亡事件めぐる報道での発言がSNSで物議…局内で評価されてきた“熱い姿勢”（SmartFLASH） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIS1I1N2xBN21scW1vNTdSaDA4VWYwTEsybTRqYTNtZGFMZlZzcVEyUktpd1RmSFl5STV3OGpwd2g5cl94M2lLc3VLSm9RZkF6UjctbUpkd3VnSzhwZkVVUEpPMG9NUVg2ZUUyZGlCZk0tZ0hoV2xOaXplN1lGeWs?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T16:25:29+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "ZenmuTech、陸上自衛隊「令和8年度GTAイノベーションチャレンジ」採択案件に技術協力 - PR TIMES",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nY1prSFlzLUxmeGkwS0IweFQzVmZ1QzdFZkFMX20teHowbFVPekJuV3Mzd19UdndaQVdUdG9Dc0Q4UkljMVZtOEhhSS1HYWVXdEVuWlFnc2NRTU5nT29wellYM2hNYWFNQ0Fz?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T15:30:01+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "オリジナル フレーム切手「海上自衛隊 練習艦しまかぜ ～栄光の航跡～」の販売開始と発表式の開催 - 郵便局",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42RG83NVBTQ2RVMUFPM0F2N3ZuUVcycHpieEdFWXdORmZEX09WUVNMSzJBSzU1YTJaRDdTUHRvNHprdXRDMDN4dlAwd19KV2tRZkx0eEhIUUZSdHpZWlBlQnBYdnNKNEZDVjVYRjNwZHBGanllMERqaDJsNkVXYXM?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T15:24:11+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "自衛隊員が亡くなった事件、小泉防衛大臣は、メールでは事実を想像できなかったと話しました - やさしい朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zdDlJekZyNkdGdXJwQ2VPNGtIUDlDa1M5LXFWWnRQcVRSV0hBNTZrNlhXWnExcGJxeVQxRzJ4SldERG5HT2J4alpsdTRQYTZmdWhRLTN5d3dmZENaNUtjNXAzTDFQdzg?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T15:22:30+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "《私的訓練で自衛官死亡》“特別速報”メールの宛先は黒塗り、高市首相への報告ルートに疑惑…高市事務所に事実確認 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpMjhacHdNY05OdmNHTFRITk1ha0VDekNOOFRfQi1TYzFOc1lsTEU4d3RSV25RQ0pqNDZyTTkzMmc1Z2h6LTh0TWlfbGRaWEVqTjkybWNMYW1EYkhhS2V6RDRxV1VTNDZGWk5JNVg5Vjg4T19ZU0VTR3RGVEt2dWs?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T15:20:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "橋下徹氏 陸自3尉死亡で私見 小泉進次郎防衛相の初手に疑問「自衛隊の全否定。絶対やっちゃいけない」（スポニチアネックス） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjS3RLazZLakxUSG5rU0Q4LWkwU013ZTVlT2E0TGdvQm9aZklBV0dsVm4tcjU4VkMxZGwzckRkUXk0ZDNkb21UU1B4MWNrazl5YjdWQ0hqU1NDRHZLWHo3eTVtN1dXWFRPcXNEZjFnZlNTNV9nb2ZWS0dBYzR3MnM?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T15:16:37+09:00",
      "cat": "gov"
     }
    ]
@@ -957,8 +957,15 @@
   },
   "periphery": {
    "label": "周辺事態",
-   "updated_at": "2026-12-23T12:20:31+09:00",
+   "updated_at": "2026-12-23T20:00:00+09:00",
    "items": [
+    {
+     "title": "中国海軍4隻が沖縄周辺海域を航行（12月18・19日、クズネツォフ級空母「遼寧」、レンハイ級ほか） - J ディフェンス ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaMFZSMDJKLVdmaVNoSFpBcUJJSGxHdE9NT0s0OWRKZDRRV0tIX2M0WUVYWEpnVkdnS054NWFoZlh3dUhwN1UtbklHUVZuMDRIOFFKS19jSFpweG9j?oc=5",
+     "source": "J ディフェンス ニュース",
+     "dt": "2026-12-23T20:00:00+09:00",
+     "cat": "china"
+    },
     {
      "title": "Taiwan tracks 17 Chinese military aircraft, 6 naval ships - Taiwan News",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBmUmxqMTF1UUlSa002OUdDSVY1VzVDSlJUcWhVUWk4UXhSSml1cUJBQlk4Wm5lYVNaemwzOEM2NkJ1LV9NcHo2a2J1QmhJM2tvU1VhamtQYUU?oc=5",
