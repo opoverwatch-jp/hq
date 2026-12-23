@@ -1,10 +1,17 @@
 {
- "generated_at": "2026-12-24T02:40:03.538918+09:00",
+ "generated_at": "2026-12-24T03:00:03.858972+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
-   "updated_at": "2026-12-24T01:50:51+09:00",
+   "updated_at": "2026-12-24T02:43:52+09:00",
    "items": [
+    {
+     "title": "The US military just released a new counter-drone handbook. Here are the highlights.",
+     "link": "https://www.defensenews.com/industry/techwatch/2026/12/23/the-us-military-just-released-a-new-counter-drone-handbook-here-are-the-highlights/",
+     "source": "Defense News",
+     "dt": "2026-12-24T02:43:52+09:00",
+     "cat": "defense"
+    },
     {
      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
      "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
@@ -207,13 +214,6 @@
      "source": "Defense News",
      "dt": "2026-12-23T00:22:12+09:00",
      "cat": "defense"
-    },
-    {
-     "title": "M 4.5 - 46 km SW of Kandrian, Papua New Guinea",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7w9",
-     "source": "USGS",
-     "dt": "2026-12-23T00:00:29.682000+09:00",
-     "cat": "quake"
     }
    ]
   },
