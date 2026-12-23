@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T23:40:03.004590+09:00",
+ "generated_at": "2026-12-23T23:50:03.577674+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -1068,8 +1068,15 @@
   },
   "kokunai": {
    "label": "国内重大事件",
-   "updated_at": "2026-12-22T20:30:13+09:00",
+   "updated_at": "2026-12-23T23:13:46+09:00",
    "items": [
+    {
+     "title": "「金出せ」千葉・市川市で強盗事件か男逃走中 - テレ朝NEWS",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOTjZnYi1JbHUyOGNhVWQzZVFFTndQR2p5WjkxcU5rZUx0SjNrMENlRjNNSnZxN2tTS2Z6NWdSNFM4M3A1YzktSVdMOHYxLTJ2aFpGd2JQd09QSkFsVXFxRklLVEJhdWZ0c0tSVWRfcldJZw?oc=5",
+     "source": "テレ朝NEWS",
+     "dt": "2026-12-23T23:13:46+09:00",
+     "cat": "fleeing"
+    },
     {
      "title": "爆発物処理専門家がビラ・ツェルクヴァ地域でロシアのドローンの弾頭を無力化した。 - Kyiv1",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUG84eDhyR0FVbWZmUWdxT202YU5sRHRWLU9RQkktd3FjVzROWElmRjlQLUpUd2FvX0I2SDREVGRyQ1k4WWh2dVJFRE85ZmVJaWRUQWlsWVJxa2VXanYyT3J6QUZ1X1EzMHZ6NjhrT0xwQWxzMFQ2a2lNMGpJdm5HUFVMUi1Mc09rR1ZLcU9jTDEwUjdxZTZOUmJIckxPWGxVUnFlQVA5Ykt4NlE?oc=5",
@@ -1272,13 +1279,6 @@
      "source": "TBS NEWS DIG",
      "dt": "2026-12-20T05:28:21+09:00",
      "cat": "station"
-    },
-    {
-     "title": "２６人犠牲の北新地ビル放火５年 - 下野新聞社",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnWVItNVRqTVVLams2dGpWODQyZDNabzZBTERmV2I4bFRuaC1OM3k5WVlSWnNkN19MQWpqa3dCLVFRaGw3OW4wTlV6aDFELWFUYTdNcnl5YTB5S0k?oc=5",
-     "source": "下野新聞社",
-     "dt": "2026-12-17T10:18:14+09:00",
-     "cat": "arson"
     }
    ]
   }
