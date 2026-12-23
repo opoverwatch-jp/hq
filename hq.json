@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T19:50:02.334988+09:00",
+ "generated_at": "2026-12-23T20:10:02.991355+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-23T19:15:16+09:00",
+   "updated_at": "2026-12-23T19:45:02+09:00",
    "items": [
+    {
+     "title": "航空自衛隊新田原基地 去年9月に飲酒運転した隊員を停職3カ月の懲戒処分 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ROTN6VUxlaDRYRVBpY2Z3RGc3ZUp2RWlXeVNRYmUyM2NOeXN2WjExVnR6cW4zZjZRQ0IyTEswQVBBUS1mOFByNWpmQk9qMHBpcTVzZTV2Q19pUXJFYTVZcGpfOTA4VVRjYlJudWhyNENIZjhuWkI2ODNCQ3QyMmM?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T19:45:02+09:00",
+     "cat": "gov"
+    },
     {
      "title": "「自衛隊に自浄能力はない」元自衛官が20代隊員死亡事件に怒り…「暴力、セクハラは日常茶飯事」複数の証言が浮き彫りにする“構造問題”（女性自身） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iRGotZE0yd3BnOFBXS1pCRmpsNnRteGJWT2ZndHpoWVR3c3cwNjVudGstTFJESFRSbUY5M3h0blEtbDJZQ2xCRHdDRUFoRmxtbHQzbjM3SlVkU3UtOC1HdG13R3lyQl9ZcDFDcVBNV28tZHBKVk9IMW4wRU9IQUU?oc=5",
@@ -247,6 +254,13 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SdGgyUDdRbWRLdGN3S2M5Y1dQOVY1OVlDUmhaaDhjdmNJUWtQRDhoMWdXUHp0OGhvd2I2MTFDMzAyWUlaRWV6T2xVc3lxTjJBZE9wNXNiUU16dzJPV2w4MEM0ZlAtZU13aFZrc3N4X2FzRmJ6bDNOTFR1NDI5UWs?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T18:52:00+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "自衛隊員死亡報道でTBS井上アナの発言が物議 | スマートニュース - SmartNews",
+     "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxORE9RY2RhTTFkNmN6WC1RUjFxZWpSa1JGSVBoQ2IzUS1DcDJ3YVdNZjlJVlViT3NxdXIyMk9KUmlUQ2R2dDlqWUxOaGVhcGVjbW9URFhJd0FiNWlwZVBpOHZOWEZqWDZFbUtIRHR6MmVUakxQaURjZDZ1OU04ZmxuS2pFQ1hlUkF6THFhWjhEeExtRkxzRENjVGlvSnZGVXNUZXZrenR5dXZVaHJXaU8wOThIcGxWZW1sTllSMnAzbEdsTkc0dk52UzFLczlpV1pSMktPWU9kT1R3ekFOZ3dIcHRWeHY3dnFVT09Pd3MwR1lkek11RnJ4MEVCaEdiclM1V3JYMUFXb3IwNnpGT2duWnhxWE9rRkw2U3d5VENLbU40S19sclNjRHdtSGhCZDdNOWNwdlZpREYtYThYbjJtT0ZUdDN2bm8zOExPdFhmY0U2RGc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T18:46:00+09:00",
      "cat": "gov"
     },
     {
@@ -415,20 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjS3RLazZLakxUSG5rU0Q4LWkwU013ZTVlT2E0TGdvQm9aZklBV0dsVm4tcjU4VkMxZGwzckRkUXk0ZDNkb21UU1B4MWNrazl5YjdWQ0hqU1NDRHZLWHo3eTVtN1dXWFRPcXNEZjFnZlNTNV9nb2ZWS0dBYzR3MnM?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T15:16:37+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "どうして「私的訓練」に参加？元自衛官が明かした“理想と現実”…ヒゲの隊長は「集団暴行だ」死亡事件を猛批判 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10QUg1c2hJMTFmSWY2SEZkZk9FY25fZjBiQUhEcTd4bkNUZ2lwdS12djZCRW9nNnVvNjVRVlJGTDA5Zi15TjJNNjQ2bFM4OTFtbFFQVy1mZFA2ZDdTbmFQUnJUOUZELUJnb2dRV0FiZUhjd2N1UEM1dXZuaFR5dGc?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T15:00:37+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "【私的訓練】阿部亮容疑者がスタンガンあてる「暴行動画」か…複数容疑者のスマホに残る、警察はスマホを押収…長野・松本市の山中【陸上自衛隊員死亡事件】（ＳＢＣ信越放送） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pRmNwR1pXZGtwY1B2aGYtbmxkMnV4ODVWNUR5MUtiYktOaTI4SUZfcThJbERqZGFoU0tMbFE4MzluSWtHeFEzOTJBMEEyUnViR3Ixb3I4SzAtS0t5WWhUR0VTS2FKbnpYQnZ2UGlSazZlNkdJMWhfNU03TWxWQ1U?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T15:00:35+09:00",
      "cat": "gov"
     }
    ]
@@ -633,8 +633,22 @@
      "cat": "military"
     },
     {
+     "title": "米軍新庁舎に2250億円負担 統合司令部、34年度完成 - Excite エキサイト",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfdWUwanp3VVVzd2hsLVU4V3dLM2Rla3B5QWNGQXczWkxoZzdSdFg1enpycFN6ZG9IckJ0TzBGZHg5b1N6eG1vLXZMWmVJSDlNREFVRVVKMkVtX2NMRDlpUmFQWHlia0tDczNCdlRLQWc?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T19:18:00+09:00",
+     "cat": "military"
+    },
+    {
      "title": "米軍新庁舎に２２５０億円負担 - 中国新聞デジタル",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tWnlrMC1uc3hfWXZ2RmpZN0YycUFRVWRtZGl0RUcxcU4yTDlFbk9qQldJaHhGYTFRbnR5LXg3VEpRX2hnV1VBNWlHTmNNM3pRYmtodkJoUFJLUQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T19:17:52+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍新庁舎に2250億円負担 統合司令部、34年度完成（共同通信） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00WG93X2pJaC1VaFloQm14ZUZIMGh5NTVoY0piRHRuT1M5eF83SDJNQVFESXUzbG1adjV0cHpYcXZVdWhGRGVWR3Z4VTVxNURlVFNXTWtKZzhraWxjaVc0QVRHQ05FcjVUamJWMjlZRWMybWJCZFY1VWYwdVF3TFE?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-23T19:17:52+09:00",
      "cat": "military"
@@ -649,6 +663,13 @@
     {
      "title": "米軍新庁舎に2250億円負担　統合司令部、34年度完成 - ｄメニューニュース",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYngxZnN6eWZSY19SLXVHdkEtdjRWRmNSZjdsSXpjbEJ5VFNjbDlKdXlZVWpJN3lhcWgxOTA4TkxnRHBhb0MyWUE0QWhaZkpyM042d09LU0pfa1JaQVRYN25XbTg3VG9Mejhkc0RkbWMyd0M2dmhNTk94eVdaSUdzWUh1WlJTU3JreWxaNk930gGTAUFVX3lxTE16YUFnTlMwSkhtYUZhVzJDY0lueFM5bUJCLXE0MGxtTnJ1N3BCR0tpZG8wSUFnZk8zeEV6REVMcEk3ZEszZWFld0d3Q3JFZWpadlpqZWNrRzZEZHhoVnkzMmJYR0R1Q0NqUzNJU1FndkM3MzJSaXVON3ZDWVRZTFd2NmZCNldqNFVXam4tV2xhUGg3UQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T19:17:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍新庁舎に２２５０億円負担 統合司令部、３４年度完成 | | 全国のニュース - 佐賀新聞",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LYWVBSWd4ZVByaC1mY05ralhNLVViMUF2MkpPdjBGYnJTLU9mSXRRN3RSTy1nVU03U3pjTWRVLWQ5TjExNEdZbl9hT1V1bXpuYVhZekd3?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-23T19:17:00+09:00",
      "cat": "military"
@@ -689,6 +710,13 @@
      "cat": "military"
     },
     {
+     "title": "【速報】米軍新庁舎建設関連費2250億円負担へ - 47NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ZNy1YYW5IOHdiYjA3SFNXSmpfa0pYMDRBTHd3NGNCRUs2Rll1bjlTWnFQN05VWEo2LWhySm5CeG1ObVFsSWp5X0pYcw?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T18:44:54+09:00",
+     "cat": "military"
+    },
+    {
      "title": "米軍新庁舎建設関連費2250億円負担へ - ｄメニューニュース",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMTVGSXZUS2hNRkY2UFJLbzY0OVdQcHd1TVpiQ0FheEZFOWs2dXNHS1Z0OVBWUHVER0FSMWF1WW5nU1BhcFdmaGM4SXZ2RzROY2drZElYTXJoY1M2RmhCQ3lDZ09FdnlWdnAtelp6SE43RVh6VzJTT1gzQnlOV25JOHBGWnltNFRxbUNPWTVR0gGTAUFVX3lxTE5OQVVuMTJ2UlNISzdrQUlyWG1zdWRqSFA4LV9mTndnT0ZYNTYtTWF6dmxoaEVFeDRFUmZ6SlktaW9vOGh5SkhiZVN6eFExRmJmVElFOURyZTlyQ3dwUVlldXVXRlhtQXVVRGJrckJzTmZfZ1JTZEtBVG9hM0FHOWlteERHNl9TSFFKWEtnRDdaRG9Wcw?oc=5",
      "source": "GN:米軍",
@@ -700,6 +728,13 @@
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IUFJzVjFOaFNwRmRFSnVCUks2SUcwOEs1RUxPQUV2SnI3aXE4UmlmYjJtdkNBX0ZLd1EtR011dW1DUlpIMWpKOW5ZdW5WM2c2d3RVMFJWNm9CQ1lLdGE4aUNqYkJjQWVGSjg4Vg?oc=5",
      "source": "GN:DoD Contracts",
      "dt": "2026-12-23T18:07:12+09:00",
+     "cat": "contracts"
+    },
+    {
+     "title": "Lockheed Martin secures two Navy AEGIS modifications totaling $78.5M - Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPazNpeVVGVE4yY0lJNVJwdHkzOU1zOEhBUGVseXNISDItUjRaWHV3NU84bXZ5eWhwWnVDQ241RXE4NFNXSHNPYzNzd1JZLTN6TG9QbFF0a2swYjdfcUliLWlva080X29EaU5QRjlYM0FkRzk5UXZpZXRfcTFLYzhkTTFDNXIxb2R2aGQ5ZUxfUWRfa25HX0ZvcGtQMUIzVDRvMGVqNUJ6Yw?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-23T17:25:48+09:00",
      "cat": "contracts"
     },
     {
@@ -799,53 +834,18 @@
      "source": "GN:米軍",
      "dt": "2026-12-23T11:45:44+09:00",
      "cat": "military"
-    },
-    {
-     "title": "米軍を攻撃したイラン製ドローンにエヌビディア製チップ…「中国・東南アジア経由で密輸」 - ｄメニューニュース",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ1FyR2hKLVNGZEt1ZnhYU1NxSWhYSklYS3hUZXo5cjF1akpRU3lYbTBUQ0NZMnhSTWZoQWQ3ZWNzNmZuVmhfTHBmUWExTjZPU3Z3UDk4MWxUS2ZteFp0MDNpWlNIak9oVmRPWlRsbFpZNXdadUV5QTNGUlZjaXp3aDB5U3cyR3fSAYwBQVVfeXFMTmtwUnJLRGxGS3FuREhtblhvVUdWYy1CRVlZeDA0eDFpdGZyNnBVWGsxenltaWQ2ZzNyYmthVEtEeEFVbVNsWnVjaWhKOHRBWWgyd1BydHdvM3RUZ2FNd1ZXWnVyZ0hXN080R0lmM1pYQUJnWWlPel9lRDNlb0huMVFLeXRfTjlMYXViZUQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T11:45:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍基地を狙ったイラン製ドローンからNvidiaのAIチップを押収…米議会、対中半導体規制法を電撃可決 - BigGo ファイナンス",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03S1RiVkdUQUpnYmE2OEE5RzlzcGY2eE1oalBzemw1c3R6QlBGVno1dzMwdkRORV9SdmdQZ05JTXNFdElVbzJCQ0RfM2FtYVJWbTl3RENnUWo3TjNEOEFaWU1KVlpaVjBfUVBiV0VtTzFDTklD?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T11:26:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "エヌビディア製品がイラン製ドローンに搭載、中東で米軍への攻撃に使用…中国や東南アジア経由で密輸か - Infoseek",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fQlFLbE1DMWc1R2g3WXB5MDNtWVA0YUZ0UWZLeWd5Yml6SkpWNHF3aUZYM0dsYmpMR0dFak14bW9ZdGdPSnptSjFnYzR0cW5MczJfTFk2T0JPOUVOYXlFY1FMOGpDRzg2RlpZOG9CZzQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T10:41:57+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "エヌビディア製品がイラン製ドローンに搭載、中東で米軍への攻撃に使用…中国や東南アジア経由で密輸か - 読売新聞",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Wc2ZCamllZ09QcTJwWnVQaG4tRkJ4ZkV2SkVkc2tWQWZyS0I4cnY4UmI5LWVlSXpVcjMyVGJVUy1UZ2lVSXZUcFB4WkFJckNoMWNOeXhXcmtpZG8ydGMtZlNR?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T10:41:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "沖縄の少女暴行事件で在日米軍撤退に危機感 外交文書公開 - NHKニュース",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBabDJNQkYzOTJEV0hHRW1Pc1Fpd0VMWHBlLXB1aWxoTl9JeTRSYWFib0d3NTdCWHRNWE5CbkhjNlZOV3dFM2lvd2w3dlVBQUJYWFBzamlpbVdpUERDbk1F?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T10:06:52+09:00",
-     "cat": "military"
     }
    ]
   },
   "jp-disaster": {
    "label": "日本防災",
-   "updated_at": "2026-12-23T17:00:00+09:00",
+   "updated_at": "2026-12-23T20:00:00+09:00",
    "items": [
     {
      "title": "降灰予報（定時）",
-     "link": "https://www.data.jma.go.jp/developer/xml/data/20261223080039_0_VFVO53_010000.xml",
+     "link": "https://www.data.jma.go.jp/developer/xml/data/20261223110046_0_VFVO53_010000.xml",
      "source": "気象庁",
-     "dt": "2026-12-23T17:00:00+09:00",
+     "dt": "2026-12-23T20:00:00+09:00",
      "cat": "jma"
     },
     {
