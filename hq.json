@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T19:10:02.874549+09:00",
+ "generated_at": "2026-12-23T19:40:02.726124+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,29 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-23T18:52:00+09:00",
+   "updated_at": "2026-12-23T19:15:16+09:00",
    "items": [
+    {
+     "title": "「自衛隊に自浄能力はない」元自衛官が20代隊員死亡事件に怒り…「暴力、セクハラは日常茶飯事」複数の証言が浮き彫りにする“構造問題”（女性自身） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iRGotZE0yd3BnOFBXS1pCRmpsNnRteGJWT2ZndHpoWVR3c3cwNjVudGstTFJESFRSbUY5M3h0blEtbDJZQ2xCRHdDRUFoRmxtbHQzbjM3SlVkU3UtOC1HdG13R3lyQl9ZcDFDcVBNV28tZHBKVk9IMW4wRU9IQUU?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T19:15:16+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "日米合同委員会で岩国・徳島飛行場の使用に合意（12月21日） - J ディフェンス ニュース",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nenJNTHEyQ2NtMG94Y3BHMzJMNGc4SThUWDludGowU2tsWDFicVhHWG9VT3J5ZjUtZjgzS0ZsRTVNVUhmTXZZRlRIQUdTaV9Bdmc3cW8wd0gwUzV1?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T19:07:13+09:00",
+     "cat": "gov"
+    },
+    {
+     "title": "陸自“私的訓練”死亡事件で小泉防衛相に浮上する「辞任論」 自衛隊の文民統制の問題も - AERA DIGITAL",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hTFpPNjVHWlRjTEhKVkRWNENlLUhrbU1zV2RhaUFRdGRhSy1tWUw2T1YwejRsVjRCSXNXVnA1YzRTak02NUp4ckVwU2hqbnBl?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T19:00:00+09:00",
+     "cat": "gov"
+    },
     {
      "title": "航空自衛隊 幹部候補生学校卒業式（奈良テレビ放送） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SdGgyUDdRbWRLdGN3S2M5Y1dQOVY1OVlDUmhaaDhjdmNJUWtQRDhoMWdXUHp0OGhvd2I2MTFDMzAyWUlaRWV6T2xVc3lxTjJBZE9wNXNiUU16dzJPV2w4MEM0ZlAtZU13aFZrc3N4X2FzRmJ6bDNOTFR1NDI5UWs?oc=5",
@@ -348,6 +369,13 @@
      "cat": "gov"
     },
     {
+     "title": "辺野古埋め立て1.4％完了 米軍普天間飛行場移設で防衛省、沖縄県に初通知 - 産経ニュース",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tY3pXSk55bzNDWDZOLUNjYmYyNURaX0tLZWsyV0lreFNhNThxOExiNVRad05SUHplRWxOOC1jNXNuRjd4aG1VRHhVQUZiajZGV2R3LXlWa05Oa1ZDMXFZYjFTN2h1ME05ZXducWRhcDFkU0pCamc?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-23T16:34:53+09:00",
+     "cat": "gov"
+    },
+    {
      "title": "「異常性を感じる組織」TBS井上貴博アナ、自衛隊員死亡事件めぐる報道での発言がSNSで物議…局内で評価されてきた“熱い姿勢”（SmartFLASH） - Yahoo!ニュース",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIS1I1N2xBN21scW1vNTdSaDA4VWYwTEsybTRqYTNtZGFMZlZzcVEyUktpd1RmSFl5STV3OGpwd2g5cl94M2lLc3VLSm9RZkF6UjctbUpkd3VnSzhwZkVVUEpPMG9NUVg2ZUUyZGlCZk0tZ0hoV2xOaXplN1lGeWs?oc=5",
      "source": "GN:防衛省・自衛隊",
@@ -401,34 +429,6 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pRmNwR1pXZGtwY1B2aGYtbmxkMnV4ODVWNUR5MUtiYktOaTI4SUZfcThJbERqZGFoU0tMbFE4MzluSWtHeFEzOTJBMEEyUnViR3Ixb3I4SzAtS0t5WWhUR0VTS2FKbnpYQnZ2UGlSazZlNkdJMWhfNU03TWxWQ1U?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T15:00:35+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「私的訓練」で幹部自衛官死亡…板妻駐屯地の自衛官も逮捕 勝又市長「極めて遺憾。信頼は揺らいでいない」 静岡・御殿場市 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nTVhnbWs4ZUFMZVRNQkpOcE5XZFJUQzFJUGp3dlcybzA5RVlBWGNSbFRJYmluUFFfUFVHZk8yTG9xVENJVXg5SWVGdE1nRHZMQzI1M0J5OG4wdS1ZQzNXcHBqdkYwbl9MZDB5RHNvWllSV0JKdFpDMVFOOTg3YWs?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T14:06:57+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "「阿部の訓練で死にかけた」 参加者が証言した「危険すぎる訓練内容」 「『殺人部隊」に憧れ、チームを結成」〈自衛隊リンチ事件〉 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LSGc4VzIyUmRqVnJnbXdjSDFJVkp4NWVHekxVWk1qRlRmbk5Wd2dfTXltZ1NzVGZsSGVOYXh6aUN3eVV1TWxRODgwSlR0NDBxaWFLOVdBTDJ4eEsyNDVtSWVCQW9nTEFuLV85c3ZaLUNDdDQzRDJoeWUwLTRKM2M?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T13:38:32+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "酒気帯び運転で2等空曹(50)を停職3か月の懲戒処分 航空自衛隊新田原基地 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YMFZNNnRSdFAwVndqd2t1Vnczc1NCRHNuOXdIYlkyXzBsM0lnbUtYekhQeDZROTZmSmsyakYyck5HYXFhTnVOa0hzUmh6TzYtSUtJTlZJRHM2QQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T12:08:00+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "“私的な訓練”自衛官死亡事件 複数の容疑者のスマホに“訓練を企画したとされる人物の暴行動画” 現役隊員ら5人逮捕 - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2bWh3ejJ6eTJOX2ZCei0wOEFoYVFLck04MXk5QzNDVVdCYnh2UkNSeTFaYk1jMGFSUk5ZYnowNXd6OGM0T0NNUEVBR2FzNXFrcFJFSjdZSWVvVGhRWHZuZkpnNTBzQldCZVo1YmtuWEdaVHRIaEZlT1V0cE5zVTQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T11:52:08+09:00",
      "cat": "gov"
     }
    ]
@@ -623,8 +623,50 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-23T18:44:54+09:00",
+   "updated_at": "2026-12-23T19:25:35+09:00",
    "items": [
+    {
+     "title": "米軍新庁舎に2250億円負担 統合司令部、34年度完成 - 北海道新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QNTA0TTR1MWtvLVVVNTlHc2o1YVMydFRTSVQ3WEM3OUtoVDNQUTEwdHpIcktMMzJKU0ZqenJxNzVDWE5DSl9TYU9HTU1LUHRSZzlGYzdwNktFUQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T19:25:35+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍新庁舎に２２５０億円負担 - 中国新聞デジタル",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tWnlrMC1uc3hfWXZ2RmpZN0YycUFRVWRtZGl0RUcxcU4yTDlFbk9qQldJaHhGYTFRbnR5LXg3VEpRX2hnV1VBNWlHTmNNM3pRYmtodkJoUFJLUQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T19:17:52+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍新庁舎に２２５０億円負担 - 埼玉新聞",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFByTjh4aWpObndOZG13UC1LcHlYaVJDYWdLYnJ4ZUhMRi02WE9RTjBaUXcwQmdPYlpYenJFVk5UY3FrQjFGck5QcDhodkZkRkZ0dEJqYTZ4cw?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T19:17:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米軍新庁舎に2250億円負担　統合司令部、34年度完成 - ｄメニューニュース",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYngxZnN6eWZSY19SLXVHdkEtdjRWRmNSZjdsSXpjbEJ5VFNjbDlKdXlZVWpJN3lhcWgxOTA4TkxnRHBhb0MyWUE0QWhaZkpyM042d09LU0pfa1JaQVRYN25XbTg3VG9Mejhkc0RkbWMyd0M2dmhNTk94eVdaSUdzWUh1WlJTU3JreWxaNk930gGTAUFVX3lxTE16YUFnTlMwSkhtYUZhVzJDY0lueFM5bUJCLXE0MGxtTnJ1N3BCR0tpZG8wSUFnZk8zeEV6REVMcEk3ZEszZWFld0d3Q3JFZWpadlpqZWNrRzZEZHhoVnkzMmJYR0R1Q0NqUzNJU1FndkM3MzJSaXVON3ZDWVRZTFd2NmZCNldqNFVXam4tV2xhUGg3UQ?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T19:17:00+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "米国 沖縄の少女暴行事件で在日米軍撤退に危機感 - NHKニュース",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Dc3Fpb1lTUmU4cHhXY2s4bmRiamVpTFNTOEJJZXhuMEl4dzBRdGx6VGZWT2ttUU1YSWtxTUMzRUlTcl9vMk50aVo0a3I1b0VOWDk5Qmp2MW1pVS1RanFz?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T19:16:11+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "Boeing-Sikorsky JV Books Potential $913M USSOCOM Logistics Support IDIQ - GovCon Wire",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcVhHN2ZkUHdIaGJmODZvam9FMnVFa3lwUEhOczVLQWdjekNIWU9vX1YxbE1lV1ZpcTZWT1YyczZfWG9sY1licXlreGRCaUtJQ19aYzFCVjlQQ0NjZVpmQl9uZlE3RDFaNFVIcWxjT0U4eDF3eGlqdUVKZXk2ajRrWjhzY2hKRnRydndyWlE2RkxOTGxPUkc1cm1rVm0?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-23T19:01:46+09:00",
+     "cat": "contracts"
+    },
     {
      "title": "米軍新庁舎建設関連費２２５０億円負担へ - 京都新聞デジタル",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53cG84Wmp5TUU1WHBITmNMYlozY2xvMUJJdWd2S1BXZ0l4MldBTzNnME1hQ216OGZNWnJ4enBMcFBCaU5GaDdHYU1pdmJ4djdKQ0VPRlIyS1c?oc=5",
@@ -640,11 +682,25 @@
      "cat": "military"
     },
     {
+     "title": "米軍新庁舎建設関連費２２５０億円負担へ - 沖縄タイムス社",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ybzFzTDNzbllGZEh5cl9XSG5fWDNkUVhuR0Jpa0pkQ1Q3M2tOUWpnY19pOGJ2ZTRuMThkSGNiVXk0WVROODMtaExjZXhQVjdmNEZlU08tb2gwOXJ3b3c?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T18:44:54+09:00",
+     "cat": "military"
+    },
+    {
      "title": "米軍新庁舎建設関連費2250億円負担へ - ｄメニューニュース",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMTVGSXZUS2hNRkY2UFJLbzY0OVdQcHd1TVpiQ0FheEZFOWs2dXNHS1Z0OVBWUHVER0FSMWF1WW5nU1BhcFdmaGM4SXZ2RzROY2drZElYTXJoY1M2RmhCQ3lDZ09FdnlWdnAtelp6SE43RVh6VzJTT1gzQnlOV25JOHBGWnltNFRxbUNPWTVR0gGTAUFVX3lxTE5OQVVuMTJ2UlNISzdrQUlyWG1zdWRqSFA4LV9mTndnT0ZYNTYtTWF6dmxoaEVFeDRFUmZ6SlktaW9vOGh5SkhiZVN6eFExRmJmVElFOURyZTlyQ3dwUVlldXVXRlhtQXVVRGJrckJzTmZfZ1JTZEtBVG9hM0FHOWlteERHNl9TSFFKWEtnRDdaRG9Wcw?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-23T18:44:00+09:00",
      "cat": "military"
+    },
+    {
+     "title": "US Orders $192.8M in F-35 Retrofit Work for Block 4, Life-Limit Upgrades - The Defense Post",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IUFJzVjFOaFNwRmRFSnVCUks2SUcwOEs1RUxPQUV2SnI3aXE4UmlmYjJtdkNBX0ZLd1EtR011dW1DUlpIMWpKOW5ZdW5WM2c2d3RVMFJWNm9CQ1lLdGE4aUNqYkJjQWVGSjg4Vg?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-23T18:07:12+09:00",
+     "cat": "contracts"
     },
     {
      "title": "沖縄米軍「北海道に」95年に米側へ伝達 外交文書公開 鈴木宗男氏へ検討指示 - 北海道新聞デジタル",
@@ -663,6 +719,13 @@
     {
      "title": "辺野古埋め立て1.4％完了　米軍普天間飛行場移設で防衛省、沖縄県に初通知 - イザ！",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBOS3lxVGl5WjhkM1U1M0Vmd1FSTmdOMEtpcFhncXdfa01yN1NEY3JSSGpZSkp0SXNvbjVWenJKdXh6QU9MV1lSMElfN0F6WnpNUTFUb1lvcVZHTDN3UE1sWnExY2FrNTFhaDdrcjIyQU82Zjgy0gGIAUFVX3lxTE1NTkc0NkFQWUNKaHNvX3dOUkNhSFNoWVAxbXhoZThwMFJkOWxETzJLU2xyaUZuZkliRk1zSV8wTVV1RXU0N044ZXVZaExxV3hMVGJWRWRVYmJCeGlEdVA3bVp3b3RIZXlEYmdxMzRjX2gyNF9heUpRTmt6dVNwaDg5eWdSRDE2Umg?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-23T16:34:53+09:00",
+     "cat": "military"
+    },
+    {
+     "title": "辺野古埋め立て1.4％完了 米軍普天間飛行場移設で防衛省、沖縄県に初通知 - 産経ニュース",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tY3pXSk55bzNDWDZOLUNjYmYyNURaX0tLZWsyV0lreFNhNThxOExiNVRad05SUHplRWxOOC1jNXNuRjd4aG1VRHhVQUZiajZGV2R3LXlWa05Oa1ZDMXFZYjFTN2h1ME05ZXducWRhcDFkU0pCamc?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-23T16:34:53+09:00",
      "cat": "military"
@@ -770,69 +833,6 @@
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBabDJNQkYzOTJEV0hHRW1Pc1Fpd0VMWHBlLXB1aWxoTl9JeTRSYWFib0d3NTdCWHRNWE5CbkhjNlZOV3dFM2lvd2w3dlVBQUJYWFBzamlpbVdpUERDbk1F?oc=5",
      "source": "GN:米軍",
      "dt": "2026-12-23T10:06:52+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "橋本副総理、沖縄米軍「北海道に」 外交文書公開、95年に米側に伝達 鈴木宗男氏に検討指示 - 北海道新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XWmNlRlA3SjdfTTZsNzhZNkJUSnRZeG1qRk9VVnJBVzRUaHg1S1NrMW1INlJoTTR4a2xTNGtadVRKdF9jVHhBV24zZ3Bsc2tvTmx4cmhXellHUQ?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T10:00:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "村山談話、米兵少女暴行事件の記録は非公開に 「隠す必要ない」の声 [外交文書] - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DUlhOUkcxSnI3eVJXUnBTVHhCdVBBR0J1UXdYX2kxbGVDOXNuRlFUSVViOTg1OE1RR2FLVWxqZFEyYVRnaFd1VExQU3NoWGhSeFdxUUFOaVRhbFcyVVVSdXJzbnpzTDg?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T10:00:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "日米共同統合演習「KS27」から見えた米軍の\"本気\"と自衛隊のやるべき事とは？（週プレNEWS） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByM2twVGktTUpKUmlQMkJ2R2g5RlZBYXZhZV9TVEFoQWE5S1k2VHkzOGNKeVY1ZHZWUHFYTl9RSThvRnhlODkySzdKZXc0Nmh0OXJOZWk1SDdVbnlzWWhla09TOXd1eWt3SE5JSWJ5aG1Qa29qMWRIMjFOSXJkbzg?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T09:44:10+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "日米共同統合演習「KS27」から見えた米軍の″本気″と自衛隊のやるべき事とは？ - ライブドアニュース",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hWXF4cFBoRzRKbHA4Q0E3X09iNDNqcnk2bkliSkp6X2VON1VENDNBM3hCVGZ1aUt0REtLMjFGbDROZ0dzS2tGV2ZscGxOVjM1SUQzczhqZHZMZm16cVNR?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T09:30:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "イラン、エヌビディア製チップ搭載ドローンで米軍攻撃か - 조선일보",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPS182aVk4N2NaOVFBRThZTW9aeHBBN1FVRDh2S2pwWGFqLXJxWmpOSlhGcmd6Q0NWN1ptUUNLaVJPNGdEX01yb2N5ZVRQbUhWWHNhUVFJVU5VR0d1eS03bXNVdWRaaEYyYndvTXY2aUlzT2NLM0NHcjlIdlJwOXRNZGRoT09xc0k2?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T09:26:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "エヌビディア半導体､米軍攻撃に使われたイラン製無人機から発見-米紙 - TBS NEWS DIG",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4Q1Z2WnhVYUhJc2YzTUlYZnBRelpVaUtVOHJfUU50LUxnWG9vdW1rd1V3Y3VCb3N0eWNQbWwyVjU1aVZsSWhSTmM5N1lvS08zUkVRYjhGM3I5U2tQa3U2bGpQMVBsZE5zdVhuZGNoUWhLMW1f?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T09:21:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "「米軍は防衛のみ、反撃は韓国軍が」 韓米連合作戦計画の変更を検討 - 동아일보",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfRVhfV182aDFaS0tFU3RncU8zRENJSmIzVE5HNGtCVFJjcGgzVjlnTE12U21JNFBlazdVendjX1U0a1MtM0NTSzNlcFp3dDZ2V2NMVTY5Qkt3Si1ETHcxd3VCNFJIZw?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T09:04:08+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米空母異例の動きに驚き 横須賀基地の定点観測から垣間見る世界情勢 [神奈川県] - 朝日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZdjYzdHBuSUFvNDhwSzJ2T0RFT21GblJKazNFeDFnNm4yeEVfN3hMcWhrYU5wazcwY0M3T1dtZG05YXZUR2ZZU2hnWTdyU2RJU3BqY3JLUnZ2em0xS2QzYWx0ai0yOXc?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T08:30:00+09:00",
-     "cat": "military"
-    },
-    {
-     "title": "米軍、キューバの米軍基地周辺で上陸訓練−ベネズエラ急襲から約1年 - ｄメニューニュース",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YT3JiWmtCenhpWkZxVW1fNEtNR0huUU1sZDVqejJTUkpBVmFWUVgwT0laLWlnX2dlaWZaazRRakRRUkg2TFJuT1M3aXVuWGNaRjc3bl9ReG12TndkRjRqdjJoYXBTaUhNOXlJVTBpVkYxaDJLakdvTjd30gF_QVVfeXFMUFBGdUc4a0wtY0dCcWhlWE9KRzVVOG1LMG9wY3N2aVdOclpKXzBVMnV4R1JtZWtuRTN1NUdxby1wRVJvV0l4R3FXRTFkWWhzdGg1eXFSSVozVm9CZXdRbmhGbXExYl9NR1p0LWtleUU3emFWMThrZmowcHMtNV9PNA?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T07:54:12+09:00",
      "cat": "military"
     }
    ]
@@ -1155,6 +1155,13 @@
      "cat": "suspicious"
     },
     {
+     "title": "名鉄鳴海駅で男性の頭を包丁で切りつけ、18歳女子高校生を現行犯逮捕「殺すつもりではやっていない」と一（石川テレビ） - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZcTBXYmx2WXh3YnpxLUE3WGVZY3VlcWtTN1l6RGtRcmE3UnJwV2s3cnNNekxWcEhqVlVHSE9UUlhaQTVPcGxEa0sxSHlQaDN3aG5pcnhQTUhBbjUtRUt3dnF2RUhBRm13Tks5Rk5qbEtCbzR6VVFXX2dQak9LVWM?oc=5",
+     "source": "Yahoo!ニュース",
+     "dt": "2026-12-22T12:08:01+09:00",
+     "cat": "station"
+    },
+    {
      "title": "駅で男性切りつけか 女子高校生逮捕 2人は知人関係か 名古屋 - テレ朝NEWS",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NQndiMmozOEdIMUxkb0h6WlVRVjV1VGFTWW1XVjQwZklHcEdoRTJLam5jdklkMklqcEo1RjhTSzktVDlFV1owZk5SdnA0MUFaSTF6cUp2blV0eVFRT01UQmFUWVJKbllJRFg3VzdyWHlMZw?oc=5",
      "source": "テレ朝NEWS",
@@ -1257,13 +1264,6 @@
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnWVItNVRqTVVLams2dGpWODQyZDNabzZBTERmV2I4bFRuaC1OM3k5WVlSWnNkN19MQWpqa3dCLVFRaGw3OW4wTlV6aDFELWFUYTdNcnl5YTB5S0k?oc=5",
      "source": "下野新聞社",
      "dt": "2026-12-17T10:18:14+09:00",
-     "cat": "arson"
-    },
-    {
-     "title": "26人犠牲の北新地ビル放火5年 遺族ら手を合わせ「安らかに」 - 北海道新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12anI5dG1GZkVhR0hjclFHRlU4TXBGdXllbmtmM1kwR0laWjAzVGo0WWZLSlBSd3V3RHZ3QmhNWjZLR2lCNWQyVGhkT0lwMzMzbDZkS0U2THJZUQ?oc=5",
-     "source": "北海道新聞デジタル",
-     "dt": "2026-12-17T10:16:19+09:00",
      "cat": "arson"
     }
    ]
