@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T08:30:04.896514+09:00",
+ "generated_at": "2026-12-24T08:40:03.313660+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -219,8 +219,15 @@
   },
   "jp-defense": {
    "label": "国内防衛産業",
-   "updated_at": "2026-12-24T07:30:00+09:00",
+   "updated_at": "2026-12-24T07:59:32+09:00",
    "items": [
+    {
+     "title": "石破前首相、自衛隊の厳しい訓練に...「実戦に耐えられないと考える人もいるなら、訓練全体を見直す必要がある」 - Yahoo!ニュース",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GVWtIRVFVczdxV1BaSGpUV09yTm5HRzVoN21qN1VTV1ZtNWY3V2dveEFJTmhvVzBjT2NtVjJuT3lvNmhEUTFhWVJMX2MxbDdQX25QZC1yTldtQm51YnZQZHdHSTQ5ZlhtZzdCeXI4Q2NlTkY0MWd3ODhPZjd2TG8?oc=5",
+     "source": "GN:防衛省・自衛隊",
+     "dt": "2026-12-24T07:59:32+09:00",
+     "cat": "gov"
+    },
     {
      "title": "石破前首相、自衛隊の厳しい訓練に...「実戦に耐えられないと考える人もいるなら、訓練全体を見直す必要がある」 - J-CAST ニュース",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1uWHZaUkJCaWRobm9QMzlGUkp2X2x0SEdKWEZGbGRVby11MnZCM0dYTFRtcDh2b25kMU45cVJKUTRzM2FfQTFtY3JVTE1TYzZDbmFtcnZwWQ?oc=5",
@@ -420,13 +427,6 @@
     {
      "title": "【速報】防衛省対応、現時点で評価段階にないと首相 - 47NEWS",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE15cG9yVmt3ZW1xOHJDNFFvYVJ6WE1paFhaaUVXVUZlSzFlWUVEbV81Ym1hSHUtXzRJWHhwOU5JWm1NbjliZGViVkNkTQ?oc=5",
-     "source": "GN:防衛省・自衛隊",
-     "dt": "2026-12-23T20:36:35+09:00",
-     "cat": "gov"
-    },
-    {
-     "title": "防衛省対応、現時点で評価段階にないと首相 - 京都新聞デジタル",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tY2xHQUxPWjZKN21XaWkxQTRiUkdCNVlhLTU4SFJhdjZkUTBYNHExYmIwNm4tV2xXZHlFWlNGd1NEM2pic3JTcHdxNDJoeUZYenhmM3Y3bjU?oc=5",
      "source": "GN:防衛省・自衛隊",
      "dt": "2026-12-23T20:36:35+09:00",
      "cat": "gov"
@@ -654,6 +654,13 @@
      "cat": "military"
     },
     {
+     "title": "Contracts for Dec. 23, 2026 - U.S. Department of War (.gov)",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONWNPZXZRQnBiWVdXNVY2X0NCaFptVUFHbC00UlJlNWtlMS1wX19CSGt6aVF2RWtPcDJvSG5ybVFKQ05jSEFpTEp0SUVJdDZEUmQ2bUtUWER5QXNoX3hiLXhHOFdremFpOHkyZlFMbk1WaWhCTUlQUUxKZFVOTmRDREdhSlpCbFpVNGxjeVV1UQ?oc=5",
+     "source": "GN:DoD Contracts",
+     "dt": "2026-12-24T07:30:00+09:00",
+     "cat": "contracts"
+    },
+    {
      "title": "Defense contracts roundup: MDA awards Auburn $15.4M modification; Agile nets $13.4M modification - Huntsville Business Journal",
      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdDBKTENPSzZDWDVxUHMwOElBZUVRNm1Kdk5COEpUeG5xaElKTXVaMXNqdnQ3bE4xa3Z2MjdXczF3V0Jra0QtWWRGQm8tcGI1bWpGYUhOSld0aWtIQkoyeHNDNXdCejAxNlRjM25yU0VqMTY3ZDAtU1FrRlltSzVDTXgyU2hKdGtQOEJfcmlDMDBEalZRbWJYWFpWY2otQVVRTHhxWjNxX1RuaGlaM1dmb3Z6T05maHBmX19pTzhodmdyUklGWVpVcFh5UXczN2tFRmFuYU1EWFdZY2hwd0s1Ug?oc=5",
      "source": "GN:DoD Contracts",
@@ -848,13 +855,6 @@
      "source": "GN:米軍",
      "dt": "2026-12-23T20:47:00+09:00",
      "cat": "military"
-    },
-    {
-     "title": "U.S. Navy Awards $192.8 Million Deal to Expand F-35 Block 4 Stealth Fighter Upgrades - Army Recognition",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVHBKaUZxN3k1Q0NpdzEzOC00UlRva1lYUzJId1BKZzlRd3oxd2xGUGZjNGxNZDVBRlRvUEs2MWhkaGlEdHozb1l1bWhISlJKb0xJT25tc1hWT1BmWHBmVTBYVVRMVUdEQWczTnJDOWZmQTl2NTc1blFnSFBzWXFEZERHTFJhTGFFS1ZuUjJPbFZoajZIOXpOdnFVM095R012eGV0LWRiVnhjMmdKMFF1d0ZVNVRZVnJxVHA0Sk1lc1pzWF9Md0liU1FnbkJrVEE?oc=5",
-     "source": "GN:DoD Contracts",
-     "dt": "2026-12-23T19:43:09+09:00",
-     "cat": "contracts"
     }
    ]
   },
