@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T09:40:02.700848+09:00",
+ "generated_at": "2026-12-24T10:10:04.474651+09:00",
  "streams": {
   "kaigai": {
    "label": "海外有事",
@@ -644,8 +644,15 @@
   },
   "military": {
    "label": "ミリタリー",
-   "updated_at": "2026-12-24T07:37:00+09:00",
+   "updated_at": "2026-12-24T09:55:36+09:00",
    "items": [
+    {
+     "title": "１９９５年沖縄少女暴行事件 外交文書公開 - 日本共産党",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBPcUFkekdiWGlva3lDYU9mZFZJbkZpVFVqUFJjV3RzVWtkbXUwbXdCeW5GZl81MHVsWmVMUVU4SXNrZ28zLUMwUVduNHFDUWtmaWlnLVpxUWlMTnpyZ2g0Q21MWTAwMUFveEhmLThzd1VzV1BO?oc=5",
+     "source": "GN:米軍",
+     "dt": "2026-12-24T09:55:36+09:00",
+     "cat": "military"
+    },
     {
      "title": "沖縄で180万人にPFAS汚染のおそれ 米軍嘉手納基地の泡消火剤が原因か アメリカ・NYタイムズ - FNNプライムオンライン",
      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzSWQ4dExGLUZSTGhieXVQX0JuaVNLYno2SVF4MjNnVjZmb1lKOVNRZTdDYWl0TkpJN0RuWG1IY0lUNnZ0WnhMX3djdTJZQQ?oc=5",
@@ -848,13 +855,6 @@
      "source": "GN:米軍",
      "dt": "2026-12-23T20:47:18+09:00",
      "cat": "military"
-    },
-    {
-     "title": "180万人にPFAS汚染の恐れ 沖縄・米軍基地周辺、米紙報道（共同通信） - Yahoo!ニュース",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vX2FzQUlnMlQ0VXMyVlFvb0lmTlIyeGo4SWl4YkxEMTV6cW5YS1phX1ExZDBVUTRtb2MtRHpxOXQwR1dVVEF0ZWR5eEFOV0dzTkVVcTg1X255YTVKYXhUWE9kaU9RcXhGMWNUSEhDVWdmX0JWRWh6cmJrZk5rblU?oc=5",
-     "source": "GN:米軍",
-     "dt": "2026-12-23T20:47:18+09:00",
-     "cat": "military"
     }
    ]
   },
@@ -1014,6 +1014,13 @@
      "source": "聯合ニュース",
      "dt": "2026-12-11T17:00:00+09:00",
      "cat": "nk"
+    },
+    {
+     "title": "中国軍機の領空侵犯「政治的示威行動の可能性低い」元航空総隊司令官 - 朝日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tOUlEZHlQZmlicklXTm42ZFhyZEVYT0pUVFNHclpjazdUMXlYTjdzbHlXdzBBbGhPYS1ZaGtOSmk2dm1yVUJnLVJOaTMwTDBQbTA5SUVEV2JvMUMwRDFXZnhSb2lrQ1k?oc=5",
+     "source": "朝日新聞",
+     "dt": "2024-08-29T16:00:00+09:00",
+     "cat": "airspace"
     }
    ]
   },
